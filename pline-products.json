@@ -1,0 +1,114 @@
+{
+  "P30H": {
+    "id": 179,
+    "name": "Elma P30H Digital Ultrasonic Cleaner",
+    "sku": "103 3218-002",
+    "url": "/elma-digital-ultrasonic-cleaner-p30h/",
+    "is_visible": true,
+    "categories": [
+      26,
+      28,
+      32,
+      39,
+      40,
+      78,
+      100,
+      124
+    ]
+  },
+  "P60H": {
+    "id": 180,
+    "name": "Elma P60H Ultrasonic Cleaner",
+    "sku": "103 3240-002",
+    "url": "/elma-ultrasonic-cleaner-p60h/",
+    "is_visible": true,
+    "categories": [
+      26,
+      28,
+      32,
+      40,
+      77,
+      78,
+      100
+    ]
+  },
+  "P300H": {
+    "id": 183,
+    "name": "Elma P300H Ultrasonic Cleaner",
+    "sku": "103 8008-002",
+    "url": "/elma-ultrasonic-cleaner-p300h/",
+    "is_visible": true,
+    "categories": [
+      26,
+      28,
+      32,
+      40,
+      42,
+      77,
+      78,
+      100
+    ]
+  },
+  "P70H": {
+    "id": 372,
+    "name": "Elma P70H Digital Ultrasonic Cleaner",
+    "sku": "103 3325-002",
+    "url": "/elma-digital-ultrasonic-cleaner-p70h/",
+    "is_visible": true,
+    "categories": [
+      26,
+      32,
+      40,
+      77,
+      78,
+      100
+    ]
+  },
+  "P120H": {
+    "id": 373,
+    "name": "Elma P120H Ultrasonic Cleaner",
+    "sku": "103 8103-002",
+    "url": "/elma-ultrasonic-cleaner-p120h/",
+    "is_visible": true,
+    "categories": [
+      26,
+      32,
+      40,
+      77,
+      78,
+      100
+    ]
+  },
+  "P180H": {
+    "id": 374,
+    "name": "Elma P180H Ultrasonic Cleaner",
+    "sku": "103 8158-002",
+    "url": "/elma-ultrasonic-cleaner-p180h/",
+    "is_visible": true,
+    "categories": [
+      26,
+      32,
+      40,
+      77,
+      78,
+      100
+    ]
+  },
+  "P30SE": {
+    "id": 383,
+    "name": "Elma  P30SE Digital Ultrasonic Cleaner",
+    "sku": "104 8321",
+    "url": "/elma-digital-ultrasonic-cleaner-p30se/",
+    "is_visible": true,
+    "categories": [
+      26,
+      28,
+      32,
+      39,
+      40,
+      77,
+      78,
+      100
+    ]
+  }
+}
