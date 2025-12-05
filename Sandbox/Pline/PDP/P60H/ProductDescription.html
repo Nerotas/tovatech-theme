@@ -1,0 +1,683 @@
+<style>
+    /* Include styles from SpecificationsTemplate */
+
+
+    .accordion {
+        border: 1px solid #ddd;
+        border-radius: 5px;
+        overflow: hidden;
+        margin: 20px 0;
+        font-family: Arial, sans-serif;
+    }
+
+    .accordion-header {
+        background-color: #f4f4f4;
+        color: #333;
+        padding: 10px;
+        cursor: pointer;
+        display: flex;
+        /* ensure text and icon are on one row */
+        align-items: center;
+        /* vertically align text and icon */
+        justify-content: space-between;
+        /* space between title and icon */
+
+        .caption {
+            font-family: Arial, sans-serif;
+            font-size: 0.9rem;
+            /* smaller, subtle */
+            line-height: 1.4;
+            /* comfortable two-line spacing */
+            margin: 6px 0 2px;
+            /* tighter spacing */
+            color: #666;
+            /* softer contrast */
+            text-align: center;
+            /* center captions */
+            font-style: italic;
+            /* optional subtle emphasis */
+        }
+
+        /* Increased font size for better visibility */
+    }
+
+    .accordion-header:hover {
+        background-color: #e0e0e0;
+    }
+
+    .accordion-header h2 {
+        font-size: inherit;
+        /* Ensure SEO-friendly headers */
+        margin: 0;
+        line-height: 1.2;
+        /* consistent line-height to align with icon */
+    }
+
+    .accordion-header .accordion-icon {
+        transition: transform 0.3s;
+        width: 16px;
+        height: 16px;
+        display: inline-block;
+        vertical-align: middle;
+        /* horizontal alignment with text */
+        margin-left: 8px;
+        /* subtle spacing from text */
+    }
+
+    .accordion-header.open .accordion-icon {
+        transform: rotate(180deg);
+    }
+
+    .accordion-content {
+        display: none;
+        padding: 10px;
+        border-top: 1px solid #ddd;
+    }
+
+    /* Include styles from Table */
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        font-family: Arial, sans-serif;
+    }
+
+    th,
+    td {
+        border: 1px solid #ddd;
+        padding: 8px;
+        text-align: left;
+    }
+
+    th {
+        background-color: #f4f4f4;
+        color: #333;
+        font-weight: bold;
+    }
+
+    tr:nth-child(even) {
+        background-color: #f9f9f9;
+    }
+
+    tr:hover {
+        background-color: #f1f1f1;
+    }
+
+    .table-header {
+        font-size: 1.5em;
+        margin-bottom: 10px;
+        color: #444;
+    }
+
+    .table-container {
+        margin: 20px 0;
+        overflow-x: auto;
+    }
+
+    .productView-description {
+        display: none;
+    }
+
+    .info-box-container {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 1.5rem;
+        justify-content: center;
+    }
+
+    .info-box {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 1.5rem;
+        margin: 1rem;
+        border-radius: 8px;
+        background-color: #f9f9f9;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .info-box:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 6px 10px rgba(0, 0, 0, 0.15);
+    }
+
+    .info-box span {
+        font-size: 2.5rem;
+        margin-bottom: 1rem;
+        color: #007BFF;
+    }
+
+    .info-box h3 {
+        font-size: 1.75rem;
+        margin: 0.5rem 0;
+        color: #333;
+    }
+
+    .info-box p {
+        font-size: 1rem;
+        line-height: 1.6;
+        color: #555;
+    }
+
+    @media (min-width: 768px) {
+        .info-box span {
+            font-size: 3rem;
+        }
+
+        .info-box h3 {
+            font-size: 2rem;
+        }
+
+        .info-box p {
+            font-size: 1.125rem;
+        }
+    }
+
+    .tab-navigation {
+        margin: 20px 0;
+        font-family: Arial, sans-serif;
+        display: flex;
+        justify-content: center;
+        border-bottom: 2px solid #e0e0e0;
+        position: relative;
+        /* Reverted to static positioning */
+        box-shadow: none;
+        /* Remove sticky shadow */
+    }
+
+    .tab-navigation.sticky {
+        position: relative;
+        /* Ensure no sticky behavior */
+        top: auto;
+        left: auto;
+        right: auto;
+        z-index: auto;
+        background-color: transparent;
+    }
+
+    .tab-navigation.visible {
+        opacity: 1;
+    }
+
+    .tab-navigation ul {
+        list-style-type: none;
+        padding: 0;
+        display: flex;
+        gap: 20px;
+    }
+
+    .tab-navigation li {
+        margin: 0;
+    }
+
+    .tab-navigation a {
+        text-decoration: none;
+        color: #1976d2;
+        font-weight: 500;
+        padding: 10px 15px;
+        border-radius: 4px 4px 0 0;
+        transition: background-color 0.3s, color 0.3s;
+    }
+
+    .tab-navigation a:hover {
+        background-color: #e3f2fd;
+        color: #1565c0;
+    }
+
+    .tab-navigation a.active {
+        background-color: #1976d2;
+        color: #ffffff;
+        font-weight: bold;
+        border-bottom: 2px solid transparent;
+    }
+
+    /* Warranty info-box layout to match other info-box elements */
+    .warranty-box {
+        position: relative;
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 1.5rem;
+        margin: 1rem;
+        border-radius: 8px;
+        background-color: #f9f9f9;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        gap: 0.75rem;
+    }
+
+    /* Small image at top, keep intrinsic resolution but constrain size */
+    .warranty-img {
+        display: block;
+        max-width: 150px;
+        height: auto;
+        margin-bottom: 0.5rem;
+    }
+
+    /* Title below image, then text */
+    .warranty-info {
+        position: static;
+        /* no overlay */
+        padding: 0;
+        color: #333;
+        /* match info-box theme */
+    }
+
+    .warranty-title {
+        font-size: 1.75rem;
+        margin: 0.5rem 0;
+        color: #333;
+    }
+
+    .warranty-desc {
+        font-size: 1rem;
+        line-height: 1.6;
+        color: #555;
+    }
+
+    /* Overlay no longer needed */
+    .warranty-box-overlay {
+        display: none;
+    }
+
+    .caption {
+        font-family: Arial, sans-serif;
+        font-size: 0.85rem;
+        /* smaller font */
+        line-height: 1.4;
+        /* readable two-line spacing */
+        margin: 0px 5px 2px;
+        /* subtle spacing */
+        color: #555;
+        /* softer contrast */
+        text-align: left;
+        /* start aligned */
+        opacity: 0.85;
+        /* lower opacity for subtlety */
+    }
+
+    /* Match buttons.html chip styles for anchors */
+    .fl-button {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 8px 12px;
+        text-decoration: none;
+        color: #ffffff;
+        background-color: #023373;
+        /* Primary logo color */
+        border-radius: 16px;
+        /* pill radius */
+        text-align: center;
+        font-family: Arial, sans-serif;
+        font-size: 12px;
+        /* smaller font */
+        line-height: 1.2;
+        /* compact line-height */
+        transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.3s;
+        box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+        vertical-align: baseline;
+        min-height: 40px;
+        min-width: 44px;
+        width: fit-content;
+        margin: 0 auto;
+        /* center the button */
+    }
+
+    .fl-button:hover {
+        transform: translateY(-1px);
+        box-shadow: 0 3px 5px rgba(0, 0, 0, 0.15);
+        background-color: #0D5F4A;
+        /* Darker accessible hover color */
+    }
+
+    .fl-button:focus-visible {
+        outline: 3px solid #ffb300;
+        /* high-contrast focus ring */
+        outline-offset: 2px;
+    }
+</style>
+</head>
+
+<body>
+
+    <script>
+        document.addEventListener('DOMContentLoaded',function() {
+            const relatedSection=document.getElementById('tab-related');
+            if(relatedSection) {
+                const relatedContainer=relatedSection.closest('.tabs-contents')?.parentElement||relatedSection.parentElement;
+                const firstAccordion=document.getElementById('product-line-description');
+                if(relatedContainer&&firstAccordion&&firstAccordion.parentElement) {
+                    firstAccordion.parentElement.insertBefore(relatedContainer,firstAccordion);
+                }
+            }
+        });
+    </script>
+
+    <!-- P60H Content -->
+    <div class="accordion" id="product-line-description">
+        <div class="accordion-header open" id="header-product-line-description" role="button" tabindex="0"
+            aria-expanded="true" aria-controls="panel-product-line-description">
+            <h2>Product Line Description</h2>
+            <svg class="accordion-icon arrow down" aria-hidden="true" focusable="false">
+                <use xlink:href="#icon-v-down"></use>
+            </svg>
+        </div>
+        <div class="accordion-content" id="panel-product-line-description" role="region"
+            aria-labelledby="header-product-line-description" aria-hidden="false" style="display: block;">
+            <div class="ProductDescription">
+                <a href="https://tovatech.com/wp-content/uploads/2023/06/BA_Elmasonic_P_EN_1046386.pdf" target="_blank"
+                    class="fl-button" rel="noopener" data-lf-fd-inspected-wvko4xw9qjw7z6bj="true">
+                    <span class="fl-button-text">Download Manual</span>
+                </a>
+                <div class="info-box-container">
+                    <div class="info-box">
+                        <span aria-hidden="true">&#x1F504; <!-- Clockwise Arrows --></span>
+                        <h3>Dual Frequency Operation</h3>
+                        <p>The P line can be operated at two frequencies, 37 and 80 kHz. Standard sonication tasks are
+                            accomplished at
+                            37
+                            kHz. Operation at 80 kHz is virtually silent. The tiny 80 kHz cavitation bubbles safely
+                            clean surfaces of
+                            the
+                            most delicate equipment such as spectrophotometer cuvettes that would normally be damaged by
+                            ultrasonic
+                            cleaning. The high frequency creates a cavitation stream inside small diameter capillary
+                            tubes, cleansing
+                            areas
+                            that cannot be cleaned at the 35-40 kHz range of standard models.</p>
+                    </div>
+                    <div class="info-box">
+                        <span aria-hidden="true">&#x23F1; <!-- Stopwatch --></span>
+                        <h3>Timer</h3>
+                        <p>
+
+                            The digital timer can be set from 1-60 minutes with automatic switch off, or for continuous
+                            operation with manual switch
+                            off. For safety purposes the unit will turn off automatically after 12 hours of continuous
+                            operation or if the
+                            temperature reaches 90°C. These safety shut-off features prevent damage to the items in the
+                            tank as well as to the
+                            ultrasonic equipment.</p>
+                    </div>
+                    <div class="info-box">
+                        <span aria-hidden="true">&#x26A1; <!-- High Voltage --></span>
+                        <h3>Variable Power</h3>
+                        <p>The ultrasonic power is fully adjustable allowing you to set the intensity of the ultrasonic
+                            cleaning process
+                            to
+                            suit the durability of the surface to be cleaned. Power regulation enables cleaning without
+                            etching,
+                            scratching,
+                            marking, or otherwise damaging fragile instruments.</p>
+                    </div>
+                    <div class="info-box">
+                        <span aria-hidden="true">&#x1F4AA; <!-- Flexed Biceps --></span>
+                        <h3>High Maximum Power</h3>
+                        <p>The P line has higher average and peak ultrasonic power than any ultrasonic bath on the
+                            market. The increased
+                            power results in faster cleaning of parts as well as faster mixing, dissolving, emulsifying,
+                            and dispersing
+                            of
+                            laboratory samples. P line units are ideal for dispersing nanoparticles and for dissolving
+                            nearly insoluble
+                            substances.</p>
+                    </div>
+                    <div class="info-box">
+                        <span aria-hidden="true">&#x1F4C8; <!-- Chart with Upwards Trend --></span>
+                        <h3>Power Tracking</h3>
+                        <p>The microprocessor-controlled generator maintains constant ultrasonic power, sensing and
+                            adjusting for light
+                            or
+                            heavy loads in the tank. Digital operation ensures reproducible performance from run to run.
+                        </p>
+                    </div>
+                    <div class="info-box">
+                        <span aria-hidden="true">&#x1F50A; <!-- Speaker with Sound Waves --></span>
+                        <h3>Four Ultrasonic Modes</h3>
+                        <p>P line models can be operated in Normal (fixed frequency) mode, Sweep mode, Pulse mode, or
+                            Degas mode. These
+                            four
+                            modes are optimized for mixing, cleaning, intense cleaning, or degassing, respectively.
+                            Sweep mode produces
+                            a
+                            continuous slight variation of frequency to provide uniform and thorough cleaning. Pulse
+                            mode produces
+                            intermittent spikes of additional ultrasonic power, used to dissolve nearly insoluble
+                            samples or remove
+                            tenacious contaminants.</p>
+                    </div>
+                    <div class="info-box">
+                        <span aria-hidden="true">&#x1F4DF; <!-- Pager --></span>
+                        <h3>Convenient Digital Display</h3>
+                        <p>P line offers total control over the ultrasonic process. You can select ultrasonic power,
+                            ultrasonic
+                            frequency,
+                            ultrasonic mode, time, and temperature. You can even pause a process with the Hold button,
+                            remove your
+                            samples
+                            temporarily, and resume the ultrasonic process when ready.</p>
+                    </div>
+                    <div class="info-box">
+                        <span aria-hidden="true">&#x1F525; <!-- Fire --></span>
+                        <h3>Heater</h3>
+                        <p>All P line models have an adjustable digital thermostat that can be set from 30°C to 80°C in
+                            5°C steps. The
+                            ceramic heaters are dry-run proof, however, ultrasonic units should never be operated
+                            without liquid in the
+                            tank.</p>
+                    </div>
+                    <div class="info-box">
+                        <span aria-hidden="true">&#x1F6B0; <!-- Potable Water Symbol --></span>
+                        <h3>Drain</h3>
+                        <p>All P line models (except P30SE) have a rear drain with a valve for easy emptying of the
+                            tank. The valve is
+                            located on the side of the tank for easy access.</p>
+                    </div>
+                    <div class="info-box">
+                        <img decoding="async" alt="Elma Ultrasonic Cleaners 2-Year Warranty"
+                            src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/2-year-warranty.png?t=1764698597"
+                            style="max-width: 150px; height: auto; margin-bottom: 1rem;">
+                        <h3>Elma 2 Year Warranty</h3>
+                        <p>Elma stands behind their products. All Elma ultrasonic cleaners come with an industry-best 2
+                            year warranty. If the unit malfunctions because of a manufacturing defect, simply call us
+                            and we'll repair or
+                            replace the unit.</p>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+    </div>
+    </div>
+    </div>
+
+    <!-- SpecificationsTemplate Content -->
+    <div class="accordion" id="model-specifications">
+        <div class="accordion-header open" id="header-model-specifications" role="button" tabindex="0"
+            aria-expanded="true" aria-controls="panel-model-specifications">
+            <h2>P60H Specifications</h2>
+            <svg class="accordion-icon arrow down" aria-hidden="true" focusable="false">
+                <use xlink:href="#icon-v-down"></use>
+            </svg>
+        </div>
+        <div class="accordion-content" id="panel-model-specifications" role="region"
+            aria-labelledby="header-model-specifications" aria-hidden="false" style="display: block;">
+            <div class="table-container">
+                <table aria-describedby="specs-note-1 specs-note-2">
+                    <tbody>
+                        <tr>
+                            <th scope="row">Tank max. capacity</th>
+                            <td>1.52 gal (5.75 l)</td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">Tank internal dimensions L/W/D</th>
+                            <td>11.81/5.94/5.91 in (300/151/150 mm)</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Unit external dimensions L/W/D</th>
+                            <td>14.37/7.32/10.67 in (365/186/271 mm)</td>
+                        </tr>
+
+
+                        <tr>
+                            <th scope="row">Mains voltage (V~)</th>
+                            <td>115-120, 220-240</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Ultrasonic frequency (kHz)</th>
+                            <td>37 / 80 switchable</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Heating Power</th>
+                            <td>30°C to 80°C</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Drain</th>
+                            <td>Equiped</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+
+    </div>
+
+    <!-- Table Content -->
+    <div class="accordion" id="elmasonic-p-models">
+        <div class="accordion-header open" id="header-elmasonic-p-models" role="button" tabindex="0"
+            aria-expanded="true" aria-controls="panel-elmasonic-p-models">
+            <h2>Elmasonic P Models</h2>
+            <svg class="accordion-icon arrow down" aria-hidden="true" focusable="false">
+                <use xlink:href="#icon-v-down"></use>
+            </svg>
+        </div>
+        <div class="accordion-content" id="panel-elmasonic-p-models" role="region"
+            aria-labelledby="header-elmasonic-p-models" aria-hidden="false" style="display: block;">
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th scope="col">Model</th>
+                            <th scope="col">Tank Volume (Gallons)</th>
+                            <th scope="col">Internal Dimensions (L x W x H in.)</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td><a href="/elma-digital-ultrasonic-cleaner-p30h/">P30H</a></td>
+                            <td>0.8</td>
+                            <td>9.4 x 5.4 x 3.9</td>
+                        </tr>
+                        <tr>
+                            <td><a href="/elma-digital-ultrasonic-cleaner-p30se/">P30SE</a></td>
+                            <td>0.8</td>
+                            <td>9.4 x 5.4 x 3.9</td>
+                        </tr>
+                        <tr>
+                            <td><a href="/elma-ultrasonic-cleaner-p60h/">P60H</a></td>
+                            <td>1.5</td>
+                            <td>11.8 x 5.9 x 5.9</td>
+                        </tr>
+                        <tr>
+                            <td><a href="/elma-digital-ultrasonic-cleaner-p70h/">P70H</a></td>
+                            <td>1.8</td>
+                            <td>19.9 x 5.4 x 3.9</td>
+                        </tr>
+                        <tr>
+                            <td><a href="/elma-ultrasonic-cleaner-p120h/">P120H</a></td>
+                            <td>3.5</td>
+                            <td>11.8 x 9.4 x 7.9</td>
+                        </tr>
+                        <tr>
+                            <td><a href="/elma-ultrasonic-cleaner-p180h/">P180H</a></td>
+                            <td>5.0</td>
+                            <td>12.9 x 11.8 x 7.9</td>
+                        </tr>
+                        <tr>
+                            <td><a href="/elma-ultrasonic-cleaner-p300h/">P300H</a></td>
+                            <td>7.5</td>
+                            <td>19.9 x 11.8 x 7.9</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <!-- Updated accordion titles to use <h2> for SEO readiness -->
+    <script>
+        document.addEventListener("DOMContentLoaded",() => {
+            const accordionHeaders=document.querySelectorAll(".accordion-header");
+
+            accordionHeaders.forEach(header => {
+                const accordion=header.parentElement;
+                const content=header.nextElementSibling;
+                const icon=header.querySelector(".accordion-icon");
+
+                // Ensure header text is wrapped in an <h2> for SEO
+                if(!header.querySelector("h2")) {
+                    const headerText=header.textContent.trim();
+                    header.innerHTML=`<h2>${headerText}</h2>`;
+                    if(icon) header.appendChild(icon);
+                }
+
+                // IDs to associate header and panel
+                const accId=accordion&&accordion.id? accordion.id:Math.random().toString(36).slice(2);
+                const headerId=header.id||`header-${accId}`;
+                const panelId=content.id||`panel-${accId}`;
+                header.id=headerId;
+                content.id=panelId;
+
+                // Header a11y
+                header.setAttribute('role','button');
+                header.setAttribute('tabindex','0');
+                header.setAttribute('aria-controls',panelId);
+
+                // Icon should be hidden from AT
+                if(icon) {
+                    icon.setAttribute('aria-hidden','true');
+                    icon.setAttribute('focusable','false');
+                }
+
+                // Panel a11y
+                content.setAttribute('role','region');
+                content.setAttribute('aria-labelledby',headerId);
+
+                const initiallyOpen=header.classList.contains('open')||content.style.display==='block';
+                header.setAttribute('aria-expanded',initiallyOpen? 'true':'false');
+                content.setAttribute('aria-hidden',initiallyOpen? 'false':'true');
+                // Preserve current visual state
+                content.style.display=initiallyOpen? 'block':'none';
+
+                const toggle=() => {
+                    const isOpen=header.getAttribute('aria-expanded')==='true';
+                    if(isOpen) {
+                        header.setAttribute('aria-expanded','false');
+                        header.classList.remove('open');
+                        content.style.display='none';
+                        content.setAttribute('aria-hidden','true');
+                    } else {
+                        header.setAttribute('aria-expanded','true');
+                        header.classList.add('open');
+                        content.style.display='block';
+                        content.setAttribute('aria-hidden','false');
+                    }
+                };
+
+                header.addEventListener('click',toggle);
+                header.addEventListener('keydown',(e) => {
+                    if(e.key==='Enter'||e.key===' ') {
+                        e.preventDefault();
+                        toggle();
+                    }
+                });
+            });
+        });
+    </script>

@@ -1,0 +1,11 @@
+{
+  "customLayouts": {
+    "brand": {},
+    "category": {},
+    "page": {},
+    "product": {}
+  },
+  "normalStoreUrl": "https://tovatech-1785306.mybigcommerce.com/",
+  "port": 3000,
+  "packageManager": "npm"
+}

@@ -1,0 +1,177 @@
+<style>
+    /* Place heading and chips on the same baseline line */
+    h3+.pline-button-group {
+        display: inline-flex;
+        flex-wrap: wrap;
+        gap: 6px;
+        /* tighter gap for smaller chips */
+        align-items: baseline;
+        /* align first line with the h4 baseline */
+        margin: 0 0 10px 12px;
+        /* remove top margin so it sits on same line; slight left spacing from h4 */
+        vertical-align: baseline;
+    }
+
+    .pline-button-group a {
+        display: inline-flex;
+        align-items: center;
+        padding: 8px 12px;
+        /* smaller chip size */
+        text-decoration: none;
+        color: #ffffff;
+        background-color: #023373;
+        /* Primary logo color */
+        border-radius: 16px;
+        /* tighter pill radius */
+        text-align: center;
+        font-family: Arial, sans-serif;
+        font-size: 12px;
+        /* smaller font */
+        line-height: 1.2;
+        /* compact line-height to match baseline better */
+        transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.3s;
+        box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+        vertical-align: baseline;
+        /* ensure alignment with h4 */
+        min-height: 40px;
+        min-width: 44px;
+    }
+
+    .pline-button-group a:hover {
+        transform: translateY(-1px);
+        box-shadow: 0 3px 5px rgba(0, 0, 0, 0.15);
+        background-color: #0D5F4A;
+        /* Darker accessible hover color */
+    }
+
+    .pline-button-group a.active {
+        background-color: #0A4D3C;
+        /* Darker accessible active color */
+    }
+
+    .pline-button-group a:focus-visible {
+        outline: 3px solid #ffb300;
+        /* high-contrast focus ring */
+        outline-offset: 2px;
+    }
+
+    /* Hide element but keep it in the DOM */
+    [data-product-option-change] {
+        display: none !important;
+        /* not visible, still exists in DOM */
+    }
+
+    /* Hide line item custom fields (keep in DOM) */
+    .line-item-details.custom-fields {
+        display: none !important;
+    }
+
+    /* Prevent interaction when aria-hidden is applied to hidden containers */
+    [data-product-option-change][aria-hidden="true"],
+    .line-item-details.custom-fields[aria-hidden="true"] {
+        pointer-events: none;
+        user-select: none;
+    }
+</style>
+
+
+
+
+
+<div class="desc_table">
+
+
+
+    <h3> Dual frequency, Variable Power, Maximum versatility</h3>
+
+
+
+    <div class="table-container">
+        <table>
+            <caption>Selected model details</caption>
+            <thead>
+                <tr>
+                    <th scope="col">Tank Volume (Gallons)</th>
+                    <th scope="col">Internal Dimensions (L x W x H in.)</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>1.8</td>
+                    <td>19.9 x 5.4 x 3.9</td>
+                </tr>
+            </tbody>
+        </table>
+
+
+
+
+    </div>
+    <div>
+        <ul>
+            <li>Develop customized cleaning procedures for most any material</li>
+            <li>Take on cleaning tasks that other shops turn down</li>
+            <li>Program ultrasonic frequencies, power, temperature, time, sweep, degas and pulse</li>
+            <li>Keep track of operations with the full-featured display panel</li>
+            <li>Auto time and temperature switch-offs protect your investment if you forget</li>
+            <li>Lid Included</li>
+            <li>Basket sold separately</li>
+        </ul>
+        <p style="color: red;">This product replaces the discontinued Elmasonic S70H. </p>
+
+    </div>
+    <h3 id="models-heading">Models:</h3>
+    <div class="pline-button-group" role="navigation" aria-labelledby="models-heading">
+        <a href="/elma-digital-ultrasonic-cleaner-p30h/" aria-label="Navigate to P30H product page">P30H</a>
+        <a href="/elma-digital-ultrasonic-cleaner-p30se/" aria-label="Navigate to P30SE product page">P30SE</a>
+        <a href="/elma-ultrasonic-cleaner-p60h/" aria-label="Navigate to P60H product page">P60H</a>
+        <a href="/elma-digital-ultrasonic-cleaner-p70h/" aria-label="Navigate to P70H product page">P70H</a>
+        <a href="/elma-ultrasonic-cleaner-p120h/" aria-label="Navigate to P120H product page">P120H</a>
+        <a href="/elma-ultrasonic-cleaner-p180h/" aria-label="Navigate to P180H product page">P180H</a>
+        <a href="/elma-ultrasonic-cleaner-p300h/" aria-label="Navigate to P300H product page">P300H</a>
+    </div>
+
+    <script>
+        document.addEventListener("DOMContentLoaded",() => {
+            const currentPage=window.location.pathname;
+            const buttons=document.querySelectorAll(".pline-button-group a");
+
+            buttons.forEach(button => {
+                if(button.getAttribute("href")===currentPage) {
+                    button.classList.add("active");
+                    button.setAttribute('aria-current','page');
+                } else {
+                    button.classList.remove("active");
+                    button.removeAttribute('aria-current');
+                }
+            });
+
+            // Optional: ensure hidden for accessibility and prevent focus
+            const optionContainer=document.querySelector('[data-product-option-change]');
+            if(optionContainer) {
+                optionContainer.setAttribute('aria-hidden','true');
+                optionContainer.setAttribute('inert','');
+                optionContainer.querySelectorAll('input,button,select,a,textarea').forEach(el => {
+                    el.setAttribute('tabindex','-1');
+                });
+            }
+
+            // Also hide and remove focus from line item custom fields
+            const customFields=document.querySelector('.line-item-details.custom-fields');
+            if(customFields) {
+                customFields.setAttribute('aria-hidden','true');
+                customFields.setAttribute('inert','');
+                customFields.querySelectorAll('input,button,select,a,textarea').forEach(el => {
+                    el.setAttribute('tabindex','-1');
+                });
+            }
+
+            // Move full productView-price block below the button group
+            // const priceBlock=document.querySelector('.productView-price');
+            // const buttonGroup=document.querySelector('.pline-button-group');
+            // if(priceBlock&&buttonGroup) {
+            //     buttonGroup.parentNode.insertBefore(priceBlock,buttonGroup.nextSibling);
+            // }
+        });
+    </script>

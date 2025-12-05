@@ -1,0 +1,518 @@
+<div class="hero">
+
+    <div class="hero-row">
+
+        <!-- col 1 -->
+        <div class="col">
+            <img loading="lazy" decoding="async"
+                src="https://tovatech.com/wp-content/uploads/2022/08/p30-SE-Lid-Off.jpg"
+                alt="Elmasonic P30SE ultrasonic cleaner, lid off, front view" height="800" width="800"
+                title="p30-SE-Lid-Off"
+                srcset="https://tovatech.com/wp-content/uploads/2022/08/p30-SE-Lid-Off.jpg 800w, https://tovatech.com/wp-content/uploads/2022/08/p30-SE-Lid-Off-300x300.jpg 300w, https://tovatech.com/wp-content/uploads/2022/08/p30-SE-Lid-Off-100x100.jpg 100w, https://tovatech.com/wp-content/uploads/2022/08/p30-SE-Lid-Off-768x768.jpg 768w"
+                sizes="auto, (max-width: 800px) 100vw, 800px">
+        </div>
+
+
+        <!-- col 2 -->
+        <div class="col">
+            <p><span style="font-size: 16px;"><strong>Key Features</strong></span></p>
+            <ul>
+                <li>Variable ultrasonic power</li>
+                <li>4 Modes for cleaning, mixing, degassing</li>
+                <li>Dual frequency: 37 kHz and 80 kHz</li>
+                <li>Timer and heater up to 80° C</li>
+                <li>Six tank sizes from 0.75 gal to 7.5 gal</li>
+            </ul>
+        </div>
+
+    </div>
+    <div>
+        <p>The <strong>Elmasonic P Ultrasonic Cleaners</strong> have an incredible amount of
+            ultrasonic power for the fastest and most thorough cleaning and sample preparation.
+            Offers total control of the ultrasonic process: choose frequency, power level, time,
+            temperature, ultrasonic mode. Select operation at 80 kHz for virtually silent
+            cleaning of fragile instruments and even fine capillary tubes. The versatile
+            ultrasonic cleaner preferred by R&amp;D laboratories.</p>
+    </div>
+
+
+</div>
+<style>
+    /* Consolidated styles: Hero layout + components */
+    .hero {
+        padding: 2rem;
+    }
+
+    .hero-row {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-around;
+    }
+
+    .hero .col {
+        padding: 10px;
+        flex: 1 1 100%;
+        max-width: 100%;
+    }
+
+    @media (min-width: 768px) {
+        .hero .col {
+            flex: 1 1 50%;
+            max-width: 50%;
+        }
+
+        .info-box span {
+            font-size: 3rem;
+        }
+
+        .info-box h3 {
+            font-size: 2rem;
+        }
+
+        .info-box p {
+            font-size: 1.125rem;
+        }
+    }
+
+    /* Components */
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        font-family: Arial, sans-serif;
+    }
+
+    th,
+    td {
+        border: 1px solid #ddd;
+        padding: 8px;
+        text-align: left;
+    }
+
+    th {
+        background-color: #f4f4f4;
+        color: #333;
+        font-weight: bold;
+    }
+
+    tr:nth-child(even) {
+        background-color: #f9f9f9;
+    }
+
+    tr:hover {
+        background-color: #f1f1f1;
+    }
+
+    .table-header {
+        font-size: 1.5em;
+        margin-bottom: 10px;
+        color: #444;
+    }
+
+    .table-container {
+        margin: 20px 0;
+        overflow-x: auto;
+    }
+
+    .productView-description {
+        display: none;
+    }
+
+    .info-box-container {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 1.5rem;
+        justify-content: center;
+    }
+
+    .info-box {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 1.5rem;
+        margin: 1rem;
+        border-radius: 8px;
+        background-color: #f9f9f9;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .info-box:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 6px 10px rgba(0, 0, 0, 0.15);
+    }
+
+    .info-box span {
+        font-size: 2.5rem;
+        margin-bottom: 1rem;
+        color: #007BFF;
+    }
+
+    .info-box h3 {
+        font-size: 1.75rem;
+        margin: 0.5rem 0;
+        color: #333;
+    }
+
+    .info-box p {
+        font-size: 1rem;
+        line-height: 1.6;
+        color: #555;
+    }
+
+    @media (min-width: 768px) {
+        .info-box span {
+            font-size: 3rem;
+        }
+
+        .info-box h3 {
+            font-size: 2rem;
+        }
+
+        .info-box p {
+            font-size: 1.125rem;
+        }
+    }
+
+    .tab-navigation {
+        margin: 20px 0;
+        font-family: Arial, sans-serif;
+        display: flex;
+        justify-content: center;
+        border-bottom: 2px solid #e0e0e0;
+        position: relative;
+        /* Reverted to static positioning */
+        box-shadow: none;
+        /* Remove sticky shadow */
+    }
+
+    .tab-navigation.sticky {
+        position: relative;
+        /* Ensure no sticky behavior */
+        top: auto;
+        left: auto;
+        right: auto;
+        z-index: auto;
+        background-color: transparent;
+    }
+
+    .tab-navigation.visible {
+        opacity: 1;
+    }
+
+    .tab-navigation ul {
+        list-style-type: none;
+        padding: 0;
+        display: flex;
+        gap: 20px;
+    }
+
+    .tab-navigation li {
+        margin: 0;
+    }
+
+    .tab-navigation a {
+        text-decoration: none;
+        color: #1976d2;
+        font-weight: 500;
+        padding: 10px 15px;
+        border-radius: 4px 4px 0 0;
+        transition: background-color 0.3s, color 0.3s;
+    }
+
+    .tab-navigation a:hover {
+        background-color: #e3f2fd;
+        color: #1565c0;
+    }
+
+    .tab-navigation a.active {
+        background-color: #1976d2;
+        color: #ffffff;
+        font-weight: bold;
+        border-bottom: 2px solid transparent;
+    }
+
+    /* Warranty info-box layout to match other info-box elements */
+    .warranty-box {
+        position: relative;
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 1.5rem;
+        margin: 1rem;
+        border-radius: 8px;
+        background-color: #f9f9f9;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        gap: 0.75rem;
+    }
+
+    /* Small image at top, keep intrinsic resolution but constrain size */
+    .warranty-img {
+        display: block;
+        max-width: 150px;
+        height: auto;
+        margin-bottom: 0.5rem;
+    }
+
+    /* Title below image, then text */
+    .warranty-info {
+        position: static;
+        /* no overlay */
+        padding: 0;
+        color: #333;
+        /* match info-box theme */
+    }
+
+    .warranty-title {
+        font-size: 1.75rem;
+        margin: 0.5rem 0;
+        color: #333;
+    }
+
+    .warranty-desc {
+        font-size: 1rem;
+        line-height: 1.6;
+        color: #555;
+    }
+
+    /* Overlay no longer needed */
+    .warranty-box-overlay {
+        display: none;
+    }
+
+    .caption {
+        font-family: Arial, sans-serif;
+        font-size: 0.85rem;
+        /* smaller font */
+        line-height: 1.4;
+        /* readable two-line spacing */
+        margin: 0px 5px 2px;
+        /* subtle spacing */
+        color: #555;
+        /* softer contrast */
+        text-align: left;
+        /* start aligned */
+        opacity: 0.85;
+        /* lower opacity for subtlety */
+    }
+
+    /* Screen-reader-only utility for captions */
+    .sr-only {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        margin: -1px;
+        overflow: hidden;
+        clip: rect(0, 0, 0, 0);
+        white-space: nowrap;
+        border: 0;
+    }
+
+    /* Start justified text for page paragraphs */
+    .ProductDescription p,
+    .hero .col p {
+        text-align: justify;
+        text-justify: inter-word;
+    }
+
+    .fl-button {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 8px 12px;
+        text-decoration: none;
+        color: #ffffff;
+        background-color: #023373;
+        border-radius: 16px;
+        text-align: center;
+        font-family: Arial, sans-serif;
+        font-size: 12px;
+        line-height: 1.2;
+        transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.3s;
+        box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+        min-height: 40px;
+        min-width: 44px;
+        width: fit-content;
+        margin: 0 auto 12px;
+    }
+
+    .fl-button:hover {
+        transform: translateY(-1px);
+        box-shadow: 0 3px 5px rgba(0, 0, 0, 0.15);
+        background-color: #0D5F4A;
+    }
+
+    .fl-button:focus-visible {
+        outline: 3px solid #ffb300;
+        outline-offset: 2px;
+    }
+</style>
+</head>
+
+<body>
+
+
+    <!-- P30H Content -->
+    <div>
+        <h2>Product Line Description</h2>
+        <div class="ProductDescription">
+            <a href="https://tovatech.com/wp-content/uploads/2023/06/BA_Elmasonic_P_EN_1046386.pdf" target="_blank"
+                class="fl-button" rel="noopener">
+                <span class="fl-button-text">Download Manual</span>
+            </a>
+            <div class="info-box-container">
+                <div class="info-box">
+                    <span aria-hidden="true">&#x1F504; <!-- Clockwise Arrows --></span>
+                    <h3>Dual Frequency Operation</h3>
+                    <p>The P line can be operated at two frequencies, 37 and 80 kHz. Standard sonication tasks are
+                        accomplished at 37 kHz. Operation at 80 kHz is virtually silent. The tiny 80 kHz cavitation
+                        bubbles safely
+                        clean surfaces of the most delicate equipment such as spectrophotometer cuvettes that would
+                        normally be
+                        damaged by ultrasonic cleaning. The high frequency creates a cavitation stream inside small
+                        diameter
+                        capillary tubes, cleansing areas that cannot be cleaned at the 35-40 kHz range of standard
+                        models.</p>
+                </div>
+                <div class="info-box">
+                    <span aria-hidden="true">&#x26A1; <!-- High Voltage --></span>
+                    <h3>Variable Power</h3>
+                    <p>The ultrasonic power is fully adjustable allowing you to set the intensity of the ultrasonic
+                        cleaning process
+                        to suit the durability of the surface to be cleaned. Power regulation enables cleaning without
+                        etching,
+                        scratching, marking, or otherwise damaging fragile instruments.</p>
+                </div>
+                <div class="info-box">
+                    <span aria-hidden="true">&#x1F4AA; <!-- Flexed Biceps --></span>
+                    <h3>High Maximum Power</h3>
+                    <p>The P line has higher average and peak ultrasonic power than any ultrasonic bath on the market.
+                        The increased
+                        power results in faster cleaning of parts as well as faster mixing, dissolving, emulsifying, and
+                        dispersing
+                        of laboratory samples. P line units are ideal for dispersing nanoparticles and for dissolving
+                        nearly
+                        insoluble substances.</p>
+                </div>
+                <div class="info-box">
+                    <span aria-hidden="true">&#x1F4C8; <!-- Chart with Upwards Trend --></span>
+                    <h3>Power Tracking</h3>
+                    <p>The microprocessor-controlled generator maintains constant ultrasonic power, sensing and
+                        adjusting for light
+                        or heavy loads in the tank. Digital operation ensures reproducible performance from run to run.
+                    </p>
+                </div>
+                <div class="info-box">
+                    <span aria-hidden="true">&#x1F50A; <!-- Speaker with Sound Waves --></span>
+                    <h3>Four Ultrasonic Modes</h3>
+                    <p>P line models can be operated in Normal (fixed frequency) mode, Sweep mode, Pulse mode, or Degas
+                        mode. These
+                        four modes are optimized for mixing, cleaning, intense cleaning, or degassing, respectively.
+                        Sweep mode
+                        produces a continuous slight variation of frequency to provide uniform and thorough cleaning.
+                        Pulse mode
+                        produces intermittent spikes of additional ultrasonic power, used to dissolve nearly insoluble
+                        samples or
+                        remove tenacious contaminants.</p>
+                </div>
+                <div class="info-box">
+                    <span aria-hidden="true">&#x1F4DF; <!-- Pager --></span>
+                    <h3>Convenient Digital Display</h3>
+                    <p>P line offers total control over the ultrasonic process. You can select ultrasonic power,
+                        ultrasonic
+                        frequency, ultrasonic mode, time, and temperature. You can even pause a process with the Hold
+                        button, remove
+                        your samples temporarily, and resume the ultrasonic process when ready.</p>
+                </div>
+                <div class="info-box">
+                    <span aria-hidden="true">&#x1F525; <!-- Fire --></span>
+                    <h3>Heater</h3>
+                    <p>All P line models have an adjustable digital thermostat that can be set from 30°C to 80°C in 5°C
+                        steps. The
+                        ceramic heaters are dry-run proof, however, ultrasonic units should never be operated without
+                        liquid in the
+                        tank.</p>
+                </div>
+                <div class="info-box">
+                    <span aria-hidden="true">&#x1F6B0; <!-- Potable Water Symbol --></span>
+                    <h3>Drain</h3>
+                    <p>All P line models (except P30SE) have a rear drain with a valve for easy emptying of the tank.
+                        The valve is
+                        located on the side of the tank for easy access.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div>
+        <h2>Elmasonic P Models</h2>
+        <div class="table-container">
+            <table>
+                <caption class="sr-only">Elmasonic P model sizes and internal dimensions in inches with tank volumes in
+                    gallons.</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Model</th>
+                        <th scope="col">Tank Volume (Gallons)</th>
+                        <th scope="col">Internal Dimensions (L x W x H in.)</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td><a href="/elma-digital-ultrasonic-cleaner-p30h/">P30H</a></td>
+                        <td>0.8</td>
+                        <td>9.4 x 5.4 x 3.9</td>
+                    </tr>
+                    <tr>
+                        <td><a href="/elma-digital-ultrasonic-cleaner-p30se/">P30SE</a></td>
+                        <td>0.8</td>
+                        <td>9.4 x 5.4 x 3.9</td>
+                    </tr>
+                    <tr>
+                        <td><a href="/elma-ultrasonic-cleaner-p60h/">P60H</a></td>
+                        <td>1.5</td>
+                        <td>11.8 x 5.9 x 5.9</td>
+                    </tr>
+                    <tr>
+                        <td><a href="/elma-digital-ultrasonic-cleaner-p70h/">P70H</a></td>
+                        <td>1.8</td>
+                        <td>19.9 x 5.4 x 3.9</td>
+                    </tr>
+                    <tr>
+                        <td><a href="/elma-ultrasonic-cleaner-p120h/">P120H</a></td>
+                        <td>3.5</td>
+                        <td>11.8 x 9.4 x 7.9</td>
+                    </tr>
+                    <tr>
+                        <td><a href="/elma-ultrasonic-cleaner-p180h/">P180H</a></td>
+                        <td>5.0</td>
+                        <td>12.9 x 11.8 x 7.9</td>
+                    </tr>
+                    <tr>
+                        <td><a href="/elma-ultrasonic-cleaner-p300h/">P300H</a></td>
+                        <td>7.5</td>
+                        <td>19.9 x 11.8 x 7.9</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener("DOMContentLoaded",function() {
+            const heading=document.querySelector("h1.page-heading");
+            if(heading&&heading.textContent.trim()==="Elmasonic P") {
+                heading.innerHTML="<strong>Elmasonic P</strong> - Advanced, Dual Frequency, Variable Power";
+            }
+
+            const paras=Array.from(document.querySelectorAll("p"));
+            const target=paras.find(p => p.textContent.trim()==="Elmasonic P benchtop page");
+            if(target&&target.parentNode) {
+                target.parentNode.removeChild(target);
+            }
+        });
+    </script>
