@@ -1,0 +1,13 @@
+{
+  "normalStoreUrl": "https://tovatech-1785306.mybigcommerce.com",
+  "port": 3000,
+  "username": "",
+  "token": "",
+  "customLayouts": {
+    "brand": {},
+    "category": {},
+    "page": {},
+    "product": {}
+  },
+  "channelId": 1785306
+}

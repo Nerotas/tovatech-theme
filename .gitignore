@@ -46,3 +46,4 @@ temp/
 # Coverage and testing
 coverage/
 .nyc_output/
+secrets.stencil.json
