@@ -1,35 +1,19 @@
 <style>
+    /* Foundation-Compatible Tab Navigation */
     .tab-navigation {
         margin: 20px 0;
-        font-family: Arial, sans-serif;
-        display: flex;
-        justify-content: center;
         border-bottom: 2px solid #e0e0e0;
-        position: relative;
-        /* Reverted to static positioning */
-        box-shadow: none;
-        /* Remove sticky shadow */
-    }
-
-    .tab-navigation.sticky {
-        position: relative;
-        /* Ensure no sticky behavior */
-        top: auto;
-        left: auto;
-        right: auto;
-        z-index: auto;
         background-color: transparent;
-    }
-
-    .tab-navigation.visible {
-        opacity: 1;
     }
 
     .tab-navigation ul {
         list-style-type: none;
         padding: 0;
+        margin: 0;
         display: flex;
-        gap: 20px;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
     }
 
     .tab-navigation li {
@@ -37,44 +21,59 @@
     }
 
     .tab-navigation a {
+        display: inline-block;
         text-decoration: none;
-        color: #1976d2;
+        color: #023373;
         font-weight: 500;
         padding: 10px 15px;
         border-radius: 4px 4px 0 0;
-        transition: background-color 0.3s, color 0.3s;
+        transition: background-color 0.3s ease, color 0.3s ease;
+        border: 1px solid transparent;
     }
 
     .tab-navigation a:hover {
-        background-color: #e3f2fd;
-        color: #1565c0;
+        background-color: #f0f0f0;
+        color: #0D5F4A;
     }
 
+    .tab-navigation a[aria-current="true"],
     .tab-navigation a.active {
-        background-color: #0D47A1;
-        /* darker blue for better contrast */
+        background-color: #023373;
         color: #ffffff;
         font-weight: bold;
-        border-bottom: 2px solid transparent;
+        border-bottom: 2px solid #0D5F4A;
     }
 
     .tab-navigation a:focus-visible {
         outline: 3px solid #ffb300;
-        /* high-contrast focus ring */
         outline-offset: 2px;
+    }
+
+    @media (max-width: 768px) {
+        .tab-navigation ul {
+            flex-direction: column;
+            align-items: stretch;
+        }
+
+        .tab-navigation a {
+            text-align: center;
+            border-radius: 4px;
+        }
     }
 </style>
 
-<div class="tab-navigation" role="navigation" aria-label="On-page product sections">
+<nav class="tab-navigation" role="navigation" aria-label="Product sections">
     <ul>
-        <li><a href="#tab-related" onclick="scrollToAccordion('tab-related')">Related Products</a></li>
-        <li><a href="#product-line-description" onclick="scrollToAccordion('product-line-description')">Product Line
-                Description</a></li>
-        <li><a href="#model-specifications" onclick="scrollToAccordion('model-specifications')">Model Specifications</a>
-        </li>
-        <li><a href="#elmasonic-p-models" onclick="scrollToAccordion('elmasonic-p-models')">Elmasonic P Models</a></li>
+        <li><a href="#tab-related" onclick="scrollToAccordion('tab-related'); return false;">Related Products</a></li>
+        <li><a href="#product-line-description"
+                onclick="scrollToAccordion('product-line-description'); return false;">Product Line Description</a></li>
+        <li><a href="#model-specifications" onclick="scrollToAccordion('model-specifications'); return false;">Model
+                Specifications</a></li>
+        <li><a href="#elmasonic-p-models" onclick="scrollToAccordion('elmasonic-p-models'); return false;">Elmasonic P
+                Models</a></li>
+        <li><a href="#downloads" onclick="scrollToAccordion('downloads'); return false;">Downloads</a></li>
     </ul>
-</div>
+</nav>
 
 <script>
     function scrollToAccordion(id) {

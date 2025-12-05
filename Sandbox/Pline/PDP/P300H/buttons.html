@@ -1,76 +1,147 @@
 <style>
+    /* Foundation-Compatible Button Group Styles */
+
     /* Place heading and chips on the same baseline line */
     h3+.pline-button-group {
         display: inline-flex;
         flex-wrap: wrap;
-        gap: 6px;
-        /* tighter gap for smaller chips */
+        gap: 8px;
         align-items: baseline;
-        /* align first line with the h4 baseline */
         margin: 0 0 10px 12px;
-        /* remove top margin so it sits on same line; slight left spacing from h4 */
         vertical-align: baseline;
+    }
+
+    .pline-button-group {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin: 15px 0;
     }
 
     .pline-button-group a {
         display: inline-flex;
         align-items: center;
-        padding: 8px 12px;
-        /* smaller chip size */
+        justify-content: center;
+        padding: 8px 16px;
         text-decoration: none;
         color: #ffffff;
         background-color: #023373;
-        /* Primary logo color */
         border-radius: 16px;
-        /* tighter pill radius */
         text-align: center;
         font-family: Arial, sans-serif;
-        font-size: 12px;
-        /* smaller font */
-        line-height: 1.2;
-        /* compact line-height to match baseline better */
-        transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.3s;
+        font-size: 14px;
+        line-height: 1.4;
+        transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.3s ease;
         box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
-        vertical-align: baseline;
-        /* ensure alignment with h4 */
-        min-height: 40px;
+        min-height: 44px;
         min-width: 44px;
+        border: 2px solid transparent;
     }
 
     .pline-button-group a:hover {
-        transform: translateY(-1px);
-        box-shadow: 0 3px 5px rgba(0, 0, 0, 0.15);
+        transform: translateY(-2px);
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
         background-color: #0D5F4A;
-        /* Darker accessible hover color */
+        color: #ffffff;
     }
 
-    .pline-button-group a.active {
+    .pline-button-group a.active,
+    .pline-button-group a[aria-current="page"] {
         background-color: #0A4D3C;
-        /* Darker accessible active color */
+        border-color: #0D5F4A;
+        font-weight: bold;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
     }
 
     .pline-button-group a:focus-visible {
         outline: 3px solid #ffb300;
-        /* high-contrast focus ring */
         outline-offset: 2px;
+    }
+
+    /* Table styling - Foundation compatible */
+    .desc_table {
+        margin: 20px 0;
+    }
+
+    .table-container {
+        margin: 20px 0;
+        overflow-x: auto;
+    }
+
+    .table-container table {
+        width: 100%;
+        border-collapse: collapse;
+        font-family: Arial, sans-serif;
+        background-color: #fff;
+    }
+
+    .table-container caption {
+        font-weight: bold;
+        font-size: 1.1em;
+        margin-bottom: 10px;
+        text-align: left;
+        color: #333;
+    }
+
+    .table-container th,
+    .table-container td {
+        border: 1px solid #ddd;
+        padding: 12px;
+        text-align: left;
+    }
+
+    .table-container th {
+        background-color: #023373;
+        color: #ffffff;
+        font-weight: bold;
+    }
+
+    .table-container tr:nth-child(even) {
+        background-color: #f9f9f9;
+    }
+
+    .table-container tr:hover {
+        background-color: #f1f1f1;
+    }
+
+    /* List styling */
+    .desc_table ul {
+        list-style-type: disc;
+        padding-left: 20px;
+        line-height: 1.8;
+        margin: 15px 0;
+    }
+
+    .desc_table ul li {
+        margin-bottom: 8px;
+        color: #333;
     }
 
     /* Hide element but keep it in the DOM */
     [data-product-option-change] {
         display: none !important;
-        /* not visible, still exists in DOM */
     }
 
-    /* Hide line item custom fields (keep in DOM) */
     .line-item-details.custom-fields {
         display: none !important;
     }
 
-    /* Prevent interaction when aria-hidden is applied to hidden containers */
     [data-product-option-change][aria-hidden="true"],
     .line-item-details.custom-fields[aria-hidden="true"] {
         pointer-events: none;
         user-select: none;
+    }
+
+    /* Responsive design */
+    @media (max-width: 768px) {
+        .pline-button-group {
+            justify-content: center;
+        }
+
+        h3+.pline-button-group {
+            margin-left: 0;
+            display: flex;
+        }
     }
 </style>
 
@@ -98,8 +169,8 @@
 
             <tbody>
                 <tr>
-                    <td>7.5</td>
-                    <td>19.9 x 11.8 x 7.9</td>
+                    <td>0.8</td>
+                    <td>9.4 x 5.4 x 3.9</td>
                 </tr>
             </tbody>
         </table>
@@ -110,20 +181,15 @@
     </div>
     <div>
 
-
         <ul>
-            <li>7.5 gallon capacity for larger components</li>
-            <li>Unique range of capabilities
-            <li>from most powerful to most gentle cleaning</li>
-            <li>Choose 37 kHz for heavy-duty cavitation, 80 kHz for delicate components</li>
-            <li>Sweep homogenous sound field distribution protects delicate surfaces</li>
-            <li>Rapidly degas HPLC solvents</li>
-            <li>Full-function digital control panel displays actual and set values</li>
+            <li>Our most popular and most advanced laboratory model</li>
+            <li>Ultra-delicate cleaning at a nearly silent 80 kHz frequency</li>
+            <li>Remarkably strong mixing and cleaning at 37 kHz frequency</li>
+            <li>Custom programmable to the cleaning task</li>
+            <li>Full-function digital display control panel</li>
             <li>Lid Included</li>
             <li>Basket sold separately</li>
         </ul>
-
-
 
     </div>
     <h3 id="models-heading">Models:</h3>

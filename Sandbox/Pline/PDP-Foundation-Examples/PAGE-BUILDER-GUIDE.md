@@ -4,11 +4,48 @@
 
 This guide shows how to add custom accordion content to product pages using BigCommerce's Page Builder (visual editor).
 
+## ⚠️ IMPORTANT: Remove Default Product Description First
+
+**BigCommerce product descriptions must be removed/cleared before adding custom HTML.**
+
+### Why Remove Default Descriptions?
+
+- BigCommerce wraps descriptions in `<article class="productView-description">` with its own accordion
+- This conflicts with our custom jQuery UI accordion
+- Multiple accordions on the same page cause JavaScript conflicts
+- Default description HTML often has inline tables and legacy markup that breaks Foundation styling
+
+### How to Clear Default Description:
+
+1. **Go to product**: Products > View > Edit Product
+2. **Find Description field**: Main description editor at top of page
+3. **Clear ALL content**:
+   - Switch to HTML view
+   - Delete everything inside `<article class="productView-description">...</article>`
+   - Or delete the entire description field content
+4. **Save the product**
+5. **Then** add your custom HTML using Method 1 or Method 2 below
+
+**Example of what to DELETE:**
+```html
+<article class="productView-description">
+    <div id="accordion">
+        <h3 class="product-description">...</h3>
+        <div>...OLD DEFAULT CONTENT...</div>
+    </div>
+</article>
+```
+
+**Result:** Empty description field, ready for your custom Page Builder HTML.
+
+---
+
 ## ✅ What You Need
 
 - BigCommerce store with Page Builder enabled
 - Product pages where you want custom content
 - The HTML files from this folder (copy/paste ready)
+- **Empty/cleared default product description**
 
 ## 🚀 Quick Steps
 
@@ -20,17 +57,22 @@ This guide shows how to add custom accordion content to product pages using BigC
    - Navigate to: **Products > View**
    - Click **Edit** on your product (e.g., P120H)
 
-2. **Open HTML editor**
+2. **Clear existing description**
    - Scroll to the **Description** section
    - Click **HTML** button (top-right of editor)
+   - **Delete all existing content**
+   - Leave the field empty
+
+3. **Open HTML editor**
+   - Click **HTML** button again if needed
    - Or switch to **Source Code** view
 
-3. **Paste the content**
+4. **Paste the content**
    - Copy the entire content from `P120H-accordion-content.html`
-   - Paste into the HTML editor
+   - Paste into the empty HTML editor
    - Click **Save**
 
-4. **Done!**
+5. **Done!**
    - View the product page
    - Accordion will automatically work (jQuery UI is in your theme)
 
@@ -76,7 +118,7 @@ Each HTML file includes:
     <div>
         Content here...
     </div>
-    
+
     <h3>Section 2
         <svg class="accordion-icon">...</svg>
     </h3>

@@ -2,6 +2,41 @@
 
 This implementation uses **Foundation 5.5.3** and **jQuery UI** components that are already included in the Tovatech Custom Theme, ensuring compatibility and consistency with the existing theme.
 
+## ⚠️ CRITICAL: Remove Default Product Descriptions
+
+**You MUST clear/remove BigCommerce's default product description before adding custom HTML.**
+
+### Why Remove Default Descriptions?
+
+BigCommerce automatically wraps product descriptions in:
+```html
+<article class="productView-description">
+    <div id="accordion">
+        <!-- Default content with conflicting structure -->
+    </div>
+</article>
+```
+
+**Problems this causes:**
+- ❌ Conflicts with our custom jQuery UI accordion
+- ❌ Duplicate `#accordion` IDs break JavaScript
+- ❌ Legacy inline table markup breaks Foundation styling
+- ❌ Multiple accordion initializations cause errors
+
+### How to Remove Default Description:
+
+1. **Navigate**: Products > View > Edit Product
+2. **Find**: Main Description editor (top of product edit page)
+3. **Clear**:
+   - Switch to HTML view (`</>` button)
+   - Delete ALL existing content
+   - Leave field completely empty
+4. **Save** the product
+
+**After clearing**, you can add custom HTML using Page Builder methods below.
+
+---
+
 ## Overview
 
 The custom PDP (Product Detail Page) content system consists of:
@@ -9,6 +44,7 @@ The custom PDP (Product Detail Page) content system consists of:
 1. **Foundation-Compatible HTML Widgets** - Copy/paste ready HTML for Page Builder
 2. **Product-Specific Content** - Added via BigCommerce Page Builder (drag-and-drop)
 3. **Foundation Integration** - Uses existing jQuery UI accordion and Foundation styles
+4. **Empty Default Descriptions** - Required to avoid conflicts
 
 ## Why This Approach?
 
@@ -19,6 +55,7 @@ The custom PDP (Product Detail Page) content system consists of:
 ✅ **Accessible** - Proper ARIA attributes and keyboard navigation
 ✅ **Responsive** - Foundation grid system for info boxes
 ✅ **SEO-Friendly** - Semantic HTML with proper heading structure
+✅ **No Conflicts** - Custom HTML replaces default descriptions entirely
 
 ## Components Used
 
@@ -41,7 +78,19 @@ The custom PDP (Product Detail Page) content system consists of:
 
 ## Installation
 
-### Step 1: Initialize Accordion on Product Pages
+### Step 0: REMOVE Default Product Description (REQUIRED)
+
+**Do this FIRST for every product:**
+
+1. Go to **Products > View** > Find product > **Edit**
+2. Scroll to **Description** field (main editor at top)
+3. Click **HTML** view button (`</>`)
+4. **Delete everything** in the editor
+5. **Save** the product (leave description empty)
+
+Without this step, the custom accordion will not work correctly.
+
+### Step 1: Verify Accordion Initialization
 
 The accordion JavaScript is already initialized in `/templates/components/common/footer.html`. Verify this code exists:
 
@@ -58,10 +107,11 @@ For each product that needs custom content:
 
 1. Go to **Products > View** (find your product)
 2. Click **Edit** on the product
-3. Scroll to the **Description** section
-4. Click **Switch to HTML Editor** (or use Page Builder's HTML widget)
-5. Paste your custom HTML content (see examples below)
-6. Click **Save**
+3. **Ensure Description field is empty** (see Step 0)
+4. Scroll to the **Description** section or use Page Builder
+5. Click **Switch to HTML Editor** (or use Page Builder's HTML widget)
+6. Paste your custom HTML content (see examples below)
+7. Click **Save**
 
 **Important:** The HTML must use the jQuery UI accordion structure with `#accordion` ID:
 
@@ -85,10 +135,11 @@ For each product that needs custom content:
 If your product page uses Page Builder (Layout Mode):
 
 1. Go to **Products > View** > **Edit Product**
-2. Click **Customize** or **Edit in Page Builder**
-3. Drag an **HTML** widget to your desired location
-4. Paste your accordion HTML into the widget
-5. Click **Publish** or **Save**
+2. **Clear default description first** (Step 0)
+3. Click **Customize** or **Edit in Page Builder**
+4. Drag an **HTML** widget to your desired location
+5. Paste your accordion HTML into the widget
+6. Click **Publish** or **Save**
 
 ## Content Structure
 

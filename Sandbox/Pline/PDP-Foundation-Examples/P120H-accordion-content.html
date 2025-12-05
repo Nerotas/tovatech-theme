@@ -366,24 +366,28 @@
                     </table>
                 </div>
             </div>
-            
-</div>
 
-<!-- 
-    The accordion will automatically initialize because jQuery UI 
-    is already loaded in the theme footer.
-    
-    If you need to manually re-initialize (e.g., after dynamic content updates):
-    
-    <script>
-    jQuery(document).ready(function($) {
-        if (typeof $.fn.accordion === 'function') {
-            $('#accordion').accordion('destroy').accordion({
-                heightStyle: 'content',
-                collapsible: true,
-                active: 0
-            });
-        }
-    });
-    </script>
--->
+        </div>
+
+        <!-- Remove default BigCommerce product description article and initialize accordion -->
+        <script>
+            (function() {
+                if(typeof jQuery!=='undefined') {
+                    jQuery(document).ready(function($) {
+                        // Remove the default productView-description article to prevent conflicts
+                        $('.productView-description').remove();
+
+                        // Initialize our custom accordion if jQuery UI is available
+                        if(typeof $.fn.accordion==='function') {
+                            if($('#accordion').length&&!$('#accordion').hasClass('ui-accordion')) {
+                                $('#accordion').accordion({
+                                    heightStyle: 'content',
+                                    collapsible: true,
+                                    active: 0
+                                });
+                            }
+                        }
+                    });
+                }
+            })();
+        </script>
