@@ -1,4 +1,4 @@
-{{!-- 
+{{!--
     PDP Custom Content Component
     Uses Foundation-compatible accordion structure with jQuery UI
     This component should be included in product.html where custom PDP content is needed
@@ -251,22 +251,22 @@
         $('.js-scroll-to').on('click', function(e) {
             e.preventDefault();
             var target = $(this.getAttribute('href'));
-            
+
             if (target.length) {
                 $('html, body').stop().animate({
                     scrollTop: target.offset().top - 100 // Offset for fixed header
                 }, 600);
-                
+
                 // Update active state
                 $('.tab-navigation a').removeClass('active');
                 $(this).addClass('active');
-                
+
                 // Open accordion if closed
                 var accordionHeader = target.find('.ui-accordion-header').first();
                 if (accordionHeader.length && !accordionHeader.hasClass('ui-accordion-header-active')) {
                     accordionHeader.trigger('click');
                 }
-                
+
                 // Focus for accessibility
                 target.attr('tabindex', '-1').focus();
             }
@@ -280,12 +280,12 @@
             }
             scrollTimeout = setTimeout(function() {
                 var scrollPos = $(window).scrollTop() + 150;
-                
+
                 $('.tab-navigation a').each(function() {
                     var currLink = $(this);
                     var refElement = $(currLink.attr('href'));
-                    
-                    if (refElement.length && refElement.offset().top <= scrollPos && 
+
+                    if (refElement.length && refElement.offset().top <= scrollPos &&
                         refElement.offset().top + refElement.outerHeight() > scrollPos) {
                         $('.tab-navigation a').removeClass('active');
                         currLink.addClass('active');
@@ -300,7 +300,7 @@
             var relatedContainer = relatedSection.closest('.tabs-contents, .productView-description')
                                                .parent();
             var firstAccordion = $('#product-line-description');
-            
+
             if (relatedContainer.length && firstAccordion.length) {
                 relatedContainer.insertBefore(firstAccordion);
             }

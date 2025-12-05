@@ -6,18 +6,19 @@ This implementation uses **Foundation 5.5.3** and **jQuery UI** components that 
 
 The custom PDP (Product Detail Page) content system consists of:
 
-1. **Base Component** (`pdp-custom-content.html`) - Provides the tab navigation and accordion structure
-2. **Product-Specific Content** - Added via BigCommerce Script Manager for each product
+1. **Foundation-Compatible HTML Widgets** - Copy/paste ready HTML for Page Builder
+2. **Product-Specific Content** - Added via BigCommerce Page Builder (drag-and-drop)
 3. **Foundation Integration** - Uses existing jQuery UI accordion and Foundation styles
 
 ## Why This Approach?
 
-✅ **Uses Existing Foundation Framework** - No new dependencies  
-✅ **jQuery UI Accordion** - Already initialized in theme (`footer.html`)  
-✅ **Accessible** - Proper ARIA attributes and keyboard navigation  
-✅ **Responsive** - Foundation grid system for info boxes  
-✅ **SEO-Friendly** - Semantic HTML with proper heading structure  
-✅ **Maintainable** - Content managed through BigCommerce admin  
+✅ **Uses Existing Foundation Framework** - No new dependencies
+✅ **jQuery UI Accordion** - Already initialized in theme (`footer.html`)
+✅ **Page Builder Compatible** - Copy/paste HTML directly into widgets
+✅ **No Code Required** - Merchants can add content via visual editor
+✅ **Accessible** - Proper ARIA attributes and keyboard navigation
+✅ **Responsive** - Foundation grid system for info boxes
+✅ **SEO-Friendly** - Semantic HTML with proper heading structure
 
 ## Components Used
 
@@ -40,84 +41,87 @@ The custom PDP (Product Detail Page) content system consists of:
 
 ## Installation
 
-### Step 1: Add Base Component to Product Template
+### Step 1: Initialize Accordion on Product Pages
 
-Edit `/templates/pages/product.html` and add the component after the product description:
+The accordion JavaScript is already initialized in `/templates/components/common/footer.html`. Verify this code exists:
 
-```handlebars
-{{> components/products/product-view schema=false}}
-
-{{!-- Add custom PDP content here --}}
-{{> components/products/pdp-custom-content}}
-
-{{#if theme_settings.show_product_description_tabs '===' false}}
-    {{#if product.description}}
+```javascript
+$("#accordion").accordion({
+  heightStyle: "content",
+  collapsible: true,
+});
 ```
 
-### Step 2: Add Product-Specific Content
+### Step 2: Add Content via Page Builder
 
 For each product that needs custom content:
 
-1. Go to **Storefront > Script Manager**
-2. Click **Create a Script**
-3. Configure:
-   - **Script Name**: `PDP Content - [Product Name]`
-   - **Location**: `Footer`
-   - **Select pages**: `Specific Pages > Products` (select the product)
-   - **Script Category**: `Essential`
-   - **Script Type**: `Script`
+1. Go to **Products > View** (find your product)
+2. Click **Edit** on the product
+3. Scroll to the **Description** section
+4. Click **Switch to HTML Editor** (or use Page Builder's HTML widget)
+5. Paste your custom HTML content (see examples below)
+6. Click **Save**
 
-4. Add the content wrapped in a snippet script:
+**Important:** The HTML must use the jQuery UI accordion structure with `#accordion` ID:
 
-```javascript
-<script>
-    // Define the snippet content
-    window.pdpAccordionContent = `
-        <h3 class="product-line-description">
-            <span class="tab-title">Product Line Description</span>
-            <svg class="accordion-icon arrow down"><use xlink:href="#icon-v-down"></use></svg>
-        </h3>
-        <div id="product-line-description">
-            <!-- Your content here -->
-        </div>
-        
-        <!-- Add more accordion sections as needed -->
-    `;
-    
-    // Inject content when DOM is ready
-    $(document).ready(function() {
-        if (window.pdpAccordionContent && $('#pdp-accordion').length) {
-            $('#pdp-accordion').html(window.pdpAccordionContent);
-            // Re-initialize accordion
-            $('#pdp-accordion').accordion('destroy').accordion({
-                heightStyle: 'content',
-                collapsible: true,
-                active: 0
-            });
-        }
-    });
-</script>
+```html
+<div id="accordion">
+    <h3>Section Title
+        <svg class="accordion-icon arrow down">
+            <use xlink:href="#icon-v-down"></use>
+        </svg>
+    </h3>
+    <div>
+        <!-- Your content here -->
+    </div>
+
+    <!-- Add more sections as needed -->
+</div>
 ```
+
+### Alternative: Using Page Builder Widgets
+
+If your product page uses Page Builder (Layout Mode):
+
+1. Go to **Products > View** > **Edit Product**
+2. Click **Customize** or **Edit in Page Builder**
+3. Drag an **HTML** widget to your desired location
+4. Paste your accordion HTML into the widget
+5. Click **Publish** or **Save**
 
 ## Content Structure
 
 ### Accordion Sections
 
-Each accordion section follows this structure:
+Each accordion section follows this structure for jQuery UI:
 
 ```html
-<h3 class="section-name">
-    <span class="tab-title">Section Title</span>
-    <svg class="accordion-icon arrow down"><use xlink:href="#icon-v-down"></use></svg>
-</h3>
-<div id="section-id">
-    <!-- Section content -->
+<div id="accordion">
+    <h3>Section Title
+        <svg class="accordion-icon arrow down">
+            <use xlink:href="#icon-v-down"></use>
+        </svg>
+    </h3>
+    <div>
+        <!-- Section content goes here -->
+    </div>
+
+    <h3>Another Section
+        <svg class="accordion-icon arrow down">
+            <use xlink:href="#icon-v-down"></use>
+        </svg>
+    </h3>
+    <div>
+        <!-- More content -->
+    </div>
 </div>
 ```
 
 **Required Elements:**
-- `<h3>` tag for accordion headers (jQuery UI convention)
-- Unique `id` on the content `<div>`
+- Wrapper `<div id="accordion">` - jQuery UI targets this ID
+- `<h3>` tags for accordion headers (jQuery UI convention)
+- `<div>` immediately following each `<h3>` for content panels
 - `accordion-icon` SVG for expand/collapse indicator
 
 ### Info Boxes
@@ -175,9 +179,9 @@ Use for model navigation:
 Use for PDFs and resources:
 
 ```html
-<a href="https://example.com/manual.pdf" 
-   target="_blank" 
-   class="fl-button" 
+<a href="https://example.com/manual.pdf"
+   target="_blank"
+   class="fl-button"
    rel="noopener">
     <span class="fl-button-text">Download Manual</span>
 </a>
@@ -185,22 +189,38 @@ Use for PDFs and resources:
 
 ## Tab Navigation
 
-The component automatically creates tab navigation for:
-- Related Products (if present)
-- All accordion sections (based on their `id` attributes)
-
-**To add a new tab:**
-1. Add the accordion section with a unique `id`
-2. Update the tab navigation in `pdp-custom-content.html`:
+If you want tab navigation (optional), add this HTML **above** your accordion:
 
 ```html
 <div class="tab-navigation" role="navigation" aria-label="Product sections">
     <ul>
-        <li><a href="#tab-related" class="js-scroll-to">Related Products</a></li>
-        <li><a href="#your-section-id" class="js-scroll-to">Your Section Title</a></li>
+        <li><a href="#section-1" class="js-scroll-to">Section 1</a></li>
+        <li><a href="#section-2" class="js-scroll-to">Section 2</a></li>
     </ul>
 </div>
+
+<script>
+(function($) {
+    $('.js-scroll-to').on('click', function(e) {
+        e.preventDefault();
+        var targetId = $(this).attr('href').substring(1);
+        var $target = $('#accordion h3:contains("' + targetId.replace(/-/g, ' ') + '")');
+
+        if ($target.length) {
+            $('html, body').animate({
+                scrollTop: $target.offset().top - 100
+            }, 600);
+
+            if (!$target.hasClass('ui-accordion-header-active')) {
+                $target.trigger('click');
+            }
+        }
+    });
+})(jQuery);
+</script>
 ```
+
+**Note:** Tab navigation is optional. Most users prefer the accordion-only approach for simplicity.
 
 ## Customization
 
@@ -235,11 +255,11 @@ scrollTop: target.offset().top - 100  // Change 100 to desired offset
 
 ## Accessibility Features
 
-✅ **Keyboard Navigation** - Tab, Enter, Space keys supported  
-✅ **ARIA Attributes** - Proper roles and labels  
-✅ **Focus Management** - Visual focus indicators  
-✅ **Screen Reader Support** - Semantic HTML and descriptive text  
-✅ **Color Contrast** - WCAG AA compliant colors  
+✅ **Keyboard Navigation** - Tab, Enter, Space keys supported
+✅ **ARIA Attributes** - Proper roles and labels
+✅ **Focus Management** - Visual focus indicators
+✅ **Screen Reader Support** - Semantic HTML and descriptive text
+✅ **Color Contrast** - WCAG AA compliant colors
 
 ## Browser Support
 

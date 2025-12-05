@@ -1,190 +1,389 @@
-{{!-- 
-    Example PDP Accordion Content for P120H Model
-    This content should be added to BigCommerce admin under:
-    Storefront > Script Manager > Create Script
-    Location: Footer
-    Page: Specific Product (select P120H)
-    Script Category: Essential
-    Script Type: Script
-    
-    Wrap this in: <script>document.write(`...content here...`);</script>
---}}
+<!--
+    P120H Custom Product Content
 
-<h3 class="product-line-description">
-    <span class="tab-title">Product Line Description</span>
-    <svg class="accordion-icon arrow down"><use xlink:href="#icon-v-down"></use></svg>
-</h3>
-<div id="product-line-description">
-    <a href="https://tovatech.com/wp-content/uploads/2023/06/BA_Elmasonic_P_EN_1046386.pdf" 
-       target="_blank" 
-       class="fl-button" 
-       rel="noopener">
-        <span class="fl-button-text">Download Manual</span>
-    </a>
-    
-    <div class="info-box-container">
-        <div class="info-box">
-            <span aria-hidden="true">&#x1F504;</span>
-            <h3>Dual Frequency Operation</h3>
-            <p>The P line can be operated at two frequencies, 37 and 80 kHz. Standard sonication tasks are accomplished at 37 kHz. Operation at 80 kHz is virtually silent. The tiny 80 kHz cavitation bubbles safely clean surfaces of the most delicate equipment such as spectrophotometer cuvettes that would normally be damaged by ultrasonic cleaning.</p>
+    INSTRUCTIONS:
+    1. Go to Products > Edit P120H product
+    2. Scroll to Description section
+    3. Click "Switch to HTML Editor" (or use Page Builder HTML widget)
+    4. Copy/paste this entire HTML block
+    5. Save the product
+
+    The accordion will automatically initialize using jQuery UI (already in theme).
+    All styles are Foundation-compatible and match your theme.
+-->
+
+<style>
+    /* Foundation-Compatible Styles for PDP Content */
+
+    /* Button Styles */
+    .fl-button {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 8px 12px;
+        text-decoration: none;
+        color: #ffffff;
+        background-color: #023373;
+        border-radius: 16px;
+        text-align: center;
+        font-family: Arial, sans-serif;
+        font-size: 12px;
+        line-height: 1.2;
+        transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.3s;
+        box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+        min-height: 40px;
+        min-width: 44px;
+        width: fit-content;
+        margin: 0 auto 20px;
+    }
+
+    .fl-button:hover {
+        transform: translateY(-1px);
+        box-shadow: 0 3px 5px rgba(0, 0, 0, 0.15);
+        background-color: #0D5F4A;
+        color: #ffffff;
+    }
+
+    /* Info Box Grid - Foundation Compatible */
+    .info-box-container {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 1.5rem;
+        margin: 20px 0;
+    }
+
+    .info-box {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 1.5rem;
+        border-radius: 8px;
+        background-color: #f9f9f9;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .info-box:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 6px 10px rgba(0, 0, 0, 0.15);
+    }
+
+    .info-box span {
+        font-size: 2.5rem;
+        margin-bottom: 1rem;
+        color: #007BFF;
+    }
+
+    .info-box h3 {
+        font-size: 1.75rem;
+        margin: 0.5rem 0;
+        color: #333;
+    }
+
+    .info-box p {
+        font-size: 1rem;
+        line-height: 1.6;
+        color: #555;
+    }
+
+    /* Table Container */
+    .table-container {
+        margin: 20px 0;
+        overflow-x: auto;
+    }
+
+    .table-container table {
+        width: 100%;
+        border-collapse: collapse;
+    }
+
+    .table-container th,
+    .table-container td {
+        border: 1px solid #ddd;
+        padding: 8px;
+        text-align: left;
+    }
+
+    .table-container th {
+        background-color: #f4f4f4;
+        font-weight: bold;
+    }
+
+    .table-container tr:nth-child(even) {
+        background-color: #f9f9f9;
+    }
+
+    .table-container tr:hover {
+        background-color: #f1f1f1;
+    }
+
+    /* Button Group for Model Navigation */
+    .pline-button-group {
+        display: inline-flex;
+        flex-wrap: wrap;
+        gap: 6px;
+        align-items: baseline;
+        margin: 0 0 10px 12px;
+    }
+
+    .pline-button-group a {
+        display: inline-flex;
+        align-items: center;
+        padding: 8px 12px;
+        text-decoration: none;
+        color: #ffffff;
+        background-color: #023373;
+        border-radius: 16px;
+        font-size: 12px;
+        line-height: 1.2;
+        transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.3s;
+        box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+        min-height: 40px;
+        min-width: 44px;
+    }
+
+    .pline-button-group a:hover {
+        transform: translateY(-1px);
+        box-shadow: 0 3px 5px rgba(0, 0, 0, 0.15);
+        background-color: #0D5F4A;
+        color: #ffffff;
+    }
+
+    .pline-button-group a.active {
+        background-color: #0A4D3C;
+    }
+
+    @media (min-width: 768px) {
+        .info-box span {
+            font-size: 3rem;
+        }
+
+        .info-box h3 {
+            font-size: 2rem;
+        }
+
+        .info-box p {
+            font-size: 1.125rem;
+        }
+    }
+</style>
+
+<!-- Accordion Content -->
+<div id="accordion">
+
+    <!-- Section 1: Product Line Description -->
+    <h3>Product Line Description
+        <svg class="accordion-icon arrow down">
+            <use xlink:href="#icon-v-down"></use>
+        </svg>
+    </h3>
+    <div>
+        <a href="https://tovatech.com/wp-content/uploads/2023/06/BA_Elmasonic_P_EN_1046386.pdf" target="_blank"
+            class="fl-button" rel="noopener">
+            <span class="fl-button-text">Download Manual</span>
+        </a>
+
+        <div class="info-box-container">
+            <div class="info-box">
+                <span aria-hidden="true">&#x1F504;</span>
+                <h3>Dual Frequency Operation</h3>
+                <p>The P line can be operated at two frequencies, 37 and 80 kHz. Standard sonication tasks are
+                    accomplished
+                    at 37 kHz. Operation at 80 kHz is virtually silent. The tiny 80 kHz cavitation bubbles safely clean
+                    surfaces of the most delicate equipment such as spectrophotometer cuvettes that would normally be
+                    damaged by ultrasonic cleaning.</p>
+            </div>
+
+            <div class="info-box">
+                <span aria-hidden="true">&#x23F1;</span>
+                <h3>Timer</h3>
+                <p>The digital timer can be set from 1-60 minutes with automatic switch off, or for continuous operation
+                    with manual switch off.</p>
+            </div>
+
+            <div class="info-box">
+                <span aria-hidden="true">&#x1F321;</span>
+                <h3>Temperature Control</h3>
+                <p>Temperature is digitally controlled and displayed in °C or °F from 30 to 80°C (86 to 176°F).
+                    Temperature
+                    control is via PID to maintain ±1°C once set point is reached.</p>
+            </div>
+
+            <div class="info-box">
+                <span aria-hidden="true">&#x1F4A7;</span>
+                <h3>Degassing Mode</h3>
+                <p>Sweep mode provides a continuous variability of ± 3% from the set frequency. Intermittent energy
+                    creates
+                    harmonic waves within the solution to eliminate gas buildup on surfaces being cleaned.</p>
+            </div>
+
+            <div class="info-box">
+                <span aria-hidden="true">&#x1F50C;</span>
+                <h3>Power Supply</h3>
+                <p>Operation is on 120 VAC 60 Hz. Units can be converted to 100 or 230 VAC 50/60 Hz by a qualified
+                    technician. International models available on request.</p>
+            </div>
+
+            <div class="info-box">
+                <span aria-hidden="true">&#x1F6E1;</span>
+                <h3>Safety Features</h3>
+                <p>Safety features include auto shut off when timer expires or when bath temperature reaches 80°C
+                    (176°F),
+                    overload protection and low water level sensor.</p>
+            </div>
         </div>
-        
-        <div class="info-box">
-            <span aria-hidden="true">&#x23F1;</span>
-            <h3>Timer</h3>
-            <p>The digital timer can be set from 1-60 minutes with automatic switch off, or for continuous operation with manual switch off.</p>
-        </div>
-        
-        <div class="info-box">
-            <span aria-hidden="true">&#x1F321;</span>
-            <h3>Temperature Control</h3>
-            <p>Temperature is digitally controlled and displayed in °C or °F from 30 to 80°C (86 to 176°F). Temperature control is via PID to maintain ±1°C once set point is reached.</p>
-        </div>
-        
-        <div class="info-box">
-            <span aria-hidden="true">&#x1F4A7;</span>
-            <h3>Degassing Mode</h3>
-            <p>Sweep mode provides a continuous variability of ± 3% from the set frequency. Intermittent energy creates harmonic waves within the solution to eliminate gas buildup on surfaces being cleaned.</p>
-        </div>
-        
-        <div class="info-box">
-            <span aria-hidden="true">&#x1F50C;</span>
-            <h3>Power Supply</h3>
-            <p>Operation is on 120 VAC 60 Hz. Units can be converted to 100 or 230 VAC 50/60 Hz by a qualified technician. International models available on request.</p>
-        </div>
-        
-        <div class="info-box">
-            <span aria-hidden="true">&#x1F6E1;</span>
-            <h3>Safety Features</h3>
-            <p>Safety features include auto shut off when timer expires or when bath temperature reaches 80°C (176°F), overload protection and low water level sensor.</p>
-        </div>
-    </div>
+
+        <!-- Section 2: Model Specifications -->
+        <h3>Model Specifications
+            <svg class="accordion-icon arrow down">
+                <use xlink:href="#icon-v-down"></use>
+            </svg>
+        </h3>
+        <div>
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Specification</th>
+                            <th>Value</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Model</td>
+                            <td>P120H</td>
+                        </tr>
+                        <tr>
+                            <td>Tank Capacity</td>
+                            <td>2.75 gallons (10.4 liters)</td>
+                        </tr>
+                        <tr>
+                            <td>Tank Dimensions (L x W x D)</td>
+                            <td>11.8 x 9.4 x 5.9 inches (300 x 240 x 150 mm)</td>
+                        </tr>
+                        <tr>
+                            <td>Unit Dimensions (L x W x H)</td>
+                            <td>13.8 x 11.8 x 14.2 inches (350 x 300 x 360 mm)</td>
+                        </tr>
+                        <tr>
+                            <td>Ultrasonic Frequency</td>
+                            <td>37/80 kHz dual frequency</td>
+                        </tr>
+                        <tr>
+                            <td>Ultrasonic Power</td>
+                            <td>300W @ 37 kHz, 200W @ 80 kHz</td>
+                        </tr>
+                        <tr>
+                            <td>Heating Power</td>
+                            <td>600W</td>
+                        </tr>
+                        <tr>
+                            <td>Temperature Range</td>
+                            <td>30-80°C (86-176°F)</td>
+                        </tr>
+                        <tr>
+                            <td>Timer Range</td>
+                            <td>1-60 minutes or continuous</td>
+                        </tr>
+                        <tr>
+                            <td>Weight</td>
+                            <td>26.5 lbs (12 kg)</td>
+                        </tr>
+                        <tr>
+                            <td>Power Supply</td>
+                            <td>120V 60Hz (other voltages available)</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Section 3: Elmasonic P Models Comparison -->
+            <h3>Elmasonic P Models
+                <svg class="accordion-icon arrow down">
+                    <use xlink:href="#icon-v-down"></use>
+                </svg>
+            </h3>
+            <div>
+                <h4>Compare P-Line Models
+                    <span class="pline-button-group">
+                        <a href="/elma-ultrasonic-cleaner-p30h/">P30H</a>
+                        <a href="/elma-ultrasonic-cleaner-p30se/">P30SE</a>
+                        <a href="/elma-ultrasonic-cleaner-p60h/">P60H</a>
+                        <a href="/elma-ultrasonic-cleaner-p70h/">P70H</a>
+                        <a href="/elma-ultrasonic-cleaner-p120h/" class="active">P120H</a>
+                        <a href="/elma-ultrasonic-cleaner-p180h/">P180H</a>
+                        <a href="/elma-ultrasonic-cleaner-p300h/">P300H</a>
+                    </span>
+                </h4>
+
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Model</th>
+                                <th>Tank Capacity (gal)</th>
+                                <th>Tank Dimensions L x W x D (in)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><a href="/elma-ultrasonic-cleaner-p30h/">P30H</a></td>
+                                <td>0.75</td>
+                                <td>5.9 x 5.3 x 3.9</td>
+                            </tr>
+                            <tr>
+                                <td><a href="/elma-ultrasonic-cleaner-p30se/">P30SE</a></td>
+                                <td>0.75</td>
+                                <td>5.9 x 5.3 x 3.9</td>
+                            </tr>
+                            <tr>
+                                <td><a href="/elma-ultrasonic-cleaner-p60h/">P60H</a></td>
+                                <td>1.5</td>
+                                <td>11.8 x 5.9 x 3.9</td>
+                            </tr>
+                            <tr>
+                                <td><a href="/elma-ultrasonic-cleaner-p70h/">P70H</a></td>
+                                <td>1.9</td>
+                                <td>9.4 x 7.9 x 3.9</td>
+                            </tr>
+                            <tr>
+                                <td><a href="/elma-ultrasonic-cleaner-p120h/"><strong>P120H</strong></a></td>
+                                <td><strong>2.75</strong></td>
+                                <td><strong>11.8 x 9.4 x 5.9</strong></td>
+                            </tr>
+                            <tr>
+                                <td><a href="/elma-ultrasonic-cleaner-p180h/">P180H</a></td>
+                                <td>5.0</td>
+                                <td>12.9 x 11.8 x 7.9</td>
+                            </tr>
+                            <tr>
+                                <td><a href="/elma-ultrasonic-cleaner-p300h/">P300H</a></td>
+                                <td>7.5</td>
+                                <td>19.9 x 11.8 x 7.9</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            
 </div>
 
-<h3 class="model-specifications">
-    <span class="tab-title">Model Specifications</span>
-    <svg class="accordion-icon arrow down"><use xlink:href="#icon-v-down"></use></svg>
-</h3>
-<div id="model-specifications">
-    <div class="table-container">
-        <table>
-            <thead>
-                <tr>
-                    <th>Specification</th>
-                    <th>Value</th>
-                </tr>
-            </thead>
-            <tbody>
-                <tr>
-                    <td>Model</td>
-                    <td>P120H</td>
-                </tr>
-                <tr>
-                    <td>Tank Capacity</td>
-                    <td>2.75 gallons (10.4 liters)</td>
-                </tr>
-                <tr>
-                    <td>Tank Dimensions (L x W x D)</td>
-                    <td>11.8 x 9.4 x 5.9 inches (300 x 240 x 150 mm)</td>
-                </tr>
-                <tr>
-                    <td>Unit Dimensions (L x W x H)</td>
-                    <td>13.8 x 11.8 x 14.2 inches (350 x 300 x 360 mm)</td>
-                </tr>
-                <tr>
-                    <td>Ultrasonic Frequency</td>
-                    <td>37/80 kHz dual frequency</td>
-                </tr>
-                <tr>
-                    <td>Ultrasonic Power</td>
-                    <td>300W @ 37 kHz, 200W @ 80 kHz</td>
-                </tr>
-                <tr>
-                    <td>Heating Power</td>
-                    <td>600W</td>
-                </tr>
-                <tr>
-                    <td>Temperature Range</td>
-                    <td>30-80°C (86-176°F)</td>
-                </tr>
-                <tr>
-                    <td>Timer Range</td>
-                    <td>1-60 minutes or continuous</td>
-                </tr>
-                <tr>
-                    <td>Weight</td>
-                    <td>26.5 lbs (12 kg)</td>
-                </tr>
-                <tr>
-                    <td>Power Supply</td>
-                    <td>120V 60Hz (other voltages available)</td>
-                </tr>
-            </tbody>
-        </table>
-    </div>
-</div>
-
-<h3 class="elmasonic-p-models">
-    <span class="tab-title">Elmasonic P Models</span>
-    <svg class="accordion-icon arrow down"><use xlink:href="#icon-v-down"></use></svg>
-</h3>
-<div id="elmasonic-p-models">
-    <h4>Compare P-Line Models <span class="pline-button-group">
-        <a href="/elma-ultrasonic-cleaner-p30h/">P30H</a>
-        <a href="/elma-ultrasonic-cleaner-p30se/">P30SE</a>
-        <a href="/elma-ultrasonic-cleaner-p60h/">P60H</a>
-        <a href="/elma-ultrasonic-cleaner-p70h/">P70H</a>
-        <a href="/elma-ultrasonic-cleaner-p120h/" class="active">P120H</a>
-        <a href="/elma-ultrasonic-cleaner-p180h/">P180H</a>
-        <a href="/elma-ultrasonic-cleaner-p300h/">P300H</a>
-    </span></h4>
+<!-- 
+    The accordion will automatically initialize because jQuery UI 
+    is already loaded in the theme footer.
     
-    <div class="table-container">
-        <table>
-            <thead>
-                <tr>
-                    <th>Model</th>
-                    <th>Tank Capacity (gal)</th>
-                    <th>Tank Dimensions L x W x D (in)</th>
-                </tr>
-            </thead>
-            <tbody>
-                <tr>
-                    <td><a href="/elma-ultrasonic-cleaner-p30h/">P30H</a></td>
-                    <td>0.75</td>
-                    <td>5.9 x 5.3 x 3.9</td>
-                </tr>
-                <tr>
-                    <td><a href="/elma-ultrasonic-cleaner-p30se/">P30SE</a></td>
-                    <td>0.75</td>
-                    <td>5.9 x 5.3 x 3.9</td>
-                </tr>
-                <tr>
-                    <td><a href="/elma-ultrasonic-cleaner-p60h/">P60H</a></td>
-                    <td>1.5</td>
-                    <td>11.8 x 5.9 x 3.9</td>
-                </tr>
-                <tr>
-                    <td><a href="/elma-ultrasonic-cleaner-p70h/">P70H</a></td>
-                    <td>1.9</td>
-                    <td>9.4 x 7.9 x 3.9</td>
-                </tr>
-                <tr>
-                    <td><a href="/elma-ultrasonic-cleaner-p120h/"><strong>P120H</strong></a></td>
-                    <td><strong>2.75</strong></td>
-                    <td><strong>11.8 x 9.4 x 5.9</strong></td>
-                </tr>
-                <tr>
-                    <td><a href="/elma-ultrasonic-cleaner-p180h/">P180H</a></td>
-                    <td>5.0</td>
-                    <td>12.9 x 11.8 x 7.9</td>
-                </tr>
-                <tr>
-                    <td><a href="/elma-ultrasonic-cleaner-p300h/">P300H</a></td>
-                    <td>7.5</td>
-                    <td>19.9 x 11.8 x 7.9</td>
-                </tr>
-            </tbody>
-        </table>
-    </div>
-</div>
+    If you need to manually re-initialize (e.g., after dynamic content updates):
+    
+    <script>
+    jQuery(document).ready(function($) {
+        if (typeof $.fn.accordion === 'function') {
+            $('#accordion').accordion('destroy').accordion({
+                heightStyle: 'content',
+                collapsible: true,
+                active: 0
+            });
+        }
+    });
+    </script>
+-->
