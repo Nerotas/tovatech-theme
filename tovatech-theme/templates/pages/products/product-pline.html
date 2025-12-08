@@ -13,7 +13,7 @@ product.shipping_messages}} {{> components/common/alert/alert-info message}}
       align-items: center;
       padding: 10px 20px;
       text-decoration: none;
-      color: #ffffff;
+      color: #ffffff !important;
       background-color: #663399;
       border-radius: 4px;
       text-align: center;
@@ -31,12 +31,20 @@ product.shipping_messages}} {{> components/common/alert/alert-info message}}
       border: none;
     }
 
+    .fl-button-text {
+      color: #ffffff !important;
+    }
+
     .fl-button:hover {
       transform: translateY(-2px);
       box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
       background-color: #52297a;
-      color: #ffffff;
+      color: #ffffff !important;
       text-decoration: none;
+    }
+
+    .fl-button:hover .fl-button-text {
+      color: #ffffff !important;
     }
 
     .fl-button:focus-visible {
@@ -253,12 +261,12 @@ product.shipping_messages}} {{> components/common/alert/alert-info message}}
         }
     }
 </script>
-  <div class="related-product-section">{{> components/products/tabs}}</div>
+  <div class="related-product-section" id="tab-related">{{> components/products/tabs}}</div>
 
   <!-- Accordion Container -->
-  <div id="accordion">
+  <div id="accordion" data-pline="true">
     <!-- Section 1: Product Line Description -->
-    <h3>
+    <h3 id="product-line-description">
       <svg
         aria-hidden="true"
         style="
@@ -393,7 +401,7 @@ product.shipping_messages}} {{> components/common/alert/alert-info message}}
     </div>
 
     <!-- Section 2: Product Specifications -->
-    <h3>
+    <h3 id="model-specifications">
       <svg
         aria-hidden="true"
         style="
@@ -527,7 +535,7 @@ product.shipping_messages}} {{> components/common/alert/alert-info message}}
     </div>
 
     <!-- Section 3: Elmasonic P Models Comparison -->
-    <h3>
+    <h3 id="elmasonic-p-models">
       <svg
         aria-hidden="true"
         style="
@@ -595,7 +603,7 @@ product.shipping_messages}} {{> components/common/alert/alert-info message}}
     </div>
 
     <!-- Section 4: Downloads & Resources -->
-    <h3>
+    <h3 id="downloads">
       <svg
         aria-hidden="true"
         style="
@@ -663,24 +671,83 @@ product.shipping_messages}} {{> components/common/alert/alert-info message}}
     </div>
   </div>
 
-  <!-- Initialize jQuery UI Accordion -->
+      {{{region name="product_below_content"}}}
+
+      {{> components/products/schema}}
+
+
+  <!-- Initialize Custom Vanilla Accordion -->
   <script>
     (function() {
-        if(typeof jQuery!=='undefined') {
-            jQuery(document).ready(function($) {
-                // Initialize our custom accordion if jQuery UI is available
-                if(jQuery.ui&&jQuery.ui.accordion) {
-                    if($('#accordion').length&&!$('#accordion').hasClass('ui-accordion')) {
-                        $('#accordion').accordion({
-                            collapsible: true,
-                            active: false,
-                            heightStyle: "content"
+        // Custom Accordion - Multiple panels can be open at once
+        class PlineAccordion {
+            constructor(containerId) {
+                this.container = document.getElementById(containerId);
+                if (!this.container) return;
+
+                // Get only direct h3 children (section headers, not nested ones)
+                this.headers = Array.from(this.container.children).filter(el => el.tagName === 'H3');
+                this.panels = [];
+
+                // Find the content div after each h3
+                this.headers.forEach((header) => {
+                    // Get the next sibling that is a div
+                    let content = header.nextElementSibling;
+                    while (content && content.tagName !== 'DIV') {
+                        content = content.nextElementSibling;
+                    }
+
+                    if (content) {
+                        this.panels.push({
+                            header: header,
+                            content: content,
+                            isOpen: true
+                        });
+
+                        // Set all panels to be open by default
+                        content.style.display = 'block';
+
+                        // Add click handler
+                        header.style.cursor = 'pointer';
+                        header.addEventListener('click', (e) => {
+                            const index = this.panels.findIndex(p => p.header === header);
+                            this.togglePanel(index);
+                        });
+                        header.addEventListener('keydown', (e) => {
+                            if (e.key === 'Enter' || e.key === ' ') {
+                                e.preventDefault();
+                                const index = this.panels.findIndex(p => p.header === header);
+                                this.togglePanel(index);
+                            }
                         });
                     }
+                });
+            }
+
+            togglePanel(index) {
+                const panel = this.panels[index];
+                if (!panel) return;
+
+                panel.isOpen = !panel.isOpen;
+
+                if (panel.isOpen) {
+                    panel.content.style.display = 'block';
+                } else {
+                    panel.content.style.display = 'none';
                 }
-            });
+            }
+        }
+
+        // Initialize when DOM is ready
+        function init() {
+            new PlineAccordion('accordion');
+        }
+
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', init);
+        } else {
+            init();
         }
     })();
-  </script>
+  </script></div>
 
-</div>
