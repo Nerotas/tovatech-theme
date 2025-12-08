@@ -22,9 +22,11 @@ product:
 
     <div>
         {{!-- Detect P-Line: loop through categories and check for Elmasonic P --}}
+        <div style="background:yellow;padding:8px;margin-bottom:8px;">DEBUG: Categories = {{json product.category}}</div>
         {{#each product.category}}
             {{#eq this 'Ultrasonic Cleaners/Benchtop/Elmasonic P'}}
                 {{assign 'hasPlineContent' true}}
+                <div style="background:orange;padding:8px;">DEBUG: P-Line detected via category match!</div>
             {{/eq}}
         {{/each}}
 

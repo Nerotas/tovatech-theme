@@ -1,0 +1,47 @@
+24	Accessories
+25	Baskets
+26	Ultrasonic Cleaners
+27	Brands
+28	Elma
+29	Cleaner Solutions
+30	Solid Pans and Tubs
+31	LIds
+32	Industrial Ultrasonic Cleaners
+33	Crest
+34	Applications
+35	Hobbyist & Small Business
+36	Personal Ultrasonic Cleaners
+37	L&R
+38	Sharpertek
+39	Small Engine Parts & Tools
+40	Elmasonic P
+41	Moisture Analyzers
+42	Firearms & Large Tools
+43	Other
+44	Elmasonic S
+45	Kits
+46	Auto Parts Cleaner
+47	PCB Cleaner
+48	Elmasonic TI-H Series
+49	Elmasonic E Plus
+50	Elmasonic xtra ST
+51	DIY Liposomal Vitamin C
+52	Solvent Cleaning
+53	3D Parts Washers
+54	Beakers and Supports
+55	Mats
+56	Drying Units
+57	Record Cleaning
+58	Steam Cleaners
+59	Sonifiers
+60	Accessories
+61	Elmasonic xtra TT
+62	Elmasonic Select
+63	Bath
+64	Garden
+65	Publications
+66	Utility
+73	Gun Cleaning
+74	Branson
+75	Elmasonic Easy Round
+76	Elmasonic Xtra
