@@ -18,7 +18,17 @@ product:
         {{> components/common/alert/alert-info message}}
     {{/each}}
 
+<div style="background:#f0f;padding:8px;">DEBUG: product-default | id: {{product.id}} | title: {{product.title}}</div>
+
     <div>
+        {{!-- Detect P-Line: loop through categories and check for Elmasonic P --}}
+        {{#each product.category}}
+            {{#eq this 'Ultrasonic Cleaners/Benchtop/Elmasonic P'}}
+                {{assign 'hasPlineContent' true}}
+            {{/eq}}
+        {{/each}}
+
+        {{!-- P-Line content partial not required on default page; template assignment handles this --}}
         {{> components/products/product-view settings=../settings schema=true  }}
 
         <article class="productView-description">
@@ -39,3 +49,4 @@ product:
 
 {{/partial}}
 {{> layout/product}}
+
