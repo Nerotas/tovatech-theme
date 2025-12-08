@@ -31,11 +31,13 @@ product:
         {{!-- P-Line content partial not required on default page; template assignment handles this --}}
         {{> components/products/product-view settings=../settings schema=true  }}
 
+        {{#unless hasPlineContent}}
         <article class="productView-description">
             {{#if theme_settings.show_product_details_tabs}}
                 {{> components/products/description-accordion-tabs}}
             {{/if}}
         </article>
+        {{/unless}}
 
       <div class="related-product-section">
         {{> components/products/tabs}}
