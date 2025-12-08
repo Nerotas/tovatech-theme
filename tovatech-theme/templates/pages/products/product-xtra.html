@@ -1,0 +1,434 @@
+{{> components/common/breadcrumbs breadcrumbs=breadcrumbs}} {{#each
+product.shipping_messages}} {{> components/common/alert/alert-info message}}
+{{/each}}
+
+<style>
+    /* Foundation-Compatible Styles for PDP Content */
+
+    /* Button Styles */
+    .fl-button {
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      padding: 10px 20px;
+      text-decoration: none;
+      color: #ffffff !important;
+      background-color: #663399;
+      border-radius: 4px;
+      text-align: center;
+      font-family: Arial, sans-serif;
+      font-size: 14px;
+      font-weight: 600;
+      line-height: 1.4;
+      transition: transform 0.2s ease, box-shadow 0.2s ease,
+        background-color 0.3s;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+      min-height: 44px;
+      min-width: 120px;
+      width: auto;
+      margin: 15px auto 0;
+      border: none;
+    }
+
+    .fl-button-text {
+      color: #ffffff !important;
+    }
+
+    .fl-button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+      background-color: #52297a;
+      color: #ffffff !important;
+      text-decoration: none;
+    }
+
+    .fl-button:hover .fl-button-text {
+      color: #ffffff !important;
+    }
+
+    .fl-button:focus-visible {
+      outline: 3px solid #ffb300;
+      outline-offset: 2px;
+    }
+
+    /* Info Box Grid - Foundation Compatible */
+    .info-box-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.5rem;
+      justify-content: center;
+      margin: 20px 0;
+    }
+
+    .info-box {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      padding: 1.5rem;
+      border-radius: 8px;
+      background-color: #f9f9f9;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .info-box:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 10px rgba(0, 0, 0, 0.15);
+    }
+
+    .info-box span {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+      color: #023373;
+    }
+
+    .info-box h3 {
+      font-size: 1.75rem;
+      margin: 0.5rem 0;
+      color: #333;
+    }
+
+    .info-box p {
+      font-size: 1rem;
+      line-height: 1.6;
+      color: #555;
+      margin-bottom: 1rem;
+    }
+
+    .info-box img {
+      max-width: 150px;
+      height: auto;
+      margin-bottom: 1rem;
+    }
+
+    /* Table Styles - Foundation Compatible */
+    .table-container {
+      margin: 20px 0;
+      overflow-x: auto;
+    }
+
+    .table-container table {
+      width: 100%;
+      border-collapse: collapse;
+      font-family: Arial, sans-serif;
+    }
+
+    .table-container th,
+    .table-container td {
+      border: 1px solid #ddd;
+      padding: 8px;
+      text-align: left;
+    }
+
+    .table-container th {
+      background-color: #f4f4f4;
+      color: #333;
+      font-weight: bold;
+    }
+
+    .table-container tr:nth-child(even) {
+      background-color: #f9f9f9;
+    }
+
+    .table-container tr:hover {
+      background-color: #f1f1f1;
+    }
+
+    @media (min-width: 768px) {
+      .info-box span {
+        font-size: 3rem;
+      }
+
+      .info-box h3 {
+        font-size: 2rem;
+      }
+
+      .info-box p {
+        font-size: 1.125rem;
+      }
+    }
+
+    /* Foundation-Compatible Tab Navigation */
+    .tab-navigation {
+        margin: 20px 0;
+        border-bottom: 2px solid #e0e0e0;
+        background-color: transparent;
+    }
+
+    .tab-navigation ul {
+        list-style-type: none;
+        padding: 0;
+        margin: 0;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .tab-navigation li {
+        margin: 0;
+    }
+
+    .tab-navigation a {
+        display: inline-block;
+        text-decoration: none;
+        color: #023373;
+        font-weight: 500;
+        padding: 10px 15px;
+        border-radius: 4px 4px 0 0;
+        transition: background-color 0.3s ease, color 0.3s ease;
+        border: 1px solid transparent;
+    }
+
+    .tab-navigation a:hover {
+        background-color: #f0f0f0;
+        color: #0D5F4A;
+    }
+
+    .tab-navigation a[aria-current="true"],
+    .tab-navigation a.active {
+        background-color: #023373;
+        color: #ffffff;
+        font-weight: bold;
+        border-bottom: 2px solid #0D5F4A;
+    }
+
+    .tab-navigation a:focus-visible {
+        outline: 3px solid #ffb300;
+        outline-offset: 2px;
+    }
+
+    @media (max-width: 768px) {
+        .tab-navigation ul {
+            flex-direction: column;
+            align-items: stretch;
+        }
+
+        .tab-navigation a {
+            text-align: center;
+            border-radius: 4px;
+        }
+    }
+</style>
+
+<div>
+    {{!-- Xtra-line specific product view --}}
+  {{> components/products/product-views/xtra-product-view settings=../settings schema=true}}
+
+<nav class="tab-navigation" role="navigation" aria-label="Product sections">
+    <ul>
+        <li><a href="#tab-related" onclick="scrollToAccordion('tab-related'); return false;">Related Products</a></li>
+        <li><a href="#product-line-description"
+                onclick="scrollToAccordion('product-line-description'); return false;">Product Line Description</a></li>
+        <li><a href="#model-specifications" onclick="scrollToAccordion('model-specifications'); return false;">Model
+                Specifications</a></li>
+        <li><a href="#elmasonic-xtra-models" onclick="scrollToAccordion('elmasonic-xtra-models'); return false;">Elmasonic Xtra
+                Models</a></li>
+        <li><a href="#downloads" onclick="scrollToAccordion('downloads'); return false;">Downloads</a></li>
+    </ul>
+</nav>
+
+<script>
+    function scrollToAccordion(id) {
+        const element=document.getElementById(id);
+        if(element) {
+            element.scrollIntoView({behavior: 'smooth',block: 'start'});
+
+            // Update aria-current on nav links
+            const nav=document.querySelector('.tab-navigation');
+            if(nav) {
+                nav.querySelectorAll('a[href^="#"]').forEach(a => a.removeAttribute('aria-current'));
+                const activeLink=nav.querySelector(`a[href="#${CSS.escape(id)}"]`);
+                if(activeLink) activeLink.setAttribute('aria-current','true');
+            }
+
+            // Move focus to the destination accordion header for keyboard users
+            const header=element.querySelector('.accordion-header');
+            if(header) {
+                header.setAttribute('tabindex','0');
+                header.focus({preventScroll: true});
+            } else {
+                // Fallback: focus the region itself
+                element.setAttribute('tabindex','-1');
+                element.focus({preventScroll: true});
+            }
+        }
+    }
+</script>
+  <div class="related-product-section" id="tab-related">{{> components/products/tabs}}</div>
+
+  <!-- Accordion Container -->
+  <div id="accordion" data-xtra-line="true">
+    <!-- Section 1: Product Line Description -->
+    <h3 id="product-line-description">
+      <svg
+        aria-hidden="true"
+        style="
+          width: 20px;
+          height: 20px;
+          vertical-align: middle;
+          margin-right: 8px;
+        "
+      >
+        <use xlink:href="#icon-chevron-right"></use>
+      </svg>
+      Product Line Description
+    </h3>
+    <div>
+      <div class="info-box-container">
+        <!-- Xtra feature boxes go here -->
+      </div>
+    </div>
+
+    <!-- Section 2: Product Specifications -->
+    <h3 id="model-specifications">
+      <svg
+        aria-hidden="true"
+        style="
+          width: 20px;
+          height: 20px;
+          vertical-align: middle;
+          margin-right: 8px;
+        "
+      >
+        <use xlink:href="#icon-chevron-right"></use>
+      </svg>
+      {{product.title}} Specifications
+    </h3>
+    <div>
+      <div class="table-container">
+        <table>
+          <tbody>
+            <!-- Model-specific specs from CSV go here -->
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Section 3: Elmasonic Xtra Models Comparison -->
+    <h3 id="elmasonic-xtra-models">
+      <svg
+        aria-hidden="true"
+        style="
+          width: 20px;
+          height: 20px;
+          vertical-align: middle;
+          margin-right: 8px;
+        "
+      >
+        <use xlink:href="#icon-chevron-right"></use>
+      </svg>
+      Elmasonic Xtra Models
+    </h3>
+    <div>
+      <div class="table-container">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Model</th>
+              <th scope="col">Tank Volume (Gallons)</th>
+              <th scope="col">Internal Dimensions (L x W x H in.)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <!-- Xtra models from CSV go here -->
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Section 4: Downloads & Resources -->
+    <h3 id="downloads">
+      <svg
+        aria-hidden="true"
+        style="
+          width: 20px;
+          height: 20px;
+          vertical-align: middle;
+          margin-right: 8px;
+        "
+      >
+        <use xlink:href="#icon-chevron-right"></use>
+      </svg>
+      Downloads & Resources
+    </h3>
+    <div>
+      <div class="info-box-container">
+        <!-- Downloads from CSV go here -->
+      </div>
+    </div>
+  </div>
+
+      {{{region name="product_below_content"}}}
+
+      {{> components/products/schema}}
+
+  <!-- Initialize Custom Vanilla Accordion -->
+  <script>
+    (function() {
+        // Custom Accordion - Multiple panels can be open at once
+        class XtraAccordion {
+            constructor(containerId) {
+                this.container = document.getElementById(containerId);
+                if (!this.container) return;
+
+                this.headers = Array.from(this.container.children).filter(el => el.tagName === 'H3');
+                this.panels = [];
+
+                this.headers.forEach((header) => {
+                    let content = header.nextElementSibling;
+                    while (content && content.tagName !== 'DIV') {
+                        content = content.nextElementSibling;
+                    }
+
+                    if (content) {
+                        this.panels.push({
+                            header: header,
+                            content: content,
+                            isOpen: true
+                        });
+
+                        content.style.display = 'block';
+
+                        header.style.cursor = 'pointer';
+                        header.addEventListener('click', (e) => {
+                            const index = this.panels.findIndex(p => p.header === header);
+                            this.togglePanel(index);
+                        });
+                        header.addEventListener('keydown', (e) => {
+                            if (e.key === 'Enter' || e.key === ' ') {
+                                e.preventDefault();
+                                const index = this.panels.findIndex(p => p.header === header);
+                                this.togglePanel(index);
+                            }
+                        });
+                    }
+                });
+            }
+
+            togglePanel(index) {
+                const panel = this.panels[index];
+                if (!panel) return;
+
+                panel.isOpen = !panel.isOpen;
+
+                if (panel.isOpen) {
+                    panel.content.style.display = 'block';
+                } else {
+                    panel.content.style.display = 'none';
+                }
+            }
+        }
+
+        function init() {
+            new XtraAccordion('accordion');
+        }
+
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', init);
+        } else {
+            init();
+        }
+    })();
+  </script></div>

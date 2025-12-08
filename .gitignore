@@ -1,5 +1,6 @@
 # BigCommerce Stencil
 .stencil
+stencil.conf.cjs
 *.bundle.js
 
 # Dependencies
