@@ -12,46 +12,14 @@ product:
 {{inject 'productId' product.id}}
 
 {{#partial "page"}}
-    {{> components/common/breadcrumbs breadcrumbs=breadcrumbs}}
-
-    {{#each product.shipping_messages}}
-        {{> components/common/alert/alert-info message}}
-    {{/each}}
-
-    {{!-- Detect P-line products by category --}}
-    {{#each product.category}}
-        {{#eq this 'Ultrasonic Cleaners/Benchtop/Elmasonic P'}}
-            {{assign 'isPlineProduct' true}}
-        {{/eq}}
-    {{/each}}
-
-    <div>
-        {{> components/products/product-view settings=../settings schema=true  }}
-
-        {{!-- Only show description for non-P-line products --}}
-        {{#each product.category}}
-            {{#eq this 'Ultrasonic Cleaners/Benchtop/Elmasonic P'}}
-                {{!-- P-line: description hidden --}}
-            {{else}}
-                {{#if @first}}
-        <article class="productView-description">
-            {{#if theme_settings.show_product_details_tabs}}
-                {{> components/products/description-accordion-tabs}}
-            {{/if}}
-        </article>
-                {{/if}}
-            {{/eq}}
-        {{/each}}
-
-      <div class="related-product-section">
-        {{> components/products/tabs}}
-      </div>
-
-        {{{region name="product_below_content"}}}
-
-    </div>
-
-    {{> components/products/schema}}
+    {{!-- Visual banner + routing based on P-line category --}}
+    {{#contains product.category 'Ultrasonic Cleaners/Benchtop/Elmasonic P'}}
+        <div style="background:#0f0;padding:8px;color:white;font-weight:bold;text-align:center;">✓ P-LINE DETECTED</div>
+        {{> pages/products/product-pline}}
+    {{else}}
+        <div style="background:#f0f;padding:8px;color:white;font-weight:bold;text-align:center;">DEFAULT PRODUCT PAGE</div>
+        {{> pages/products/default-product}}
+    {{/contains}}
 
 {{/partial}}
 {{> layout/product}}

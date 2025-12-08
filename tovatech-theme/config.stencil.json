@@ -1,13 +1,15 @@
 {
-  "normalStoreUrl": "https://tovatech-1785306.mybigcommerce.com",
-  "port": 3000,
-  "username": "",
-  "token": "epsvetz9c6kfmmywu2oqc4cyqj6aiz5",
   "customLayouts": {
     "brand": {},
     "category": {},
     "page": {},
     "product": {}
   },
-  "channelId": 1785306
+  "normalStoreUrl": "https://tovatech-1785306.mybigcommerce.com",
+  "port": 3000,
+  "username": "",
+  "token": "epsvetz9c6kfmmywu2oqc4cyqj6aiz5",
+  "channelId": 1785306,
+  "storeUrl": "https://tovatech-1785306.mybigcommerce.com",
+  "packageManager": "npm"
 }

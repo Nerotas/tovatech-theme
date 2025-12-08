@@ -47,3 +47,11 @@ temp/
 coverage/
 .nyc_output/
 secrets.stencil.json
+
+# Local helper scripts and data (do not commit)
+assign-pline-templates.js
+generate-pline-templates.js
+fetch-*.js
+pline-products.json
+P300H.json
+Tovatech Product Content.xlsx
