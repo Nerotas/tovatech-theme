@@ -17,14 +17,15 @@ product:
     {{#each product.shipping_messages}}
         {{> components/common/alert/alert-info message}}
     {{/each}}
-    <div style="background:#0f0;padding:8px;color:#333;">DEBUG: product-pline | id: {{product.id}} | title: {{product.title}}</div>
-
-
 
     <div>
         {{> components/products/product-view settings=../settings schema=true  }}
 
-        {{!-- Exclude default description section for P-line pages --}}
+        <article class="productView-description">
+            {{#if theme_settings.show_product_details_tabs}}
+                {{> components/products/description-accordion-tabs}}
+            {{/if}}
+        </article>
 
       <div class="related-product-section">
         {{> components/products/tabs}}

@@ -18,28 +18,30 @@ product:
         {{> components/common/alert/alert-info message}}
     {{/each}}
 
-<div style="background:#f0f;padding:8px;">DEBUG: product-default | id: {{product.id}} | title: {{product.title}}</div>
+    {{!-- Detect P-line products by category --}}
+    {{#each product.category}}
+        {{#eq this 'Ultrasonic Cleaners/Benchtop/Elmasonic P'}}
+            {{assign 'isPlineProduct' true}}
+        {{/eq}}
+    {{/each}}
 
     <div>
-        {{!-- Detect P-Line: loop through categories and check for Elmasonic P --}}
-        <div style="background:yellow;padding:8px;margin-bottom:8px;">DEBUG: Categories = {{json product.category}}</div>
-        {{#each product.category}}
-            {{#eq this 'Ultrasonic Cleaners/Benchtop/Elmasonic P'}}
-                {{assign 'hasPlineContent' true}}
-                <div style="background:orange;padding:8px;">DEBUG: P-Line detected via category match!</div>
-            {{/eq}}
-        {{/each}}
-
-        {{!-- P-Line content partial not required on default page; template assignment handles this --}}
         {{> components/products/product-view settings=../settings schema=true  }}
 
-        {{#unless hasPlineContent}}
+        {{!-- Only show description for non-P-line products --}}
+        {{#each product.category}}
+            {{#eq this 'Ultrasonic Cleaners/Benchtop/Elmasonic P'}}
+                {{!-- P-line: description hidden --}}
+            {{else}}
+                {{#if @first}}
         <article class="productView-description">
             {{#if theme_settings.show_product_details_tabs}}
                 {{> components/products/description-accordion-tabs}}
             {{/if}}
         </article>
-        {{/unless}}
+                {{/if}}
+            {{/eq}}
+        {{/each}}
 
       <div class="related-product-section">
         {{> components/products/tabs}}
