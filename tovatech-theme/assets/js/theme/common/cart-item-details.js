@@ -9,7 +9,7 @@ export default class CartItemDetails extends ProductDetailsBase {
 
         const $form = $('#CartEditProductFieldsForm', this.$scope);
         const $productOptionsElement = $('[data-product-attributes-wrapper]', $form);
-        const hasOptions = $productOptionsElement.html().trim().length;
+        const hasOptions = $productOptionsElement.html()?.trim().length;
         const hasDefaultOptions = $productOptionsElement.find('[data-default]').length;
 
         $productOptionsElement.on('change', () => {
