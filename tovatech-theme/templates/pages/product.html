@@ -12,31 +12,11 @@ product:
 {{inject 'productId' product.id}}
 
 {{#partial "page"}}
-    {{!-- Route by category breadcrumb path for product line templates --}}
-    {{#contains product.category 'Ultrasonic Cleaners/Benchtop/Elmasonic P'}}
-        {{> pages/products/product-pline}}
+    {{!-- Route ultrasonic cleaners through a dedicated handler to minimize branching here --}}
+    {{#contains product.category 'Ultrasonic Cleaners'}}
+        {{> pages/products/UltrasonicCleanerHandler}}
     {{else}}
-        {{#contains product.category 'Ultrasonic Cleaners/Benchtop/Elmasonic Select'}}
-            {{> pages/products/product-select}}
-        {{else}}
-            {{#contains product.category 'Ultrasonic Cleaners/Benchtop/Elmasonic E Plus'}}
-                {{> pages/products/product-e-plus}}
-            {{else}}
-                {{#contains product.category 'Ultrasonic Cleaners/Benchtop/Elmasonic xtra TT'}}
-                    {{> pages/products/product-xtra-tt}}
-                {{else}}
-                    {{#contains product.category 'Ultrasonic Cleaners/Benchtop/Elmasonic xtra ST'}}
-                        {{> pages/products/product-xtra-st}}
-                    {{else}}
-                        {{#contains product.category 'Ultrasonic Cleaners/Benchtop/Elmasonic Xtra'}}
-                            {{> pages/products/product-xtra}}
-                        {{else}}
-                            {{> pages/products/default-product}}
-                        {{/contains}}
-                    {{/contains}}
-                {{/contains}}
-            {{/contains}}
-        {{/contains}}
+        {{> pages/products/default-product}}
     {{/contains}}
 
 {{/partial}}
