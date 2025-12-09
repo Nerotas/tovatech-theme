@@ -1,50 +1,55 @@
-import getActiveSlideInfo from './getActiveSlideInfo';
+import getActiveSlideInfo from "./getActiveSlideInfo";
 
 const IMAGE_CLASSES = {
-    vertical: 'is-vertical-image-type',
-    square: 'is-square-image-type',
+  vertical: "is-vertical-image-type",
+  square: "is-square-image-type",
 };
-const IS_ANALYZED_DATA_ATTR = 'image-ratio-analyzed';
+const IS_ANALYZED_DATA_ATTR = "image-ratio-analyzed";
 
 const defineAspectRatioClass = (imageAspectRatio) => {
-    switch (true) {
+  switch (true) {
     case imageAspectRatio > 0.8 && imageAspectRatio <= 1.2:
-        return IMAGE_CLASSES.square;
+      return IMAGE_CLASSES.square;
     case imageAspectRatio > 1.2:
-        return IMAGE_CLASSES.vertical;
+      return IMAGE_CLASSES.vertical;
     default:
-        return '';
-    }
+      return "";
+  }
 };
 
 const setAspectRatioClass = (imageNode, $slides) => {
-    if (imageNode.naturalHeight <= 1) return;
+  if (imageNode.naturalHeight <= 1) return;
 
-    const imageAspectRatio = imageNode.naturalHeight / imageNode.naturalWidth;
-    $slides.addClass(defineAspectRatioClass(imageAspectRatio));
+  const imageAspectRatio = imageNode.naturalHeight / imageNode.naturalWidth;
+  $slides.addClass(defineAspectRatioClass(imageAspectRatio));
 };
 
 export default ({ delegateTarget }, carouselObj) => {
-    const {
-        isAnalyzedSlide,
-        $activeSlide,
-        $activeSlideImg,
-        activeSlideImgNode,
-        $activeSlideAndClones,
-    } = getActiveSlideInfo(carouselObj || delegateTarget.slick, IS_ANALYZED_DATA_ATTR);
+  const {
+    isAnalyzedSlide,
+    $activeSlide,
+    $activeSlideImg,
+    activeSlideImgNode,
+    $activeSlideAndClones,
+  } = getActiveSlideInfo(carouselObj || delegateTarget.slick, IS_ANALYZED_DATA_ATTR);
 
-    if (isAnalyzedSlide) return;
+  if (isAnalyzedSlide) return;
 
-    $activeSlideAndClones.data(IS_ANALYZED_DATA_ATTR, true);
+  $activeSlideAndClones.data(IS_ANALYZED_DATA_ATTR, true);
 
-    if ($activeSlide.find('.heroCarousel-content').length) return;
+  if ($activeSlide.find(".heroCarousel-content").length) return;
 
-    if (activeSlideImgNode.complete) {
-        if (activeSlideImgNode.naturalHeight === 1) {
-            // only base64 image from srcset was loaded
-            $activeSlideImg.on('load', () => setAspectRatioClass(activeSlideImgNode, $activeSlideAndClones));
-        } else if (activeSlideImgNode.naturalHeight > 1) {
-            setAspectRatioClass(activeSlideImgNode, $activeSlideAndClones);
-        }
-    } else $activeSlideImg.on('load', () => setAspectRatioClass(activeSlideImgNode, $activeSlideAndClones));
+  if (activeSlideImgNode.complete) {
+    if (activeSlideImgNode.naturalHeight === 1) {
+      // only base64 image from srcset was loaded
+      $activeSlideImg.on("load", () =>
+        setAspectRatioClass(activeSlideImgNode, $activeSlideAndClones)
+      );
+    } else if (activeSlideImgNode.naturalHeight > 1) {
+      setAspectRatioClass(activeSlideImgNode, $activeSlideAndClones);
+    }
+  } else
+    $activeSlideImg.on("load", () =>
+      setAspectRatioClass(activeSlideImgNode, $activeSlideAndClones)
+    );
 };

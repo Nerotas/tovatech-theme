@@ -1,115 +1,121 @@
 # Vault
+
 <!-- [![Build Status](https://travis-ci.org/bigcommerce/cornerstone.svg?branch=master)](https://travis-ci.org/bigcommerce/cornerstone) -->
 
 Vault is a collaborative effort between Lone Star Templates and BigCommerce in order to provide a quality free theme that allows eCommerce store owners to create an inviting and interesting storefront quickly and easily. Vault is versatile enough to handle both small and large catalogs alike, all while keeping a sleek and modern design.
 
-
 ### Stencil Utils
+
 [Stencil-utils](https://github.com/bigcommerce/stencil-utils) is our supporting library for our events and remote interactions.
 
 ## JS API
+
 When writing theme JavaScript (JS) there is an API in place for running JS on a per page basis. To properly write JS for your theme, the following page types are available to you:
 
-* "pages/account/addresses"
-* "pages/account/add-address"
-* "pages/account/add-return"
-* "pages/account/add-wishlist"
-* "pages/account/recent-items"
-* "pages/account/download-item"
-* "pages/account/edit"
-* "pages/account/return-saved"
-* "pages/account/returns"
-* "pages/account/payment-methods"
-* "pages/auth/login"
-* "pages/auth/account-created"
-* "pages/auth/create-account"
-* "pages/auth/new-password"
-* "pages/blog"
-* "pages/blog-post"
-* "pages/brand"
-* "pages/brands"
-* "pages/cart"
-* "pages/category"
-* "pages/compare"
-* "pages/errors"
-* "pages/gift-certificate/purchase"
-* "pages/gift-certificate/balance"
-* "pages/gift-certificate/redeem"
-* "global"
-* "pages/home"
-* "pages/order-complete"
-* "pages/page"
-* "pages/product"
-* "pages/search"
-* "pages/sitemap"
-* "pages/subscribed"
-* "page/account/wishlist-details"
-* "pages/account/wishlists"
+- "pages/account/addresses"
+- "pages/account/add-address"
+- "pages/account/add-return"
+- "pages/account/add-wishlist"
+- "pages/account/recent-items"
+- "pages/account/download-item"
+- "pages/account/edit"
+- "pages/account/return-saved"
+- "pages/account/returns"
+- "pages/account/payment-methods"
+- "pages/auth/login"
+- "pages/auth/account-created"
+- "pages/auth/create-account"
+- "pages/auth/new-password"
+- "pages/blog"
+- "pages/blog-post"
+- "pages/brand"
+- "pages/brands"
+- "pages/cart"
+- "pages/category"
+- "pages/compare"
+- "pages/errors"
+- "pages/gift-certificate/purchase"
+- "pages/gift-certificate/balance"
+- "pages/gift-certificate/redeem"
+- "global"
+- "pages/home"
+- "pages/order-complete"
+- "pages/page"
+- "pages/product"
+- "pages/search"
+- "pages/sitemap"
+- "pages/subscribed"
+- "page/account/wishlist-details"
+- "pages/account/wishlists"
 
 These page types will correspond to the pages within your theme. Each one of these page types map to an ES6 module that extends the base `PageManager` abstract class.
 
 ```javascript
-    export default class Auth extends PageManager {
-        constructor() {
-            // Set up code goes here; attach to internals and use internals as you would 'this'
-        }
-    }
+export default class Auth extends PageManager {
+  constructor() {
+    // Set up code goes here; attach to internals and use internals as you would 'this'
+  }
+}
 ```
 
 Within `PageManager` you will see methods that are available from all classes, but there are three really important methods. The following methods have the signature `func (callback)` and the callback takes `callback(err)` if there is an error.
 
 #### before(callback)
+
 When this method is implemented in your class, the code contained therein will be executed after the constructor but before the `loaded()` method. This provides a shim for your code before your main implementation logic runs.
 
 ```javascript
-    export default class Auth extends PageManager {
-        constructor() {
-            // Set up code goes here
-        }
-        before(callback) {
-            // Code that should be run before any other code in this class
+export default class Auth extends PageManager {
+  constructor() {
+    // Set up code goes here
+  }
+  before(callback) {
+    // Code that should be run before any other code in this class
 
-            // Callback must be called to move on to the next method
-            callback();
-        }
-    }
+    // Callback must be called to move on to the next method
+    callback();
+  }
+}
 ```
 
 #### loaded(callback)
+
 This method will be called when the constructor has run and `before()` has been executed. Main implementation code should live in the loaded method.
 
 ```javascript
-    export default class Auth extends PageManager {
-        constructor() {
-            // Set up code goes here
-        }
-        loaded(callback) {
-            // Main implementation logic here
+export default class Auth extends PageManager {
+  constructor() {
+    // Set up code goes here
+  }
+  loaded(callback) {
+    // Main implementation logic here
 
-            // Callback must be called to move on to the next method
-            callback();
-        }
-    }
+    // Callback must be called to move on to the next method
+    callback();
+  }
+}
 ```
 
 #### after(callback)
+
 This method is for any cleanup that may need to happen and it will be executed after `before()` and `loaded()`.
 
 ```javascript
-    export default class Auth extends PageManager {
-        constructor() {
-            // Set up code goes here
-        }
-        after(callback) {
-            // Main implementation logic here
+export default class Auth extends PageManager {
+  constructor() {
+    // Set up code goes here
+  }
+  after(callback) {
+    // Main implementation logic here
 
-            // Callback must be called to move on to the next method
-            callback();
-        }
-    }
+    // Callback must be called to move on to the next method
+    callback();
+  }
+}
 ```
 
 ### JS Template Context Injection
+
 Occasionally you may need to use dynamic data from the template context within your client-side theme application code.
 
 Two helpers are provided to help achieve this.
@@ -128,10 +134,10 @@ For example, to setup the product name in your client-side app, you can do the f
 {{inject "myProductName" product.title}}
 
 <script>
-// Note the lack of quotes around the jsContext handlebars helper, it becomes a string automatically.
-var jsContext = JSON.parse({{jsContext}}); // jsContext would output "{\"myProductName\": \"Sample Product\"}" which can feed directly into your JavaScript
+  // Note the lack of quotes around the jsContext handlebars helper, it becomes a string automatically.
+  var jsContext = JSON.parse({{jsContext}}); // jsContext would output "{\"myProductName\": \"Sample Product\"}" which can feed directly into your JavaScript
 
-console.log(jsContext.myProductName); // Will output: Sample Product
+  console.log(jsContext.myProductName); // Will output: Sample Product
 </script>
 ```
 
@@ -139,8 +145,8 @@ You can compose your JSON object across multiple pages to create a different set
 
 The stencil theme makes the jsContext available on both the active page scoped and global PageManager objects as `this.context`.
 
-
 ## Static assets
+
 Some static assets in the Stencil theme are handled with Grunt if required. This
 means you have some dependencies on grunt and npm. To get started:
 
@@ -157,6 +163,7 @@ npm install
 ```
 
 ### Icons
+
 Icons are delivered via a single SVG sprite, which is embedded on the page in
 `templates/layout/base.html`. It is generated via a grunt task `grunt svgstore`.
 

@@ -10,13 +10,15 @@
 //
 // -----------------------------------------------------------------------------
 
-@function image-url($url) { // 1
-    @return null;
+@function image-url($url) {
+  // 1
+  @return null;
 }
 
 // scss-lint:disable DuplicateProperty
-@mixin carouselOpaqueBackgrounds($color: rgba($carousel-bgColor, 0.9)) { // 2
-    background-color: rgba($color, 1);
-    background-color: $color;
+@mixin carouselOpaqueBackgrounds($color: rgba($carousel-bgColor, 0.9)) {
+  // 2
+  background-color: rgba($color, 1);
+  background-color: $color;
 }
 // scss-lint:enable DuplicateProperty

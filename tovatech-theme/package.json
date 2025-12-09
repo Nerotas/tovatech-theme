@@ -24,8 +24,8 @@
     "regenerator-runtime": "^0.13.7",
     "slick-carousel": "^1.8.1",
     "svg-injector": "^1.1.3",
-    "webfontloader": "^1.6.28",
     "sweetalert2": "^9.17.2",
+    "webfontloader": "^1.6.28",
     "whatwg-fetch": "^3.6.1"
   },
   "devDependencies": {
@@ -57,6 +57,8 @@
     "load-grunt-config": "^3.0.1",
     "lodash-webpack-plugin": "^0.11.6",
     "npx": "^10.2.2",
+    "prettier": "^3.7.4",
+    "prettier-plugin-handlebars": "^0.0.1",
     "stylelint": "^13.9.0",
     "stylelint-config-sass-guidelines": "^7.1.0",
     "stylelint-scss": "^3.18.0",
@@ -73,6 +75,8 @@
     "lighthouse": "npx lighthouse --config-path=lighthouse-config.js --quiet --output html --chrome-flags=\"--headless\" $URL",
     "test": "npx jest",
     "stylelint": "npx stylelint **/*.scss",
-    "stylelint:fix": "npx stylelint --fix **/*.scss"
+    "stylelint:fix": "npx stylelint --fix **/*.scss",
+    "format": "npx prettier --write \"**/*.{html,hbs,handlebars,js,json,css,scss,md}\"",
+    "format:check": "npx prettier --check \"**/*.{html,hbs,handlebars,js,json,css,scss,md}\""
   }
 }

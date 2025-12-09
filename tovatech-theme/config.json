@@ -329,13 +329,7 @@
     "mobile_icon_color": "#2f2f2b",
     "show_mobile_subcategory_grid": true,
     "visible_subcategoires": true,
-    "supported_card_type_icons": [
-      "american_express",
-      "diners",
-      "discover",
-      "mastercard",
-      "visa"
-    ],
+    "supported_card_type_icons": ["american_express", "diners", "discover", "mastercard", "visa"],
     "lazyload_mode": "lazyload+lqip",
     "show-admin-bar": true
   },

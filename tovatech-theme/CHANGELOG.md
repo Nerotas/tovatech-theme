@@ -1,30 +1,35 @@
 # Changelog
+
 ## 1.2.3 (2021-12-17)
-  - Customer Requests:
-    - Corrected issue with Add To Cart Button action when products are not available for purchase within online store.
-      - Updated Files:
-        - templates/components/products/add-to-cart.html
-        - lang/en.json
-        - assets/scss/vault.scss
+
+- Customer Requests:
+  - Corrected issue with Add To Cart Button action when products are not available for purchase within online store.
+    - Updated Files:
+      - templates/components/products/add-to-cart.html
+      - lang/en.json
+      - assets/scss/vault.scss
 
 ## 1.2.2 (2021-12-10)
-  - Updates to Core Theme:
-    - Updated JS directory:
-    - Updated all JS files with latest Cornerstone version
-    - Updated package.json with latest Cornerstone version
+
+- Updates to Core Theme:
+  - Updated JS directory:
+  - Updated all JS files with latest Cornerstone version
+  - Updated package.json with latest Cornerstone version
 
 ## 1.2.1 (2021-12-10)
-  - Customer Inquiries:
-    - Font wrap correction in mobile menu
-    - Special Charcters rendering: corrected on Account page:
-    - Mobile menu subcategory fix: dropdown was acting erratically.
-    - Lighthouse ADA Compliance work:
-    - Cart Page upgraded from 80 to 94
-    - Search Results Page upgraded from 62 to 90
-    - Blog Page upgraded from 63 to 90
-    - Brand Page with Filters Page upgraded lighthouse rating from 75 to 91
+
+- Customer Inquiries:
+  - Font wrap correction in mobile menu
+  - Special Charcters rendering: corrected on Account page:
+  - Mobile menu subcategory fix: dropdown was acting erratically.
+  - Lighthouse ADA Compliance work:
+  - Cart Page upgraded from 80 to 94
+  - Search Results Page upgraded from 62 to 90
+  - Blog Page upgraded from 63 to 90
+  - Brand Page with Filters Page upgraded lighthouse rating from 75 to 91
 
 ## 1.2.0 (2021-12-10)
+
 BigCommerce Bug Report
 Fix for “items that are not available for online purchase” error on product page:
 – This has been corrected and “Add to Cart” button will not be visible if not available for online purchase.
@@ -42,68 +47,68 @@ Product Page upgraded from 67 to 91
 Create Account page upgraded from 84 to 95+
 
 ## 1.1.9 (2021-09-25)
+
 Vault Theme Support
-  - 'TESTGIN' being displayed next to tax totals line item in cart.
-    - Updated Files:
-      - templates/components/cart/totals.html
 
-  - Vault - 1.1.4 - Unable to Enter Text on Search Bar on Mobile
-    - Updated Files:
-      - assets/scss/vault.scss
+- 'TESTGIN' being displayed next to tax totals line item in cart.
+  - Updated Files:
+    - templates/components/cart/totals.html
 
-  - Space appearing above Theme Slider on Homepage after publishing changes.
-    - Updated Files:
-      - templates/components/common/header.html
+- Vault - 1.1.4 - Unable to Enter Text on Search Bar on Mobile
+  - Updated Files:
+    - assets/scss/vault.scss
 
-  - Red X is out of alignment on product page
-    - Updated Files:
-      - assets/scss/vault.scss
+- Space appearing above Theme Slider on Homepage after publishing changes.
+  - Updated Files:
+    - templates/components/common/header.html
 
-  - Tool box positioning
-    - Updated Files:
-      - assets/scss/vault.scsss
+- Red X is out of alignment on product page
+  - Updated Files:
+    - assets/scss/vault.scss
 
-
-
+- Tool box positioning
+  - Updated Files:
+    - assets/scss/vault.scsss
 
 ## 1.1.8 (2021-07-27)
+
 Bigcommerce Bug Report
-  - Saving vaulted credit cards in Account pages not working for some gateways
-    - Updated Files:
-      - assets/js/theme/common/payment-method.js
-      - templates/pages/account/add-payment-method.html
-      - templates/pages/account/edit-payment-method.html
 
-  - Vault - cart page displays truncated shipping options on Chrome
-    - Updated Files:
-      - assets/scss/vault.scss
+- Saving vaulted credit cards in Account pages not working for some gateways
+  - Updated Files:
+    - assets/js/theme/common/payment-method.js
+    - templates/pages/account/add-payment-method.html
+    - templates/pages/account/edit-payment-method.html
 
-  - Vault - When a default option is out of stock, an add to cart button does not appear for in-stock options
-    - Updated Files:
-      - assets/js/theme/common/product-details-base.js
-      - templates/componenets/products/product-view.html
+- Vault - cart page displays truncated shipping options on Chrome
+  - Updated Files:
+    - assets/scss/vault.scss
 
-  - Vault - Payment Methods Do Not Show In Dropdown Menu
-    - Updated Files:
-      - templates/components/common/account-dropdown-signout.html
+- Vault - When a default option is out of stock, an add to cart button does not appear for in-stock options
+  - Updated Files:
+    - assets/js/theme/common/product-details-base.js
+    - templates/componenets/products/product-view.html
+
+- Vault - Payment Methods Do Not Show In Dropdown Menu
+  - Updated Files:
+    - templates/components/common/account-dropdown-signout.html
 
 - Customer Support
   - Fix for: Quick view on mobile showing blank screen.
     - Updated Files:
-      - /assets/scss/components/foundation/modal/_modal.scss
+      - /assets/scss/components/foundation/modal/\_modal.scss
 
   - Fix for: NEWS & INFORMATION missing from search results
     - Updated Files:
       - /assets/js/theme/search.js
 
-
-
 ## 1.1.7 (2021-05-17)
+
 - BigCommerce Bug Report
   - Image thumbnails on the blog landing page are overlapping one another in Vault (1.1.4 - 1.1.6)
     - Updated Files:
       - templates/pages/blog.html
-      - /assets/scss/layouts/blog/_blog.scss
+      - /assets/scss/layouts/blog/\_blog.scss
 
   - Replace SSL settings in Page builder with global region for SSL certificate.
     - Updated Files:
@@ -117,21 +122,22 @@ Bigcommerce Bug Report
 
   - Quick cart buttons misaligned
     - Updated Files:
-      - /assets/scss/components/stencil/previewCart/_previewCart.scss
+      - /assets/scss/components/stencil/previewCart/\_previewCart.scss
 
 - Customer Support
   - Fix for: Search icon showing up offset on Firefox. Rendered properly in Chrome but not Firefox.
     - Updated Files:
-      - /assets/scss/layouts/header/_header.scss
-
+      - /assets/scss/layouts/header/\_header.scss
 
 ## 1.1.6 (2021-03-18)
+
 - Customer Support
   - Fix for: Search icon showing up offset on Firefox. Rendered properly in Chrome but not Firefox.
     - Updated Files:
-      - /assets/scss/layouts/header/_header.scss
+      - /assets/scss/layouts/header/\_header.scss
 
 ## 1.1.5 (2021-03-15)
+
 - BigCommerce Bug Report
   - PAYMENTS-4228 include currency_code field in the Account
 
@@ -142,7 +148,7 @@ Bigcommerce Bug Report
 
 - Customer Support
   - Fix for: Paypal buttons not aligned on optimized checkout
-    - Updated Files: /assets/scss/components/stencil/previewCart/_previewCart.scss
+    - Updated Files: /assets/scss/components/stencil/previewCart/\_previewCart.scss
   - Fix for: arrows being rendered as html reference on homepage carousel
     - Updated Files: templates/components/carousel-content.html
   - Fix for: characters being rendered as html reference on search page
@@ -165,9 +171,10 @@ Bigcommerce Bug Report
       - /assets/js/theme/global/menu.js
   - Fix for: Search icon showing up offset on Firefox. Rendered properly in Chrome but not Firefox.
     - Updated Files:
-      - /assets/scss/layouts/header/_header.scss
+      - /assets/scss/layouts/header/\_header.scss
 
 ## 1.1.4 (2021-02-04)
+
 - BigCommerce Bug Report
   - THEME-2039: Vault – Lonestar Templates – Theme Vertical Reassignments Completed.
     - Bright – “fashion_jewelry”
@@ -189,6 +196,7 @@ Bigcommerce Bug Report
       - templates/components/common/footer.html
 
 ## 1.1.3 (2021-01-29)
+
 - Customer Support
   - Fix for: shipping estimator "Add Info" link on cart page not functioning.
   - Fix for: remove items from cart and countpill not adjusting.
@@ -206,8 +214,8 @@ Bigcommerce Bug Report
     - Updated Files:
       - assets/scss/vault.scss
 
-
 ## 1.1.2 (2021-01-08)
+
 - New Features & Functionality
   - Added modal before switching currencies that warns Gift Certificates & Promotions tied to other currencies will not be available.
 
@@ -225,8 +233,8 @@ Bigcommerce Bug Report
     - config.json
     - lang/en.json
     - assets/js/theme/global.js
-    - assets/scss/settings/stencil/maintenanceNotice/_settings.scss
-    - assets/scss/components/_components.scss
+    - assets/scss/settings/stencil/maintenanceNotice/\_settings.scss
+    - assets/scss/components/\_components.scss
     - templates/layout/base.html
     - templates/layout/blog.html
     - templates/layout/checkout.html
@@ -264,14 +272,14 @@ Bigcommerce Bug Report
 
   - Gradient for hero carousel content box has been restored from top to bottom.
     - Updated Files:
-      - assets/scss/components/stencil/heroCarousel/_heroCarousel.scss
+      - assets/scss/components/stencil/heroCarousel/\_heroCarousel.scss
 
   - Added theme editor option for adjusting product thumbnails on product page. Note: this will only provide the ability to make them smaller, as they are already maxed out. I tested Cornerstone and it behaves in the same manner, only allowing the thumbnails to go as large as their individual thumbnail containers. Client’s needing larger thumbnails, will require customizations to adjust the layout and the spacing as well as the sizing of the thumbnail section on the product page.
     - Updated Files:
       - schema.json
 
-
 ## 1.1.1 (2020-11-19)
+
 - BigCommerce Bug Report:
   - THEME-1981: Vault - Misaligned web page dropdowns in the navigation bar (this example of this issue was not our Vault theme.)
   - THEME-1987: Vault - Vault - Blog image size not honored on the blogpost page. Blog image size on the blog post page should now adhere to theme editor settings.
@@ -283,8 +291,8 @@ Bigcommerce Bug Report
   - Updated Files:</h5>
     - assets/scss/vault.scss
 
-
 ## 1.1.0 (2020-10-27)
+
 - NEW FEATURES:
   - Global Page Builder Elements Added! Using the new global page builder regions within the header & footer areas, your custom added content will be visible throughout your site in those areas.
   - Updated Files:
@@ -292,6 +300,7 @@ Bigcommerce Bug Report
     - templates/components/common/footer.html
 
 ## 1.0.9 (2020-07-01)
+
 - BigCommerce Bug Report
   - THEME-1981: Lonestar Templates – Update jQuery in Theme. Updated to jQuery version 3.5.1 in package.json, package-lock.json and footer.
 
@@ -301,10 +310,11 @@ Bigcommerce Bug Report
   - Added Global Color settings to Theme Editor, found here: Global > Primary Color: Primary Color, Primary Hover Color, that should act as a catch-all for items styled with the primary and primary-light colors. Note: this will not replace the color controls we already have in place, but we have had it brought it to our attention that some buttons, including the list-view “compare” button text, the image “circle” selectors on the product page on hover, “view or edit your cart” button after adding to cart, Shipping & Coupon links on Cart page, amongst others were not adhering to theme editor changes. You should set these two settings to match your primary buttons and primary button hover colors.
 
   - Sticky nav colors in theme editor will now adjust on both desktop & mobile by using Sticky Nav settings.
-Verified “Save this card for future transactions” checkbox when using Stripe Payment Gateway is working and styled correctly.
-Verified “Gift Certificates” button and field are styled correctly throughout responsive window dragging, all the way down to mobile.
+    Verified “Save this card for future transactions” checkbox when using Stripe Payment Gateway is working and styled correctly.
+    Verified “Gift Certificates” button and field are styled correctly throughout responsive window dragging, all the way down to mobile.
 
 ## 1.0.8 (2020-04-7)
+
 - New Page Builder Features Included
 
 - Customer Support
@@ -315,6 +325,7 @@ Verified “Gift Certificates” button and field are styled correctly throughou
 - z-index fix for modal windows. All modals wills now appear on top of main navigation.
 
 ## 1.0.7 (2019-10-23)
+
 - Customer Addressed Issues
 - Fix for un-clickable category links within Mega Nav flyout when there are nested categories beneath 3rd level.
 - Fix for subcategory images on category pages appearing out of alignment in some instances. We have set a min-height for the text links beneath the images which will make the floated divs clear and align correctly as there is already a min-height set for the divs containing the images.
@@ -380,10 +391,10 @@ Verified “Gift Certificates” button and field are styled correctly throughou
 - /templates/components/blog/post-page.html (responsive-img code added)
 - /templates/components/blog/post-post.html (responsive-img code added)
 
-
-
 ## Draft
+
 ## 1.0.6 (2019-09-06)
+
 - BigCommerce Bug Report
 - THEME-1829: Fix for: Subcategory image grid shows gaps when subcategory title occupies more than one line of text. Increased min height in stylesheet to correct the spacing issue when category title is more than one line.
 - THEME-1832: Fix for: Next Button on Product Reviews does not work properly. Added custom jquery to scroll to and then activate the reviews tab when review pagination is clicked after page is loaded.
@@ -401,16 +412,16 @@ Verified “Gift Certificates” button and field are styled correctly throughou
 - ALL CALLS REMOVED: https://github.com/bigcommerce-themes/lonestar-vault/blob/master/templates/layout/checkout.html#L58
 - ALL CALLS REMOVED: https://github.com/bigcommerce-themes/lonestar-vault/blob/master/templates/layout/product.html#L65
 
-
 ## 1.0.5 (2019-06-28)
+
 - Many revisions listed in the previous version (1.0.4) did not make it into the update so this version includes everything mentioned
-in 1.0.4 as well as the following.
+  in 1.0.4 as well as the following.
 - Search placeholder changed to simply read "Search".
 - Added Theme Editor option to toggle "Created by Lone Star Templates" within Footer.
 - iPad hero images will now stretch full-width.
 
-
 ## 1.0.4 (2019-06-21)
+
 - Fix for top of hero carousel being cut off. There was a negative margin set on the heroCarousel class, which has now been removed.
 - Mega Nav button: Shop & burger icon hover color in main nav can now be modified using the setting in the theme editor located here: Header & Footer > Mega Navigation > Hover / Active color.
 - All hover & active colors within the Mega Nav dropdown & flyout can now be modified using a single setting in the theme editor located here: Header & Footer > Mega Navigation > Hover / Active color.
@@ -431,16 +442,20 @@ in 1.0.4 as well as the following.
 - THEME-1787: Fix for blog image overlapping blog text.
 
 ## 1.0.3 (2019-06-04)
+
 - used specificity to ensure that our styles with the class of header refer only to the actual header. This was done in case the class header is used within the body as it was causing z-index issues with the flyout nav.
 - z-index fix for mobile close action. This was an issue if at the top of the page.
 
 ## 1.0.2 (2019-05-29)
+
 - Featured Banner fixes for Cool and Natural Variations within Theme Editor.
 - z-index fixes for dropdowns within header and main navigation. There were certain scenarios where z-indexes were competing.
 
 ## 1.0.1 (2019-05-24)
+
 - Correction of misspellings within meta images
 - Fix for second-level categories within flyout. Removed collapsible attribute so that when clicked they will now go to their correct url.
 
 ## 1.0.0 (2019-05-23)
+
 - Initial Launch
