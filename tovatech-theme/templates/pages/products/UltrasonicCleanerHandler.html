@@ -322,8 +322,11 @@
 </style>
 
 <script>
-    // Shared scroll-to-accordion functionality
-    function scrollToAccordion(id) {
+    // Shared scroll-to-accordion functionality with event delegation for SEO
+    function scrollToAccordion(id, event) {
+        if(event) {
+            event.preventDefault();
+        }
         const element = document.getElementById(id);
         if(element) {
             element.scrollIntoView({behavior: 'smooth', block: 'start'});
@@ -345,6 +348,20 @@
             }
         }
     }
+
+    // Set up event listeners for tab navigation links
+    document.addEventListener('DOMContentLoaded', () => {
+        const nav = document.querySelector('.tab-navigation');
+        if(nav) {
+            nav.addEventListener('click', (e) => {
+                const link = e.target.closest('a[href^="#"]');
+                if(link) {
+                    const id = link.getAttribute('href').substring(1);
+                    scrollToAccordion(id, e);
+                }
+            });
+        }
+    });
 
     // Active button state and option hiding
     document.addEventListener("DOMContentLoaded", () => {
