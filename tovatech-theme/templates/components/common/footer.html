@@ -1505,13 +1505,11 @@ else {
 // CUSTOM - SET FIGURE WIDTH TO EQUAL FIGURE HEIGHT TO KEEP FIGURE SQAURE
 $(window).on("load", function(){
 var blogImgHeight = $('figure.blog-thumbnail.blog-image.uploaded').height();
-console.log(blogImgHeight);
 $('.blog-image.placeholder-image').attr('style', 'min-height:' +blogImgHeight+ 'px !important');
 });
 // FOR WINDOW DRAGGERS & THEME EDITOR RESPONSIVE BUTTONS
 window.addEventListener("resize", function() {
   var blogImgHeight = $('figure.blog-thumbnail.blog-image.uploaded').height();
-  console.log(blogImgHeight);
   $('.blog-image.placeholder-image').attr('style', 'min-height:' +blogImgHeight+ 'px !important');
   }, 200);
 
