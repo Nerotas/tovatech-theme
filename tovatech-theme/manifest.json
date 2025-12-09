@@ -176,6 +176,23 @@
         "name": "ssl_site_seal--global"
       }
     ],
+    "pages/product-pline": [
+      {
+        "name": "header_below_nav--global"
+      },
+      {
+        "name": "product_below_price"
+      },
+      {
+        "name": "product_below_content"
+      },
+      {
+        "name": "footer_above_full_width--global"
+      },
+      {
+        "name": "ssl_site_seal--global"
+      }
+    ],
     "pages/search": [
       {
         "name": "header_below_nav--global"
@@ -582,6 +599,7 @@
     "pages/order-confirmation",
     "pages/page",
     "pages/product",
+    "pages/product-pline",
     "pages/search",
     "pages/sitemap",
     "pages/subscribed",

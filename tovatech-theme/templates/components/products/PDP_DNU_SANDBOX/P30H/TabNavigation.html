@@ -1,0 +1,104 @@
+<style>
+    /* Foundation-Compatible Tab Navigation */
+    .tab-navigation {
+        margin: 20px 0;
+        border-bottom: 2px solid #e0e0e0;
+        background-color: transparent;
+    }
+
+    .tab-navigation ul {
+        list-style-type: none;
+        padding: 0;
+        margin: 0;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .tab-navigation li {
+        margin: 0;
+    }
+
+    .tab-navigation a {
+        display: inline-block;
+        text-decoration: none;
+        color: #023373;
+        font-weight: 500;
+        padding: 10px 15px;
+        border-radius: 4px 4px 0 0;
+        transition: background-color 0.3s ease, color 0.3s ease;
+        border: 1px solid transparent;
+    }
+
+    .tab-navigation a:hover {
+        background-color: #f0f0f0;
+        color: #0D5F4A;
+    }
+
+    .tab-navigation a[aria-current="true"],
+    .tab-navigation a.active {
+        background-color: #023373;
+        color: #ffffff;
+        font-weight: bold;
+        border-bottom: 2px solid #0D5F4A;
+    }
+
+    .tab-navigation a:focus-visible {
+        outline: 3px solid #ffb300;
+        outline-offset: 2px;
+    }
+
+    @media (max-width: 768px) {
+        .tab-navigation ul {
+            flex-direction: column;
+            align-items: stretch;
+        }
+
+        .tab-navigation a {
+            text-align: center;
+            border-radius: 4px;
+        }
+    }
+</style>
+
+<nav class="tab-navigation" role="navigation" aria-label="Product sections">
+    <ul>
+        <li><a href="#tab-related" onclick="scrollToAccordion('tab-related'); return false;">Related Products</a></li>
+        <li><a href="#product-line-description"
+                onclick="scrollToAccordion('product-line-description'); return false;">Product Line Description</a></li>
+        <li><a href="#model-specifications" onclick="scrollToAccordion('model-specifications'); return false;">Model
+                Specifications</a></li>
+        <li><a href="#elmasonic-p-models" onclick="scrollToAccordion('elmasonic-p-models'); return false;">Elmasonic P
+                Models</a></li>
+        <li><a href="#downloads" onclick="scrollToAccordion('downloads'); return false;">Downloads</a></li>
+    </ul>
+</nav>
+
+<script>
+    function scrollToAccordion(id) {
+        const element=document.getElementById(id);
+        if(element) {
+            element.scrollIntoView({behavior: 'smooth',block: 'start'});
+
+            // Update aria-current on nav links
+            const nav=document.querySelector('.tab-navigation');
+            if(nav) {
+                nav.querySelectorAll('a[href^="#"]').forEach(a => a.removeAttribute('aria-current'));
+                const activeLink=nav.querySelector(`a[href="#${CSS.escape(id)}"]`);
+                if(activeLink) activeLink.setAttribute('aria-current','true');
+            }
+
+            // Move focus to the destination accordion header for keyboard users
+            const header=element.querySelector('.accordion-header');
+            if(header) {
+                header.setAttribute('tabindex','0');
+                header.focus({preventScroll: true});
+            } else {
+                // Fallback: focus the region itself
+                element.setAttribute('tabindex','-1');
+                element.focus({preventScroll: true});
+            }
+        }
+    }
+</script>

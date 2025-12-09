@@ -1,0 +1,23 @@
+    {{> components/common/breadcrumbs breadcrumbs=breadcrumbs}}
+
+    {{#each product.shipping_messages}}
+      {{> components/common/alert/alert-info message}}
+    {{/each}}
+
+    <div>
+      {{> components/products/product-view settings=../settings schema=true}}
+
+      <article class="productView-description">
+        {{#if theme_settings.show_product_details_tabs}}
+          {{> components/products/description-accordion-tabs}}
+        {{/if}}
+      </article>
+
+      <div class="related-product-section">
+        {{> components/products/tabs}}
+      </div>
+
+      {{{region name="product_below_content"}}}
+
+      {{> components/products/schema}}
+    </div>

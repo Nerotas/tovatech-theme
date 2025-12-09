@@ -1,11 +1,11 @@
 {
   "name": "Tovatech Custom Theme",
-  "version": "1.4.3",
+  "version": "1.4.4",
   "meta": {
     "price": 0,
     "documentation_url": "https://github.com/Nerotas/tovatech-theme",
     "author_name": "Tovatech",
-    "author_email": "",
+    "author_email": "nerotas@tovatech.com",
     "author_support_url": "https://github.com/Nerotas/tovatech-theme",
     "composed_image": "composed.png",
     "description": "Custom theme built on the Vault framework by Lone Star Templates. Tailored specifically for Tovatech with enhanced product displays, custom color schemes, and optimized navigation for industrial and scientific equipment.",
@@ -1265,7 +1265,7 @@
           "sales_discounts",
           "large_catalog"
         ],
-        "industries": ["industrial_manufacturing"]
+        "industries": ["fashion_jewelry"]
       },
       "settings": {
         "homepage_new_products_count": 0,
