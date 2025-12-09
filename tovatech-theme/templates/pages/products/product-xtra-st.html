@@ -17,19 +17,6 @@ product.shipping_messages}} {{> components/common/alert/alert-info message}}
 </nav>
 
   <div class="related-product-section" id="tab-related">{{> components/products/tabs}}</div>
-            if(nav) {
-                nav.querySelectorAll('a[href^="#"]').forEach(a => a.removeAttribute('aria-current'));
-
-                header.focus({preventScroll: true});
-            } else {
-                // Fallback: focus the region itself
-                element.setAttribute('tabindex','-1');
-                element.focus({preventScroll: true});
-            }
-        }
-    }
-</script>
-  <div class="related-product-section" id="tab-related">{{> components/products/tabs}}</div>
 
   <!-- Accordion Container -->
   <div id="accordion" data-xtra-st-line="true">
@@ -50,7 +37,38 @@ product.shipping_messages}} {{> components/common/alert/alert-info message}}
     </h3>
     <div>
       <div class="info-box-container">
-        <!-- Xtra ST feature boxes go here -->
+        <div class="info-box">
+          <h4>Dual Frequency</h4>
+          <p>25 kHz for coarse cleaning and 45 kHz for fine cleaning. Stubborn contaminants like polishing pastes are easily removed at 25 kHz. Fine cleaning is carried out at 45 kHz.</p>
+        </div>
+        <div class="info-box">
+          <h4>Sweep Mode</h4>
+          <p>Evenly distributes cleaning power throughout the solution for consistent results.</p>
+        </div>
+        <div class="info-box">
+          <h4>Pulse Mode</h4>
+          <p>Adds bursts of ultrasonic power for intensive cleaning and degassing of tough contaminants.</p>
+        </div>
+        <div class="info-box">
+          <h4>Dynamic Mode</h4>
+          <p>Combines Sweep and Pulse modes for optimum cleaning results on a wide range of parts.</p>
+        </div>
+        <div class="info-box">
+          <h4>Industrial-Grade Construction</h4>
+          <p>Robust stainless steel tanks with long service life. Wheel-mounted for portability. Designed for continuous operation under the highest operational demands in production environments.</p>
+        </div>
+        <div class="info-box">
+          <h4>Safety & Controls</h4>
+          <p>Timer adjustable from 1 to 30 minutes or continuous operation. Temperature adjustable from 30°C to 80°C with automatic start-up. Automatic shut-off at 90°C or after 12 hours of continuous operation.</p>
+        </div>
+        <div class="info-box">
+          <h4>Drain System</h4>
+          <p>All models feature drains with stainless steel ball valves for easy maintenance and cleaning solution changes.</p>
+        </div>
+        <div class="info-box">
+          <h4>Easy Servicing</h4>
+          <p>Control panel/generator assembly can be quickly removed and replaced in-house. Intelligent generators adjust automatically to transducers. Made in Germany with UL, CSA, ISO9001, and ISO13485 certifications.</p>
+        </div>
       </div>
     </div>
 
@@ -73,7 +91,96 @@ product.shipping_messages}} {{> components/common/alert/alert-info message}}
       <div class="table-container">
         <table>
           <tbody>
-            <!-- Model-specific specs from CSV go here -->
+            {{#contains product.url '/elma-ultrasonic-cleaner-xtra-st-300h/'}}
+            <tr><td>Model</td><td>ST300H</td></tr>
+            <tr><td>Tank Capacity</td><td>30 liters (7.9 gallons)</td></tr>
+            <tr><td>Internal Dimensions (L x W x H)</td><td>11.8 x 11.8 x 11.8 inches</td></tr>
+            <tr><td>Frequency</td><td>Dual: 25 kHz / 45 kHz</td></tr>
+            <tr><td>Operating Modes</td><td>Sweep, Pulse, Dynamic</td></tr>
+            <tr><td>Timer</td><td>1-30 minutes or continuous</td></tr>
+            <tr><td>Temperature Range</td><td>30°C to 80°C (auto start-up)</td></tr>
+            <tr><td>Power Supply</td><td>208V 3-phase</td></tr>
+            <tr><td>Features</td><td>Heater, Timer, Drain (ball valve), Portable (wheel-mounted)</td></tr>
+            <tr><td>Warranty</td><td>3 years</td></tr>
+            {{/contains}}
+
+            {{#contains product.url '/elma-ultrasonic-cleaner-xtra-st-500h/'}}
+            <tr><td>Model</td><td>ST500H</td></tr>
+            <tr><td>Tank Capacity</td><td>50 liters (13.2 gallons)</td></tr>
+            <tr><td>Internal Dimensions (L x W x H)</td><td>11.8 x 11.8 x 19.7 inches</td></tr>
+            <tr><td>Frequency</td><td>Dual: 25 kHz / 45 kHz</td></tr>
+            <tr><td>Operating Modes</td><td>Sweep, Pulse, Dynamic</td></tr>
+            <tr><td>Timer</td><td>1-30 minutes or continuous</td></tr>
+            <tr><td>Temperature Range</td><td>30°C to 80°C (auto start-up)</td></tr>
+            <tr><td>Power Supply</td><td>208V 3-phase</td></tr>
+            <tr><td>Features</td><td>Heater, Timer, Drain (ball valve), Portable (wheel-mounted)</td></tr>
+            <tr><td>Warranty</td><td>3 years</td></tr>
+            {{/contains}}
+
+            {{#contains product.url '/elma-ultrasonic-cleaner-xtra-st-600h/'}}
+            <tr><td>Model</td><td>ST600H</td></tr>
+            <tr><td>Tank Capacity</td><td>58 liters (15.3 gallons)</td></tr>
+            <tr><td>Internal Dimensions (L x W x H)</td><td>19.7 x 13 x 13.8 inches</td></tr>
+            <tr><td>Frequency</td><td>Dual: 25 kHz / 45 kHz</td></tr>
+            <tr><td>Operating Modes</td><td>Sweep, Pulse, Dynamic</td></tr>
+            <tr><td>Timer</td><td>1-30 minutes or continuous</td></tr>
+            <tr><td>Temperature Range</td><td>30°C to 80°C (auto start-up)</td></tr>
+            <tr><td>Power Supply</td><td>208V 3-phase</td></tr>
+            <tr><td>Features</td><td>Heater, Timer, Drain (ball valve), Portable (wheel-mounted)</td></tr>
+            <tr><td>Warranty</td><td>3 years</td></tr>
+            {{/contains}}
+
+            {{#contains product.url '/elma-ultrasonic-cleaner-xtra-st-800h/'}}
+            <tr><td>Model</td><td>ST800H</td></tr>
+            <tr><td>Tank Capacity</td><td>83 liters (21.9 gallons)</td></tr>
+            <tr><td>Internal Dimensions (L x W x H)</td><td>19.7 x 13 x 19.7 inches</td></tr>
+            <tr><td>Frequency</td><td>Dual: 25 kHz / 45 kHz</td></tr>
+            <tr><td>Operating Modes</td><td>Sweep, Pulse, Dynamic</td></tr>
+            <tr><td>Timer</td><td>1-30 minutes or continuous</td></tr>
+            <tr><td>Temperature Range</td><td>30°C to 80°C (auto start-up)</td></tr>
+            <tr><td>Power Supply</td><td>208V 3-phase</td></tr>
+            <tr><td>Features</td><td>Heater, Timer, Drain (ball valve), Portable (wheel-mounted)</td></tr>
+            <tr><td>Warranty</td><td>3 years</td></tr>
+            {{/contains}}
+
+            {{#contains product.url '/elma-ultrasonic-cleaner-xtra-st-1400h/'}}
+            <tr><td>Model</td><td>ST1400H</td></tr>
+            <tr><td>Tank Capacity</td><td>126 liters (33.3 gallons)</td></tr>
+            <tr><td>Internal Dimensions (L x W x H)</td><td>23.6 x 23.6 x 13.8 inches</td></tr>
+            <tr><td>Frequency</td><td>Dual: 25 kHz / 45 kHz</td></tr>
+            <tr><td>Operating Modes</td><td>Sweep, Pulse, Dynamic</td></tr>
+            <tr><td>Timer</td><td>1-30 minutes or continuous</td></tr>
+            <tr><td>Temperature Range</td><td>30°C to 80°C (auto start-up)</td></tr>
+            <tr><td>Power Supply</td><td>240V 60Hz</td></tr>
+            <tr><td>Features</td><td>Heater, Timer, Drain (ball valve), Portable (wheel-mounted)</td></tr>
+            <tr><td>Warranty</td><td>3 years</td></tr>
+            {{/contains}}
+
+            {{#contains product.url '/elma-ultrasonic-cleaner-xtra-st-1600h/'}}
+            <tr><td>Model</td><td>ST1600H</td></tr>
+            <tr><td>Tank Capacity</td><td>162 liters (42.8 gallons)</td></tr>
+            <tr><td>Internal Dimensions (L x W x H)</td><td>23.6 x 23.6 x 17.7 inches</td></tr>
+            <tr><td>Frequency</td><td>Dual: 25 kHz / 45 kHz</td></tr>
+            <tr><td>Operating Modes</td><td>Sweep, Pulse, Dynamic</td></tr>
+            <tr><td>Timer</td><td>1-30 minutes or continuous</td></tr>
+            <tr><td>Temperature Range</td><td>30°C to 80°C (auto start-up)</td></tr>
+            <tr><td>Power Supply</td><td>240V 60Hz</td></tr>
+            <tr><td>Features</td><td>Heater, Timer, Drain (ball valve), Portable (wheel-mounted)</td></tr>
+            <tr><td>Warranty</td><td>3 years</td></tr>
+            {{/contains}}
+
+            {{#contains product.url '/elma-ultrasonic-cleaner-xtra-st-2500h/'}}
+            <tr><td>Model</td><td>ST2500H</td></tr>
+            <tr><td>Tank Capacity</td><td>255 liters (67.4 gallons)</td></tr>
+            <tr><td>Internal Dimensions (L x W x H)</td><td>29.5 x 25.6 x 20.5 inches</td></tr>
+            <tr><td>Frequency</td><td>Dual: 25 kHz / 45 kHz</td></tr>
+            <tr><td>Operating Modes</td><td>Sweep, Pulse, Dynamic</td></tr>
+            <tr><td>Timer</td><td>1-30 minutes or continuous</td></tr>
+            <tr><td>Temperature Range</td><td>30°C to 80°C (auto start-up)</td></tr>
+            <tr><td>Power Supply</td><td>208V 3-phase</td></tr>
+            <tr><td>Features</td><td>Heater, Timer, Drain (ball valve), Portable (wheel-mounted)</td></tr>
+            <tr><td>Warranty</td><td>3 years</td></tr>
+            {{/contains}}
           </tbody>
         </table>
       </div>
@@ -105,7 +212,41 @@ product.shipping_messages}} {{> components/common/alert/alert-info message}}
             </tr>
           </thead>
           <tbody>
-            <!-- Xtra ST models from CSV go here -->
+            <tr>
+              <td>ST300H</td>
+              <td>7.9 gal</td>
+              <td>11.8 x 11.8 x 11.8</td>
+            </tr>
+            <tr>
+              <td>ST500H</td>
+              <td>13.2 gal</td>
+              <td>11.8 x 11.8 x 19.7</td>
+            </tr>
+            <tr>
+              <td>ST600H</td>
+              <td>15.3 gal</td>
+              <td>19.7 x 13 x 13.8</td>
+            </tr>
+            <tr>
+              <td>ST800H</td>
+              <td>21.9 gal</td>
+              <td>19.7 x 13 x 19.7</td>
+            </tr>
+            <tr>
+              <td>ST1400H</td>
+              <td>33.3 gal</td>
+              <td>23.6 x 23.6 x 13.8</td>
+            </tr>
+            <tr>
+              <td>ST1600H</td>
+              <td>42.8 gal</td>
+              <td>23.6 x 23.6 x 17.7</td>
+            </tr>
+            <tr>
+              <td>ST2500H</td>
+              <td>67.4 gal</td>
+              <td>29.5 x 25.6 x 20.5</td>
+            </tr>
           </tbody>
         </table>
       </div>
@@ -128,7 +269,21 @@ product.shipping_messages}} {{> components/common/alert/alert-info message}}
     </h3>
     <div>
       <div class="info-box-container">
-        <!-- Downloads from CSV go here -->
+        <div class="info-box">
+          <h4><i class="fa fa-file-pdf-o"></i> User Manual</h4>
+          <p>Complete operating instructions and safety guidelines for all Elmasonic Xtra ST models.</p>
+          <a href="/downloads/BA_Elmasonic_xtra_ST_EN_1077417.pdf" class="button button--small" download>Download Manual</a>
+        </div>
+        <div class="info-box">
+          <h4><i class="fa fa-file-pdf-o"></i> Brochure</h4>
+          <p>Product brochure with specifications, features, and applications for the Xtra ST line with peripherals.</p>
+          <a href="/downloads/Brochure_Elmasonic_xtra_ST_w_Peripherals_EN.pdf" class="button button--small" download>Download Brochure</a>
+        </div>
+        <div class="info-box">
+          <h4><i class="fa fa-file-pdf-o"></i> Specification Sheet</h4>
+          <p>Detailed technical specifications and performance data for all Xtra ST models.</p>
+          <a href="/downloads/Specification_Elmasonic_xtra_ST_EN.pdf" class="button button--small" download>Download Specs</a>
+        </div>
       </div>
     </div>
   </div>
