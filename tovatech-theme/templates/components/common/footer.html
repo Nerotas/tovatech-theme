@@ -67,14 +67,14 @@
                         </li>
                     {{/each}}
                     <div class="footer-categories-pagination">
-                      <a class="navPages-action paginator previous arrow">
+                      <a href="#" class="navPages-action paginator previous arrow">
                         <i class="icon prev" aria-hidden="true">
                           <svg><use xlink:href="#icon-chevron-left" /></svg>
                         </i>
                         <span class="pagination-label">prev</span>
                       </a>
                       <span class="dots"></span>
-                      <a class="navPages-action paginator next arrow">
+                      <a href="#" class="navPages-action paginator next arrow">
                         <span class="pagination-label">next</span>
                         <i class="icon next" aria-hidden="true">
                           <svg><use xlink:href="#icon-chevron-left" /></svg>
@@ -103,9 +103,7 @@
                 <h5 class="footer-info-heading">{{lang 'social.connect'}}</h5>
                   {{> components/common/social-links}}
                   {{#if settings.phone_number}}
-                    <!-- <li class="navPages-item navPages-item-page pages phone-number"> -->
-                      <a class="navPages-action phone-number">{{settings.phone_number}}</a>
-                    <!-- </li> -->
+                      <a href="tel:{{settings.phone_number}}" class="navPages-action phone-number">{{settings.phone_number}}</a>
                   {{/if}}
                   {{{region name="ssl_site_seal--global"}}}
               </article>
@@ -202,7 +200,7 @@
      // ADD CORRESPONDING PAGE NUMBER TO DOTS
      if (totalPages > 1) {
        for (i=0; i < totalPages; i++) {
-         $('.footer-categories-pagination span.dots').append('<a class="navPages-action paginator page'+i+'"> '+(i+1)+' </a>');
+         $('.footer-categories-pagination span.dots').append('<a href="#" class="navPages-action paginator page'+i+'"> '+(i+1)+' </a>');
        }
      }
   });
@@ -317,7 +315,7 @@
    // ADD CORRESPONDING PAGE NUMBER TO DOTS
    if (totalPages > 1) {
      for (i=0; i < totalPages; i++) {
-       $('.pagination-container span.dots').append('<a class="navPages-action paginator page'+i+'"> '+(i+1)+' </a>');
+       $('.pagination-container span.dots').append('<a href="#" class="navPages-action paginator page'+i+'"> '+(i+1)+' </a>');
      }
    }
 });
@@ -1106,7 +1104,7 @@ $(document).ready(function() {
         $(this).parent('.navPages-action').siblings('.navPage-subMenu').toggleClass('visible').slideToggle();
         $(this).parent('.navPages-action').siblings('.navPage-childList').toggleClass('visible').slideToggle();
         console.log("arrow click");
-        
+
     // } else {
     //   // $(this).parents('li.navPages-item.top-level.mega-nav-pages').find('.second-level-flyout').slideUp();
     //   // $(this).parents('li.navPages-item.top-level.mega-nav-pages').find('i.icon.navPages-action-moreIcon').removeClass('mobile-icon-active');
@@ -1206,7 +1204,7 @@ $(document).ready(function(){
      if (flyoutPages > 1) {
        $(this).find('.flyout-pagination-container.bottom span.dots').addClass('visible');
        for (i=0; i < flyoutPages; i++) {
-         $(this).find('.flyout-pagination-container.bottom span.dots').append('<a class="navPages-action paginator page'+i+'"> '+(i+1)+' </a>');
+         $(this).find('.flyout-pagination-container.bottom span.dots').append('<a href="#" class="navPages-action paginator page'+i+'"> '+(i+1)+' </a>');
        }
      }
    });
@@ -1304,7 +1302,7 @@ $(document).ready(function(){
          });
      });
     });
- 
+
     // <!-- PREVIOUS FLYOUT PAGE -->
      $(document).ready(function() {
        // $('.navPage-subMenu.navPage-subMenu-horizontal.flyout.second-level').each(function(i) {
@@ -1472,7 +1470,7 @@ $("#accordion").accordion({
   collapsible: true,
 });
 var pageURL = $(location).attr("href");
-var incStr = pageURL.includes("#product-reviews");  
+var incStr = pageURL.includes("#product-reviews");
 if(incStr == true) {
     $( ".product-reviews" ).trigger( "click" );
 }

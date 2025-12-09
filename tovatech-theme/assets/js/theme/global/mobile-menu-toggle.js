@@ -186,3 +186,8 @@ export default function mobileMenuToggleFactory(selector = `[data-${PLUGIN_KEY.S
 
     return mobileMenu;
 }
+
+// Prevent default navigation for pagination and menu control links
+$(document).on('click', 'a.navPages-action[href="#"]', function(e) {
+    e.preventDefault();
+});
