@@ -1,0 +1,20 @@
+# Local development files
+robots.txt
+
+# Dependencies
+node_modules/
+
+# Build artifacts
+dist/
+*.zip
+
+# IDE
+.vscode/
+.DS_Store
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+secrets.stencil.json
