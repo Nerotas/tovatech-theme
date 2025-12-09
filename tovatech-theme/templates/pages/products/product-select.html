@@ -2,111 +2,24 @@
 product.shipping_messages}} {{> components/common/alert/alert-info message}}
 {{/each}}
 
-<style>
-    /* Foundation-Compatible Styles for PDP Content */
+<div>
+    {{!-- Select-line specific product view --}}
+  {{> components/products/product-views/select-product-view settings=../settings schema=true}}
 
-    /* Button Styles */
-    .fl-button {
-      display: inline-flex;
-      justify-content: center;
-      align-items: center;
-      padding: 10px 20px;
-      text-decoration: none;
-      color: #ffffff !important;
-      background-color: #663399;
-      border-radius: 4px;
-      text-align: center;
-      font-family: Arial, sans-serif;
-      font-size: 14px;
-      font-weight: 600;
-      line-height: 1.4;
-      transition: transform 0.2s ease, box-shadow 0.2s ease,
-        background-color 0.3s;
-      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
-      min-height: 44px;
-      min-width: 120px;
-      width: auto;
-      margin: 15px auto 0;
-      border: none;
-    }
+<nav class="tab-navigation" role="navigation" aria-label="Product sections">
+    <ul>
+        <li><a href="#tab-related" onclick="scrollToAccordion('tab-related'); return false;">Related Products</a></li>
+        <li><a href="#product-line-description"
+                onclick="scrollToAccordion('product-line-description'); return false;">Product Line Description</a></li>
+        <li><a href="#model-specifications" onclick="scrollToAccordion('model-specifications'); return false;">Model
+                Specifications</a></li>
+        <li><a href="#elmasonic-select-models" onclick="scrollToAccordion('elmasonic-select-models'); return false;">Elmasonic Select
+                Models</a></li>
+        <li><a href="#downloads" onclick="scrollToAccordion('downloads'); return false;">Downloads</a></li>
+    </ul>
+</nav>
 
-    .fl-button-text {
-      color: #ffffff !important;
-    }
-
-    .fl-button:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
-      background-color: #52297a;
-      color: #ffffff !important;
-      text-decoration: none;
-    }
-
-    .fl-button:hover .fl-button-text {
-      color: #ffffff !important;
-    }
-
-    .fl-button:focus-visible {
-      outline: 3px solid #ffb300;
-      outline-offset: 2px;
-    }
-
-    /* Info Box Grid - Foundation Compatible */
-    .info-box-container {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 1.5rem;
-      justify-content: center;
-      margin: 20px 0;
-    }
-
-    .info-box {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      text-align: center;
-      padding: 1.5rem;
-      border-radius: 8px;
-      background-color: #f9f9f9;
-      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-      transition: transform 0.3s, box-shadow 0.3s;
-    }
-
-    .info-box:hover {
-      transform: translateY(-5px);
-      box-shadow: 0 6px 10px rgba(0, 0, 0, 0.15);
-    }
-
-    .info-box span {
-      font-size: 2.5rem;
-      margin-bottom: 1rem;
-      color: #023373;
-    }
-
-    .info-box h3 {
-      font-size: 1.75rem;
-      margin: 0.5rem 0;
-      color: #333;
-    }
-
-    .info-box p {
-      font-size: 1rem;
-      line-height: 1.6;
-      color: #555;
-      margin-bottom: 1rem;
-    }
-
-    .info-box img {
-      max-width: 150px;
-      height: auto;
-      margin-bottom: 1rem;
-    }
-
-    /* Table Styles - Foundation Compatible */
-    .table-container {
-      margin: 20px 0;
-      overflow-x: auto;
-    }
+  <div class="related-product-section" id="tab-related">{{> components/products/tabs}}</div>
             if(nav) {
                 nav.querySelectorAll('a[href^="#"]').forEach(a => a.removeAttribute('aria-current'));
 
