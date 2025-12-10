@@ -408,11 +408,12 @@ category:
       {{/if}}
         {{#if category.products}}
           {{!-- Custom content per ultrasonic line (similar to product router) --}}
-          {{#contains category.name 'Elmasonic P'}}
-            {{> components/category/elmasonic-pline}}
-          {{/contains}}
 
           {{> components/category/product-listing settings=../settings}}
+            {{#contains category.name 'Elmasonic P'}}
+                {{> components/category/elmasonic-pline}}
+            {{/contains}}
+
         {{else}}
           <p>{{lang 'categories.no_products'}}</p>
         {{/if}}
