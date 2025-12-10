@@ -407,12 +407,25 @@ category:
             {{/if}}
       {{/if}}
         {{#if category.products}}
-          {{!-- Custom content per ultrasonic line (similar to product router) --}}
+                  {{> components/category/product-listing settings=../settings}}
 
-          {{> components/category/product-listing settings=../settings}}
-            {{#contains category.name 'Elmasonic P'}}
-                {{> components/category/elmasonic-pline}}
-            {{/contains}}
+          {{!-- Custom content per ultrasonic line (similar to product router) --}}
+          {{#contains category.name 'Elmasonic P'}}
+              {{> components/category/elmasonic-pline}}
+          {{/contains}}
+          {{#contains category.name 'Elmasonic E Plus'}}
+              {{> components/category/elmasonic-e-plus}}
+          {{/contains}}
+          {{#contains category.name 'Elmasonic Select'}}
+              {{> components/category/elmasonic-select}}
+          {{/contains}}
+          {{#contains category.name 'Elmasonic xtra TT'}}
+              {{> components/category/elmasonic-xtra-tt}}
+          {{/contains}}
+          {{#contains category.name 'Elmasonic xtra ST'}}
+              {{> components/category/elmasonic-xtra-st}}
+          {{/contains}}
+
 
         {{else}}
           <p>{{lang 'categories.no_products'}}</p>
