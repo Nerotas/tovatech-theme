@@ -17,19 +17,6 @@ product.shipping_messages}} {{> components/common/alert/alert-info message}}
 </nav>
 
   <div class="related-product-section" id="tab-related">{{> components/products/tabs}}</div>
-            if(nav) {
-                nav.querySelectorAll('a[href^="#"]').forEach(a => a.removeAttribute('aria-current'));
-
-                header.focus({preventScroll: true});
-            } else {
-                // Fallback: focus the region itself
-                element.setAttribute('tabindex','-1');
-                element.focus({preventScroll: true});
-            }
-        }
-    }
-</script>
-  <div class="related-product-section" id="tab-related">{{> components/products/tabs}}</div>
 
   <!-- Accordion Container -->
   <div id="accordion" data-xtra-line="true">
@@ -50,7 +37,44 @@ product.shipping_messages}} {{> components/common/alert/alert-info message}}
     </h3>
     <div>
       <div class="info-box-container">
-        <!-- Xtra feature boxes go here -->
+        <div class="info-box">
+          <span aria-hidden="true">⚡</span>
+          <h3>Dynamic Mode</h3>
+          <p>Select the dynamic mode for high intensity cleaning action throughout the bath to assure thorough, consistent results.</p>
+        </div>
+        <div class="info-box">
+          <span aria-hidden="true">🌱</span>
+          <h3>Eco Mode</h3>
+          <p>Select the eco mode for quiet, energy-saving cleaning of delicate and less-soiled products.</p>
+        </div>
+        <div class="info-box">
+          <span aria-hidden="true">🔥</span>
+          <h3>Heater</h3>
+          <p>Set the thermostat in 5°C increments up to 80°C; automatic safety shut-off occurs if temperature reaches 90°C.</p>
+        </div>
+        <div class="info-box">
+          <span aria-hidden="true">⏱️</span>
+          <h3>Timer</h3>
+          <p>Set the timer from 1 to 30 minutes or continuous to 6 hours.</p>
+        </div>
+        <div class="info-box">
+          <span aria-hidden="true">🚰</span>
+          <h3>Drain</h3>
+          <p>Side-mounted stainless steel drain facilitates removal of spent cleaning solutions.</p>
+        </div>
+                <div class="info-box">
+          <img
+            src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/2-year-warranty.png"
+            alt="Elma Ultrasonic Cleaners 2-Year Warranty"
+          />
+          <h3>Elma 2 Year Warranty</h3>
+          <p>
+            Elma stands behind their products. All Elma ultrasonic cleaners come
+            with an industry-best 2 year warranty. If the unit malfunctions
+            because of a manufacturing defect, simply call us and we'll repair
+            or replace the unit.
+          </p>
+        </div>
       </div>
     </div>
 
@@ -73,7 +97,26 @@ product.shipping_messages}} {{> components/common/alert/alert-info message}}
       <div class="table-container">
         <table>
           <tbody>
-            <!-- Model-specific specs from CSV go here -->
+            {{#contains product.url 'xtra-40-ultrasonic-cleaner'}}
+            <tr><th>Model</th><th>Xtra 40</th></tr>
+            <tr><td>Tank max. capacity</td><td>1.0 gal</td></tr>
+            <tr><td>Tank internal dimensions W/D/H</td><td>9.25 x 5 x 5.9 in</td></tr>
+            {{/contains}}
+            {{#contains product.url 'xtra-60-1-7-gal-ultrasonic-cleaner'}}
+            <tr><th>Model</th><th>Xtra 60</th></tr>
+            <tr><td>Tank max. capacity</td><td>1.7 gal</td></tr>
+            <tr><td>Tank internal dimensions W/D/H</td><td>11.8 x 5.3 x 5.9 in</td></tr>
+            {{/contains}}
+            {{#contains product.url 'xtra-120-ultrasonic-cleaner'}}
+            <tr><th>Model</th><th>Xtra 120</th></tr>
+            <tr><td>Tank max. capacity</td><td>3.75 gal</td></tr>
+            <tr><td>Tank internal dimensions W/D/H</td><td>11.8 x 9.25 x 7.4 in</td></tr>
+            {{/contains}}
+            {{#contains product.url 'xtra-300-ultrasonic-cleaner'}}
+            <tr><th>Model</th><th>Xtra 300</th></tr>
+            <tr><td>Tank max. capacity</td><td>7.9 gal</td></tr>
+            <tr><td>Tank internal dimensions W/D/H</td><td>19.6 x 11.6 x 7.4 in</td></tr>
+            {{/contains}}
           </tbody>
         </table>
       </div>
@@ -105,7 +148,26 @@ product.shipping_messages}} {{> components/common/alert/alert-info message}}
             </tr>
           </thead>
           <tbody>
-            <!-- Xtra models from CSV go here -->
+            <tr>
+              <td><a href="/xtra-40-ultrasonic-cleaner/">Xtra 40</a></td>
+              <td>1.0</td>
+              <td>9.25 x 5 x 5.9</td>
+            </tr>
+            <tr>
+              <td><a href="/xtra-60-1-7-gal-ultrasonic-cleaner/">Xtra 60</a></td>
+              <td>1.7</td>
+              <td>11.8 x 5.3 x 5.9</td>
+            </tr>
+            <tr>
+              <td><a href="/xtra-120-ultrasonic-cleaner/">Xtra 120</a></td>
+              <td>3.75</td>
+              <td>11.8 x 9.25 x 7.4</td>
+            </tr>
+            <tr>
+              <td><a href="/xtra-300-ultrasonic-cleaner/">Xtra 300</a></td>
+              <td>7.9</td>
+              <td>19.6 x 11.6 x 7.4</td>
+            </tr>
           </tbody>
         </table>
       </div>
