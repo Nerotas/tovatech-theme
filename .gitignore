@@ -39,6 +39,10 @@ Thumbs.db
 .env.local
 .env.*.local
 
+# BigCommerce API credentials (secrets)
+bigcommerce-api-config.json
+**/bigcommerce-api-config.json
+
 # Temporary files
 tmp/
 temp/
