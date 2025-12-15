@@ -1,0 +1,25 @@
+version: "3.9"
+services:
+  stencil:
+    build:
+      context: ./tovatech-theme
+      dockerfile: Dockerfile
+    container_name: tovatech-stencil
+    working_dir: /usr/src/app
+    volumes:
+      - ./tovatech-theme:/usr/src/app
+      - stencil-cache:/root/.stencil
+      - node-cache:/root/.npm
+    ports:
+      - "3000:3000"
+    environment:
+      # Set ENV vars directly or via env_file
+      - STENCIL_STORE_URL=${STENCIL_STORE_URL}
+      - STENCIL_ACCESS_TOKEN=${STENCIL_ACCESS_TOKEN}
+    # Use interactive TTY for stencil prompts
+    tty: true
+    stdin_open: true
+    command: bash -lc "stencil start"
+volumes:
+  stencil-cache:
+  node-cache:

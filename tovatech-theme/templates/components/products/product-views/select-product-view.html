@@ -232,7 +232,6 @@
             </dl>
 
             <div class="desc_table">
-                {{#contains product.url '/elmasonic-select-30-ultrasonic-cleaner/'}}
                 <h3>5 Ultrasonic Modes, Programmable, Digital Display</h3>
                 <div class="table-container">
                     <table>
@@ -245,8 +244,16 @@
                         </thead>
                         <tbody>
                             <tr>
-                                <td>.75</td>
-                                <td>9.4 x 5.4 x 3.9</td>
+                                {{#each product.custom_fields}}
+                                  {{#if name '===' 'tank_volume_gal'}}
+                                    <td>{{value}}</td>
+                                  {{/if}}
+                                {{/each}}
+                                {{#each product.custom_fields}}
+                                  {{#if name '===' 'internal_dimensions_in'}}
+                                    <td>{{value}}</td>
+                                  {{/if}}
+                                {{/each}}
                             </tr>
                         </tbody>
                     </table>
@@ -258,257 +265,16 @@
                     <li>Temperature: 25°C to 80°C (switchable to °F)</li>
                     <li>Extra-large digital display shows all parameters</li>
                     <li>Power tracking for reproducible results</li>
+                    {{#each product.custom_fields}}
+                      {{#if name '===' 'features_list'}}
+                        {{#contains value 'Drain'}}
+                          <li>Drain equipped</li>
+                        {{/contains}}
+                      {{/if}}
+                    {{/each}}
                     <li>Lid Included</li>
                     <li>Basket sold separately</li>
                 </ul>
-                {{/contains}}
-                {{#contains product.url '/elmasonic-select-40-ultrasonic-cleaner/'}}
-                <h3>5 Ultrasonic Modes, Programmable, Digital Display</h3>
-                <div class="table-container">
-                    <table>
-                        <caption>Selected model details</caption>
-                        <thead>
-                            <tr>
-                                <th scope="col">Tank Volume (Gallons)</th>
-                                <th scope="col">Internal Dimensions (L x W x H in.)</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td>1</td>
-                                <td>9.4 x 5.4 x 5.9</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-                <ul>
-                    <li>5 ultrasonic modes: Sweep, Pulse, Dynamic, Eco, and Degas</li>
-                    <li>Stores up to 4 programs for quick recall</li>
-                    <li>Timer: 1 minute to 6 hours with auto shut-off</li>
-                    <li>Temperature: 25°C to 80°C (switchable to °F)</li>
-                    <li>Extra-large digital display shows all parameters</li>
-                    <li>Power tracking for reproducible results</li>
-                    <li>Lid Included</li>
-                    <li>Basket sold separately</li>
-                </ul>
-                {{/contains}}
-                {{#contains product.url '/elmasonic-select-60-ultrasonic-cleaner/'}}
-                <h3>5 Ultrasonic Modes, Programmable, Digital Display</h3>
-                <div class="table-container">
-                    <table>
-                        <caption>Selected model details</caption>
-                        <thead>
-                            <tr>
-                                <th scope="col">Tank Volume (Gallons)</th>
-                                <th scope="col">Internal Dimensions (L x W x H in.)</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td>1.5</td>
-                                <td>11.8 x 5.9 x 5.9</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-                <ul>
-                    <li>5 ultrasonic modes: Sweep, Pulse, Dynamic, Eco, and Degas</li>
-                    <li>Stores up to 4 programs for quick recall</li>
-                    <li>Timer: 1 minute to 6 hours with auto shut-off</li>
-                    <li>Temperature: 25°C to 80°C (switchable to °F)</li>
-                    <li>Extra-large digital display shows all parameters</li>
-                    <li>Power tracking for reproducible results</li>
-                    <li>Drain equipped</li>
-                    <li>Lid Included</li>
-                    <li>Basket sold separately</li>
-                </ul>
-                {{/contains}}
-                {{#contains product.url '/elmasonic-select-80-ultrasonic-cleaner/'}}
-                <h3>5 Ultrasonic Modes, Programmable, Digital Display</h3>
-                <div class="table-container">
-                    <table>
-                        <caption>Selected model details</caption>
-                        <thead>
-                            <tr>
-                                <th scope="col">Tank Volume (Gallons)</th>
-                                <th scope="col">Internal Dimensions (L x W x H in.)</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td>2.5</td>
-                                <td>19.9 x 5.4 x 5.9</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-                <ul>
-                    <li>5 ultrasonic modes: Sweep, Pulse, Dynamic, Eco, and Degas</li>
-                    <li>Stores up to 4 programs for quick recall</li>
-                    <li>Timer: 1 minute to 6 hours with auto shut-off</li>
-                    <li>Temperature: 25°C to 80°C (switchable to °F)</li>
-                    <li>Extra-large digital display shows all parameters</li>
-                    <li>Power tracking for reproducible results</li>
-                    <li>Drain equipped</li>
-                    <li>Lid Included</li>
-                    <li>Basket sold separately</li>
-                </ul>
-                {{/contains}}
-                {{#contains product.url '/elmasonic-select-100-ultrasonic-cleaner/'}}
-                <h3>5 Ultrasonic Modes, Programmable, Digital Display</h3>
-                <div class="table-container">
-                    <table>
-                        <caption>Selected model details</caption>
-                        <thead>
-                            <tr>
-                                <th scope="col">Tank Volume (Gallons)</th>
-                                <th scope="col">Internal Dimensions (L x W x H in.)</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td>2.5</td>
-                                <td>11.8 x 9.4 x 5.9</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-                <ul>
-                    <li>5 ultrasonic modes: Sweep, Pulse, Dynamic, Eco, and Degas</li>
-                    <li>Stores up to 4 programs for quick recall</li>
-                    <li>Timer: 1 minute to 6 hours with auto shut-off</li>
-                    <li>Temperature: 25°C to 80°C (switchable to °F)</li>
-                    <li>Extra-large digital display shows all parameters</li>
-                    <li>Power tracking for reproducible results</li>
-                    <li>Drain equipped</li>
-                    <li>Lid Included</li>
-                    <li>Basket sold separately</li>
-                </ul>
-                {{/contains}}
-                {{#contains product.url '/elmasonic-select-120-ultrasonic-cleaner/'}}
-                <h3>5 Ultrasonic Modes, Programmable, Digital Display</h3>
-                <div class="table-container">
-                    <table>
-                        <caption>Selected model details</caption>
-                        <thead>
-                            <tr>
-                                <th scope="col">Tank Volume (Gallons)</th>
-                                <th scope="col">Internal Dimensions (L x W x H in.)</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td>3.5</td>
-                                <td>11.8 x 9.4 x 7.9</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-                <ul>
-                    <li>5 ultrasonic modes: Sweep, Pulse, Dynamic, Eco, and Degas</li>
-                    <li>Stores up to 4 programs for quick recall</li>
-                    <li>Timer: 1 minute to 6 hours with auto shut-off</li>
-                    <li>Temperature: 25°C to 80°C (switchable to °F)</li>
-                    <li>Extra-large digital display shows all parameters</li>
-                    <li>Power tracking for reproducible results</li>
-                    <li>Drain equipped</li>
-                    <li>Lid Included</li>
-                    <li>Basket sold separately</li>
-                </ul>
-                {{/contains}}
-                {{#contains product.url '/elmasonic-select-150-ultrasonic-cleaner/'}}
-                <h3>5 Ultrasonic Modes, Programmable, Digital Display</h3>
-                <div class="table-container">
-                    <table>
-                        <caption>Selected model details</caption>
-                        <thead>
-                            <tr>
-                                <th scope="col">Tank Volume (Gallons)</th>
-                                <th scope="col">Internal Dimensions (L x W x H in.)</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td>4</td>
-                                <td>19.9 x 9.4 x 5.9</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-                <ul>
-                    <li>5 ultrasonic modes: Sweep, Pulse, Dynamic, Eco, and Degas</li>
-                    <li>Stores up to 4 programs for quick recall</li>
-                    <li>Timer: 1 minute to 6 hours with auto shut-off</li>
-                    <li>Temperature: 25°C to 80°C (switchable to °F)</li>
-                    <li>Extra-large digital display shows all parameters</li>
-                    <li>Power tracking for reproducible results</li>
-                    <li>Drain equipped</li>
-                    <li>Lid Included</li>
-                    <li>Basket sold separately</li>
-                </ul>
-                {{/contains}}
-                {{#contains product.url '/elmasonic-select-180-ultrasonic-cleaner/'}}
-                <h3>5 Ultrasonic Modes, Programmable, Digital Display</h3>
-                <div class="table-container">
-                    <table>
-                        <caption>Selected model details</caption>
-                        <thead>
-                            <tr>
-                                <th scope="col">Tank Volume (Gallons)</th>
-                                <th scope="col">Internal Dimensions (L x W x H in.)</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td>5</td>
-                                <td>12.9 x 11.8 x 7.9</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-                <ul>
-                    <li>5 ultrasonic modes: Sweep, Pulse, Dynamic, Eco, and Degas</li>
-                    <li>Stores up to 4 programs for quick recall</li>
-                    <li>Timer: 1 minute to 6 hours with auto shut-off</li>
-                    <li>Temperature: 25°C to 80°C (switchable to °F)</li>
-                    <li>Extra-large digital display shows all parameters</li>
-                    <li>Power tracking for reproducible results</li>
-                    <li>Drain equipped</li>
-                    <li>Lid Included</li>
-                    <li>Basket sold separately</li>
-                </ul>
-                {{/contains}}
-                {{#contains product.url '/elmasonic-select-300-ultrasonic-cleaner/'}}
-                <h3>5 Ultrasonic Modes, Programmable, Digital Display</h3>
-                <div class="table-container">
-                    <table>
-                        <caption>Selected model details</caption>
-                        <thead>
-                            <tr>
-                                <th scope="col">Tank Volume (Gallons)</th>
-                                <th scope="col">Internal Dimensions (L x W x H in.)</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td>7.5</td>
-                                <td>19.9 x 11.8 x 7.9</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-                <ul>
-                    <li>5 ultrasonic modes: Sweep, Pulse, Dynamic, Eco, and Degas</li>
-                    <li>Stores up to 4 programs for quick recall</li>
-                    <li>Timer: 1 minute to 6 hours with auto shut-off</li>
-                    <li>Temperature: 25°C to 80°C (switchable to °F)</li>
-                    <li>Extra-large digital display shows all parameters</li>
-                    <li>Power tracking for reproducible results</li>
-                    <li>Drain equipped</li>
-                    <li>Lid Included</li>
-                    <li>Basket sold separately</li>
-                </ul>
-                {{/contains}}
             </div>
 
 

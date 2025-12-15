@@ -232,11 +232,14 @@
             </dl>
 
             <div class="desc_table">
-                {{#contains product.url '/elma-ultrasonic-cleaner-xtra-st-300h/'}}
                 <h3>Industrial-Grade Ultrasonic Cleaning - Portable Power</h3>
                 <div class="table-container">
                     <table>
-                        <caption>ST300H Model Details</caption>
+                        {{#each product.custom_fields}}
+                          {{#if name '===' 'model_label'}}
+                            <caption>{{value}} Model Details</caption>
+                          {{/if}}
+                        {{/each}}
                         <thead>
                             <tr>
                                 <th scope="col">Tank Volume (Gallons)</th>
@@ -245,223 +248,31 @@
                         </thead>
                         <tbody>
                             <tr>
-                                <td>7.9</td>
-                                <td>11.8 x 11.8 x 11.8</td>
+                                {{#each product.custom_fields}}
+                                  {{#if name '===' 'tank_volume_gal'}}
+                                    <td>{{value}}</td>
+                                  {{/if}}
+                                {{/each}}
+                                {{#each product.custom_fields}}
+                                  {{#if name '===' 'internal_dimensions_in'}}
+                                    <td>{{value}}</td>
+                                  {{/if}}
+                                {{/each}}
                             </tr>
                         </tbody>
                     </table>
                 </div>
                 <ul>
-                    <li>Ideal for small to medium part cleaning</li>
+                    <li>Industrial-grade portable ultrasonic cleaner</li>
                     <li>Dual frequency: 25 kHz (coarse) / 45 kHz (fine)</li>
                     <li>Three operating modes: Sweep, Pulse, Dynamic</li>
                     <li>Portable wheel-mounted stainless steel tank</li>
                     <li>Adjustable timer (1-30 min or continuous)</li>
                     <li>Temperature control (30°C to 80°C)</li>
                     <li>Drain with stainless steel ball valve</li>
-                    <li>208V 3-phase power supply</li>
                     <li>Made in Germany - UL, CSA, ISO9001, ISO13485 certified</li>
                     <li>3-year warranty</li>
                 </ul>
-                {{/contains}}
-
-                {{#contains product.url '/elma-ultrasonic-cleaner-xtra-st-500h/'}}
-                <h3>Industrial-Grade Ultrasonic Cleaning - Portable Power</h3>
-                <div class="table-container">
-                    <table>
-                        <caption>ST500H Model Details</caption>
-                        <thead>
-                            <tr>
-                                <th scope="col">Tank Volume (Gallons)</th>
-                                <th scope="col">Internal Dimensions (L x W x H in.)</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td>13.2</td>
-                                <td>11.8 x 11.8 x 19.7</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-                <ul>
-                    <li>Larger capacity for increased cleaning volume</li>
-                    <li>Dual frequency: 25 kHz (coarse) / 45 kHz (fine)</li>
-                    <li>Three operating modes: Sweep, Pulse, Dynamic</li>
-                    <li>Portable wheel-mounted stainless steel tank</li>
-                    <li>Adjustable timer (1-30 min or continuous)</li>
-                    <li>Temperature control (30°C to 80°C)</li>
-                    <li>Drain with stainless steel ball valve</li>
-                    <li>208V 3-phase power supply</li>
-                    <li>Made in Germany - UL, CSA, ISO9001, ISO13485 certified</li>
-                    <li>3-year warranty</li>
-                </ul>
-                {{/contains}}
-
-                {{#contains product.url '/elma-ultrasonic-cleaner-xtra-st-600h/'}}
-                <h3>Industrial-Grade Ultrasonic Cleaning - Portable Power</h3>
-                <div class="table-container">
-                    <table>
-                        <caption>ST600H Model Details</caption>
-                        <thead>
-                            <tr>
-                                <th scope="col">Tank Volume (Gallons)</th>
-                                <th scope="col">Internal Dimensions (L x W x H in.)</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td>15.3</td>
-                                <td>19.7 x 13 x 13.8</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-                <ul>
-                    <li>Wider tank dimensions for handling larger parts</li>
-                    <li>Dual frequency: 25 kHz (coarse) / 45 kHz (fine)</li>
-                    <li>Three operating modes: Sweep, Pulse, Dynamic</li>
-                    <li>Portable wheel-mounted stainless steel tank</li>
-                    <li>Adjustable timer (1-30 min or continuous)</li>
-                    <li>Temperature control (30°C to 80°C)</li>
-                    <li>Drain with stainless steel ball valve</li>
-                    <li>208V 3-phase power supply</li>
-                    <li>Made in Germany - UL, CSA, ISO9001, ISO13485 certified</li>
-                    <li>3-year warranty</li>
-                </ul>
-                {{/contains}}
-
-                {{#contains product.url '/elma-ultrasonic-cleaner-xtra-st-800h/'}}
-                <h3>Industrial-Grade Ultrasonic Cleaning - Portable Power</h3>
-                <div class="table-container">
-                    <table>
-                        <caption>ST800H Model Details</caption>
-                        <thead>
-                            <tr>
-                                <th scope="col">Tank Volume (Gallons)</th>
-                                <th scope="col">Internal Dimensions (L x W x H in.)</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td>21.9</td>
-                                <td>19.7 x 13 x 19.7</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-                <ul>
-                    <li>High capacity for heavy-duty industrial cleaning</li>
-                    <li>Dual frequency: 25 kHz (coarse) / 45 kHz (fine)</li>
-                    <li>Three operating modes: Sweep, Pulse, Dynamic</li>
-                    <li>Portable wheel-mounted stainless steel tank</li>
-                    <li>Adjustable timer (1-30 min or continuous)</li>
-                    <li>Temperature control (30°C to 80°C)</li>
-                    <li>Drain with stainless steel ball valve</li>
-                    <li>208V 3-phase power supply</li>
-                    <li>Made in Germany - UL, CSA, ISO9001, ISO13485 certified</li>
-                    <li>3-year warranty</li>
-                </ul>
-                {{/contains}}
-
-                {{#contains product.url '/elma-ultrasonic-cleaner-xtra-st-1400h/'}}
-                <h3>Industrial-Grade Ultrasonic Cleaning - Portable Power</h3>
-                <div class="table-container">
-                    <table>
-                        <caption>ST1400H Model Details</caption>
-                        <thead>
-                            <tr>
-                                <th scope="col">Tank Volume (Gallons)</th>
-                                <th scope="col">Internal Dimensions (L x W x H in.)</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td>33.3</td>
-                                <td>23.6 x 23.6 x 13.8</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-                <ul>
-                    <li>Extra-large capacity for maximum cleaning volume</li>
-                    <li>Dual frequency: 25 kHz (coarse) / 45 kHz (fine)</li>
-                    <li>Three operating modes: Sweep, Pulse, Dynamic</li>
-                    <li>Portable wheel-mounted stainless steel tank</li>
-                    <li>Adjustable timer (1-30 min or continuous)</li>
-                    <li>Temperature control (30°C to 80°C)</li>
-                    <li>Drain with stainless steel ball valve</li>
-                    <li>240V 60Hz power supply</li>
-                    <li>Made in Germany - UL, CSA, ISO9001, ISO13485 certified</li>
-                    <li>3-year warranty</li>
-                </ul>
-                {{/contains}}
-
-                {{#contains product.url '/elma-ultrasonic-cleaner-xtra-st-1600h/'}}
-                <h3>Industrial-Grade Ultrasonic Cleaning - Portable Power</h3>
-                <div class="table-container">
-                    <table>
-                        <caption>ST1600H Model Details</caption>
-                        <thead>
-                            <tr>
-                                <th scope="col">Tank Volume (Gallons)</th>
-                                <th scope="col">Internal Dimensions (L x W x H in.)</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td>42.8</td>
-                                <td>23.6 x 23.6 x 17.7</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-                <ul>
-                    <li>Premium high-capacity industrial cleaner</li>
-                    <li>Dual frequency: 25 kHz (coarse) / 45 kHz (fine)</li>
-                    <li>Three operating modes: Sweep, Pulse, Dynamic</li>
-                    <li>Portable wheel-mounted stainless steel tank</li>
-                    <li>Adjustable timer (1-30 min or continuous)</li>
-                    <li>Temperature control (30°C to 80°C)</li>
-                    <li>Drain with stainless steel ball valve</li>
-                    <li>240V 60Hz power supply</li>
-                    <li>Made in Germany - UL, CSA, ISO9001, ISO13485 certified</li>
-                    <li>3-year warranty</li>
-                </ul>
-                {{/contains}}
-
-                {{#contains product.url '/elma-ultrasonic-cleaner-xtra-st-2500h/'}}
-                <h3>Industrial-Grade Ultrasonic Cleaning - Portable Power</h3>
-                <div class="table-container">
-                    <table>
-                        <caption>ST2500H Model Details</caption>
-                        <thead>
-                            <tr>
-                                <th scope="col">Tank Volume (Gallons)</th>
-                                <th scope="col">Internal Dimensions (L x W x H in.)</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td>67.4</td>
-                                <td>29.5 x 25.6 x 20.5</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-                <ul>
-                    <li>Largest Xtra ST model for maximum production capacity</li>
-                    <li>Dual frequency: 25 kHz (coarse) / 45 kHz (fine)</li>
-                    <li>Three operating modes: Sweep, Pulse, Dynamic</li>
-                    <li>Portable wheel-mounted stainless steel tank</li>
-                    <li>Adjustable timer (1-30 min or continuous)</li>
-                    <li>Temperature control (30°C to 80°C)</li>
-                    <li>Drain with stainless steel ball valve</li>
-                    <li>208V 3-phase power supply</li>
-                    <li>Made in Germany - UL, CSA, ISO9001, ISO13485 certified</li>
-                    <li>3-year warranty</li>
-                </ul>
-                {{/contains}}
             </div>
 
 
