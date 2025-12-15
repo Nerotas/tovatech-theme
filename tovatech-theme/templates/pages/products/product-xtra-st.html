@@ -281,40 +281,37 @@ product.shipping_messages}} {{> components/common/alert/alert-info message}}
           <span aria-hidden="true">&#x1F4D6;</span>
           <h3>User Manual</h3>
           <p>Complete operating instructions, maintenance guidelines, and safety guidelines for all Elmasonic Xtra ST models.</p>
-          <a
-            href="https://store-ladgb845w3.mybigcommerce.com/content/BA_Elmasonic_xtra_ST_EN_1077417.pdf"
-            target="_blank"
-            class="fl-button"
-            rel="noopener"
-          >
-            <p class="fl-button-text">Download Manual</p>
-          </a>
+          {{#each product.custom_fields}}
+            {{#if name '===' 'manual_url'}}
+              <a href="{{value}}" target="_blank" class="fl-button" rel="noopener">
+                <p class="fl-button-text">Download Manual</p>
+              </a>
+            {{/if}}
+          {{/each}}
         </div>
         <div class="info-box">
           <span aria-hidden="true">&#x1F4C4;</span>
           <h3>Product Brochure</h3>
           <p>Detailed product overview with features, benefits, and specifications for the Xtra ST line with peripherals.</p>
-          <a
-            href="https://store-ladgb845w3.mybigcommerce.com/content/Brochure_Elmasonic_xtra_ST_w_Peripherals_EN.pdf"
-            target="_blank"
-            class="fl-button"
-            rel="noopener"
-          >
-            <p class="fl-button-text">Download Brochure</p>
-          </a>
+          {{#each product.custom_fields}}
+            {{#if name '===' 'brochure_url'}}
+              <a href="{{value}}" target="_blank" class="fl-button" rel="noopener">
+                <p class="fl-button-text">Download Brochure</p>
+              </a>
+            {{/if}}
+          {{/each}}
         </div>
         <div class="info-box">
           <span aria-hidden="true">&#x1F4CA;</span>
           <h3>Spec Sheet</h3>
           <p>Technical specifications, dimensions, electrical requirements, and performance data for all Xtra ST models.</p>
-          <a
-            href="https://store-ladgb845w3.mybigcommerce.com/content/Specification_Elmasonic_xtra_ST_EN.pdf"
-            target="_blank"
-            class="fl-button"
-            rel="noopener"
-          >
-            <p class="fl-button-text">Download Spec Sheet</p>
-          </a>
+          {{#each product.custom_fields}}
+            {{#if name '===' 'spec_sheet_url'}}
+              <a href="{{value}}" target="_blank" class="fl-button" rel="noopener">
+                <p class="fl-button-text">Download Spec Sheet</p>
+              </a>
+            {{/if}}
+          {{/each}}
         </div>
       </div>
     </div>

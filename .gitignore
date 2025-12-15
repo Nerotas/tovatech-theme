@@ -38,6 +38,7 @@ Thumbs.db
 .env
 .env.local
 .env.*.local
+ .env.dev
 
 # BigCommerce API credentials (secrets)
 bigcommerce-api-config.json
@@ -67,3 +68,5 @@ tovatech-theme/bigcommerce-api-config.json
 tovatech-theme/category-seo-report.csv
 tovatech-theme/product-seo-report.csv
 PriceCalc
+productData
+tovatech-theme/exports

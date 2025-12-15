@@ -280,14 +280,13 @@ product.shipping_messages}} {{> components/common/alert/alert-info message}}
             Complete operating instructions, maintenance guidelines, and
             troubleshooting information.
           </p>
-          <a
-            href="https://store-ladgb845w3.mybigcommerce.com/content/Manual_Select_1112616_English"
-            target="_blank"
-            class="fl-button"
-            rel="noopener"
-          >
-            <p class="fl-button-text">Download Manual</p>
-          </a>
+          {{#each product.custom_fields}}
+            {{#if name '===' 'manual_url'}}
+              <a href="{{value}}" target="_blank" class="fl-button" rel="noopener">
+                <p class="fl-button-text">Download Manual</p>
+              </a>
+            {{/if}}
+          {{/each}}
         </div>
         <div class="info-box">
           <span aria-hidden="true">&#x1F4C4;</span>
@@ -296,14 +295,13 @@ product.shipping_messages}} {{> components/common/alert/alert-info message}}
             Detailed product overview with features, benefits, and application
             examples.
           </p>
-          <a
-            href="https://store-ladgb845w3.mybigcommerce.com/content/Manual_Select_1112616_English"
-            target="_blank"
-            class="fl-button"
-            rel="noopener"
-          >
-            <p class="fl-button-text">Download Brochure</p>
-          </a>
+          {{#each product.custom_fields}}
+            {{#if name '===' 'brochure_url'}}
+              <a href="{{value}}" target="_blank" class="fl-button" rel="noopener">
+                <p class="fl-button-text">Download Brochure</p>
+              </a>
+            {{/if}}
+          {{/each}}
         </div>
         <div class="info-box">
           <span aria-hidden="true">&#x1F4CA;</span>
@@ -312,14 +310,13 @@ product.shipping_messages}} {{> components/common/alert/alert-info message}}
             Technical specifications, dimensions, electrical requirements, and
             performance data.
           </p>
-          <a
-            href="https://cdn11.bigcommerce.com/s-ladgb845w3/content/elmasonic-select-spec-sheet.pdf"
-            target="_blank"
-            class="fl-button"
-            rel="noopener"
-          >
-            <p class="fl-button-text">Download Spec Sheet</p>
-          </a>
+          {{#each product.custom_fields}}
+            {{#if name '===' 'spec_sheet_url'}}
+              <a href="{{value}}" target="_blank" class="fl-button" rel="noopener">
+                <p class="fl-button-text">Download Spec Sheet</p>
+              </a>
+            {{/if}}
+          {{/each}}
         </div>
       </div>
     </div>
