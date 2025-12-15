@@ -8,7 +8,7 @@ This guide lets you run the BigCommerce Stencil theme locally in Docker, avoidin
 
 ## Setup
 1. Create `.env.dev` in repo root with:
-   
+
    ```bash
    STENCIL_STORE_URL=https://store-XXXXXX.mybigcommerce.com
    STENCIL_ACCESS_TOKEN=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
@@ -16,13 +16,13 @@ This guide lets you run the BigCommerce Stencil theme locally in Docker, avoidin
    ```
 
 2. Build the image:
-   
+
    ```bash
    docker compose build
    ```
 
 3. Start the dev server:
-   
+
    ```bash
    docker compose up
    ```
@@ -31,13 +31,13 @@ This guide lets you run the BigCommerce Stencil theme locally in Docker, avoidin
 
 ## Common Commands
 - Recreate after changes:
-  
+
   ```bash
   docker compose up --build
   ```
 
 - Clean containers/images:
-  
+
   ```bash
   docker compose down
   ```
