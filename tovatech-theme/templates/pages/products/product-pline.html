@@ -174,48 +174,30 @@ product.shipping_messages}} {{> components/common/alert/alert-info message}}
       <div class="table-container">
         <table>
           <tbody>
-            {{#contains product.url 'p30h'}}
-            <tr><th>Model</th><th>P30H</th></tr>
-            <tr><td>Tank max. capacity</td><td>0.75 gal</td></tr>
-            <tr><td>Tank internal dimensions L/W/D</td><td>9.4 x 5.4 x 3.9 in</td></tr>
-            <tr><td>Drain</td><td>Equipped</td></tr>
-            {{/contains}}
-            {{#contains product.url 'p30se'}}
-            <tr><th>Model</th><th>P30SE</th></tr>
-            <tr><td>Tank max. capacity</td><td>0.75 gal</td></tr>
-            <tr><td>Tank internal dimensions L/W/D</td><td>9.4 x 5.4 x 3.9 in</td></tr>
-            <tr><td>Drain</td><td>Not Equipped</td></tr>
-            {{/contains}}
-            {{#contains product.url 'p60h'}}
-            <tr><th>Model</th><th>P60H</th></tr>
-            <tr><td>Tank max. capacity</td><td>1.5 gal</td></tr>
-            <tr><td>Tank internal dimensions L/W/D</td><td>11.8 x 5.9 x 5.9 in</td></tr>
-            <tr><td>Drain</td><td>Equipped</td></tr>
-            {{/contains}}
-            {{#contains product.url 'p70h'}}
-            <tr><th>Model</th><th>P70H</th></tr>
-            <tr><td>Tank max. capacity</td><td>1.75 gal</td></tr>
-            <tr><td>Tank internal dimensions L/W/D</td><td>19.9 x 5.4 x 3.9 in</td></tr>
-            <tr><td>Drain</td><td>Equipped</td></tr>
-            {{/contains}}
-            {{#contains product.url 'p120h'}}
-            <tr><th>Model</th><th>P120H</th></tr>
-            <tr><td>Tank max. capacity</td><td>3.5 gal</td></tr>
-            <tr><td>Tank internal dimensions L/W/D</td><td>11.8 x 9.4 x 7.9 in</td></tr>
-            <tr><td>Drain</td><td>Equipped</td></tr>
-            {{/contains}}
-            {{#contains product.url 'p180h'}}
-            <tr><th>Model</th><th>P180H</th></tr>
-            <tr><td>Tank max. capacity</td><td>5.0 gal</td></tr>
-            <tr><td>Tank internal dimensions L/W/D</td><td>12.9 x 11.8 x 7.9 in</td></tr>
-            <tr><td>Drain</td><td>Equipped</td></tr>
-            {{/contains}}
-            {{#contains product.url 'p300h'}}
-            <tr><th>Model</th><th>P300H</th></tr>
-            <tr><td>Tank max. capacity</td><td>7.5 gal</td></tr>
-            <tr><td>Tank internal dimensions L/W/D</td><td>19.9 x 11.8 x 7.9 in</td></tr>
-            <tr><td>Drain</td><td>Equipped</td></tr>
-            {{/contains}}
+            {{#each product.custom_fields}}
+              {{#if name '===' 'model_label'}}
+                <tr><th>Model</th><th>{{value}}</th></tr>
+              {{/if}}
+            {{/each}}
+            {{#each product.custom_fields}}
+              {{#if name '===' 'tank_volume_gal'}}
+                <tr><td>Tank max. capacity</td><td>{{value}} gal</td></tr>
+              {{/if}}
+            {{/each}}
+            {{#each product.custom_fields}}
+              {{#if name '===' 'internal_dimensions_in'}}
+                <tr><td>Tank internal dimensions L/W/D</td><td>{{value}} in</td></tr>
+              {{/if}}
+            {{/each}}
+            {{#each product.custom_fields}}
+              {{#if name '===' 'features_list'}}
+                {{#contains value 'No Drain'}}
+                  <tr><td>Drain</td><td>Not Equipped</td></tr>
+                {{else}}
+                  <tr><td>Drain</td><td>Equipped</td></tr>
+                {{/contains}}
+              {{/if}}
+            {{/each}}
             <tr><td>Mains voltage (V~)</td><td>115-120, 220-240</td></tr>
             <tr><td>Ultrasonic frequency (kHz)</td><td>37 / 80 dual frequency</td></tr>
             <tr><td>Heating Power</td><td>30°C to 80°C</td></tr>

@@ -232,11 +232,14 @@
             </dl>
 
             <div class="desc_table">
-                {{#contains product.url '/elma-xtra-tt-30h-ultrasonic-cleaner/'}}
                 <h3>Heavy-Duty Industrial Ultrasonic Cleaner</h3>
                 <div class="table-container">
                     <table>
-                        <caption>TT30H Model Details</caption>
+                        {{#each product.custom_fields}}
+                          {{#if name '===' 'model_label'}}
+                            <caption>{{value}} Model Details</caption>
+                          {{/if}}
+                        {{/each}}
                         <thead>
                             <tr>
                                 <th scope="col">Tank Volume (Gallons)</th>
@@ -245,62 +248,33 @@
                         </thead>
                         <tbody>
                             <tr>
-                                <td>0.75</td>
-                                <td>9.4 x 5.1 x 3.9</td>
+                                {{#each product.custom_fields}}
+                                  {{#if name '===' 'tank_volume_gal'}}
+                                    <td>{{value}}</td>
+                                  {{/if}}
+                                {{/each}}
+                                {{#each product.custom_fields}}
+                                  {{#if name '===' 'internal_dimensions_in'}}
+                                    <td>{{value}}</td>
+                                  {{/if}}
+                                {{/each}}
                             </tr>
                         </tbody>
                     </table>
                 </div>
                 <ul>
-                    <li>Compact benchtop unit for production environments</li>
+                    <li>Benchtop unit designed for production environments</li>
                     <li>Frequency: 37 kHz for effective parts cleaning</li>
                     <li>Two operating modes: Sweep & Dynamic</li>
                     <li>Continuous operation up to 8 hours/day</li>
                     <li>Adjustable timer (1-30 min or continuous)</li>
                     <li>Temperature control (30°C to 80°C) with auto start-up</li>
                     <li>Ball valve drain for easy maintenance</li>
-                    <li>Ultrasonic Power: 560W, Heating Power: 140W</li>
                     <li>115V 50/60 Hz electrical supply</li>
                     <li>Plastic cover included</li>
                     <li>Made in Germany - CE, ISO9001, ISO13485 certified</li>
                     <li>3-year warranty</li>
                 </ul>
-                {{/contains}}
-
-                {{#contains product.url '/elma-xtra-tt-200h-ultrasonic-cleaner/'}}
-                <h3>Heavy-Duty Industrial Ultrasonic Cleaner</h3>
-                <div class="table-container">
-                    <table>
-                        <caption>TT200H Model Details</caption>
-                        <thead>
-                            <tr>
-                                <th scope="col">Tank Volume (Gallons)</th>
-                                <th scope="col">Internal Dimensions (L x W x H in.)</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td>4.75</td>
-                                <td>12.6 x 11 x 7.8</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-                <ul>
-                    <li>Largest Xtra TT model for maximum production capacity</li>
-                    <li>Frequency: 37 kHz for effective parts cleaning</li>
-                    <li>Two operating modes: Sweep & Dynamic</li>
-                    <li>Continuous operation up to 8 hours/day</li>
-                    <li>Adjustable timer (1-30 min or continuous)</li>
-                    <li>Temperature control (30°C to 80°C) with auto start-up</li>
-                    <li>Ball valve drain for easy maintenance</li>
-                    <li>Ultrasonic Power: 1200W, Heating Power: 300W</li>
-                    <li>115V 50/60 Hz electrical supply</li>
-                    <li>Plastic cover included</li>
-                    <li>Made in Germany - CE, ISO9001, ISO13485 certified</li>
-                    <li>3-year warranty</li>
-                </ul>
-                {{/contains}}
             </div>
 
 

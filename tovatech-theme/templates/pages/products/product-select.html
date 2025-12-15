@@ -115,60 +115,30 @@ product.shipping_messages}} {{> components/common/alert/alert-info message}}
       <div class="table-container">
         <table>
           <tbody>
-            {{#contains product.url '/elmasonic-select-30-ultrasonic-cleaner/'}}
-            <tr><th>Model</th><th>Select 30</th></tr>
-            <tr><td>Tank max. capacity</td><td>.75 gal</td></tr>
-            <tr><td>Tank internal dimensions L/W/D</td><td>9.4 x 5.4 x 3.9 in</td></tr>
-            <tr><td>Drain</td><td>Not Equipped</td></tr>
-            {{/contains}}
-            {{#contains product.url '/elmasonic-select-40-ultrasonic-cleaner/'}}
-            <tr><th>Model</th><th>Select 40</th></tr>
-            <tr><td>Tank max. capacity</td><td>1 gal</td></tr>
-            <tr><td>Tank internal dimensions L/W/D</td><td>9.4 x 5.4 x 5.9 in</td></tr>
-            <tr><td>Drain</td><td>Not Equipped</td></tr>
-            {{/contains}}
-            {{#contains product.url '/elmasonic-select-60-ultrasonic-cleaner/'}}
-            <tr><th>Model</th><th>Select 60</th></tr>
-            <tr><td>Tank max. capacity</td><td>1.5 gal</td></tr>
-            <tr><td>Tank internal dimensions L/W/D</td><td>11.8 x 5.9 x 5.9 in</td></tr>
-            <tr><td>Drain</td><td>Equipped</td></tr>
-            {{/contains}}
-            {{#contains product.url '/elmasonic-select-80-ultrasonic-cleaner/'}}
-            <tr><th>Model</th><th>Select 80</th></tr>
-            <tr><td>Tank max. capacity</td><td>2.5 gal</td></tr>
-            <tr><td>Tank internal dimensions L/W/D</td><td>19.9 x 5.4 x 5.9 in</td></tr>
-            <tr><td>Drain</td><td>Equipped</td></tr>
-            {{/contains}}
-            {{#contains product.url '/elmasonic-select-100-ultrasonic-cleaner/'}}
-            <tr><th>Model</th><th>Select 100</th></tr>
-            <tr><td>Tank max. capacity</td><td>2.5 gal</td></tr>
-            <tr><td>Tank internal dimensions L/W/D</td><td>11.8 x 9.4 x 5.9 in</td></tr>
-            <tr><td>Drain</td><td>Equipped</td></tr>
-            {{/contains}}
-            {{#contains product.url '/elmasonic-select-120-ultrasonic-cleaner/'}}
-            <tr><th>Model</th><th>Select 120</th></tr>
-            <tr><td>Tank max. capacity</td><td>3.5 gal</td></tr>
-            <tr><td>Tank internal dimensions L/W/D</td><td>11.8 x 9.4 x 7.9 in</td></tr>
-            <tr><td>Drain</td><td>Equipped</td></tr>
-            {{/contains}}
-            {{#contains product.url '/elmasonic-select-150-ultrasonic-cleaner/'}}
-            <tr><th>Model</th><th>Select 150</th></tr>
-            <tr><td>Tank max. capacity</td><td>4 gal</td></tr>
-            <tr><td>Tank internal dimensions L/W/D</td><td>19.9 x 9.4 x 5.9 in</td></tr>
-            <tr><td>Drain</td><td>Equipped</td></tr>
-            {{/contains}}
-            {{#contains product.url '/elmasonic-select-180-ultrasonic-cleaner/'}}
-            <tr><th>Model</th><th>Select 180</th></tr>
-            <tr><td>Tank max. capacity</td><td>5 gal</td></tr>
-            <tr><td>Tank internal dimensions L/W/D</td><td>12.9 x 11.8 x 7.9 in</td></tr>
-            <tr><td>Drain</td><td>Equipped</td></tr>
-            {{/contains}}
-            {{#contains product.url '/elmasonic-select-300-ultrasonic-cleaner/'}}
-            <tr><th>Model</th><th>Select 300</th></tr>
-            <tr><td>Tank max. capacity</td><td>7.5 gal</td></tr>
-            <tr><td>Tank internal dimensions L/W/D</td><td>19.9 x 11.8 x 7.9 in</td></tr>
-            <tr><td>Drain</td><td>Equipped</td></tr>
-            {{/contains}}
+            {{#each product.custom_fields}}
+              {{#if name '===' 'model_label'}}
+                <tr><th>Model</th><th>{{value}}</th></tr>
+              {{/if}}
+            {{/each}}
+            {{#each product.custom_fields}}
+              {{#if name '===' 'tank_volume_gal'}}
+                <tr><td>Tank max. capacity</td><td>{{value}} gal</td></tr>
+              {{/if}}
+            {{/each}}
+            {{#each product.custom_fields}}
+              {{#if name '===' 'internal_dimensions_in'}}
+                <tr><td>Tank internal dimensions L/W/D</td><td>{{value}} in</td></tr>
+              {{/if}}
+            {{/each}}
+            {{#each product.custom_fields}}
+              {{#if name '===' 'features_list'}}
+                {{#contains value 'Drain'}}
+                  <tr><td>Drain</td><td>Equipped</td></tr>
+                {{else}}
+                  <tr><td>Drain</td><td>Not Equipped</td></tr>
+                {{/contains}}
+              {{/if}}
+            {{/each}}
             <tr><td>Mains voltage (V~)</td><td>115</td></tr>
             <tr><td>Ultrasonic frequency (kHz)</td><td>37 single frequency</td></tr>
             <tr><td>Ultrasonic Modes</td><td>5 modes: Sweep, Pulse, Dynamic, Eco, Degas</td></tr>

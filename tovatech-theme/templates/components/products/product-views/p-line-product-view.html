@@ -230,7 +230,6 @@
             </dl>
 
             <div class="desc_table">
-                {{#contains product.url 'p30h'}}
                 <h3>Dual frequency, Variable Power, Maximum versatility</h3>
                 <div class="table-container">
                     <table>
@@ -243,12 +242,21 @@
                         </thead>
                         <tbody>
                             <tr>
-                                <td>0.75</td>
-                                <td>9.4 x 5.4 x 3.9</td>
+                                {{#each product.custom_fields}}
+                                  {{#if name '===' 'tank_volume_gal'}}
+                                    <td>{{value}}</td>
+                                  {{/if}}
+                                {{/each}}
+                                {{#each product.custom_fields}}
+                                  {{#if name '===' 'internal_dimensions_in'}}
+                                    <td>{{value}}</td>
+                                  {{/if}}
+                                {{/each}}
                             </tr>
                         </tbody>
                     </table>
                 </div>
+                {{#contains product.url 'p30h'}}
                 <ul>
                     <li>Our most popular and most advanced laboratory model</li>
                     <li>Ultra-delicate cleaning at a nearly silent 80 kHz frequency</li>
@@ -260,24 +268,6 @@
                 </ul>
                 {{/contains}}
                 {{#contains product.url 'p30se'}}
-                <h3>Dual frequency, Variable Power, Maximum versatility</h3>
-                <div class="table-container">
-                    <table>
-                        <caption>Selected model details</caption>
-                        <thead>
-                            <tr>
-                                <th scope="col">Tank Volume (Gallons)</th>
-                                <th scope="col">Internal Dimensions (L x W x H in.)</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td>0.75</td>
-                                <td>9.4 x 5.4 x 3.9</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
                 <ul>
                     <li>Economy version without drain</li>
                     <li>Ultra-delicate cleaning at a nearly silent 80 kHz frequency</li>
@@ -289,24 +279,6 @@
                 </ul>
                 {{/contains}}
                 {{#contains product.url 'p60h'}}
-                <h3>Dual frequency, Variable Power, Maximum versatility</h3>
-                <div class="table-container">
-                    <table>
-                        <caption>Selected model details</caption>
-                        <thead>
-                            <tr>
-                                <th scope="col">Tank Volume (Gallons)</th>
-                                <th scope="col">Internal Dimensions (L x W x H in.)</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td>1.5</td>
-                                <td>11.8 x 5.9 x 5.9</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
                 <ul>
                     <li>Larger capacity for bigger parts and batches</li>
                     <li>Ultra-delicate cleaning at a nearly silent 80 kHz frequency</li>
@@ -318,24 +290,6 @@
                 </ul>
                 {{/contains}}
                 {{#contains product.url 'p70h'}}
-                <h3>Dual frequency, Variable Power, Maximum versatility</h3>
-                <div class="table-container">
-                    <table>
-                        <caption>Selected model details</caption>
-                        <thead>
-                            <tr>
-                                <th scope="col">Tank Volume (Gallons)</th>
-                                <th scope="col">Internal Dimensions (L x W x H in.)</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td>1.75</td>
-                                <td>19.9 x 5.4 x 3.9</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
                 <ul>
                     <li>Extended length for long instruments and tools</li>
                     <li>Ultra-delicate cleaning at a nearly silent 80 kHz frequency</li>
@@ -347,24 +301,6 @@
                 </ul>
                 {{/contains}}
                 {{#contains product.url 'p120h'}}
-                <h3>Dual frequency, Variable Power, Maximum versatility</h3>
-                <div class="table-container">
-                    <table>
-                        <caption>Selected model details</caption>
-                        <thead>
-                            <tr>
-                                <th scope="col">Tank Volume (Gallons)</th>
-                                <th scope="col">Internal Dimensions (L x W x H in.)</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td>3.5</td>
-                                <td>11.8 x 9.4 x 7.9</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
                 <ul>
                     <li>Large capacity for industrial and research applications</li>
                     <li>Ultra-delicate cleaning at a nearly silent 80 kHz frequency</li>
@@ -376,24 +312,6 @@
                 </ul>
                 {{/contains}}
                 {{#contains product.url 'p180h'}}
-                <h3>Dual frequency, Variable Power, Maximum versatility</h3>
-                <div class="table-container">
-                    <table>
-                        <caption>Selected model details</caption>
-                        <thead>
-                            <tr>
-                                <th scope="col">Tank Volume (Gallons)</th>
-                                <th scope="col">Internal Dimensions (L x W x H in.)</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td>5.0</td>
-                                <td>12.9 x 11.8 x 7.9</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
                 <ul>
                     <li>Extra-large capacity for high-volume processing</li>
                     <li>Ultra-delicate cleaning at a nearly silent 80 kHz frequency</li>
@@ -405,24 +323,6 @@
                 </ul>
                 {{/contains}}
                 {{#contains product.url 'p300h'}}
-                <h3>Dual frequency, Variable Power, Maximum versatility</h3>
-                <div class="table-container">
-                    <table>
-                        <caption>Selected model details</caption>
-                        <thead>
-                            <tr>
-                                <th scope="col">Tank Volume (Gallons)</th>
-                                <th scope="col">Internal Dimensions (L x W x H in.)</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td>7.5</td>
-                                <td>19.9 x 11.8 x 7.9</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
                 <ul>
                     <li>Largest P-line model for maximum capacity and versatility</li>
                     <li>Ultra-delicate cleaning at a nearly silent 80 kHz frequency</li>

@@ -200,8 +200,11 @@
     </div>
 
             <div class="desc_table">
-                {{#contains product.url 'elma-ep20-ultrasonic-cleaner'}}
-                <h3>Elmasonic EP20 overview</h3>
+                {{#each product.custom_fields}}
+                  {{#if name '===' 'model_label'}}
+                    <h3>Elmasonic {{value}} overview</h3>
+                  {{/if}}
+                {{/each}}
                 <div class="table-container">
                     <table>
                         <caption>Selected model details</caption>
@@ -213,8 +216,16 @@
                         </thead>
                         <tbody>
                             <tr>
-                                <td>0.5</td>
-                                <td>5.9 x 5.4 x 3.9</td>
+                                {{#each product.custom_fields}}
+                                  {{#if name '===' 'tank_volume_gal'}}
+                                    <td>{{value}}</td>
+                                  {{/if}}
+                                {{/each}}
+                                {{#each product.custom_fields}}
+                                  {{#if name '===' 'internal_dimensions_in'}}
+                                    <td>{{value}}</td>
+                                  {{/if}}
+                                {{/each}}
                             </tr>
                         </tbody>
                     </table>
@@ -230,296 +241,6 @@
                 <p>Choose the easily operated Elmasonic E Plus for fast and thorough cleaning of a wide range of parts and instruments. Dynamic mode combines sweep frequency for uniform cleaning action with bursts of power to remove stubborn contaminants, quickly degas fresh cleaning solutions, or prepare lab samples. Eco mode offers quiet, gentle cleaning at reduced power. This economical product line is manufactured in Germany to the highest quality standards and is backed by a 2-year warranty from your purchase date.</p>
                 <p>Easy to use: set the timer and heater knobs and press the start key to begin cleaning. The Elmasonic E Plus is surprisingly quiet during operation.</p>
                 <p>The microprocessor-controlled generator maintains constant ultrasonic power, sensing and adjusting for light or heavy loads in the tank. Digital operation with power tracking ensures reproducible performance from run to run.</p>
-                {{/contains}}
-                {{#contains product.url 'elma-ultrasonic-cleaner-ep20h'}}
-                <h3>Elmasonic EP20H overview</h3>
-                <div class="table-container">
-                    <table>
-                        <caption>Selected model details</caption>
-                        <thead>
-                            <tr>
-                                <th scope="col">Tank Volume (Gallons)</th>
-                                <th scope="col">Internal Dimensions (L x W x H in.)</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td>0.5</td>
-                                <td>5.9 x 5.4 x 3.9</td>
-                            </tr>
-
-                        </tbody>
-                    </table>
-                </div>
-                <p>The 37 kHz Elmasonic E Plus ultrasonic cleaner series includes nine tank sizes with simple, user-friendly operation. The E Plus thoroughly cleans a broad range of parts made of metal, glass, or plastic. Use Dynamic mode for powerful cleaning, to degas fresh cleaning solutions, or to mix, dissolve, and disperse samples. Use Eco mode for gentle cleaning of sensitive parts. Sweep frequency with power tracking assures consistent, uniform cleaning. An economical product for industrial or laboratory applications.</p>
-                <ul>
-                    <li>Dynamic mode for strong cleaning or mixing</li>
-                    <li>Eco mode for gentle cleaning</li>
-                    <li>Timer 1-30 min or continuous</li>
-                    <li>Temperature settings up to 80° C</li>
-                    <li>Nine tank sizes from 0.25 gal to 7.5 gal</li>
-                </ul>
-                <p>Choose the easily operated Elmasonic E Plus for fast and thorough cleaning of a wide range of parts and instruments. Dynamic mode combines sweep frequency for uniform cleaning action with bursts of power to remove stubborn contaminants, quickly degas fresh cleaning solutions, or prepare lab samples. Eco mode offers quiet, gentle cleaning at reduced power. This economical product line is manufactured in Germany to the highest quality standards and is backed by a 2-year warranty from your purchase date.</p>
-                <p>Easy to use: set the timer and heater knobs and press the start key to begin cleaning. The Elmasonic E Plus is surprisingly quiet during operation.</p>
-                <p>The microprocessor-controlled generator maintains constant ultrasonic power, sensing and adjusting for light or heavy loads in the tank. Digital operation with power tracking ensures reproducible performance from run to run.</p>
-                {{/contains}}
-                {{#contains product.url 'elma-ep30-ultrasonic-cleaner'}}
-                <h3>Elmasonic EP30 overview</h3>
-                <div class="table-container">
-                    <table>
-                        <caption>Selected model details</caption>
-                        <thead>
-                            <tr>
-                                <th scope="col">Tank Volume (Gallons)</th>
-                                <th scope="col">Internal Dimensions (L x W x H in.)</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td>0.75</td>
-                                <td>9.4 x 5.4 x 3.9</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-                <p>The 37 kHz Elmasonic E Plus ultrasonic cleaner series includes nine tank sizes with simple, user-friendly operation. The E Plus thoroughly cleans a broad range of parts made of metal, glass, or plastic. Use Dynamic mode for powerful cleaning, to degas fresh cleaning solutions, or to mix, dissolve, and disperse samples. Use Eco mode for gentle cleaning of sensitive parts. Sweep frequency with power tracking assures consistent, uniform cleaning. An economical product for industrial or laboratory applications.</p>
-                <ul>
-                    <li>Dynamic mode for strong cleaning or mixing</li>
-                    <li>Eco mode for gentle cleaning</li>
-                    <li>Timer 1-30 min or continuous</li>
-                    <li>Temperature settings up to 80° C</li>
-                    <li>Nine tank sizes from 0.25 gal to 7.5 gal</li>
-                </ul>
-                <p>Choose the easily operated Elmasonic E Plus for fast and thorough cleaning of a wide range of parts and instruments. Dynamic mode combines sweep frequency for uniform cleaning action with bursts of power to remove stubborn contaminants, quickly degas fresh cleaning solutions, or prepare lab samples. Eco mode offers quiet, gentle cleaning at reduced power. This economical product line is manufactured in Germany to the highest quality standards and is backed by a 2-year warranty from your purchase date.</p>
-                <p>Easy to use: set the timer and heater knobs and press the start key to begin cleaning. The Elmasonic E Plus is surprisingly quiet during operation.</p>
-                <p>The microprocessor-controlled generator maintains constant ultrasonic power, sensing and adjusting for light or heavy loads in the tank. Digital operation with power tracking ensures reproducible performance from run to run.</p>
-                {{/contains}}
-                {{#contains product.url 'elma-ultrasonic-cleaner-ep30h'}}
-                <h3>Elmasonic EP30H overview</h3>
-                <div class="table-container">
-                    <table>
-                        <caption>Selected model details</caption>
-                        <thead>
-                            <tr>
-                                <th scope="col">Tank Volume (Gallons)</th>
-                                <th scope="col">Internal Dimensions (L x W x H in.)</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td>0.75</td>
-                                <td>9.4 x 5.4 x 3.9</td>
-                            </tr>
-
-                        </tbody>
-                    </table>
-                </div>
-                <p>The 37 kHz Elmasonic E Plus ultrasonic cleaner series includes nine tank sizes with simple, user-friendly operation. The E Plus thoroughly cleans a broad range of parts made of metal, glass, or plastic. Use Dynamic mode for powerful cleaning, to degas fresh cleaning solutions, or to mix, dissolve, and disperse samples. Use Eco mode for gentle cleaning of sensitive parts. Sweep frequency with power tracking assures consistent, uniform cleaning. An economical product for industrial or laboratory applications.</p>
-                <ul>
-                    <li>Dynamic mode for strong cleaning or mixing</li>
-                    <li>Eco mode for gentle cleaning</li>
-                    <li>Timer 1-30 min or continuous</li>
-                    <li>Temperature settings up to 80° C</li>
-                    <li>Nine tank sizes from 0.25 gal to 7.5 gal</li>
-                </ul>
-                <p>Choose the easily operated Elmasonic E Plus for fast and thorough cleaning of a wide range of parts and instruments. Dynamic mode combines sweep frequency for uniform cleaning action with bursts of power to remove stubborn contaminants, quickly degas fresh cleaning solutions, or prepare lab samples. Eco mode offers quiet, gentle cleaning at reduced power. This economical product line is manufactured in Germany to the highest quality standards and is backed by a 2-year warranty from your purchase date.</p>
-                <p>Easy to use: set the timer and heater knobs and press the start key to begin cleaning. The Elmasonic E Plus is surprisingly quiet during operation.</p>
-                <p>The microprocessor-controlled generator maintains constant ultrasonic power, sensing and adjusting for light or heavy loads in the tank. Digital operation with power tracking ensures reproducible performance from run to run.</p>
-                {{/contains}}
-                {{#contains product.url 'elma-ultrasonic-cleaner-ep40h'}}
-                <h3>Elmasonic EP40H overview</h3>
-                <div class="table-container">
-                    <table>
-                        <caption>Selected model details</caption>
-                        <thead>
-                            <tr>
-                                <th scope="col">Tank Volume (Gallons)</th>
-                                <th scope="col">Internal Dimensions (L x W x H in.)</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td>1.0</td>
-                                <td>9.4 x 5.4 x 5.9</td>
-                            </tr>
-
-                        </tbody>
-                    </table>
-                </div>
-                <p>The 37 kHz Elmasonic E Plus ultrasonic cleaner series includes nine tank sizes with simple, user-friendly operation. The E Plus thoroughly cleans a broad range of parts made of metal, glass, or plastic. Use Dynamic mode for powerful cleaning, to degas fresh cleaning solutions, or to mix, dissolve, and disperse samples. Use Eco mode for gentle cleaning of sensitive parts. Sweep frequency with power tracking assures consistent, uniform cleaning. An economical product for industrial or laboratory applications.</p>
-                <ul>
-                    <li>Dynamic mode for strong cleaning or mixing</li>
-                    <li>Eco mode for gentle cleaning</li>
-                    <li>Timer 1-30 min or continuous</li>
-                    <li>Temperature settings up to 80° C</li>
-                    <li>Nine tank sizes from 0.25 gal to 7.5 gal</li>
-                </ul>
-                <p>Choose the easily operated Elmasonic E Plus for fast and thorough cleaning of a wide range of parts and instruments. Dynamic mode combines sweep frequency for uniform cleaning action with bursts of power to remove stubborn contaminants, quickly degas fresh cleaning solutions, or prepare lab samples. Eco mode offers quiet, gentle cleaning at reduced power. This economical product line is manufactured in Germany to the highest quality standards and is backed by a 2-year warranty from your purchase date.</p>
-                <p>Easy to use: set the timer and heater knobs and press the start key to begin cleaning. The Elmasonic E Plus is surprisingly quiet during operation.</p>
-                <p>The microprocessor-controlled generator maintains constant ultrasonic power, sensing and adjusting for light or heavy loads in the tank. Digital operation with power tracking ensures reproducible performance from run to run.</p>
-                {{/contains}}
-                {{#contains product.url 'elma-ultrasonic-cleaner-ep60h'}}
-                <h3>Elmasonic EP60H overview</h3>
-                <div class="table-container">
-                    <table>
-                        <caption>Selected model details</caption>
-                        <thead>
-                            <tr>
-                                <th scope="col">Tank Volume (Gallons)</th>
-                                <th scope="col">Internal Dimensions (L x W x H in.)</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td>1.5</td>
-                                <td>11.8 x 5.9 x 5.9</td>
-                            </tr>
-
-
-
-                        </tbody>
-                    </table>
-                </div>
-                <p>The 37 kHz Elmasonic E Plus ultrasonic cleaner series includes nine tank sizes with simple, user-friendly operation. The E Plus thoroughly cleans a broad range of parts made of metal, glass, or plastic. Use Dynamic mode for powerful cleaning, to degas fresh cleaning solutions, or to mix, dissolve, and disperse samples. Use Eco mode for gentle cleaning of sensitive parts. Sweep frequency with power tracking assures consistent, uniform cleaning. An economical product for industrial or laboratory applications.</p>
-                <ul>
-                    <li>Dynamic mode for strong cleaning or mixing</li>
-                    <li>Eco mode for gentle cleaning</li>
-                    <li>Timer 1-30 min or continuous</li>
-                    <li>Temperature settings up to 80° C</li>
-                    <li>Nine tank sizes from 0.25 gal to 7.5 gal</li>
-                </ul>
-                <p>Choose the easily operated Elmasonic E Plus for fast and thorough cleaning of a wide range of parts and instruments. Dynamic mode combines sweep frequency for uniform cleaning action with bursts of power to remove stubborn contaminants, quickly degas fresh cleaning solutions, or prepare lab samples. Eco mode offers quiet, gentle cleaning at reduced power. This economical product line is manufactured in Germany to the highest quality standards and is backed by a 2-year warranty from your purchase date.</p>
-                <p>Easy to use: set the timer and heater knobs and press the start key to begin cleaning. The Elmasonic E Plus is surprisingly quiet during operation.</p>
-                <p>The microprocessor-controlled generator maintains constant ultrasonic power, sensing and adjusting for light or heavy loads in the tank. Digital operation with power tracking ensures reproducible performance from run to run.</p>
-                {{/contains}}
-                {{#contains product.url 'elma-ultrasonic-cleaner-ep100h'}}
-                <h3>Elmasonic EP100H overview</h3>
-                <div class="table-container">
-                    <table>
-                        <caption>Selected model details</caption>
-                        <thead>
-                            <tr>
-                                <th scope="col">Tank Volume (Gallons)</th>
-                                <th scope="col">Internal Dimensions (L x W x H in.)</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td>2.5</td>
-                                <td>11.8 x 9.4 x 5.9</td>
-                            </tr>
-
-                        </tbody>
-                    </table>
-                </div>
-                <p>The 37 kHz Elmasonic E Plus ultrasonic cleaner series includes nine tank sizes with simple, user-friendly operation. The E Plus thoroughly cleans a broad range of parts made of metal, glass, or plastic. Use Dynamic mode for powerful cleaning, to degas fresh cleaning solutions, or to mix, dissolve, and disperse samples. Use Eco mode for gentle cleaning of sensitive parts. Sweep frequency with power tracking assures consistent, uniform cleaning. An economical product for industrial or laboratory applications.</p>
-                <ul>
-                    <li>Dynamic mode for strong cleaning or mixing</li>
-                    <li>Eco mode for gentle cleaning</li>
-                    <li>Timer 1-30 min or continuous</li>
-                    <li>Temperature settings up to 80° C</li>
-                    <li>Nine tank sizes from 0.25 gal to 7.5 gal</li>
-                </ul>
-                <p>Choose the easily operated Elmasonic E Plus for fast and thorough cleaning of a wide range of parts and instruments. Dynamic mode combines sweep frequency for uniform cleaning action with bursts of power to remove stubborn contaminants, quickly degas fresh cleaning solutions, or prepare lab samples. Eco mode offers quiet, gentle cleaning at reduced power. This economical product line is manufactured in Germany to the highest quality standards and is backed by a 2-year warranty from your purchase date.</p>
-                <p>Easy to use: set the timer and heater knobs and press the start key to begin cleaning. The Elmasonic E Plus is surprisingly quiet during operation.</p>
-                <p>The microprocessor-controlled generator maintains constant ultrasonic power, sensing and adjusting for light or heavy loads in the tank. Digital operation with power tracking ensures reproducible performance from run to run.</p>
-                {{/contains}}
-                {{#contains product.url 'elma-ultrasonic-cleaner-ep120h'}}
-                <h3>Elmasonic EP120H overview</h3>
-                <div class="table-container">
-                    <table>
-                        <caption>Selected model details</caption>
-                        <thead>
-                            <tr>
-                                <th scope="col">Tank Volume (Gallons)</th>
-                                <th scope="col">Internal Dimensions (L x W x H in.)</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td>3.5</td>
-                                <td>11.8 x 9.4 x 7.9</td>
-                            </tr>
-
-                        </tbody>
-                    </table>
-                </div>
-                <p>The 37 kHz Elmasonic E Plus ultrasonic cleaner series includes nine tank sizes with simple, user-friendly operation. The E Plus thoroughly cleans a broad range of parts made of metal, glass, or plastic. Use Dynamic mode for powerful cleaning, to degas fresh cleaning solutions, or to mix, dissolve, and disperse samples. Use Eco mode for gentle cleaning of sensitive parts. Sweep frequency with power tracking assures consistent, uniform cleaning. An economical product for industrial or laboratory applications.</p>
-                <ul>
-                    <li>Dynamic mode for strong cleaning or mixing</li>
-                    <li>Eco mode for gentle cleaning</li>
-                    <li>Timer 1-30 min or continuous</li>
-                    <li>Temperature settings up to 80° C</li>
-                    <li>Nine tank sizes from 0.25 gal to 7.5 gal</li>
-                </ul>
-                <p>Choose the easily operated Elmasonic E Plus for fast and thorough cleaning of a wide range of parts and instruments. Dynamic mode combines sweep frequency for uniform cleaning action with bursts of power to remove stubborn contaminants, quickly degas fresh cleaning solutions, or prepare lab samples. Eco mode offers quiet, gentle cleaning at reduced power. This economical product line is manufactured in Germany to the highest quality standards and is backed by a 2-year warranty from your purchase date.</p>
-                <p>Easy to use: set the timer and heater knobs and press the start key to begin cleaning. The Elmasonic E Plus is surprisingly quiet during operation.</p>
-                <p>The microprocessor-controlled generator maintains constant ultrasonic power, sensing and adjusting for light or heavy loads in the tank. Digital operation with power tracking ensures reproducible performance from run to run.</p>
-                {{/contains}}
-                {{#contains product.url 'elma-ultrasonic-cleaner-ep180h'}}
-                <h3>Elmasonic EP180H overview</h3>
-                <div class="table-container">
-                    <table>
-                        <caption>Selected model details</caption>
-                        <thead>
-                            <tr>
-                                <th scope="col">Tank Volume (Gallons)</th>
-                                <th scope="col">Internal Dimensions (L x W x H in.)</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td>5.0</td>
-                                <td>12.9 x 11.8 x 7.9</td>
-                            </tr>
-
-                        </tbody>
-                    </table>
-                </div>
-                <p>The 37 kHz Elmasonic E Plus ultrasonic cleaner series includes nine tank sizes with simple, user-friendly operation. The E Plus thoroughly cleans a broad range of parts made of metal, glass, or plastic. Use Dynamic mode for powerful cleaning, to degas fresh cleaning solutions, or to mix, dissolve, and disperse samples. Use Eco mode for gentle cleaning of sensitive parts. Sweep frequency with power tracking assures consistent, uniform cleaning. An economical product for industrial or laboratory applications.</p>
-                <ul>
-                    <li>Dynamic mode for strong cleaning or mixing</li>
-                    <li>Eco mode for gentle cleaning</li>
-                    <li>Timer 1-30 min or continuous</li>
-                    <li>Temperature settings up to 80° C</li>
-                    <li>Nine tank sizes from 0.25 gal to 7.5 gal</li>
-                </ul>
-                <p>Choose the easily operated Elmasonic E Plus for fast and thorough cleaning of a wide range of parts and instruments. Dynamic mode combines sweep frequency for uniform cleaning action with bursts of power to remove stubborn contaminants, quickly degas fresh cleaning solutions, or prepare lab samples. Eco mode offers quiet, gentle cleaning at reduced power. This economical product line is manufactured in Germany to the highest quality standards and is backed by a 2-year warranty from your purchase date.</p>
-                <p>Easy to use: set the timer and heater knobs and press the start key to begin cleaning. The Elmasonic E Plus is surprisingly quiet during operation.</p>
-                <p>The microprocessor-controlled generator maintains constant ultrasonic power, sensing and adjusting for light or heavy loads in the tank. Digital operation with power tracking ensures reproducible performance from run to run.</p>
-                {{/contains}}
-                {{#contains product.url 'elma-ultrasonic-cleaner-ep300h'}}
-                <h3>Elmasonic EP300H overview</h3>
-                <div class="table-container">
-                    <table>
-                        <caption>Selected model details</caption>
-                        <thead>
-                            <tr>
-                                <th scope="col">Tank Volume (Gallons)</th>
-                                <th scope="col">Internal Dimensions (L x W x H in.)</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td>7.5</td>
-                                <td>19.9 x 11.8 x 7.9</td>
-                            </tr>
-
-                        </tbody>
-                    </table>
-                </div>
-                <p>The 37 kHz Elmasonic E Plus ultrasonic cleaner series includes nine tank sizes with simple, user-friendly operation. The E Plus thoroughly cleans a broad range of parts made of metal, glass, or plastic. Use Dynamic mode for powerful cleaning, to degas fresh cleaning solutions, or to mix, dissolve, and disperse samples. Use Eco mode for gentle cleaning of sensitive parts. Sweep frequency with power tracking assures consistent, uniform cleaning. An economical product for industrial or laboratory applications.</p>
-                <ul>
-                    <li>Dynamic mode for strong cleaning or mixing</li>
-                    <li>Eco mode for gentle cleaning</li>
-                    <li>Timer 1-30 min or continuous</li>
-                    <li>Temperature settings up to 80° C</li>
-                    <li>Nine tank sizes from 0.25 gal to 7.5 gal</li>
-                </ul>
-                <p>Choose the easily operated Elmasonic E Plus for fast and thorough cleaning of a wide range of parts and instruments. Dynamic mode combines sweep frequency for uniform cleaning action with bursts of power to remove stubborn contaminants, quickly degas fresh cleaning solutions, or prepare lab samples. Eco mode offers quiet, gentle cleaning at reduced power. This economical product line is manufactured in Germany to the highest quality standards and is backed by a 2-year warranty from your purchase date.</p>
-                <p>Easy to use: set the timer and heater knobs and press the start key to begin cleaning. The Elmasonic E Plus is surprisingly quiet during operation.</p>
-                <p>The microprocessor-controlled generator maintains constant ultrasonic power, sensing and adjusting for light or heavy loads in the tank. Digital operation with power tracking ensures reproducible performance from run to run.</p>
-                {{/contains}}
             </div>
 
         </dl>
