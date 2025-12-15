@@ -18,4 +18,5 @@ assets/dist/report.html
 # Environment
 .env
 .env.local
+.env.dev
 secrets.stencil.json

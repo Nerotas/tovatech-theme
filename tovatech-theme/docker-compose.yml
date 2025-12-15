@@ -1,0 +1,22 @@
+version: "3.8"
+services:
+  stencil:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: tovatech-stencil-dev
+    working_dir: /usr/src/app
+    ports:
+      - "3000:3000"
+    volumes:
+      - ./:/usr/src/app
+      - stencil_cache:/root/.stencil
+      - npm_cache:/root/.npm
+    environment:
+      - STENCIL_STORE_URL=${STENCIL_STORE_URL}
+      - STENCIL_ACCESS_TOKEN=${STENCIL_ACCESS_TOKEN}
+      - STENCIL_VARIATION=${STENCIL_VARIATION:-Tovatech Colors}
+    command: ["bash", "-lc", "stencil start -o --variation \"${STENCIL_VARIATION}\" --url ${STENCIL_STORE_URL} --accessToken ${STENCIL_ACCESS_TOKEN}"]
+volumes:
+  stencil_cache:
+  npm_cache:
