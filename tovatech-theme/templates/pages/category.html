@@ -545,6 +545,26 @@ category:
               {{> components/category/elmasonic-xtra}}
           {{/contains}}
 
+          {{!-- Custom landing pages for equipment categories --}}
+          {{#contains category.name 'Accessories'}}
+              {{> components/category/accessories}}
+          {{/contains}}
+          {{#contains category.name 'Sonifiers'}}
+              {{> components/category/sonifiers}}
+          {{/contains}}
+          {{#contains category.name 'Steam Jet Dryers'}}
+              {{> components/category/steam-jet-dryers}}
+          {{/contains}}
+          {{#contains category.name 'Moisture Analyzers'}}
+              {{> components/category/moisture-analyzers}}
+          {{/contains}}
+          {{#contains category.name 'Industrial'}}
+              {{> components/category/industrial}}
+          {{/contains}}
+          {{#contains category.name 'HPLC Flow Meters'}}
+              {{> components/category/hplc-flow-meters}}
+          {{/contains}}
+
 
         {{else}}
           <p>{{lang 'categories.no_products'}}</p>
