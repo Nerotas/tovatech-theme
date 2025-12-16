@@ -1,0 +1,447 @@
+{
+  "store": "Tovatech",
+  "storeId": 1785306,
+  "lastUpdated": "2025-12-16",
+  "categories": [
+    {
+      "id": 77,
+      "name": "Ultrasonic Cleaners",
+      "productCount": 83,
+      "parentId": null,
+      "status": "enabled",
+      "hasCustomContent": true,
+      "customContentType": "landing_page",
+      "editUrl": "/manage/products/categories/1785306/edit/77",
+      "children": [
+        {
+          "id": 78,
+          "name": "Benchtop",
+          "productCount": 64,
+          "parentId": 77,
+          "status": "enabled",
+          "hasCustomContent": false,
+          "children": [
+            {
+              "id": 98,
+              "name": "Elmasonic E Plus",
+              "productCount": 12,
+              "parentId": 78,
+              "status": "enabled",
+              "hasCustomContent": true,
+              "customContentType": "product_line_page",
+              "editUrl": "/manage/products/categories/1785306/edit/98"
+            },
+            {
+              "id": 100,
+              "name": "Elmasonic P",
+              "productCount": 8,
+              "parentId": 78,
+              "status": "enabled",
+              "hasCustomContent": true,
+              "customContentType": "product_line_page",
+              "editUrl": "/manage/products/categories/1785306/edit/100"
+            },
+            {
+              "id": 101,
+              "name": "Elmasonic Select",
+              "productCount": 11,
+              "parentId": 78,
+              "status": "enabled",
+              "hasCustomContent": true,
+              "customContentType": "product_line_page",
+              "editUrl": "/manage/products/categories/1785306/edit/101"
+            }
+          ],
+          "editUrl": "/manage/products/categories/1785306/edit/78"
+        },
+        {
+          "id": 79,
+          "name": "Floor Standing",
+          "productCount": 8,
+          "parentId": 77,
+          "status": "enabled",
+          "hasCustomContent": false,
+          "children": [],
+          "editUrl": "/manage/products/categories/1785306/edit/79"
+        },
+        {
+          "id": 99,
+          "name": "Elmasonic Sieve Cleaners",
+          "productCount": 2,
+          "parentId": 77,
+          "status": "enabled",
+          "hasCustomContent": false,
+          "children": [],
+          "editUrl": "/manage/products/categories/1785306/edit/99"
+        },
+        {
+          "id": 102,
+          "name": "Elmasonic Xtra",
+          "productCount": 4,
+          "parentId": 77,
+          "status": "enabled",
+          "hasCustomContent": true,
+          "customContentType": "product_line_page",
+          "editUrl": "/manage/products/categories/1785306/edit/102"
+        },
+        {
+          "id": 121,
+          "name": "Elmasonic xtra TT",
+          "productCount": 4,
+          "parentId": 77,
+          "status": "enabled",
+          "hasCustomContent": true,
+          "customContentType": "product_line_page",
+          "editUrl": "/manage/products/categories/1785306/edit/121"
+        },
+        {
+          "id": 122,
+          "name": "Elmasonic xtra ST",
+          "productCount": 8,
+          "parentId": 77,
+          "status": "enabled",
+          "hasCustomContent": true,
+          "customContentType": "product_line_page",
+          "editUrl": "/manage/products/categories/1785306/edit/122"
+        },
+        {
+          "id": 104,
+          "name": "L&R Quantrex",
+          "productCount": 8,
+          "parentId": 77,
+          "status": "enabled",
+          "hasCustomContent": false,
+          "children": [],
+          "editUrl": "/manage/products/categories/1785306/edit/104"
+        },
+        {
+          "id": 103,
+          "name": "Crest Powersonic",
+          "productCount": 13,
+          "parentId": 77,
+          "status": "enabled",
+          "hasCustomContent": false,
+          "children": [],
+          "editUrl": "/manage/products/categories/1785306/edit/103"
+        },
+        {
+          "id": 105,
+          "name": "SharperTEK",
+          "productCount": 4,
+          "parentId": 77,
+          "status": "enabled",
+          "hasCustomContent": false,
+          "children": [],
+          "editUrl": "/manage/products/categories/1785306/edit/105"
+        }
+      ],
+      "editUrl": "/manage/products/categories/1785306/edit/77"
+    },
+    {
+      "id": 80,
+      "name": "Accessories",
+      "productCount": 99,
+      "parentId": null,
+      "status": "enabled",
+      "hasCustomContent": false,
+      "children": [
+        {
+          "id": 111,
+          "name": "Stainless Steel Baskets",
+          "productCount": 40,
+          "parentId": 80,
+          "status": "enabled",
+          "hasCustomContent": false,
+          "children": [],
+          "editUrl": "/manage/products/categories/1785306/edit/111"
+        },
+        {
+          "id": 112,
+          "name": "Beakers and Supports",
+          "productCount": 8,
+          "parentId": 80,
+          "status": "enabled",
+          "hasCustomContent": false,
+          "children": [],
+          "editUrl": "/manage/products/categories/1785306/edit/112"
+        },
+        {
+          "id": 113,
+          "name": "Lids",
+          "productCount": 21,
+          "parentId": 80,
+          "status": "enabled",
+          "hasCustomContent": false,
+          "children": [],
+          "editUrl": "/manage/products/categories/1785306/edit/113"
+        },
+        {
+          "id": 114,
+          "name": "Mats",
+          "productCount": 3,
+          "parentId": 80,
+          "status": "enabled",
+          "hasCustomContent": false,
+          "children": [],
+          "editUrl": "/manage/products/categories/1785306/edit/114"
+        },
+        {
+          "id": 115,
+          "name": "Solid Pans and Tubs",
+          "productCount": 10,
+          "parentId": 80,
+          "status": "enabled",
+          "hasCustomContent": false,
+          "children": [],
+          "editUrl": "/manage/products/categories/1785306/edit/115"
+        },
+        {
+          "id": 116,
+          "name": "Other",
+          "productCount": 16,
+          "parentId": 80,
+          "status": "enabled",
+          "hasCustomContent": false,
+          "children": [],
+          "editUrl": "/manage/products/categories/1785306/edit/116"
+        },
+        {
+          "id": 120,
+          "name": "Drying Units",
+          "productCount": 3,
+          "parentId": 80,
+          "status": "enabled",
+          "hasCustomContent": false,
+          "children": [],
+          "editUrl": "/manage/products/categories/1785306/edit/120"
+        }
+      ],
+      "editUrl": "/manage/products/categories/1785306/edit/80"
+    },
+    {
+      "id": 124,
+      "name": "Industrial",
+      "productCount": 28,
+      "parentId": null,
+      "status": "enabled",
+      "hasCustomContent": false,
+      "children": [
+        {
+          "id": 125,
+          "name": "Chemicals",
+          "productCount": 30,
+          "parentId": 124,
+          "status": "enabled",
+          "hasCustomContent": false,
+          "children": [],
+          "editUrl": "/manage/products/categories/1785306/edit/125"
+        },
+        {
+          "id": 126,
+          "name": "Elmasonic xtra ST",
+          "productCount": 7,
+          "parentId": 124,
+          "status": "enabled",
+          "hasCustomContent": false,
+          "children": [],
+          "editUrl": "/manage/products/categories/1785306/edit/126"
+        },
+        {
+          "id": 127,
+          "name": "Shiraclean",
+          "productCount": 5,
+          "parentId": 124,
+          "status": "enabled",
+          "hasCustomContent": false,
+          "children": [],
+          "editUrl": "/manage/products/categories/1785306/edit/127"
+        }
+      ],
+      "editUrl": "/manage/products/categories/1785306/edit/124"
+    },
+    {
+      "id": 81,
+      "name": "Kits",
+      "productCount": 1,
+      "parentId": null,
+      "status": "enabled",
+      "hasCustomContent": false,
+      "children": [
+        {
+          "id": 117,
+          "name": "Gun Cleaning Kits",
+          "productCount": 0,
+          "parentId": 81,
+          "status": "enabled",
+          "hasCustomContent": false,
+          "children": [],
+          "editUrl": "/manage/products/categories/1785306/edit/117"
+        }
+      ],
+      "editUrl": "/manage/products/categories/1785306/edit/81"
+    },
+    {
+      "id": 89,
+      "name": "Refrigerators",
+      "productCount": 0,
+      "parentId": null,
+      "status": "disabled",
+      "hasCustomContent": false,
+      "children": [],
+      "editUrl": "/manage/products/categories/1785306/edit/89"
+    },
+    {
+      "id": 86,
+      "name": "Digital Scales",
+      "productCount": 0,
+      "parentId": null,
+      "status": "enabled",
+      "hasCustomContent": false,
+      "children": [],
+      "editUrl": "/manage/products/categories/1785306/edit/86"
+    },
+    {
+      "id": 87,
+      "name": "Microscopes",
+      "productCount": 0,
+      "parentId": null,
+      "status": "enabled",
+      "hasCustomContent": false,
+      "children": [],
+      "editUrl": "/manage/products/categories/1785306/edit/87"
+    },
+    {
+      "id": 88,
+      "name": "Refractometers",
+      "productCount": 0,
+      "parentId": null,
+      "status": "enabled",
+      "hasCustomContent": false,
+      "children": [],
+      "editUrl": "/manage/products/categories/1785306/edit/88"
+    },
+    {
+      "id": 85,
+      "name": "Sonifiers",
+      "productCount": 8,
+      "parentId": null,
+      "status": "enabled",
+      "hasCustomContent": false,
+      "children": [],
+      "editUrl": "/manage/products/categories/1785306/edit/85"
+    },
+    {
+      "id": 84,
+      "name": "Steam Jet Dryers",
+      "productCount": 4,
+      "parentId": null,
+      "status": "enabled",
+      "hasCustomContent": false,
+      "children": [],
+      "editUrl": "/manage/products/categories/1785306/edit/84"
+    },
+    {
+      "id": 90,
+      "name": "HPLC Flow Meters",
+      "productCount": 1,
+      "parentId": null,
+      "status": "enabled",
+      "hasCustomContent": false,
+      "children": [],
+      "editUrl": "/manage/products/categories/1785306/edit/90"
+    },
+    {
+      "id": 91,
+      "name": "Moisture Analyzers",
+      "productCount": 4,
+      "parentId": null,
+      "status": "enabled",
+      "hasCustomContent": false,
+      "children": [],
+      "editUrl": "/manage/products/categories/1785306/edit/91"
+    },
+    {
+      "id": 118,
+      "name": "Liposomal Vitamin C",
+      "productCount": 0,
+      "parentId": null,
+      "status": "enabled",
+      "hasCustomContent": false,
+      "children": [],
+      "editUrl": "/manage/products/categories/1785306/edit/118"
+    }
+  ],
+  "customContentStatus": {
+    "landing_pages": [
+      {
+        "categoryId": 77,
+        "categoryName": "Ultrasonic Cleaners",
+        "templateFile": "tovatech-theme/templates/components/category/ultrasonic-cleaners.html",
+        "status": "complete",
+        "features": [
+          "hero_header",
+          "product_tiles",
+          "benchtop_lineup",
+          "industrial_lineup",
+          "industries_grid",
+          "faq_section",
+          "cta_section",
+          "why_section"
+        ]
+      }
+    ],
+    "product_line_pages": [
+      {
+        "categoryId": 98,
+        "categoryName": "Elmasonic E Plus",
+        "templateFile": "tovatech-theme/templates/components/category/elmasonic-e-plus.html",
+        "status": "complete"
+      },
+      {
+        "categoryId": 100,
+        "categoryName": "Elmasonic P",
+        "templateFile": "tovatech-theme/templates/components/category/elmasonic-pline.html",
+        "status": "complete",
+        "notes": "Fixed button markup in Product Brochure section"
+      },
+      {
+        "categoryId": 101,
+        "categoryName": "Elmasonic Select",
+        "templateFile": "tovatech-theme/templates/components/category/elmasonic-select.html",
+        "status": "complete"
+      },
+      {
+        "categoryId": 102,
+        "categoryName": "Elmasonic Xtra",
+        "templateFile": "tovatech-theme/templates/components/category/elmasonic-xtra.html",
+        "status": "complete"
+      },
+      {
+        "categoryId": 121,
+        "categoryName": "Elmasonic xtra TT",
+        "templateFile": "tovatech-theme/templates/components/category/elmasonic-xtra-tt.html",
+        "status": "complete"
+      },
+      {
+        "categoryId": 122,
+        "categoryName": "Elmasonic xtra ST",
+        "templateFile": "tovatech-theme/templates/components/category/elmasonic-xtra-st.html",
+        "status": "complete"
+      }
+    ],
+    "header_pages": [
+      {
+        "categoryId": 77,
+        "categoryName": "Ultrasonic Cleaners",
+        "templateFile": "tovatech-theme/templates/components/category/header/ultrasonic-cleaners-header.html",
+        "status": "complete",
+        "features": [
+          "gradient_overlay",
+          "headline",
+          "subhead",
+          "benefit_bullets"
+        ]
+      }
+    ]
+  }
+}

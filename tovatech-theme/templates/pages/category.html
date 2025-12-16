@@ -165,6 +165,58 @@ category:
     border: 0;
   }
 
+  /* Ultrasonic cleaners subcategory tiles */
+  .uc-subcat-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+    margin: 1.5rem 0 2rem;
+  }
+  .uc-subcat-card {
+    border: 1px solid #e2e2e2;
+    border-radius: 8px;
+    background: #fafafa;
+    padding: 1rem 1.25rem;
+    text-decoration: none;
+    color: inherit;
+    display: block;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  .uc-subcat-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  }
+  .uc-subcat-card h3 {
+    margin: 0 0 0.25rem;
+    font-size: 1.1rem;
+  }
+
+  /* Accessories subcategory tiles */
+  .acc-subcat-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+    margin: 1.5rem 0 2rem;
+  }
+  .acc-subcat-card {
+    border: 1px solid #e2e2e2;
+    border-radius: 8px;
+    background: #fafafa;
+    padding: 1rem 1.25rem;
+    text-decoration: none;
+    color: inherit;
+    display: block;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  .acc-subcat-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  }
+  .acc-subcat-card h3 {
+    margin: 0 0 0.25rem;
+    font-size: 1.1rem;
+  }
+
   .fl-button:hover {
     transform: translateY(-1px);
     box-shadow: 0 3px 5px rgba(0, 0, 0, 0.15);
@@ -386,30 +438,94 @@ category:
       <!--LONE STAR CUSTOM SUBCATEGORY GRID-->
 
       {{#if category.subcategories}}
-          <div class="subcategory-grid {{#if theme_settings.show_mobile_subcategory_grid '===' true}} visible-on-mobile{{/if}}">
-            {{#if theme_settings.visible_subcategoires '==' true}}
-              <ul class="navList">
-                  {{#each category.subcategories}}
-                      <li class="subcategory-item">
-                          <div class="subcategory-link-container">
-                              <a class="subcateogory-image-link" href="{{url}}" alt="{{name}}">
-                                {{#if image}}
-                                      <div class="subcategory-image uploaded" style="background-image: url('{{getImage image}}');"><br /></div></a>
-                                    {{else}}
-                                      <div class="subcategory-image placeholder-image zoom-image-container"><br /></div></a>
-                                {{/if}}
-                          </div>
-                              <a class="subcategory-link" href="{{url}}" alt="{{name}}"><span class="subcategory-name">{{name}}</span></a>
-                          <div class="clear"></div>
-                      </li>
-                  {{/each}}
-              </ul>
-            {{/if}}
+        {{#contains category.name 'Ultrasonic Cleaners'}}
+          {{> components/category/header/ultrasonic-cleaners-header}}
+          <div class="uc-subcat-grid" aria-label="Ultrasonic cleaners subcategories">
+            <a class="uc-subcat-card" href="/ultrasonic-cleaners/benchtop/">
+              <h3>Benchtop</h3>
+              <p>Compact tanks for labs, service benches, and light production.</p>
+            </a>
+            <a class="uc-subcat-card" href="/ultrasonic-cleaners/industrial/">
+              <h3>Industrial</h3>
+              <p>Floor-standing and heavy-duty systems for production workloads.</p>
+            </a>
+            <a class="uc-subcat-card" href="/ultrasonic-cleaners/accessories/">
+              <h3>Accessories</h3>
+              <p>Baskets, lids, racks, and fixtures matched to your tank sizes.</p>
+            </a>
+            <a class="uc-subcat-card" href="/ultrasonic-cleaners/chemicals/">
+              <h3>Chemicals</h3>
+              <p>Cleaning concentrates formulated for metals, plastics, and delicate parts.</p>
+            </a>
+            <a class="uc-subcat-card" href="/ultrasonic-cleaners/kits/">
+              <h3>Kits</h3>
+              <p>Bundled tanks, baskets, and chemistries to get started quickly.</p>
+            </a>
+          </div>
+        {{else}}
+          {{#contains category.name 'Accessories'}}
+            <div class="acc-subcat-grid" aria-label="Accessories subcategories">
+              <a class="acc-subcat-card" href="/accessories/stainless-steel-baskets/">
+                <h3>Stainless Steel Baskets</h3>
+                <p>Mesh baskets sized for common Elma tanks.</p>
+              </a>
+              <a class="acc-subcat-card" href="/accessories/solid-pans-tubs/">
+                <h3>Solid Pans and Tubs</h3>
+                <p>Solid inserts and tub pans for delicate or segregated parts.</p>
+              </a>
+              <a class="acc-subcat-card" href="/accessories/beakers-and-supports/">
+                <h3>Beakers and Supports</h3>
+                <p>Glass beakers and support rings for chem isolation and sample prep.</p>
+              </a>
+              <a class="acc-subcat-card" href="/accessories/lids/">
+                <h3>Lids</h3>
+                <p>Noise- and splash-reducing lids matched to each tank size.</p>
+              </a>
+              <a class="acc-subcat-card" href="/accessories/mats/">
+                <h3>Mats</h3>
+                <p>Protective mats for cushioning parts and reducing abrasion.</p>
+              </a>
+              <a class="acc-subcat-card" href="/accessories/drying-units/">
+                <h3>Drying Units</h3>
+                <p>Warm-air drying modules for fast post-clean drying.</p>
+              </a>
+              <a class="acc-subcat-card" href="/accessories/other/">
+                <h3>Other</h3>
+                <p>Miscellaneous fixtures and specialty accessories.</p>
+              </a>
+            </div>
+          {{else}}
+            <div class="subcategory-grid {{#if theme_settings.show_mobile_subcategory_grid '===' true}} visible-on-mobile{{/if}}">
+              {{#if theme_settings.visible_subcategoires '==' true}}
+                <ul class="navList">
+                    {{#each category.subcategories}}
+                        <li class="subcategory-item">
+                            <div class="subcategory-link-container">
+                                <a class="subcateogory-image-link" href="{{url}}" alt="{{name}}">
+                                  {{#if image}}
+                                        <div class="subcategory-image uploaded" style="background-image: url('{{getImage image}}');"><br /></div></a>
+                                      {{else}}
+                                        <div class="subcategory-image placeholder-image zoom-image-container"><br /></div></a>
+                                  {{/if}}
+                            </div>
+                                <a class="subcategory-link" href="{{url}}" alt="{{name}}"><span class="subcategory-name">{{name}}</span></a>
+                            <div class="clear"></div>
+                        </li>
+                    {{/each}}
+                </ul>
+              {{/if}}
+            </div>
+          {{/contains}}
+        {{/contains}}
       {{/if}}
         {{#if category.products}}
                   {{> components/category/product-listing settings=../settings}}
 
           {{!-- Custom content per ultrasonic line (similar to product router) --}}
+
+          {{#contains category.name 'Ultrasonic Cleaners'}}
+              {{> components/category/ultrasonic-cleaners}}
+          {{/contains}}
           {{#contains category.name 'Elmasonic P'}}
               {{> components/category/elmasonic-pline}}
           {{/contains}}
@@ -427,6 +543,29 @@ category:
           {{/contains}}
           {{#contains category.name 'Elmasonic Xtra'}}
               {{> components/category/elmasonic-xtra}}
+          {{/contains}}
+
+          {{!-- Custom landing pages for equipment categories --}}
+          {{#contains category.name 'Accessories'}}
+              {{> components/category/accessories}}
+          {{/contains}}
+          {{#contains category.name 'Sonifiers'}}
+              {{> components/category/sonifiers}}
+          {{/contains}}
+          {{#contains category.name 'Steam Jet Dryers'}}
+              {{> components/category/steam-jet-dryers}}
+          {{/contains}}
+          {{#contains category.name 'Moisture Analyzers'}}
+              {{> components/category/moisture-analyzers}}
+          {{/contains}}
+          {{#contains category.name 'Industrial'}}
+              {{> components/category/industrial}}
+          {{/contains}}
+          {{#contains category.name 'HPLC Flow Meters'}}
+              {{> components/category/hplc-flow-meters}}
+          {{/contains}}
+          {{#contains category.name 'Chemicals'}}
+              {{> components/category/cleaner-solutions}}
           {{/contains}}
 
 
