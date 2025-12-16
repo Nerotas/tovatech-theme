@@ -9,14 +9,24 @@
     {{/each}}
 
     <section class="productView-details">
-        <div class="productView-product">
-            <h1 class="productView-title">{{product.title}}</h1>
-            {{#if product.brand}}
-                <h2 class="productView-brand">
-                    <a href="{{product.brand.url}}"><span>{{product.brand.name}}</span></a>
-                </h2>
-            {{/if}}
-            <div class="productView-rating"{{#if product.num_reviews '>' 0}}{{/if}}>
+                <div class="productView-product">
+                        <h1 class="productView-title">{{product.title}}</h1>
+                        {{#if product.brand}}
+                                <h2 class="productView-brand">
+                                        <a href="{{product.brand.url}}"><span>{{product.brand.name}}</span></a>
+                                </h2>
+                        {{/if}}
+
+                        {{!-- Warranty/Extra Description Section --}}
+                        {{#if product.warranty}}
+                            <section class="productView-warranty">
+                                <div class="productView-warranty-content">
+                                    {{{product.warranty}}}
+                                </div>
+                            </section>
+                        {{/if}}
+
+                        <div class="productView-rating"{{#if product.num_reviews '>' 0}}{{/if}}>
                 {{#if settings.show_product_rating}}
                     {{> components/products/ratings rating=product.rating}}
                     <span class="productView-reviewLink scroll-to-view">
@@ -233,7 +243,7 @@
                     <dd class="productView-info-value">{{{value}}}</dd>
                 </div>
                 {{/each}}
-            </dl>        
+            </dl>
         <div class="productView-options">
             {{#if product.release_date }}
                 <p>{{product.release_date}}</p>
