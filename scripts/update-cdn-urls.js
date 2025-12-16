@@ -68,7 +68,7 @@ async function main() {
 
   for (const product of products) {
     const customFields = product.custom_fields || [];
-    
+
     // Find URL fields that need updating
     const urlFields = ['manual_url', 'brochure_url', 'spec_sheet_url'];
     let hasChanges = false;
@@ -79,12 +79,12 @@ async function main() {
         hasChanges = true;
         const oldUrl = field.value;
         const newUrl = updateUrl(oldUrl);
-        
+
         updatedFields.push({
           ...field,
           value: newUrl
         });
-        
+
         if (productsToUpdate === 0 || updatedFields.length === 1) {
           console.log(`Product: ${product.name} (ID: ${product.id})`);
         }
