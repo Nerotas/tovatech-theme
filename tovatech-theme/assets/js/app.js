@@ -1,6 +1,8 @@
 __webpack_public_path__ = window.__webpack_public_path__; // eslint-disable-line
 
 import Global from "./theme/global";
+import transformContext from "./theme/context-transform";
+import applyTitleSuffix from "./theme/title-suffix";
 
 const getAccount = () => import("./theme/account");
 const getLogin = () => import("./theme/auth");
@@ -67,6 +69,10 @@ window.stencilBootstrap = function stencilBootstrap(
   loadGlobal = true
 ) {
   const context = JSON.parse(contextJSON || "{}");
+  // Mutate context (e.g., title replacements) before any module uses it
+  transformContext(context);
+  // Append global title suffix once early; per-page logic can refine later
+  applyTitleSuffix();
 
   return {
     load() {

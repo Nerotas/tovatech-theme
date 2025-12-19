@@ -154,6 +154,24 @@
       },
       {
         "type": "heading",
+        "content": "Title Replacement"
+      },
+      {
+        "type": "text",
+        "label": "Find (regex or string)",
+        "id": "titleReplaceFind",
+        "placeholder": "\\| iUltrasonic Ultrasonic Cleaners",
+        "description": "Pattern to find in page and product titles. If you enter a regex string, it will be used with global flag."
+      },
+      {
+        "type": "text",
+        "label": "Replace with",
+        "id": "titleReplaceReplace",
+        "placeholder": "\\| Tovatech Ultrasonic Cleaners",
+        "description": "Replacement text for matches in the title. Leave blank to remove the matched portion."
+      },
+      {
+        "type": "heading",
         "content": "Headings"
       },
       {

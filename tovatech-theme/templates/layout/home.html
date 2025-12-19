@@ -86,7 +86,7 @@
             window.stencilBootstrap("{{page_type}}", {{jsContext}}).load();
 
             function browserSupportsFormData() {
-                return typeof FormData !== 'undefined' 
+                return typeof FormData !== 'undefined'
                     && !!FormData.prototype.keys;
             }
             function loadFormDataPolyfillScript(src) {

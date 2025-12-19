@@ -16,9 +16,6 @@ product:
     {{#contains product.category 'Ultrasonic Cleaners'}}
         {{> pages/products/UltrasonicCleanerHandler}}
     {{else}}
-        {{#if 'development'}}
-            <div style="background:red;padding: 2rem">MISSING ULTRASONIC CLEANER CATERGORY</div>
-        {{/if}}
         {{> pages/products/default-product}}
     {{/contains}}
 

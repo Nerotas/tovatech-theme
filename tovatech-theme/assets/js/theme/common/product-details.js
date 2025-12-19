@@ -97,19 +97,28 @@ export default class ProductDetails extends ProductDetailsBase {
     if ((isEmpty(productAttributesData) || hasDefaultOptions) && hasOptions) {
       const $productId = $('[name="product_id"]', $form).val();
       const optionChangeCallback = optionChangeDecorator.call(this, hasDefaultOptions);
+      const wrappedCallback = (err, response) => {
+        optionChangeCallback(err, response);
+        this.updatePageTitle();
+      };
 
       utils.api.productAttributes.optionChange(
         $productId,
         $form.serialize(),
         "products/bulk-discount-rates",
-        optionChangeCallback
+        wrappedCallback
       );
     } else {
       this.updateProductAttributes(productAttributesData);
       bannerUtils.dispatchProductBannerEvent(productAttributesData);
+      // Ensure title is updated/logged even when no options are present
+      this.updatePageTitle();
     }
 
     $productOptionsElement.show();
+
+    // Initial title update/log for pages without option changes
+    this.updatePageTitle();
 
     this.previewModal = modalFactory("#previewModal")[0];
   }
@@ -303,6 +312,7 @@ export default class ProductDetails extends ProductDetailsBase {
         this.updateView(productAttributesData, productAttributesContent);
         this.updateProductDetailsData();
         bannerUtils.dispatchProductBannerEvent(productAttributesData);
+          this.updatePageTitle();
 
         if (!this.checkIsQuickViewChild($form)) {
           const $context = $form.parents(".productView").find(".productView-info");
@@ -321,6 +331,25 @@ export default class ProductDetails extends ProductDetailsBase {
         );
       }
     );
+  }
+
+  updatePageTitle() {
+    const view = $(".productView");
+    const titleEl = view.find(".productView-title")[0];
+    if (!titleEl || typeof document === "undefined") {
+      return;
+    }
+    const base = (titleEl.innerText || "").trim();
+    const variant = (view.attr("data-product-variant") || "").trim();
+    const suffix = " | Tovatech";
+    let newTitle = base;
+    if (variant) {
+      newTitle += " – " + variant;
+    }
+    if (!newTitle.endsWith(suffix)) {
+      newTitle += suffix;
+    }
+    document.title = newTitle;
   }
 
   /**
