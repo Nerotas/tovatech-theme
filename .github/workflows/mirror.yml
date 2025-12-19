@@ -7,8 +7,8 @@ on:
 jobs:
   mirror:
     runs-on: ubuntu-latest
-    # Only run for the repository's default branch
-    if: ${{ github.ref == format('refs/heads/{0}', github.event.repository.default_branch) }}
+    # Only run in the designated main repo and for its default branch
+    if: ${{ github.repository == 'nerotas-tovatech/tovatech-theme' && github.ref == format('refs/heads/{0}', github.event.repository.default_branch) }}
     steps:
       - name: Checkout full history
         uses: actions/checkout@v4
@@ -30,6 +30,7 @@ jobs:
             echo "MIRROR_PAT secret is not set. Please add it in the source repo settings." >&2
             exit 1
           fi
-          git remote add mirror https://x-access-token:${MIRROR_PAT}@github.com/nerotas-tovatech/tovatech-theme.git
+          # Mirror target is the secondary repo (old main)
+          git remote add mirror https://x-access-token:${MIRROR_PAT}@github.com/Nerotas/tovatech-theme.git
           # Push only the default branch; include related annotated tags
           git push mirror "$DEFAULT_BRANCH" --follow-tags
