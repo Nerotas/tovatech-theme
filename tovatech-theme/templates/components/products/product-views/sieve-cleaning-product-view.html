@@ -192,6 +192,27 @@
                         </div>
 
         </dl>
+
+        <div class="desc_table">
+            <h3>Technical Specifications</h3>
+            <div class="table-container">
+                <table>
+                    <tbody>
+
+                        <tr>
+                            <th scope="row">Total Capacity (gal)</th>
+                            <td>{{#each product.custom_fields}}{{#if name '===' 'recommended_capacity_gal'}}{{value}}{{/if}}{{/each}}</td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">Tank Dimensions (Dia × H in.)</th>
+                            <td>{{#each product.custom_fields}}{{#if name '===' 'tank_dimensions_in'}}{{value}}{{/if}}{{/each}}</td>
+                        </tr>
+
+                    </tbody>
+                </table>
+            </div>
+        </div>
         <div class="productView-options">
             {{#if product.release_date }}
                 <p>{{product.release_date}}</p>
