@@ -1,0 +1,245 @@
+{{> components/common/breadcrumbs breadcrumbs=breadcrumbs}}
+{{#each product.shipping_messages}}
+  {{> components/common/alert/alert-info message}}
+{{/each}}
+
+<div>
+  {{!-- Elmasonic Easy R sieve-cleaning specific product view --}}
+  {{> components/products/product-views/sieve-cleaning-product-view settings=../settings schema=true}}
+
+  <nav class="tab-navigation" role="navigation" aria-label="Product sections">
+    <ul>
+      <li><a href="#tab-related">Related Products</a></li>
+      <li><a href="#product-line-description">Product Line Description</a></li>
+      <li><a href="#model-specifications">Model Specifications</a></li>
+      <li><a href="#sieve-models">Elmasonic Easy R Models</a></li>
+    </ul>
+  </nav>
+
+  <div class="related-product-section" id="tab-related">
+    {{> components/products/tabs}}
+  </div>
+
+  <!-- Accordion Container -->
+  <div id="accordion" data-sieve-cleaning-line="true">
+    <!-- Section 1: Product Line Description -->
+    <h3 id="product-line-description">
+      <svg
+        aria-hidden="true"
+        style="
+          width: 20px;
+          height: 20px;
+          vertical-align: middle;
+          margin-right: 8px;
+        "
+      >
+        <use xlink:href="#icon-chevron-right"></use>
+      </svg>
+      Product Line Description
+    </h3>
+    <div>
+      <div class="info-box-container">
+        <div class="info-box">
+          <span aria-hidden="true">⚡</span>
+          <h3>Three Optimized Modes</h3>
+          <p>
+            Easy R round ultrasonic cleaners provide modes for sieve cleaning,
+            solvent degassing, and sample preparation so you can match cleaning
+            power to the task.
+          </p>
+        </div>
+        <div class="info-box">
+          <span aria-hidden="true">📊</span>
+          <h3>Uniform Cavitation</h3>
+          <p>
+            The round tank geometry helps distribute ultrasonic cavitation
+            evenly throughout the cleaning solution, improving sieve-cleaning
+            performance.
+          </p>
+        </div>
+        <div class="info-box">
+          <span aria-hidden="true">⏱️</span>
+          <h3>Digital Controls</h3>
+          <p>
+            Digital control panel with timer and operating-mode selection makes
+            it easy to reproduce cleaning cycles for sieves and labware.
+          </p>
+        </div>
+        <div class="info-box">
+          <span aria-hidden="true">🧪</span>
+          <h3>Lab-Friendly Design</h3>
+          <p>
+            Cylindrical tank is sized for standard 8-inch sieves and common lab
+            glassware, making the units ideal for quality-control and
+            analytical labs.
+          </p>
+        </div>
+        <div class="info-box">
+          <span aria-hidden="true">📈</span>
+          <h3>High Ultrasonic Power</h3>
+          <p>
+            High-intensity ultrasound removes both soluble and insoluble
+            particles from mesh screens while protecting delicate sieves.
+          </p>
+        </div>
+        <div class="info-box">
+          <span aria-hidden="true">📃</span>
+          <h3>Documentation &amp; Validation</h3>
+          <p>
+            Pair Easy R sieve cleaners with the Elma documentation set and
+            accessories for IQ/OQ validation in regulated environments.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Section 2: Product Specifications -->
+    <h3 id="model-specifications">
+      <svg
+        aria-hidden="true"
+        style="
+          width: 20px;
+          height: 20px;
+          vertical-align: middle;
+          margin-right: 8px;
+        "
+      >
+        <use xlink:href="#icon-chevron-right"></use>
+      </svg>
+      {{product.title}} Specifications
+    </h3>
+    <div>
+      <p>
+        Refer to the individual product pages for complete specifications of
+        the Elmasonic Easy 50R and Easy 350R sieve cleaners.
+      </p>
+      <ul>
+        <li>
+          <a href="/elma-easy-50r-round-ultrasonic-cleaner/">Elmasonic Easy
+          50R &mdash; Round Ultrasonic Sieve Cleaner</a>
+        </li>
+        <li>
+          <a href="/elma-easy-350r-round-ultrasonic-cleaner/">Elmasonic Easy
+          350R &mdash; Round Ultrasonic Sieve Cleaner</a>
+        </li>
+      </ul>
+    </div>
+
+    <!-- Section 3: Easy R Models Comparison -->
+    <h3 id="sieve-models">
+      <svg
+        aria-hidden="true"
+        style="
+          width: 20px;
+          height: 20px;
+          vertical-align: middle;
+          margin-right: 8px;
+        "
+      >
+        <use xlink:href="#icon-chevron-right"></use>
+      </svg>
+      Elmasonic Easy R Sieve Cleaner Models
+    </h3>
+    <div>
+      <div class="table-container">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Model</th>
+              <th scope="col">Tank Volume (Gallons)</th>
+              <th scope="col">Internal Dimensions (L x W x H in.)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>
+                <a href="/elma-easy-50r-round-ultrasonic-cleaner/">Easy 50R</a>
+              </td>
+              <td>~1</td>
+              <td>Round tank sized for 8-inch sieves</td>
+            </tr>
+            <tr>
+              <td>
+                <a href="/elma-easy-350r-round-ultrasonic-cleaner/">Easy 350R</a>
+              </td>
+              <td>~3</td>
+              <td>Round tank sized for 8-inch sieves</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+
+      {{{region name="product_below_content"}}}
+
+      {{> components/products/schema}}
+
+  <!-- Initialize Custom Vanilla Accordion -->
+  <script>
+    (function() {
+        // Custom Accordion - Multiple panels can be open at once
+        class XtraAccordion {
+            constructor(containerId) {
+                this.container = document.getElementById(containerId);
+                if (!this.container) return;
+
+                this.headers = Array.from(this.container.children).filter(el => el.tagName === 'H3');
+                this.panels = [];
+
+                this.headers.forEach((header) => {
+                    let content = header.nextElementSibling;
+                    while (content && content.tagName !== 'DIV') {
+                        content = content.nextElementSibling;
+                    }
+
+                    if (content) {
+                        this.panels.push({
+                            header: header,
+                            content: content,
+                            isOpen: true
+                        });
+
+                        content.style.display = 'block';
+
+                        header.style.cursor = 'pointer';
+                        header.addEventListener('click', (e) => {
+                            const index = this.panels.findIndex(p => p.header === header);
+                            this.togglePanel(index);
+                        });
+                        header.addEventListener('keydown', (e) => {
+                            if (e.key === 'Enter' || e.key === ' ') {
+                                e.preventDefault();
+                                const index = this.panels.findIndex(p => p.header === header);
+                                this.togglePanel(index);
+                            }
+                        });
+                    }
+                });
+            }
+
+            togglePanel(index) {
+                const panel = this.panels[index];
+                if (!panel) return;
+
+                panel.isOpen = !panel.isOpen;
+
+                if (panel.isOpen) {
+                    panel.content.style.display = 'block';
+                } else {
+                    panel.content.style.display = 'none';
+                }
+            }
+        }
+
+        function init() {
+            new XtraAccordion('accordion');
+        }
+
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', init);
+        } else {
+            init();
+        }
+    })();
+  </script></div>
