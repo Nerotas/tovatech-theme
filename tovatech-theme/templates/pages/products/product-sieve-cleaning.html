@@ -108,22 +108,74 @@
       </svg>
       {{product.title}} Specifications
     </h3>
-    <div>
-      <p>
-        Refer to the individual product pages for complete specifications of
-        the Elmasonic Easy 50R and Easy 350R sieve cleaners.
-      </p>
-      <ul>
-        <li>
-          <a href="/elma-easy-50r-round-ultrasonic-cleaner/">Elmasonic Easy
-          50R &mdash; Round Ultrasonic Sieve Cleaner</a>
-        </li>
-        <li>
-          <a href="/elma-easy-350r-round-ultrasonic-cleaner/">Elmasonic Easy
-          350R &mdash; Round Ultrasonic Sieve Cleaner</a>
-        </li>
-      </ul>
-    </div>
+      <div>
+        <div class="table-container">
+          <table>
+            <tbody>
+              <tr>
+                <th scope="row">Total Capacity (gal)</th>
+                <td>{{#each product.custom_fields}}{{#if name '===' 'total_capacity_gal'}}{{value}}{{/if}}{{/each}}</td>
+              </tr>
+              <tr>
+                <th scope="row">Recommended Operating Capacity (gal)</th>
+                <td>{{#each product.custom_fields}}{{#if name '===' 'recommended_capacity_gal'}}{{value}}{{/if}}{{/each}}</td>
+              </tr>
+              <tr>
+                <th scope="row">External Dimensions (W × D × H in.)</th>
+                <td>{{#each product.custom_fields}}{{#if name '===' 'external_dimensions_in'}}{{value}}{{/if}}{{/each}}</td>
+              </tr>
+              <tr>
+                <th scope="row">Tank Dimensions (Dia × H in.)</th>
+                <td>{{#each product.custom_fields}}{{#if name '===' 'tank_dimensions_in'}}{{value}}{{/if}}{{/each}}</td>
+              </tr>
+              <tr>
+                <th scope="row">Weight (lb)</th>
+                <td>{{#each product.custom_fields}}{{#if name '===' 'weight_lb'}}{{value}}{{/if}}{{/each}}</td>
+              </tr>
+              <tr>
+                <th scope="row">Drain Hose ID (in)</th>
+                <td>{{#each product.custom_fields}}{{#if name '===' 'drain_hose_id_in'}}{{value}}{{/if}}{{/each}}</td>
+              </tr>
+              <tr>
+                <th scope="row">Basket Diameter (in)</th>
+                <td>{{#each product.custom_fields}}{{#if name '===' 'basket_diameter_in'}}{{value}}{{/if}}{{/each}}</td>
+              </tr>
+              <tr>
+                <th scope="row">Basket Load (lb)</th>
+                <td>{{#each product.custom_fields}}{{#if name '===' 'basket_load_lb'}}{{value}}{{/if}}{{/each}}</td>
+              </tr>
+              <tr>
+                <th scope="row">Mains Voltage</th>
+                <td>{{#each product.custom_fields}}{{#if name '===' 'mains_voltage'}}{{value}}{{/if}}{{/each}}</td>
+              </tr>
+              <tr>
+                <th scope="row">Mains Frequency (Hz)</th>
+                <td>{{#each product.custom_fields}}{{#if name '===' 'mains_frequency_hz'}}{{value}}{{/if}}{{/each}}</td>
+              </tr>
+              <tr>
+                <th scope="row">Power Consumption Total (W)</th>
+                <td>{{#each product.custom_fields}}{{#if name '===' 'power_total_w'}}{{value}}{{/if}}{{/each}}</td>
+              </tr>
+              <tr>
+                <th scope="row">Ultrasonic Power Effective (W)</th>
+                <td>{{#each product.custom_fields}}{{#if name '===' 'ultrasonic_effective_w'}}{{value}}{{/if}}{{/each}}</td>
+              </tr>
+              <tr>
+                <th scope="row">Ultrasonic Peak Power Max (W)</th>
+                <td>{{#each product.custom_fields}}{{#if name '===' 'ultrasonic_peak_w'}}{{value}}{{/if}}{{/each}}</td>
+              </tr>
+              <tr>
+                <th scope="row">Protection Class</th>
+                <td>{{#each product.custom_fields}}{{#if name '===' 'protection_class'}}{{value}}{{/if}}{{/each}}</td>
+              </tr>
+              <tr>
+                <th scope="row">Sound Pressure Level (dB)</th>
+                <td>{{#each product.custom_fields}}{{#if name '===' 'sound_level_db'}}{{value}}{{/if}}{{/each}}</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
 
     <!-- Section 3: Easy R Models Comparison -->
     <h3 id="sieve-models">
