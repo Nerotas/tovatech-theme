@@ -1,0 +1,236 @@
+{{> components/common/breadcrumbs breadcrumbs=breadcrumbs}}
+{{#each product.shipping_messages}}
+  {{> components/common/alert/alert-info message}}
+{{/each}}
+
+<div>
+  {{!-- Elmasonic Easy R sieve-cleaning specific product view --}}
+  {{> components/products/product-views/sieve-cleaning-product-view settings=../settings schema=true}}
+
+  <nav class="tab-navigation" role="navigation" aria-label="Product sections">
+    <ul>
+      <li><a href="#tab-related">Related Products</a></li>
+      <li><a href="#product-line-description">Product Line Description</a></li>
+      <li><a href="#model-specifications">Model Specifications</a></li>
+      <li><a href="#sieve-models">Elmasonic Easy R Models</a></li>
+    </ul>
+  </nav>
+
+  <div class="related-product-section" id="tab-related">
+    {{> components/products/tabs}}
+  </div>
+
+  <!-- Accordion Container -->
+  <div id="accordion" data-sieve-cleaning-line="true">
+    <!-- Section 1: Product Line Description -->
+    <h3 id="product-line-description">
+      <svg
+        aria-hidden="true"
+        style="
+          width: 20px;
+          height: 20px;
+          vertical-align: middle;
+          margin-right: 8px;
+        "
+      >
+        <use xlink:href="#icon-chevron-right"></use>
+      </svg>
+      Product Line Description
+    </h3>
+    <div>
+      <div class="info-box-container">
+        <div class="info-box">
+          <span aria-hidden="true">⚡</span>
+          <h3>Three Optimized Modes</h3>
+          <p>
+            Easy R round ultrasonic cleaners provide modes for sieve cleaning,
+            solvent degassing, and sample preparation so you can match cleaning
+            power to the task.
+          </p>
+        </div>
+        <div class="info-box">
+          <span aria-hidden="true">📊</span>
+          <h3>Uniform Cavitation</h3>
+          <p>
+            The round tank geometry helps distribute ultrasonic cavitation
+            evenly throughout the cleaning solution, improving sieve-cleaning
+            performance.
+          </p>
+        </div>
+        <div class="info-box">
+          <span aria-hidden="true" style="display:inline-block;vertical-align:middle;">
+            <svg width="140" height="32" viewBox="0 0 140 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="vertical-align:middle;">
+              <rect x="0" y="0" width="140" height="32" rx="6" fill="#222" stroke="#444" stroke-width="2"/>
+              <text x="70" y="22" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="22" fill="#39FF14" font-weight="bold">12:34</text>
+            </svg>
+          </span>
+          <h3>Digital Timer</h3>
+          <p>
+            Digital control panel with timer and operating-mode selection makes
+            it easy to reproduce cleaning cycles for sieves and labware.
+          </p>
+        </div>
+        <div class="info-box">
+          <span aria-hidden="true">🧪</span>
+          <h3>Lab-Friendly Design</h3>
+          <p>
+            Cylindrical tank is sized for standard 8-inch sieves and common lab
+            glassware, making the units ideal for quality-control and
+            analytical labs.
+          </p>
+        </div>
+        <div class="info-box">
+          <span aria-hidden="true">📈</span>
+          <h3>High Ultrasonic Power</h3>
+          <p>
+            High-intensity ultrasound removes both soluble and insoluble
+            particles from mesh screens while protecting delicate sieves.
+          </p>
+        </div>
+        <div class="info-box">
+          <span aria-hidden="true">📃</span>
+          <h3>Documentation &amp; Validation</h3>
+          <p>
+            Pair Easy R sieve cleaners with the Elma documentation set and
+            accessories for IQ/OQ validation in regulated environments.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Section 2: Product Specifications -->
+    <h3 id="model-specifications">
+      <svg
+        aria-hidden="true"
+        style="
+          width: 20px;
+          height: 20px;
+          vertical-align: middle;
+          margin-right: 8px;
+        "
+      >
+        <use xlink:href="#icon-chevron-right"></use>
+      </svg>
+      {{product.title}} Specifications
+    </h3>
+      <div>
+        <div class="table-container">
+          <table>
+            <tbody>
+              <tr>
+                <th scope="row">Total Capacity (gal)</th>
+                <td>{{#each product.custom_fields}}{{#if name '===' 'total_capacity_gal'}}{{value}}{{/if}}{{/each}}</td>
+              </tr>
+              <tr>
+                <th scope="row">Recommended Operating Capacity (gal)</th>
+                <td>{{#each product.custom_fields}}{{#if name '===' 'recommended_capacity_gal'}}{{value}}{{/if}}{{/each}}</td>
+              </tr>
+              {{!-- <tr>
+                <th scope="row">External Dimensions (W × D × H in.)</th>
+                <td>{{#each product.custom_fields}}{{#if name '===' 'external_dimensions_in'}}{{value}}{{/if}}{{/each}}</td>
+              </tr> --}}
+              <tr>
+                <th scope="row">Tank Dimensions (Dia × H in.)</th>
+                <td>{{#each product.custom_fields}}{{#if name '===' 'tank_dimensions_in'}}{{value}}{{/if}}{{/each}}</td>
+              </tr>
+              {{!-- <tr>
+                <th scope="row">Weight (lb)</th>
+                <td>{{#each product.custom_fields}}{{#if name '===' 'weight_lb'}}{{value}}{{/if}}{{/each}}</td>
+              </tr>
+              <tr>
+                <th scope="row">Drain Hose ID (in)</th>
+                <td>{{#each product.custom_fields}}{{#if name '===' 'drain_hose_id_in'}}{{value}}{{/if}}{{/each}}</td>
+              </tr>
+              <tr>
+                <th scope="row">Basket Diameter (in)</th>
+                <td>{{#each product.custom_fields}}{{#if name '===' 'basket_diameter_in'}}{{value}}{{/if}}{{/each}}</td>
+              </tr>
+              <tr>
+                <th scope="row">Basket Load (lb)</th>
+                <td>{{#each product.custom_fields}}{{#if name '===' 'basket_load_lb'}}{{value}}{{/if}}{{/each}}</td>
+              </tr> --}}
+              <tr>
+                <th scope="row">Mains Voltage</th>
+                <td>{{#each product.custom_fields}}{{#if name '===' 'mains_voltage'}}{{value}}{{/if}}{{/each}}</td>
+              </tr>
+              <tr>
+                <th scope="row">Mains Frequency (Hz)</th>
+                <td>{{#each product.custom_fields}}{{#if name '===' 'mains_frequency_hz'}}{{value}}{{/if}}{{/each}}</td>
+              </tr>
+              {{!-- <tr>
+                <th scope="row">Power Consumption Total (W)</th>
+                <td>{{#each product.custom_fields}}{{#if name '===' 'power_total_w'}}{{value}}{{/if}}{{/each}}</td>
+              </tr>
+              <tr>
+                <th scope="row">Ultrasonic Power Effective (W)</th>
+                <td>{{#each product.custom_fields}}{{#if name '===' 'ultrasonic_effective_w'}}{{value}}{{/if}}{{/each}}</td>
+              </tr>
+              <tr>
+                <th scope="row">Ultrasonic Peak Power Max (W)</th>
+                <td>{{#each product.custom_fields}}{{#if name '===' 'ultrasonic_peak_w'}}{{value}}{{/if}}{{/each}}</td>
+              </tr>
+              <tr>
+                <th scope="row">Protection Class</th>
+                <td>{{#each product.custom_fields}}{{#if name '===' 'protection_class'}}{{value}}{{/if}}{{/each}}</td>
+              </tr>
+              <tr>
+                <th scope="row">Sound Pressure Level (dB)</th>
+                <td>{{#each product.custom_fields}}{{#if name '===' 'sound_level_db'}}{{value}}{{/if}}{{/each}}</td>
+              </tr> --}}
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+    <!-- Section 3: Easy R Models Comparison -->
+    <h3 id="sieve-models">
+      <svg
+        aria-hidden="true"
+        style="
+          width: 20px;
+          height: 20px;
+          vertical-align: middle;
+          margin-right: 8px;
+        "
+      >
+        <use xlink:href="#icon-chevron-right"></use>
+      </svg>
+      Elmasonic Easy R Sieve Cleaner Models
+    </h3>
+    <div>
+      <div class="table-container">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Model</th>
+              <th scope="col">Tank Volume (Gallons)</th>
+              <th scope="col">Internal Dimensions (L x W x H in.)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>
+                <a href="/elma-easy-50r-round-ultrasonic-cleaner/">Easy 50R</a>
+              </td>
+              <td>~1</td>
+              <td>Round tank sized for 8-inch sieves</td>
+            </tr>
+            <tr>
+              <td>
+                <a href="/elma-easy-350r-round-ultrasonic-cleaner/">Easy 350R</a>
+              </td>
+              <td>~3</td>
+              <td>Round tank sized for 8-inch sieves</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+</div>
+
+
+      {{{region name="product_below_content"}}}
+
+      {{> components/products/schema}}
+
+</div>

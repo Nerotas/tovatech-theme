@@ -1,3 +1,11 @@
+{{#unless ../is_handler}}
+  <div style="padding:2rem; color:#b00; background:#fff3f3; border:2px solid #b00; text-align:center; font-size:1.2rem;">
+    <strong>Error:</strong> This template is not meant to be accessed directly.<br>
+    Please use <code>UltrasonicCleanerHandler.html</code> as the entry point for all ultrasonic cleaner product pages.
+  </div>
+  {{! Prevent further rendering }}
+  {{return}}
+{{/unless}}
 {{> components/common/breadcrumbs breadcrumbs=breadcrumbs}} {{#each
 product.shipping_messages}} {{> components/common/alert/alert-info message}}
 {{/each}}
@@ -52,8 +60,12 @@ product.shipping_messages}} {{> components/common/alert/alert-info message}}
           </p>
         </div>
         <div class="info-box">
-          <span aria-hidden="true">&#x23F1;</span>
-          <h3>Timer</h3>
+          <span aria-hidden="true" style="display:inline-block;vertical-align:middle;">
+            <svg width="140" height="32" viewBox="0 0 140 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="vertical-align:middle;">
+              <rect x="0" y="0" width="140" height="32" rx="6" fill="#222" stroke="#444" stroke-width="2"/>
+              <text x="70" y="22" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="22" fill="#39FF14" font-weight="bold">12:34</text>
+            </svg>
+          </span>          <h3>Digital Timer</h3>
           <p>
             The digital timer can be set from 1-60 minutes with automatic switch
             off, or for continuous operation with manual switch off. For safety

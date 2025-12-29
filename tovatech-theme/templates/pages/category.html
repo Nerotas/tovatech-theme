@@ -544,7 +544,9 @@ category:
           {{#contains category.name 'Elmasonic Xtra'}}
               {{> components/category/elmasonic-xtra}}
           {{/contains}}
-
+        {{#contains category.name 'Shiraclean'}}
+              {{> components/category/elmasonic-sieve-shiraclean}}
+          {{/contains}}
           {{!-- Custom landing pages for equipment categories --}}
           {{#contains category.name 'Accessories'}}
               {{> components/category/accessories}}

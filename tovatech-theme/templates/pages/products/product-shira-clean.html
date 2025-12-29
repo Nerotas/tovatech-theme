@@ -1,0 +1,258 @@
+{{> components/common/breadcrumbs breadcrumbs=breadcrumbs}} {{#each
+product.shipping_messages}} {{> components/common/alert/alert-info message}}
+{{/each}}
+
+<div>
+  {{!-- ShiraClean-line specific product view --}}
+  {{> components/products/product-views/shira-clean-product-view settings=../settings schema=true}}
+
+  <nav class="tab-navigation" role="navigation" aria-label="Product sections">
+    <ul>
+      <li><a href="#tab-related">Related Products</a></li>
+      <li><a href="#product-line-description">Product Line Description</a></li>
+      <li><a href="#model-specifications">Model Specifications</a></li>
+      <li><a href="#shiraclean-models">ShiraClean Models</a></li>
+    </ul>
+  </nav>
+
+  <div class="related-product-section" id="tab-related">{{> components/products/tabs}}</div>
+
+  <!-- Accordion Container -->
+  <div id="accordion" data-shiraclean-line="true">
+    <!-- Section 1: Product Line Description -->
+    <h3 id="product-line-description">
+      <svg aria-hidden="true" style="width: 20px; height: 20px; vertical-align: middle; margin-right: 8px;">
+        <use xlink:href="#icon-chevron-right"></use>
+      </svg>
+      Product Line Description
+    </h3>
+    <div>
+      <div class="info-box-container">
+        <div class="info-box">
+          <span aria-hidden="true">🧊</span>
+          <h3>Insulated Stainless Steel Tank</h3>
+          <p>Fully insulated tank for energy efficiency and quiet operation.</p>
+        </div>
+        <div class="info-box">
+          <span aria-hidden="true">🎨</span>
+          <h3>Durable Exterior</h3>
+          <p>Hammertone powder coat finish resists corrosion and wear.</p>
+        </div>
+        <div class="info-box">
+          <span aria-hidden="true">🌡️</span>
+          <h3>Digital Temperature Control</h3>
+          <p>Set and monitor cleaning temperature for optimal results.</p>
+        </div>
+        <div class="info-box">
+          <span aria-hidden="true">💧</span>
+          <h3>Low Liquid Level Sensor</h3>
+          <p>Protects heaters and transducers by preventing operation when liquid is too low.</p>
+        </div>
+        <div class="info-box">
+          <span aria-hidden="true">🔊</span>
+          <h3>40 kHz Sweep Frequency</h3>
+          <p>Powerful, uniform cleaning with sweep mode for thorough results.</p>
+        </div>
+        <div class="info-box">
+          <span aria-hidden="true">💡</span>
+          <h3>Illuminated Control Panel</h3>
+          <p>Easy-to-read, intuitive controls for quick setup and operation.</p>
+        </div>
+        <div class="info-box">
+          <span aria-hidden="true" style="display:inline-block;vertical-align:middle;">
+            <svg width="140" height="32" viewBox="0 0 140 32" fill="none" xmlns="http://www.w3.org/2000/svg"
+              aria-hidden="true" style="vertical-align:middle;">
+              <rect x="0" y="0" width="140" height="32" rx="6" fill="#222" stroke="#444" stroke-width="2" />
+              <text x="70" y="22" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="22"
+                fill="#39FF14" font-weight="bold">12:34</text>
+            </svg>
+          </span>
+          <h3>Digital Timer</h3>
+          <p>Precisely control ultrasound duration for repeatable cleaning cycles.</p>
+        </div>
+        <div class="info-box">
+          <span aria-hidden="true">🧴</span>
+          <h3>Advanced Filtration</h3>
+          <p>Dual cartridge filtration for longer solution life.</p>
+        </div>
+        <div class="info-box">
+          <span aria-hidden="true">💦</span>
+          <h3>Weir & Spray Bar</h3>
+          <p>Removes surface oil and particles for cleaner results.</p>
+        </div>
+        <div class="info-box">
+          <span aria-hidden="true">🛡️</span>
+          <h3>Stainless Steel Cover</h3>
+          <p>Hinged lid protects solution and reduces evaporation.</p>
+        </div>
+        <div class="info-box">
+          <span aria-hidden="true">🪜</span>
+          <h3>Bottom Rack</h3>
+          <p>Supports heavy parts and protects tank bottom.</p>
+        </div>
+        <div class="info-box">
+          <span aria-hidden="true">🧰</span>
+          <h3>Stainless Steel Work Area & Plumbing</h3>
+          <p>All wetted parts and plumbing are stainless steel for durability and easy cleaning.</p>
+        </div>
+        <div class="info-box">
+          <span aria-hidden="true">🛞</span>
+          <h3>Casters for Portability</h3>
+          <p>Heavy-duty casters make it easy to move the unit where needed.</p>
+        </div>
+        <div class="info-box">
+          <img
+            src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/2-year-warranty.png"
+            alt="Elma Ultrasonic Cleaners 2-Year Warranty" />
+          <h3>Elma 2 Year Warranty</h3>
+          <p>
+            Elma stands behind their products. All Elma ultrasonic cleaners come
+            with an industry-best 2 year warranty. If the unit malfunctions
+            because of a manufacturing defect, simply call us and we'll repair
+            or replace the unit.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Section 2: Product Specifications -->
+    <h3 id="model-specifications">
+      <svg aria-hidden="true" style="width: 20px; height: 20px; vertical-align: middle; margin-right: 8px;">
+        <use xlink:href="#icon-chevron-right"></use>
+      </svg>
+      {{product.title}} Specifications
+    </h3>
+    <div>
+      <div class="table-container">
+        <table>
+          <tbody>
+            {{#each product.custom_fields}}
+            {{#if name '===' 'model_label'}}
+            <tr>
+              <th>Model</th>
+              <th>{{value}}</th>
+            </tr>
+            {{/if}}
+            {{/each}}
+            {{#each product.custom_fields}}
+            {{#if name '===' 'tank_volume_gal'}}
+            <tr>
+              <td>Tank max. capacity</td>
+              <td>{{value}} gal</td>
+            </tr>
+            {{/if}}
+            {{/each}}
+            {{#each product.custom_fields}}
+            {{#if name '===' 'internal_dimensions_in'}}
+            <tr>
+              <td>Tank internal dimensions L/W/D</td>
+              <td>{{value}} in</td>
+            </tr>
+            {{/if}}
+            {{/each}}
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Section 3: ShiraClean Models Comparison -->
+    <h3 id="shiraclean-models">
+      <svg aria-hidden="true" style="width: 20px; height: 20px; vertical-align: middle; margin-right: 8px;">
+        <use xlink:href="#icon-chevron-right"></use>
+      </svg>
+      ShiraClean Models
+    </h3>
+    <div>
+      <div class="table-container">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Model</th>
+              <th scope="col">Tank Volume (Gallons)</th>
+              <th scope="col">Internal Dimensions (L x W x H in.)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><a href="/shiraclean-25-gal/">Shiraclean 25 gal</a></td>
+              <td>25</td>
+              <td>18 x 18 x 14</td>
+            </tr>
+            <tr>
+              <td><a href="/shiraclean-33-gal/">Shiraclean 33 gal</a></td>
+              <td>33</td>
+              <td>24 x 18 x 14</td>
+            </tr>
+            <tr>
+              <td><a href="/shiraclean-45-gal/">Shiraclean 45 gal</a></td>
+              <td>45</td>
+              <td>34 x 18 x 14</td>
+            </tr>
+            <tr>
+              <td><a href="/shiraclean-86-gal/">Shiraclean 86 gal</a></td>
+              <td>86</td>
+              <td>36 x 24 x 20</td>
+            </tr>
+            <tr>
+              <td><a href="/shiraclean-110-gal/">Shiraclean 110 gal</a></td>
+              <td>110</td>
+              <td>48 x 26 x 20</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <!-- Section 4: Downloads & Resources -->
+    <h3 id="downloads">
+      <svg aria-hidden="true" style="width: 20px; height: 20px; vertical-align: middle; margin-right: 8px;">
+        <use xlink:href="#icon-chevron-right"></use>
+      </svg>
+      Downloads & Resources
+    </h3>
+    <div>
+      {{#each product.custom_fields}}
+      {{#if name '===' 'manual_url'}}
+      <div class="info-box-container">
+        <div class="info-box">
+          <span aria-hidden="true">📖</span>
+          <h3>User Manual</h3>
+          <p>Complete operating instructions, maintenance guidelines, and troubleshooting information.</p>
+
+          <a href="{{value}}" target="_blank" rel="noopener">Download Manual</a>
+
+        </div>
+        {{/if}}
+        {{/each}}
+        {{#each product.custom_fields}}
+        {{#if name '===' 'brochure_url'}}
+        <div class="info-box">
+          <span aria-hidden="true">📄</span>
+          <h3>Product Brochure</h3>
+          <p>Detailed product overview with features, benefits, and application examples.</p>
+
+          <a href="{{value}}" target="_blank" rel="noopener">Download Brochure</a>
+
+        </div>
+        {{/if}}
+        {{/each}}
+        {{#each product.custom_fields}}
+        {{#if name '===' 'spec_sheet_url'}}
+        <div class="info-box">
+          <span aria-hidden="true">📊</span>
+          <h3>Spec Sheet</h3>
+          <p>Technical specifications, dimensions, electrical requirements, and performance data.</p>
+
+          <a href="{{value}}" target="_blank" rel="noopener">Download Spec Sheet</a>
+
+        </div>
+        {{/if}}
+        {{/each}}
+      </div>
+    </div>
+
+  </div>
+
+  {{{region name="product_below_content"}}}
+
+  {{> components/products/schema}}
+</div>
