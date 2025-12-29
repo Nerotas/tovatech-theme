@@ -21,7 +21,9 @@ product.shipping_messages}} {{> components/common/alert/alert-info message}}
   <div id="accordion" data-shiraclean-line="true">
     <!-- Section 1: Product Line Description -->
     <h3 id="product-line-description">
-      <svg aria-hidden="true" style="width: 20px; height: 20px; vertical-align: middle; margin-right: 8px;"><use xlink:href="#icon-chevron-right"></use></svg>
+      <svg aria-hidden="true" style="width: 20px; height: 20px; vertical-align: middle; margin-right: 8px;">
+        <use xlink:href="#icon-chevron-right"></use>
+      </svg>
       Product Line Description
     </h3>
     <div>
@@ -58,9 +60,11 @@ product.shipping_messages}} {{> components/common/alert/alert-info message}}
         </div>
         <div class="info-box">
           <span aria-hidden="true" style="display:inline-block;vertical-align:middle;">
-            <svg width="140" height="32" viewBox="0 0 140 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="vertical-align:middle;">
-              <rect x="0" y="0" width="140" height="32" rx="6" fill="#222" stroke="#444" stroke-width="2"/>
-              <text x="70" y="22" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="22" fill="#39FF14" font-weight="bold">12:34</text>
+            <svg width="140" height="32" viewBox="0 0 140 32" fill="none" xmlns="http://www.w3.org/2000/svg"
+              aria-hidden="true" style="vertical-align:middle;">
+              <rect x="0" y="0" width="140" height="32" rx="6" fill="#222" stroke="#444" stroke-width="2" />
+              <text x="70" y="22" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="22"
+                fill="#39FF14" font-weight="bold">12:34</text>
             </svg>
           </span>
           <h3>Digital Timer</h3>
@@ -99,8 +103,7 @@ product.shipping_messages}} {{> components/common/alert/alert-info message}}
         <div class="info-box">
           <img
             src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/2-year-warranty.png"
-            alt="Elma Ultrasonic Cleaners 2-Year Warranty"
-          />
+            alt="Elma Ultrasonic Cleaners 2-Year Warranty" />
           <h3>Elma 2 Year Warranty</h3>
           <p>
             Elma stands behind their products. All Elma ultrasonic cleaners come
@@ -114,7 +117,9 @@ product.shipping_messages}} {{> components/common/alert/alert-info message}}
 
     <!-- Section 2: Product Specifications -->
     <h3 id="model-specifications">
-      <svg aria-hidden="true" style="width: 20px; height: 20px; vertical-align: middle; margin-right: 8px;"><use xlink:href="#icon-chevron-right"></use></svg>
+      <svg aria-hidden="true" style="width: 20px; height: 20px; vertical-align: middle; margin-right: 8px;">
+        <use xlink:href="#icon-chevron-right"></use>
+      </svg>
       {{product.title}} Specifications
     </h3>
     <div>
@@ -122,19 +127,28 @@ product.shipping_messages}} {{> components/common/alert/alert-info message}}
         <table>
           <tbody>
             {{#each product.custom_fields}}
-              {{#if name '===' 'model_label'}}
-                <tr><th>Model</th><th>{{value}}</th></tr>
-              {{/if}}
+            {{#if name '===' 'model_label'}}
+            <tr>
+              <th>Model</th>
+              <th>{{value}}</th>
+            </tr>
+            {{/if}}
             {{/each}}
             {{#each product.custom_fields}}
-              {{#if name '===' 'tank_volume_gal'}}
-                <tr><td>Tank max. capacity</td><td>{{value}} gal</td></tr>
-              {{/if}}
+            {{#if name '===' 'tank_volume_gal'}}
+            <tr>
+              <td>Tank max. capacity</td>
+              <td>{{value}} gal</td>
+            </tr>
+            {{/if}}
             {{/each}}
             {{#each product.custom_fields}}
-              {{#if name '===' 'internal_dimensions_in'}}
-                <tr><td>Tank internal dimensions L/W/D</td><td>{{value}} in</td></tr>
-              {{/if}}
+            {{#if name '===' 'internal_dimensions_in'}}
+            <tr>
+              <td>Tank internal dimensions L/W/D</td>
+              <td>{{value}} in</td>
+            </tr>
+            {{/if}}
             {{/each}}
           </tbody>
         </table>
@@ -143,7 +157,9 @@ product.shipping_messages}} {{> components/common/alert/alert-info message}}
 
     <!-- Section 3: ShiraClean Models Comparison -->
     <h3 id="shiraclean-models">
-      <svg aria-hidden="true" style="width: 20px; height: 20px; vertical-align: middle; margin-right: 8px;"><use xlink:href="#icon-chevron-right"></use></svg>
+      <svg aria-hidden="true" style="width: 20px; height: 20px; vertical-align: middle; margin-right: 8px;">
+        <use xlink:href="#icon-chevron-right"></use>
+      </svg>
       ShiraClean Models
     </h3>
     <div>
@@ -188,47 +204,55 @@ product.shipping_messages}} {{> components/common/alert/alert-info message}}
     </div>
     <!-- Section 4: Downloads & Resources -->
     <h3 id="downloads">
-      <svg aria-hidden="true" style="width: 20px; height: 20px; vertical-align: middle; margin-right: 8px;"><use xlink:href="#icon-chevron-right"></use></svg>
+      <svg aria-hidden="true" style="width: 20px; height: 20px; vertical-align: middle; margin-right: 8px;">
+        <use xlink:href="#icon-chevron-right"></use>
+      </svg>
       Downloads & Resources
     </h3>
     <div>
+      {{#each product.custom_fields}}
+      {{#if name '===' 'manual_url'}}
       <div class="info-box-container">
         <div class="info-box">
           <span aria-hidden="true">📖</span>
           <h3>User Manual</h3>
           <p>Complete operating instructions, maintenance guidelines, and troubleshooting information.</p>
-            {{#each product.custom_fields}}
-              {{#if name '===' 'manual_url'}}
-                <a href="{{value}}" target="_blank" rel="noopener">Download Manual</a>
-              {{/if}}
-            {{/each}}
+
+          <a href="{{value}}" target="_blank" rel="noopener">Download Manual</a>
+
         </div>
+        {{/if}}
+        {{/each}}
+        {{#each product.custom_fields}}
+        {{#if name '===' 'brochure_url'}}
         <div class="info-box">
           <span aria-hidden="true">📄</span>
           <h3>Product Brochure</h3>
           <p>Detailed product overview with features, benefits, and application examples.</p>
-            {{#each product.custom_fields}}
-              {{#if name '===' 'brochure_url'}}
-                <a href="{{value}}" target="_blank" rel="noopener">Download Brochure</a>
-              {{/if}}
-            {{/each}}
+
+          <a href="{{value}}" target="_blank" rel="noopener">Download Brochure</a>
+
         </div>
+        {{/if}}
+        {{/each}}
+        {{#each product.custom_fields}}
+        {{#if name '===' 'spec_sheet_url'}}
         <div class="info-box">
           <span aria-hidden="true">📊</span>
           <h3>Spec Sheet</h3>
           <p>Technical specifications, dimensions, electrical requirements, and performance data.</p>
-            {{#each product.custom_fields}}
-              {{#if name '===' 'spec_sheet_url'}}
-                <a href="{{value}}" target="_blank" rel="noopener">Download Spec Sheet</a>
-              {{/if}}
-            {{/each}}
+
+          <a href="{{value}}" target="_blank" rel="noopener">Download Spec Sheet</a>
+
         </div>
+        {{/if}}
+        {{/each}}
       </div>
     </div>
 
+  </div>
+
+  {{{region name="product_below_content"}}}
+
+  {{> components/products/schema}}
 </div>
-
-      {{{region name="product_below_content"}}}
-
-      {{> components/products/schema}}
-      </div>
