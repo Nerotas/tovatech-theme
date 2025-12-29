@@ -1,19 +1,27 @@
+{{#unless ../is_handler}}
+  <div style="padding:2rem; color:#b00; background:#fff3f3; border:2px solid #b00; text-align:center; font-size:1.2rem;">
+    <strong>Error:</strong> This template is not meant to be accessed directly.<br>
+    Please use <code>UltrasonicCleanerHandler.html</code> as the entry point for all ultrasonic cleaner product pages.
+  </div>
+  {{! Prevent further rendering }}
+  {{return}}
+{{/unless}}
 {{> components/common/breadcrumbs breadcrumbs=breadcrumbs}} {{#each
 product.shipping_messages}} {{> components/common/alert/alert-info message}}
 {{/each}}
 
 <div>
-    {{!-- ShiraClean-line specific product view --}}
+  {{!-- ShiraClean-line specific product view --}}
   {{> components/products/product-views/shira-clean-product-view settings=../settings schema=true}}
 
-<nav class="tab-navigation" role="navigation" aria-label="Product sections">
+  <nav class="tab-navigation" role="navigation" aria-label="Product sections">
     <ul>
-        <li><a href="#tab-related">Related Products</a></li>
-        <li><a href="#product-line-description">Product Line Description</a></li>
-        <li><a href="#model-specifications">Model Specifications</a></li>
-        <li><a href="#shiraclean-models">ShiraClean Models</a></li>
+      <li><a href="#tab-related">Related Products</a></li>
+      <li><a href="#product-line-description">Product Line Description</a></li>
+      <li><a href="#model-specifications">Model Specifications</a></li>
+      <li><a href="#shiraclean-models">ShiraClean Models</a></li>
     </ul>
-</nav>
+  </nav>
 
   <div class="related-product-section" id="tab-related">{{> components/products/tabs}}</div>
 
@@ -21,54 +29,87 @@ product.shipping_messages}} {{> components/common/alert/alert-info message}}
   <div id="accordion" data-shiraclean-line="true">
     <!-- Section 1: Product Line Description -->
     <h3 id="product-line-description">
-      <svg
-        aria-hidden="true"
-        style="
-          width: 20px;
-          height: 20px;
-          vertical-align: middle;
-          margin-right: 8px;
-        "
-      >
-        <use xlink:href="#icon-chevron-right"></use>
-      </svg>
+      <svg aria-hidden="true" style="width: 20px; height: 20px; vertical-align: middle; margin-right: 8px;"><use xlink:href="#icon-chevron-right"></use></svg>
       Product Line Description
     </h3>
     <div>
       <div class="info-box-container">
         <div class="info-box">
-          <span aria-hidden="true">🏭</span>
-          <h3>High-Capacity Industrial Cleaning</h3>
-          <p>ShiraClean ultrasonic cleaners are designed for demanding industrial and laboratory applications, including removal of chips and coolant, solder flux removal, injection-mold cleaning, and 3-D mold support removal.</p>
+          <span aria-hidden="true">🧊</span>
+          <h3>Insulated Stainless Steel Tank</h3>
+          <p>Fully insulated tank for energy efficiency and quiet operation.</p>
+        </div>
+        <div class="info-box">
+          <span aria-hidden="true">🎨</span>
+          <h3>Durable Exterior</h3>
+          <p>Hammertone powder coat finish resists corrosion and wear.</p>
+        </div>
+        <div class="info-box">
+          <span aria-hidden="true">🌡️</span>
+          <h3>Digital Temperature Control</h3>
+          <p>Set and monitor cleaning temperature for optimal results.</p>
         </div>
         <div class="info-box">
           <span aria-hidden="true">💧</span>
-          <h3>Powerful 40 kHz Ultrasound</h3>
-          <p>Each tank uses 40 kHz Sweep-frequency ultrasound to deliver uniform cleaning performance across the entire bath.</p>
+          <h3>Low Liquid Level Sensor</h3>
+          <p>Protects heaters and transducers by preventing operation when liquid is too low.</p>
         </div>
         <div class="info-box">
-          <span aria-hidden="true">🔄</span>
-          <h3>Filtration with Weir &amp; Spray Bar</h3>
-          <p>Dual cartridge filtration (particle and carbon oil filters) plus a skimming weir and spray bar remove surface oils and particulates, extending bath life and improving results.</p>
+          <span aria-hidden="true">🔊</span>
+          <h3>40 kHz Sweep Frequency</h3>
+          <p>Powerful, uniform cleaning with sweep mode for thorough results.</p>
         </div>
         <div class="info-box">
-          <span aria-hidden="true">⚙️</span>
-          <h3>Digital Controls &amp; Safety</h3>
-          <p>Digital temperature control, low liquid level sensor, and illuminated control panel provide consistent, repeatable operation and safe use.</p>
+          <span aria-hidden="true">💡</span>
+          <h3>Illuminated Control Panel</h3>
+          <p>Easy-to-read, intuitive controls for quick setup and operation.</p>
+        </div>
+        <div class="info-box">
+          <span aria-hidden="true">⏱️</span>
+          <h3>Digital Timer</h3>
+          <p>Precisely control ultrasound duration for repeatable cleaning cycles.</p>
+        </div>
+        <div class="info-box">
+          <span aria-hidden="true">🧴</span>
+          <h3>Advanced Filtration</h3>
+          <p>TVT: dual cartridge | TVU: single cartridge filtration for longer solution life.</p>
+        </div>
+        <div class="info-box">
+          <span aria-hidden="true">💦</span>
+          <h3>Weir & Spray Bar</h3>
+          <p>TVT: standard | TVU: optional. Removes surface oil and particles for cleaner results.</p>
+        </div>
+        <div class="info-box">
+          <span aria-hidden="true">🛡️</span>
+          <h3>Stainless Steel Cover</h3>
+          <p>TVT: hinged | TVU: lift-off. Protects solution and reduces evaporation.</p>
+        </div>
+        <div class="info-box">
+          <span aria-hidden="true">🪜</span>
+          <h3>Bottom Rack</h3>
+          <p>TVT: standard | TVU: optional. Supports heavy parts and protects tank bottom.</p>
+        </div>
+        <div class="info-box">
+          <span aria-hidden="true">🧰</span>
+          <h3>Stainless Steel Work Area & Plumbing</h3>
+          <p>All wetted parts and plumbing are stainless steel for durability and easy cleaning.</p>
         </div>
         <div class="info-box">
           <span aria-hidden="true">🛞</span>
-          <h3>Rugged Construction</h3>
-          <p>Fully insulated stainless steel tank with Hammertone powder-coat exterior, stainless work area and plumbing, and casters for portability.</p>
+          <h3>Casters for Portability</h3>
+          <p>Heavy-duty casters make it easy to move the unit where needed.</p>
         </div>
         <div class="info-box">
           <img
             src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/2-year-warranty.png"
-            alt="Ultrasonic Cleaners 2-Year Warranty"
+            alt="Elma Ultrasonic Cleaners 2-Year Warranty"
           />
-          <h3>Two-Year Warranty</h3>
+          <h3>Elma 2 Year Warranty</h3>
           <p>
-            All ShiraClean units include a two-year parts warranty. If the unit malfunctions because of a manufacturing defect, contact us for repair or replacement.
+            Elma stands behind their products. All Elma ultrasonic cleaners come
+            with an industry-best 2 year warranty. If the unit malfunctions
+            because of a manufacturing defect, simply call us and we'll repair
+            or replace the unit.
           </p>
         </div>
       </div>
@@ -76,17 +117,7 @@ product.shipping_messages}} {{> components/common/alert/alert-info message}}
 
     <!-- Section 2: Product Specifications -->
     <h3 id="model-specifications">
-      <svg
-        aria-hidden="true"
-        style="
-          width: 20px;
-          height: 20px;
-          vertical-align: middle;
-          margin-right: 8px;
-        "
-      >
-        <use xlink:href="#icon-chevron-right"></use>
-      </svg>
+      <svg aria-hidden="true" style="width: 20px; height: 20px; vertical-align: middle; margin-right: 8px;"><use xlink:href="#icon-chevron-right"></use></svg>
       {{product.title}} Specifications
     </h3>
     <div>
@@ -115,17 +146,7 @@ product.shipping_messages}} {{> components/common/alert/alert-info message}}
 
     <!-- Section 3: ShiraClean Models Comparison -->
     <h3 id="shiraclean-models">
-      <svg
-        aria-hidden="true"
-        style="
-          width: 20px;
-          height: 20px;
-          vertical-align: middle;
-          margin-right: 8px;
-        "
-      >
-        <use xlink:href="#icon-chevron-right"></use>
-      </svg>
+      <svg aria-hidden="true" style="width: 20px; height: 20px; vertical-align: middle; margin-right: 8px;"><use xlink:href="#icon-chevron-right"></use></svg>
       ShiraClean Models
     </h3>
     <div>
@@ -168,77 +189,49 @@ product.shipping_messages}} {{> components/common/alert/alert-info message}}
         </table>
       </div>
     </div>
+    <!-- Section 4: Downloads & Resources -->
+    <h3 id="downloads">
+      <svg aria-hidden="true" style="width: 20px; height: 20px; vertical-align: middle; margin-right: 8px;"><use xlink:href="#icon-chevron-right"></use></svg>
+      Downloads & Resources
+    </h3>
+    <div>
+      <div class="info-box-container">
+        <div class="info-box">
+          <span aria-hidden="true">📖</span>
+          <h3>User Manual</h3>
+          <p>Complete operating instructions, maintenance guidelines, and troubleshooting information.</p>
+            {{#each product.custom_fields}}
+              {{#if name '===' 'manual_url'}}
+                <a href="{{value}}" target="_blank" rel="noopener">Download Manual</a>
+              {{/if}}
+            {{/each}}
+        </div>
+        <div class="info-box">
+          <span aria-hidden="true">📄</span>
+          <h3>Product Brochure</h3>
+          <p>Detailed product overview with features, benefits, and application examples.</p>
+            {{#each product.custom_fields}}
+              {{#if name '===' 'brochure_url'}}
+                <a href="{{value}}" target="_blank" rel="noopener">Download Brochure</a>
+              {{/if}}
+            {{/each}}
+        </div>
+        <div class="info-box">
+          <span aria-hidden="true">📊</span>
+          <h3>Spec Sheet</h3>
+          <p>Technical specifications, dimensions, electrical requirements, and performance data.</p>
+            {{#each product.custom_fields}}
+              {{#if name '===' 'spec_sheet_url'}}
+                <a href="{{value}}" target="_blank" rel="noopener">Download Spec Sheet</a>
+              {{/if}}
+            {{/each}}
+        </div>
+      </div>
+    </div>
 
+</div>
 
       {{{region name="product_below_content"}}}
 
       {{> components/products/schema}}
-
-  <!-- Initialize Custom Vanilla Accordion -->
-  <script>
-    (function() {
-        // Custom Accordion - Multiple panels can be open at once
-        class XtraAccordion {
-            constructor(containerId) {
-                this.container = document.getElementById(containerId);
-                if (!this.container) return;
-
-                this.headers = Array.from(this.container.children).filter(el => el.tagName === 'H3');
-                this.panels = [];
-
-                this.headers.forEach((header) => {
-                    let content = header.nextElementSibling;
-                    while (content && content.tagName !== 'DIV') {
-                        content = content.nextElementSibling;
-                    }
-
-                    if (content) {
-                        this.panels.push({
-                            header: header,
-                            content: content,
-                            isOpen: true
-                        });
-
-                        content.style.display = 'block';
-
-                        header.style.cursor = 'pointer';
-                        header.addEventListener('click', (e) => {
-                            const index = this.panels.findIndex(p => p.header === header);
-                            this.togglePanel(index);
-                        });
-                        header.addEventListener('keydown', (e) => {
-                            if (e.key === 'Enter' || e.key === ' ') {
-                                e.preventDefault();
-                                const index = this.panels.findIndex(p => p.header === header);
-                                this.togglePanel(index);
-                            }
-                        });
-                    }
-                });
-            }
-
-            togglePanel(index) {
-                const panel = this.panels[index];
-                if (!panel) return;
-
-                panel.isOpen = !panel.isOpen;
-
-                if (panel.isOpen) {
-                    panel.content.style.display = 'block';
-                } else {
-                    panel.content.style.display = 'none';
-                }
-            }
-        }
-
-        function init() {
-            new XtraAccordion('accordion');
-        }
-
-        if (document.readyState === 'loading') {
-            document.addEventListener('DOMContentLoaded', init);
-        } else {
-            init();
-        }
-    })();
-  </script></div>
+      </div>

@@ -120,15 +120,15 @@
                 <th scope="row">Recommended Operating Capacity (gal)</th>
                 <td>{{#each product.custom_fields}}{{#if name '===' 'recommended_capacity_gal'}}{{value}}{{/if}}{{/each}}</td>
               </tr>
-              <tr>
+              {{!-- <tr>
                 <th scope="row">External Dimensions (W × D × H in.)</th>
                 <td>{{#each product.custom_fields}}{{#if name '===' 'external_dimensions_in'}}{{value}}{{/if}}{{/each}}</td>
-              </tr>
+              </tr> --}}
               <tr>
                 <th scope="row">Tank Dimensions (Dia × H in.)</th>
                 <td>{{#each product.custom_fields}}{{#if name '===' 'tank_dimensions_in'}}{{value}}{{/if}}{{/each}}</td>
               </tr>
-              <tr>
+              {{!-- <tr>
                 <th scope="row">Weight (lb)</th>
                 <td>{{#each product.custom_fields}}{{#if name '===' 'weight_lb'}}{{value}}{{/if}}{{/each}}</td>
               </tr>
@@ -143,7 +143,7 @@
               <tr>
                 <th scope="row">Basket Load (lb)</th>
                 <td>{{#each product.custom_fields}}{{#if name '===' 'basket_load_lb'}}{{value}}{{/if}}{{/each}}</td>
-              </tr>
+              </tr> --}}
               <tr>
                 <th scope="row">Mains Voltage</th>
                 <td>{{#each product.custom_fields}}{{#if name '===' 'mains_voltage'}}{{value}}{{/if}}{{/each}}</td>
@@ -152,7 +152,7 @@
                 <th scope="row">Mains Frequency (Hz)</th>
                 <td>{{#each product.custom_fields}}{{#if name '===' 'mains_frequency_hz'}}{{value}}{{/if}}{{/each}}</td>
               </tr>
-              <tr>
+              {{!-- <tr>
                 <th scope="row">Power Consumption Total (W)</th>
                 <td>{{#each product.custom_fields}}{{#if name '===' 'power_total_w'}}{{value}}{{/if}}{{/each}}</td>
               </tr>
@@ -171,7 +171,7 @@
               <tr>
                 <th scope="row">Sound Pressure Level (dB)</th>
                 <td>{{#each product.custom_fields}}{{#if name '===' 'sound_level_db'}}{{value}}{{/if}}{{/each}}</td>
-              </tr>
+              </tr> --}}
             </tbody>
           </table>
         </div>
@@ -221,77 +221,11 @@
         </table>
       </div>
     </div>
+</div>
 
 
       {{{region name="product_below_content"}}}
 
       {{> components/products/schema}}
 
-  <!-- Initialize Custom Vanilla Accordion -->
-  <script>
-    (function() {
-        // Custom Accordion - Multiple panels can be open at once
-        class XtraAccordion {
-            constructor(containerId) {
-                this.container = document.getElementById(containerId);
-                if (!this.container) return;
-
-                this.headers = Array.from(this.container.children).filter(el => el.tagName === 'H3');
-                this.panels = [];
-
-                this.headers.forEach((header) => {
-                    let content = header.nextElementSibling;
-                    while (content && content.tagName !== 'DIV') {
-                        content = content.nextElementSibling;
-                    }
-
-                    if (content) {
-                        this.panels.push({
-                            header: header,
-                            content: content,
-                            isOpen: true
-                        });
-
-                        content.style.display = 'block';
-
-                        header.style.cursor = 'pointer';
-                        header.addEventListener('click', (e) => {
-                            const index = this.panels.findIndex(p => p.header === header);
-                            this.togglePanel(index);
-                        });
-                        header.addEventListener('keydown', (e) => {
-                            if (e.key === 'Enter' || e.key === ' ') {
-                                e.preventDefault();
-                                const index = this.panels.findIndex(p => p.header === header);
-                                this.togglePanel(index);
-                            }
-                        });
-                    }
-                });
-            }
-
-            togglePanel(index) {
-                const panel = this.panels[index];
-                if (!panel) return;
-
-                panel.isOpen = !panel.isOpen;
-
-                if (panel.isOpen) {
-                    panel.content.style.display = 'block';
-                } else {
-                    panel.content.style.display = 'none';
-                }
-            }
-        }
-
-        function init() {
-            new XtraAccordion('accordion');
-        }
-
-        if (document.readyState === 'loading') {
-            document.addEventListener('DOMContentLoaded', init);
-        } else {
-            init();
-        }
-    })();
-  </script></div>
+</div>
