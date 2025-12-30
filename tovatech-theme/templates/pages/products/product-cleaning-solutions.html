@@ -317,6 +317,9 @@
             border-radius: 4px;
         }
     }
+        /* Accordion affordance */
+    #accordion h3 svg.accordion-chevron {transition: transform 0.2s ease;}
+    #accordion h3.is-open svg.accordion-chevron {transform: rotate(90deg);}
 </style>
 
 <script>
@@ -415,6 +418,13 @@
                     }
 
                     if(content) {
+                        header.classList.add('accordion-header','is-open');
+                        header.setAttribute('tabindex','0');
+                        header.setAttribute('role','button');
+                        header.setAttribute('aria-expanded','true');
+                        const chevron=header.querySelector('svg');
+                        if(chevron) chevron.classList.add('accordion-chevron');
+
                         this.panels.push({
                             header: header,
                             content: content,
@@ -422,6 +432,7 @@
                         });
 
                         content.style.display='block';
+                        content.setAttribute('aria-hidden','false');
                         header.style.cursor='pointer';
 
                         header.addEventListener('click',(e) => {
@@ -445,6 +456,9 @@
 
                 panel.isOpen=!panel.isOpen;
                 panel.content.style.display=panel.isOpen? 'block':'none';
+                panel.content.setAttribute('aria-hidden',panel.isOpen? 'false':'true');
+                panel.header.setAttribute('aria-expanded',panel.isOpen? 'true':'false');
+                panel.header.classList.toggle('is-open',panel.isOpen);
             }
         }
 
