@@ -6,270 +6,348 @@ category:
 ---
 
 <style>
-  /* Elmasonic P layout */
-  .hero {
-    padding: 2rem;
-  }
+    /* Shared Ultrasonic Cleaner Product Line Styles */
 
-  .hero-row {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-around;
-  }
-
-  .hero .col {
-    padding: 10px;
-    flex: 1 1 100%;
-    max-width: 100%;
-  }
-
-  @media (min-width: 768px) {
-    .hero .col {
-      flex: 1 1 50%;
-      max-width: 50%;
+    /* Button Styles */
+    .fl-button {
+        display: block;
+        padding: 8px 16px;
+        text-decoration: none;
+        color: #ffffff !important;
+        background-color: #663399;
+        border-radius: 4px;
+        text-align: center;
+        font-family: Arial, sans-serif;
+        font-size: 12px !important;
+        font-weight: 600;
+        line-height: 1.3;
+        transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.3s;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+        min-height: 36px;
+        min-width: 100px;
+        width: auto;
+        margin: 10px auto 0;
+        border: none;
     }
-  }
 
-  .hero .col p {
-    text-align: justify;
-    text-justify: inter-word;
-  }
+    /* Add inline style for important text on .fl-button */
+    .fl-button[style] {
+        font-size: 12px !important;
+    }
 
-  /* Info boxes */
-  .info-box-container {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-    gap: 1.5rem;
-    justify-content: center;
-    margin: 20px 0;
-  }
+    .fl-button p {
+        color: #ffffff !important;
+        margin: 0;
+        text-align: center;
+    }
 
-  .info-box {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
-    padding: 1.5rem;
-    border-radius: 8px;
-    background-color: #f9f9f9;
-    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-    transition: transform 0.3s, box-shadow 0.3s;
-  }
+    .fl-button:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        background-color: #52297a;
+        color: #ffffff !important;
+        text-decoration: none;
+    }
 
-  .info-box:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.15);
-  }
+    .fl-button:hover p {
+        color: #ffffff !important;
+    }
 
-  .info-box span {
-    font-size: 2.5rem;
-    margin-bottom: 1rem;
-    color: #023373;
-  }
+    .fl-button:focus-visible {
+        outline: 3px solid #ffb300;
+        outline-offset: 2px;
+    }
 
-  .info-box h3 {
-    font-size: 1.75rem;
-    margin: 0.5rem 0;
-    color: #333;
-  }
+    /* Product Line Button Group Styles */
+    h3+.pline-button-group {
+        display: inline-flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        align-items: baseline;
+        margin: 0 0 10px 12px;
+        vertical-align: baseline;
+    }
 
-  .info-box p {
-    font-size: 1rem;
-    line-height: 1.6;
-    color: #555;
-    margin-bottom: 1rem;
-  }
+    .pline-button-group {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin: 15px 0;
+    }
 
-  .info-box img {
-    max-width: 150px;
-    height: auto;
-    margin-bottom: 1rem;
-  }
+    .pline-button-group a {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 8px 16px;
+        text-decoration: none;
+        color: #ffffff;
+        background-color: #023373;
+        border-radius: 16px;
+        text-align: center;
+        font-family: Arial, sans-serif;
+        font-size: 14px;
+        line-height: 1.4;
+        transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.3s ease;
+        box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+        min-height: 44px;
+        min-width: 44px;
+        border: 2px solid transparent;
+    }
 
-  @media (min-width: 768px) {
+    .pline-button-group a:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+        background-color: #0D5F4A;
+        color: #ffffff;
+    }
+
+    .pline-button-group a.active,
+    .pline-button-group a[aria-current="page"] {
+        background-color: #0A4D3C;
+        border-color: #0D5F4A;
+        font-weight: bold;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+    }
+
+    .pline-button-group a:focus-visible {
+        outline: 3px solid #ffb300;
+        outline-offset: 2px;
+    }
+
+    /* Table styling */
+    .desc_table {
+        margin: 20px 0;
+    }
+
+    .desc_table ul {
+        list-style-type: disc;
+        padding-left: 20px;
+        line-height: 1.8;
+        margin: 15px 0;
+    }
+
+    .desc_table ul li {
+        margin-bottom: 8px;
+        color: #333;
+    }
+
+    /* Hide product option elements */
+    [data-product-option-change] {
+        display: none !important;
+    }
+
+    .line-item-details.custom-fields {
+        display: none !important;
+    }
+
+    [data-product-option-change][aria-hidden="true"],
+    .line-item-details.custom-fields[aria-hidden="true"] {
+        pointer-events: none;
+        user-select: none;
+    }
+
+    /* Info Box Grid */
+    .info-box-container {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 1.5rem;
+        justify-content: center;
+        margin: 20px 0;
+    }
+
+    .info-box {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 1.5rem;
+        border-radius: 8px;
+        background-color: #f9f9f9;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .info-box:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 6px 10px rgba(0, 0, 0, 0.15);
+    }
+
     .info-box span {
-      font-size: 3rem;
+        font-size: 2.5rem;
+        margin-bottom: 1rem;
+        color: #023373;
     }
 
     .info-box h3 {
-      font-size: 2rem;
+        font-size: 1.75rem;
+        margin: 0.5rem 0;
+        color: #333;
     }
 
     .info-box p {
-      font-size: 1.125rem;
+        font-size: 1rem;
+        line-height: 1.6;
+        color: #555;
+        margin-bottom: 1rem;
     }
-  }
 
-  /* Tables */
-  .table-container {
-    margin: 20px 0;
-    overflow-x: auto;
-  }
+    .info-box img {
+        max-width: 150px;
+        height: auto;
+        margin-bottom: 1rem;
+    }
 
-  .table-container table {
-    width: 100%;
-    border-collapse: collapse;
-    font-family: Arial, sans-serif;
-    background-color: #fff;
-  }
+    /* Table Styles */
+    .table-container {
+        margin: 20px 0;
+        overflow-x: auto;
+    }
 
-  .table-container caption {
-    font-weight: bold;
-    font-size: 1.1em;
-    margin-bottom: 10px;
-    text-align: left;
-    color: #333;
-  }
+    .table-container table {
+        width: 100%;
+        border-collapse: collapse;
+        font-family: Arial, sans-serif;
+        background-color: #fff;
+    }
 
-  .table-container th,
-  .table-container td {
-    border: 1px solid #ddd;
-    padding: 12px;
-    text-align: left;
-  }
+    .table-container caption {
+        font-weight: bold;
+        font-size: 1.1em;
+        margin-bottom: 10px;
+        text-align: left;
+        color: #333;
+    }
 
-  /* Accordion affordance */
-  #accordion h3 svg.accordion-chevron {transition: transform 0.2s ease;}
-  #accordion h3.is-open svg.accordion-chevron {transform: rotate(90deg);}
+    .table-container th,
+    .table-container td {
+        border: 1px solid #ddd;
+        padding: 12px;
+        text-align: left;
+    }
 
-  .table-container th {
-    background-color: #023373;
-    color: #ffffff;
-    font-weight: bold;
-  }
+    .table-container th {
+        background-color: #023373;
+        color: #ffffff;
+        font-weight: bold;
+    }
 
-  .table-container tr:nth-child(even) {
-    background-color: #f9f9f9;
-  }
+    .table-container tr:nth-child(even) {
+        background-color: #f9f9f9;
+    }
 
-  .table-container tr:hover {
-    background-color: #f1f1f1;
-  }
+    .table-container tr:hover {
+        background-color: #f1f1f1;
+    }
 
-  /* Buttons */
-  .fl-button {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    padding: 8px 12px;
-    text-decoration: none;
-    color: #ffffff;
-    background-color: #023373;
-    border-radius: 16px;
-    text-align: center;
-    font-family: Arial, sans-serif;
-    font-size: 12px;
-    line-height: 1.2;
-    transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.3s;
-    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
-    min-height: 40px;
-    min-width: 44px;
-    width: fit-content;
-    margin: 0 auto 12px;
-    border: 0;
-  }
+    /* Tab Navigation */
+    .tab-navigation {
+        margin: 20px 0;
+        border-bottom: 2px solid #e0e0e0;
+        background-color: transparent;
+    }
 
-  /* Ultrasonic cleaners subcategory tiles */
-  .uc-subcat-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-    gap: 1rem;
-    margin: 1.5rem 0 2rem;
-  }
-  .uc-subcat-card {
-    border: 1px solid #e2e2e2;
-    border-radius: 8px;
-    background: #fafafa;
-    padding: 1rem 1.25rem;
-    text-decoration: none;
-    color: inherit;
-    display: block;
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
-  }
-  .uc-subcat-card:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
-  }
-  .uc-subcat-card h3 {
-    margin: 0 0 0.25rem;
-    font-size: 1.1rem;
-  }
+    .tab-navigation ul {
+        list-style-type: none;
+        padding: 0;
+        margin: 0;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
 
-  /* Accessories subcategory tiles */
-  .acc-subcat-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-    gap: 1rem;
-    margin: 1.5rem 0 2rem;
-  }
-  .acc-subcat-card {
-    border: 1px solid #e2e2e2;
-    border-radius: 8px;
-    background: #fafafa;
-    padding: 1rem 1.25rem;
-    text-decoration: none;
-    color: inherit;
-    display: block;
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
-  }
-  .acc-subcat-card:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
-  }
-  .acc-subcat-card h3 {
-    margin: 0 0 0.25rem;
-    font-size: 1.1rem;
-  }
+    .tab-navigation li {
+        margin: 0;
+    }
 
-  .fl-button:hover {
-    transform: translateY(-1px);
-    box-shadow: 0 3px 5px rgba(0, 0, 0, 0.15);
-    background-color: #0D5F4A;
-    color: #ffffff;
-  }
+    .tab-navigation a {
+        display: inline-block;
+        text-decoration: none;
+        color: #023373;
+        font-weight: 500;
+        padding: 10px 15px;
+        border-radius: 4px 4px 0 0;
+        transition: background-color 0.3s ease, color 0.3s ease;
+        border: 1px solid transparent;
+    }
 
-  .fl-button:focus-visible {
-    outline: 3px solid #ffb300;
-    outline-offset: 2px;
-  }
+    .tab-navigation a:hover {
+        background-color: #f0f0f0;
+        color: #0D5F4A;
+    }
 
-  .fl-button p {
-    color: #ffffff;
-    margin: 0;
-    text-align: center;
-  }
+    .tab-navigation a[aria-current="true"],
+    .tab-navigation a.active {
+        background-color: #023373;
+        color: #ffffff;
+        font-weight: bold;
+        border-bottom: 2px solid #0D5F4A;
+    }
 
-  /* Hide product option elements when this block is used on product pages */
-  [data-product-option-change],
-  .line-item-details.custom-fields {
-    display: none !important;
-  }
+    .tab-navigation a:focus-visible {
+        outline: 3px solid #ffb300;
+        outline-offset: 2px;
+    }
 
-  [data-product-option-change][aria-hidden="true"],
-  .line-item-details.custom-fields[aria-hidden="true"] {
-    pointer-events: none;
-    user-select: none;
-  }
+    @media (min-width: 768px) {
+        .info-box span {
+            font-size: 3rem;
+        }
+
+        .info-box h3 {
+            font-size: 2rem;
+        }
+
+        .info-box p {
+            font-size: 1.125rem;
+        }
+    }
+
+    @media (max-width: 768px) {
+        .pline-button-group {
+            justify-content: center;
+        }
+
+        h3+.pline-button-group {
+            margin-left: 0;
+            display: flex;
+        }
+
+        .tab-navigation ul {
+            flex-direction: column;
+            align-items: stretch;
+        }
+
+        .tab-navigation a {
+            text-align: center;
+            border-radius: 4px;
+        }
+    }
+
+    /* Accordion affordance */
+    #accordion h3 svg.accordion-chevron {transition: transform 0.2s ease;}
+    #accordion h3.is-open svg.accordion-chevron {transform: rotate(90deg);}
 </style>
 
 <script>
     // Shared scroll-to-accordion functionality with event delegation for SEO
-    function scrollToAccordion(id, event) {
+    function scrollToAccordion(id,event) {
         if(event) {
             event.preventDefault();
         }
-        const element = document.getElementById(id);
+        const element=document.getElementById(id);
         if(element) {
-            element.scrollIntoView({behavior: 'smooth', block: 'start'});
+            element.scrollIntoView({behavior: 'smooth',block: 'start'});
 
-            const nav = document.querySelector('.tab-navigation');
+            const nav=document.querySelector('.tab-navigation');
             if(nav) {
                 nav.querySelectorAll('a[href^="#"]').forEach(a => a.removeAttribute('aria-current'));
-                const activeLink = nav.querySelector(`a[href="#${CSS.escape(id)}"]`);
+                const activeLink=nav.querySelector(`a[href="#${CSS.escape(id)}"]`);
                 if(activeLink) activeLink.setAttribute('aria-current','true');
             }
 
-            const header = element.querySelector('.accordion-header');
+            const header=element.querySelector('.accordion-header');
             if(header) {
                 header.setAttribute('tabindex','0');
                 header.focus({preventScroll: true});
@@ -281,30 +359,30 @@ category:
     }
 
     // Set up event listeners for tab navigation links
-    document.addEventListener('DOMContentLoaded', () => {
-        const nav = document.querySelector('.tab-navigation');
+    document.addEventListener('DOMContentLoaded',() => {
+        const nav=document.querySelector('.tab-navigation');
         if(nav) {
-            nav.addEventListener('click', (e) => {
-                const link = e.target.closest('a[href^="#"]');
+            nav.addEventListener('click',(e) => {
+                const link=e.target.closest('a[href^="#"]');
                 if(link) {
-                    const id = link.getAttribute('href').substring(1);
-                    scrollToAccordion(id, e);
+                    const id=link.getAttribute('href').substring(1);
+                    scrollToAccordion(id,e);
                 }
             });
         }
     });
 
     // Active button state and option hiding
-    document.addEventListener("DOMContentLoaded", () => {
-        const currentPage = window.location.pathname;
-        const buttons = document.querySelectorAll(".pline-button-group a");
+    document.addEventListener("DOMContentLoaded",() => {
+        const currentPage=window.location.pathname;
+        const buttons=document.querySelectorAll(".pline-button-group a");
 
         buttons.forEach(button => {
-            const buttonPath = button.getAttribute("href").replace(/^\/|\/$/g, '');
-            const pagePath = currentPage.replace(/^\/|\/$/g, '');
-            if(buttonPath === pagePath) {
+            const buttonPath=button.getAttribute("href").replace(/^\/|\/$/g,'');
+            const pagePath=currentPage.replace(/^\/|\/$/g,'');
+            if(buttonPath===pagePath) {
                 button.classList.add("active");
-                button.setAttribute('aria-current', 'page');
+                button.setAttribute('aria-current','page');
             } else {
                 button.classList.remove("active");
                 button.removeAttribute('aria-current');
@@ -312,21 +390,21 @@ category:
         });
 
         // Hide product options and custom fields
-        const optionContainer = document.querySelector('[data-product-option-change]');
+        const optionContainer=document.querySelector('[data-product-option-change]');
         if(optionContainer) {
-            optionContainer.setAttribute('aria-hidden', 'true');
-            optionContainer.setAttribute('inert', '');
+            optionContainer.setAttribute('aria-hidden','true');
+            optionContainer.setAttribute('inert','');
             optionContainer.querySelectorAll('input,button,select,a,textarea').forEach(el => {
-                el.setAttribute('tabindex', '-1');
+                el.setAttribute('tabindex','-1');
             });
         }
 
-        const customFields = document.querySelector('.line-item-details.custom-fields');
+        const customFields=document.querySelector('.line-item-details.custom-fields');
         if(customFields) {
-            customFields.setAttribute('aria-hidden', 'true');
-            customFields.setAttribute('inert', '');
+            customFields.setAttribute('aria-hidden','true');
+            customFields.setAttribute('inert','');
             customFields.querySelectorAll('input,button,select,a,textarea').forEach(el => {
-                el.setAttribute('tabindex', '-1');
+                el.setAttribute('tabindex','-1');
             });
         }
     });
@@ -334,78 +412,75 @@ category:
     // Shared accordion initialization
     (function() {
         class UltrasonicAccordion {
-          constructor(containerId) {
-            this.container = document.getElementById(containerId);
-            if (!this.container) return;
+            constructor(containerId) {
+                this.container=document.getElementById(containerId);
+                if(!this.container) return;
 
-            this.headers = Array.from(this.container.children).filter(el => el.tagName === 'H3');
-            this.panels = [];
+                this.headers=Array.from(this.container.children).filter(el => el.tagName==='H3');
+                this.panels=[];
 
-            this.headers.forEach((header) => {
-              let content = header.nextElementSibling;
-              while (content && content.tagName !== 'DIV') {
-                content = content.nextElementSibling;
-              }
+                this.headers.forEach((header) => {
+                    let content=header.nextElementSibling;
+                    while(content&&content.tagName!=='DIV') {
+                        content=content.nextElementSibling;
+                    }
 
-              if (content) {
-                this.panels.push({
-                  header: header,
-                  content: content,
-                  isOpen: true
+                    if(content) {
+                        header.classList.add('accordion-header','is-open');
+                        header.setAttribute('tabindex','0');
+                        header.setAttribute('role','button');
+                        header.setAttribute('aria-expanded','true');
+                        const chevron=header.querySelector('svg');
+                        if(chevron) chevron.classList.add('accordion-chevron');
+
+                        this.panels.push({
+                            header: header,
+                            content: content,
+                            isOpen: true
+                        });
+
+                        content.style.display='block';
+                        content.setAttribute('aria-hidden','false');
+                        header.style.cursor='pointer';
+
+                        header.addEventListener('click',(e) => {
+                            const index=this.panels.findIndex(p => p.header===header);
+                            this.togglePanel(index);
+                        });
+                        header.addEventListener('keydown',(e) => {
+                            if(e.key==='Enter'||e.key===' ') {
+                                e.preventDefault();
+                                const index=this.panels.findIndex(p => p.header===header);
+                                this.togglePanel(index);
+                            }
+                        });
+                    }
                 });
+            }
 
-                content.style.display = 'block';
-                content.setAttribute('aria-hidden', 'false');
-                header.style.cursor = 'pointer';
-                header.classList.add('accordion-header', 'is-open');
-                header.setAttribute('role', 'button');
-                header.setAttribute('aria-expanded', 'true');
-                header.setAttribute('tabindex', '0');
+            togglePanel(index) {
+                const panel=this.panels[index];
+                if(!panel) return;
 
-                const chevron = header.querySelector('svg');
-                if (chevron) {
-                  chevron.classList.add('accordion-chevron');
-                }
-
-                header.addEventListener('click', () => {
-                  const index = this.panels.findIndex(p => p.header === header);
-                  this.togglePanel(index);
-                });
-                header.addEventListener('keydown', (e) => {
-                  if (e.key === 'Enter' || e.key === ' ') {
-                    e.preventDefault();
-                    const index = this.panels.findIndex(p => p.header === header);
-                    this.togglePanel(index);
-                  }
-                });
-              }
-            });
-          }
-
-          togglePanel(index) {
-            const panel = this.panels[index];
-            if (!panel) return;
-
-            panel.isOpen = !panel.isOpen;
-            panel.content.style.display = panel.isOpen ? 'block' : 'none';
-            panel.content.setAttribute('aria-hidden', panel.isOpen ? 'false' : 'true');
-            panel.header.setAttribute('aria-expanded', panel.isOpen ? 'true' : 'false');
-            panel.header.classList.toggle('is-open', panel.isOpen);
-          }
+                panel.isOpen=!panel.isOpen;
+                panel.content.style.display=panel.isOpen? 'block':'none';
+                panel.content.setAttribute('aria-hidden',panel.isOpen? 'false':'true');
+                panel.header.setAttribute('aria-expanded',panel.isOpen? 'true':'false');
+                panel.header.classList.toggle('is-open',panel.isOpen);
+            }
         }
 
         function init() {
             new UltrasonicAccordion('accordion');
         }
 
-        if (document.readyState === 'loading') {
-            document.addEventListener('DOMContentLoaded', init);
+        if(document.readyState==='loading') {
+            document.addEventListener('DOMContentLoaded',init);
         } else {
             init();
         }
     })();
 </script>
-
 
 
 {{inject "categoryProductsPerPage" theme_settings.categorypage_products_per_page}}
