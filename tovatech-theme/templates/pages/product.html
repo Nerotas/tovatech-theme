@@ -15,9 +15,14 @@ product:
     {{!-- Route ultrasonic cleaners through a dedicated handler to minimize branching here --}}
     {{#contains product.category 'Ultrasonic Cleaners'}}
         {{> pages/products/UltrasonicCleanerHandler}}
-    {{else}}
-        {{> pages/products/default-product}}
+                    {{else}}
+
+        {{#contains product.category 'Ultrasonic Cleaners/Chemicals'}}
+            {{> pages/products/product-cleaning-solutions}}
+            {{else}}
+                {{> pages/products/default-product}}
     {{/contains}}
+{{/contains}}
 
 {{/partial}}
 {{> layout/product}}
