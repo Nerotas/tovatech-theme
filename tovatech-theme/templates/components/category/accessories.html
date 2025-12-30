@@ -1,78 +1,220 @@
-<div class="acc-hero" style="background: linear-gradient(135deg, #1a365d 0%, #2c5282 100%); color: white; padding: 3rem 2rem; text-align: center; margin-bottom: 3rem;">
-  <h1 style="font-size: 2.5rem; margin: 0 0 1rem 0; color: white;">Accessories for Ultrasonic Cleaners</h1>
-  <p style="font-size: 1.1rem; margin: 0; opacity: 0.95; color: white;">Parts positioning, bath maintenance, and support equipment to optimize your ultrasonic cleaning operations</p>
-</div>
+<style>
+  .acc-shell {max-width: 1200px; margin: 0 auto; padding: 0 1.5rem 3rem; color: #1f2933;}
+  .acc-hero {background: linear-gradient(135deg, #1a365d 0%, #2c5282 100%); color: #fff; padding: 3rem 1.5rem; text-align: center; border-radius: 10px; margin: 0 0 2rem;}
+  .acc-hero h1 {margin: 0 0 0.75rem; font-size: 2.4rem; line-height: 1.1;}
+  .acc-hero p {margin: 0; font-size: 1.05rem; opacity: 0.95;}
+  .acc-section {margin: 0 0 2.5rem;}
+  .acc-section h2 {font-size: 1.8rem; margin: 0 0 1rem; color: #1a365d; text-align: center;}
+  .acc-lead {font-size: 1.05rem; line-height: 1.65; text-align: center; margin: 0 auto; max-width: 900px;}
+  .acc-grid {display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem;}
+  .acc-card {background: #f8f9fb; border: 1px solid #e3e8ef; border-radius: 8px; padding: 1.25rem; box-shadow: 0 4px 10px rgba(0,0,0,0.04);}
+  .acc-card h3 {margin: 0 0 0.5rem; font-size: 1.15rem; color: #1a365d;}
+  .acc-card p {margin: 0 0 0.75rem; line-height: 1.55;}
+  .acc-card ul {margin: 0; padding-left: 1.1rem; color: #425466; line-height: 1.55; font-size: 0.95rem;}
+  .acc-band {background: #f1f5f9; border-radius: 10px; padding: 1.75rem; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); align-items: start;}
+  .acc-band h3 {margin: 0 0 0.35rem; color: #1a365d;}
+  .acc-faq {margin-top: 2rem;}
+  .acc-faq h3 {margin: 0 0 0.4rem; font-size: 1.05rem; color: #1a365d;}
+  .acc-faq p {margin: 0 0 0.75rem; color: #425466; line-height: 1.55;}
+  @media (max-width: 640px) {
+    .acc-hero h1 {font-size: 2rem;}
+    .acc-card {padding: 1rem;}
+  }
+</style>
 
-<div class="acc-intro" style="max-width: 1200px; margin: 0 auto 3rem; padding: 0 2rem; text-align: center;">
-  <p style="font-size: 1.05rem; line-height: 1.6; color: #333;"><strong>The effectiveness of ultrasonic cleaning depends on proper parts positioning and bath maintenance.</strong> Tovatech stocks a comprehensive selection of baskets, pins, dividers, trays, holders, cooling coils, filtration units, and noise reduction equipment to improve cleaning results, lower operating costs, and protect your investment.</p>
-</div>
+<div class="acc-shell">
+  {{!-- <div class="acc-hero">
+    <h1 style="color:white">Accessories for Ultrasonic Cleaners</h1>
+    <p>Parts positioning, bath protection, and bath-life tools to keep your cleaning reliable and efficient.</p>
+  </div>
 
-<div class="acc-modular-baskets" style="max-width: 1200px; margin: 0 auto 3rem; padding: 0 2rem;">
-  <h2 style="font-size: 1.8rem; margin-bottom: 2rem; text-align: center; color: #1a365d;">New Modular Baskets & Pins</h2>
-  <div style="background: #f8f9fa; padding: 2rem; border-radius: 6px;">
-    <p style="color: #333; line-height: 1.6; margin: 0 0 1.5rem 0;"><strong>Elma's new modular baskets feature punched patterns on base and side walls</strong> that accommodate various pins for unlimited positioning flexibility. Each item can be individually secured—whether bulky industrial parts, laboratory glassware, small watch components, or jewelry.</p>
+  <div class="acc-section">
+    <p class="acc-lead"><strong>The right accessories extend tank life and improve results.</strong> Secure parts, protect stainless tanks from aggressive chemistries, and maintain bath performance with clamps, inserts, filtration, cooling, and noise control solutions.</p>
+  </div> --}}
 
-    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem;">
-      <div>
-        <h3 style="color: #2c5282; margin-top: 0;">Flexibility & Efficiency</h3>
-        <ul style="color: #555; line-height: 1.8; font-size: 0.95rem;">
-          <li>Position items exactly as needed for optimal cleaning</li>
-          <li>Maximize objects in basket—no wasted space</li>
-          <li>Ensure perfect placement for better results</li>
-          <li>Save water, chemicals, energy, and time</li>
+  <div class="acc-section">
+    <h2>Shop by accessory type</h2>
+    <div class="acc-grid">
+      <div class="acc-card">
+        <h3>Baskets & Pins</h3>
+        <p>Modular and mesh baskets with pins/dividers for precise part placement.</p>
+        <a href="/ultrasonic-cleaners/accessories/baskets-pins/">View baskets & pins</a>
+      </div>
+      <div class="acc-card">
+        <h3>Flask Clamps & Holders</h3>
+        <p>Secure glassware and small parts to keep them off tank walls.</p>
+        <a href="/ultrasonic-cleaners/accessories/flask-clamps/">View clamps & holders</a>
+      </div>
+      <div class="acc-card">
+        <h3>Inserts & Acid-Resistant Tubs</h3>
+        <p>Protect stainless tanks when running aggressive chemistries or solvents.</p>
+        <a href="/ultrasonic-cleaners/accessories/inserts-tubs/">View inserts & tubs</a>
+      </div>
+      <div class="acc-card">
+        <h3>Filtration & Cooling</h3>
+        <p>Filtration, skimmers, and cooling coils to extend bath life and control heat.</p>
+        <a href="/ultrasonic-cleaners/accessories/filtration-cooling/">View filtration & cooling</a>
+      </div>
+      <div class="acc-card">
+        <h3>Noise Reduction</h3>
+        <p>Noise housings and enclosures to reduce audible output in shared spaces.</p>
+        <a href="/ultrasonic-cleaners/accessories/noise-reduction/">View noise solutions</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="acc-section">
+    <h2>Featured accessories</h2>
+    <div class="acc-grid">
+      <div class="acc-card">
+        <h3>Flask clamps (501000 mL)</h3>
+        <p>Secure Erlenmeyer flasks to mesh baskets for lab cleaning and sample prep.</p>
+        <ul>
+          <li>Stops rattling and breakage; keeps parts off tank walls.</li>
+          <li>Sizes: <a href="/search.php?search_query=100+7553">50 mL</a>, <a href="/search.php?search_query=100+7555">250 mL</a>, <a href="/search.php?search_query=100+7557">500 mL</a>, <a href="/search.php?search_query=100+7558">1000 mL</a>.</li>
+          <li>Use with modular baskets or solid side/mesh-bottom baskets.</li>
         </ul>
       </div>
-      <div>
-        <h3 style="color: #2c5282; margin-top: 0;">Customization Options</h3>
-        <ul style="color: #555; line-height: 1.8; font-size: 0.95rem;">
-          <li><strong>Elma Modular Basket:</strong> Punched pattern base</li>
-          <li><strong>Elma Pins & Holders:</strong> Individual positioning</li>
-          <li><strong>Dividers:</strong> Partition baskets or adjust depth</li>
-          <li>Mix and match for your specific needs</li>
+      <div class="acc-card">
+        <h3>Acid-resistant tubs</h3>
+        <p>Protect stainless tanks when using strong mineral acids or certain solvents.</p>
+        <ul>
+          <li>Sizes for 30/40/60, 100/120, 180, and 300 tanks.</li>
+          <li>Check fit: <a href="/search.php?search_query=207+089+0000">30/40/60</a>, <a href="/search.php?search_query=207+090+0000">100/120</a>, <a href="/search.php?search_query=207+091+0000">180</a>, <a href="/search.php?search_query=200+000+8000">300</a>.</li>
+          <li>Helps meet safety guidance for acid and solvent handling.</li>
+        </ul>
+      </div>
+      <div class="acc-card">
+        <h3>Positioning & holders</h3>
+        <p>Beaker holders, test tube racks, hooks, pins, and dividers to set parts precisely.</p>
+        <ul>
+          <li>Prevents parts shadowing and improves cavitation reach.</li>
+          <li>Mix pins and dividers with modular baskets for custom layouts.</li>
+          <li><a href="/search.php?search_query=beaker+holder">Find beaker holders</a> and <a href="/search.php?search_query=pin+holder">pins/dividers</a>.</li>
+        </ul>
+      </div>
+      <div class="acc-card">
+        <h3>Filtration, cooling, noise control</h3>
+        <p>Extend bath life, manage heat, and lower noise for operator comfort.</p>
+        <ul>
+          <li><a href="/search.php?search_query=filtration">Filtration/oil skimmers</a> for long-running baths.</li>
+          <li><a href="/search.php?search_query=cooling+coil">Cooling coils</a> to manage temperature rise.</li>
+          <li><a href="/search.php?search_query=mutebox">Noise housings</a> to reduce audible output.</li>
         </ul>
       </div>
     </div>
   </div>
+
+  <div class="acc-section">
+    <h2>Choose by application</h2>
+    <div class="acc-grid">
+      <div class="acc-card">
+        <h3>Lab and life sciences</h3>
+        <ul>
+          <li>Flask clamps and beaker holders for glassware security.</li>
+          <li>Neutral or acid-resistant inserts when using specialty chemistries.</li>
+          <li>Fine mesh baskets for small parts and samples.</li>
+        </ul>
+      </div>
+      <div class="acc-card">
+        <h3>Industrial and MRO</h3>
+        <ul>
+          <li>Modular baskets with pins to position heavy or odd shapes.</li>
+          <li>Filtration and oil skimming to keep baths productive.</li>
+          <li>Cooling coils to control bath temperature on long cycles.</li>
+        </ul>
+      </div>
+      <div class="acc-card">
+        <h3>Jewelry, watch, optics</h3>
+        <ul>
+          <li>Small mesh baskets and holders to prevent loss of tiny items.</li>
+          <li>Noise reduction housings for front-of-house or retail settings.</li>
+          <li>Low-foam accessories for clear baths and easy inspection.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="acc-section">
+    <div class="acc-band">
+      <div>
+        <h3>Extend bath life</h3>
+        <p>Filtration and skimming reduce chemistry costs and downtime between bath changes.</p>
+      </div>
+      <div>
+        <h3>Protect your tank</h3>
+        <p>Use inserts or tubs whenever chemistries are not stainless-safe; keep parts off walls.</p>
+      </div>
+      <div>
+        <h3>Improve results</h3>
+        <p>Correct positioning eliminates dead zones and ensures even cavitation across parts.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="acc-section acc-faq" id="accessories-faq">
+    <h2>Accessory FAQs</h2>
+    <div class="acc-grid">
+      <div class="acc-card">
+        <h3>Do I need an acid-resistant tub?</h3>
+        <p>Use one whenever your chemistry is not stainless-safe or when handling strong mineral acids. Size the tub to your tank family (30/40/60, 100/120, 180, 300).</p>
+      </div>
+      <div class="acc-card">
+        <h3>How do I size flask clamps?</h3>
+        <p>Match clamp volume to the flask (50, 250, 500, 1000 mL) and mount to a mesh-bottom basket so glass never touches tank walls.</p>
+      </div>
+      <div class="acc-card">
+        <h3>When should I add filtration?</h3>
+        <p>Add filtration or skimming for oily or particulate-heavy loads, or any production process running multiple cycles per day.</p>
+      </div>
+      <div class="acc-card">
+        <h3>How can I reduce noise?</h3>
+        <p>Noise housings (Mutebox) cut audible output and include ventilation to manage moisture; good for retail, lab, or shared spaces.</p>
+      </div>
+    </div>
+  </div>
+
+  {{> components/category/cta-section bgColor="#2c5282" heading="Need Help Selecting the Right Accessories?" description="Tell us your tank size, chemistry, and parts. We will recommend the right clamps, inserts, filtration, and noise control." ctaText="Get Expert Advice" ctaLink="/contact-us/"}}
 </div>
 
-<div class="acc-categories" style="max-width: 1200px; margin: 0 auto 3rem; padding: 0 2rem;">
-  <h2 style="font-size: 1.8rem; margin-bottom: 2rem; text-align: center; color: #1a365d;">Accessory Categories & Applications</h2>
-
-  <div style="margin-bottom: 2.5rem;">
-    <h3 style="color: #2c5282; font-size: 1.2rem; margin-bottom: 0.8rem;">Baskets & Mesh Containers</h3>
-    <p style="color: #555; line-height: 1.6;">Baskets are universally used in ultrasonic cleaning tanks to hold parts separate from tank walls. Several configurations available: Elma modular baskets with pins for flexible positioning, solid side/mesh bottom designs, and cylindrical fine mesh baskets for very small parts that fit inside beakers.</p>
-  </div>
-
-  <div style="margin-bottom: 2.5rem;">
-    <h3 style="color: #2c5282; font-size: 1.2rem; margin-bottom: 0.8rem;">Trays & Solution Containers</h3>
-    <p style="color: #555; line-height: 1.6;">Plastic or metal trays hold specially formulated solutions such as lubricants. Parts placed in trays contact the solution while cavitation action ensures the lubricant reaches every surface. Ideal for lubrication applications where direct solution contact is required.</p>
-  </div>
-
-  <div style="margin-bottom: 2.5rem;">
-    <h3 style="color: #2c5282; font-size: 1.2rem; margin-bottom: 0.8rem;">Acid Resistant Inserts & Liners</h3>
-    <p style="color: #555; line-height: 1.6;">Acid-resistant plastic tub inserts protect stainless steel tanks when aggressive cleaning solutions are used. Prevent solution damage to tank while enabling use of specialized cleaning chemistry.</p>
-  </div>
-
-  <div style="margin-bottom: 2.5rem;">
-    <h3 style="color: #2c5282; font-size: 1.2rem; margin-bottom: 0.8rem;">Parts Positioning & Holders</h3>
-    <p style="color: #555; line-height: 1.6;">Beaker holders, test tube holders, tool holders, flask clamps, hook racks, and sieve rotation holders increase cleaning efficiency through proper parts positioning. Sieve rotation holders clean up to four analytical sieves simultaneously with contaminants falling to tank bottom.</p>
-  </div>
-
-  <div style="margin-bottom: 2.5rem;">
-    <h3 style="color: #2c5282; font-size: 1.2rem; margin-bottom: 0.8rem;">Bath Maintenance & Filtration</h3>
-    <p style="color: #555; line-height: 1.6;">Cooling coils maintain bath temperature as ultrasonic energy causes heating. Filtration units and oil skimmers remove contaminants and extend solution life. These bath maintenance accessories quickly pay for themselves by prolonging cleaning solution life and preventing tank damage.</p>
-  </div>
-
-  <div style="margin-bottom: 2.5rem;">
-    <h3 style="color: #2c5282; font-size: 1.2rem; margin-bottom: 0.8rem;">Drying Equipment</h3>
-    <p style="color: #555; line-height: 1.6;">After ultrasonic cleaning and/or rinsing, parts may be air-dried using tabletop warm air dryers sized to fit standard baskets. Efficient drying completes the cleaning process.</p>
-  </div>
-
-  <div style="margin-bottom: 2.5rem;">
-    <h3 style="color: #2c5282; font-size: 1.2rem; margin-bottom: 0.8rem;">Noise Reduction Housing</h3>
-    <p style="color: #555; line-height: 1.6;"><strong>Elma Mutebox ML and XL</strong> guarantee low-noise cleaning with quiet fan and optimal insulation. Reduces noise levels by up to 85%. The integrated fan extracts condensation water and vapors to the rear, creating a pleasant, health-friendly, and quiet working environment whether for cleaning or sample preparation.</p>
-  </div>
-</div>
-
-{{> components/category/cta-section bgColor="#2c5282" heading="Need Help Selecting the Right Accessories?" description="Count on Tovatech for professional assistance selecting accessories that speed your ultrasonic cleaning operations, improve cleaning results, and lower operating costs. Our PhD support staff are experts." ctaText="Get Expert Advice" ctaLink="/contact-us/"}}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Do I need an acid-resistant tub?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Use an insert whenever your chemistry is not stainless-safe or when handling strong mineral acids. Pick the tub size that matches your tank family (30/40/60, 100/120, 180, 300)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I size flask clamps?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Match the clamp volume to the flask (50, 250, 500, 1000 mL) and mount clamps to a mesh-bottom basket so glass does not contact tank walls."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "When should I add filtration?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Add filtration or skimming for oily or particulate-heavy loads, or any production process that runs multiple cycles per day to extend bath life and reduce changeouts."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How can I reduce ultrasonic cleaner noise?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Use a noise housing such as Mutebox to lower audible output and manage condensation. It is helpful in labs, retail environments, and shared spaces."
+      }
+    }
+  ]
+}
+</script>
 

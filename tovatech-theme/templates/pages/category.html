@@ -556,36 +556,7 @@ category:
           </div>
         {{else}}
           {{#contains category.name 'Accessories'}}
-            <div class="acc-subcat-grid" aria-label="Accessories subcategories">
-              <a class="acc-subcat-card" href="/accessories/stainless-steel-baskets/">
-                <h3>Stainless Steel Baskets</h3>
-                <p>Mesh baskets sized for common Elma tanks.</p>
-              </a>
-              <a class="acc-subcat-card" href="/accessories/solid-pans-tubs/">
-                <h3>Solid Pans and Tubs</h3>
-                <p>Solid inserts and tub pans for delicate or segregated parts.</p>
-              </a>
-              <a class="acc-subcat-card" href="/accessories/beakers-and-supports/">
-                <h3>Beakers and Supports</h3>
-                <p>Glass beakers and support rings for chem isolation and sample prep.</p>
-              </a>
-              <a class="acc-subcat-card" href="/accessories/lids/">
-                <h3>Lids</h3>
-                <p>Noise- and splash-reducing lids matched to each tank size.</p>
-              </a>
-              <a class="acc-subcat-card" href="/accessories/mats/">
-                <h3>Mats</h3>
-                <p>Protective mats for cushioning parts and reducing abrasion.</p>
-              </a>
-              <a class="acc-subcat-card" href="/accessories/drying-units/">
-                <h3>Drying Units</h3>
-                <p>Warm-air drying modules for fast post-clean drying.</p>
-              </a>
-              <a class="acc-subcat-card" href="/accessories/other/">
-                <h3>Other</h3>
-                <p>Miscellaneous fixtures and specialty accessories.</p>
-              </a>
-            </div>
+<div> </div>
           {{else}}
             <div class="subcategory-grid {{#if theme_settings.show_mobile_subcategory_grid '===' true}} visible-on-mobile{{/if}}">
               {{#if theme_settings.visible_subcategoires '==' true}}
@@ -610,8 +581,12 @@ category:
           {{/contains}}
         {{/contains}}
       {{/if}}
-        {{#if category.products}}
-                  {{> components/category/product-listing settings=../settings}}
+                {{#contains category.name 'Accessories'}}
+                        {{> components/category/accessories}}
+                {{/contains}}
+
+                {{#if category.products}}
+                                    {{> components/category/product-listing settings=../settings}}
 
           {{!-- Custom content per ultrasonic line (similar to product router) --}}
 
