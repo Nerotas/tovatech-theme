@@ -32,6 +32,13 @@
 .uc-cta .uc-cta-button { display: inline-flex; align-items: center; justify-content: center; gap: 0.35rem; padding: 0.75rem 1.25rem; border-radius: 999px; background: #0b4d7a; color: #fff; text-decoration: none; font-weight: 700; border: 1px solid #08385b; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12); }
 .uc-cta .uc-cta-button:hover { background: #095f94; border-color: #095f94; }
 @media (max-width: 640px) { .uc-hero ul { padding-left: 1rem; } }
+.acc-section { margin: 2.5rem 0; }
+.acc-section h2 { font-size: 1.8rem; margin: 0 0 1rem; color: #1a365d; text-align: center; }
+.acc-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; }
+.acc-card { background: #f8f9fb; border: 1px solid #e3e8ef; border-radius: 8px; padding: 1.25rem; box-shadow: 0 4px 10px rgba(0, 0, 0, 0.04); }
+.acc-card h3 { margin: 0 0 0.5rem; font-size: 1.05rem; color: #1a365d; }
+.acc-card p { margin: 0; line-height: 1.55; color: #425466; font-size: 0.95rem; }
+.acc-faq { margin-top: 2rem; }
 </style>
 <section class="uc-tiles">
 	<a class="uc-tile" href="/ultrasonic-cleaners/benchtop/">
@@ -44,6 +51,7 @@
 		<p>Heavy-duty benchtop and floor tanks for demanding industrial workloads.</p>
 		<p><strong>Browse industrial models</strong></p>
 	</a>
+
 </section>
 
 <section>
@@ -55,9 +63,9 @@
 				<h4>Elmasonic E Plus</h4>
 				<p>Dynamic and Eco modes for routine cleaning and mixing; nine tank sizes up to 7.5 gal.</p>
 				<ul>
-					<li>Dynamic + Eco; timer 1–30 min or continuous</li>
+					<li>Dynamic + Eco; timer 1-30 min or continuous</li>
 					<li>Heat to 80°C on heated models</li>
-					<li>Sizes 0.25–7.5 gal</li>
+					<li>Sizes 0.25-7.5 gal</li>
 				</ul>
 			</div>
 		</a>
@@ -67,9 +75,9 @@
 				<h4>Elmasonic Select</h4>
 				<p>Programmable cleaning with five modes, long timers, and heat.</p>
 				<ul>
-					<li>5 modes; timer 1 min–6 hrs; heat to 80°C</li>
+					<li>5 modes; timer 1 min-6 hrs; heat to 80°C</li>
 					<li>Stores 4 programs (time, temp, mode)</li>
-					<li>Sizes 0.75–24 gal</li>
+					<li>Sizes 0.75-24 gal</li>
 				</ul>
 			</div>
 		</a>
@@ -82,7 +90,7 @@
 				<ul>
 					<li>Dual freq 37/80 kHz; 4 modes</li>
 					<li>Variable power; timer and heat to 80°C</li>
-					<li>Sizes 0.75–7.5 gal</li>
+					<li>Sizes 0.75-7.5 gal</li>
 				</ul>
 			</div>
 		</a>
@@ -201,54 +209,152 @@
 	</div>
 </section>
 
-<section class="uc-faq">
-	<h3>Ultrasonic Cleaning FAQ</h3>
-	<p class="uc-faq-note">Draft copy; final answers will be refined by our professional team.</p>
-	<details>
-		<summary>How do ultrasonic cleaners work and what is cavitation?</summary>
-		<p>Transducers vibrate the tank to create high-frequency pressure waves. These form and collapse microscopic bubbles (cavitation) that scrub surfaces—including crevices—without abrasion.</p>
-	</details>
-	<details>
-		<summary>What size tank do I need?</summary>
-		<p>Match internal dimensions to the largest part and its basket; allow clearance for solution fill level and avoid resting parts on the tank bottom.</p>
-	</details>
-	<details>
-		<summary>What frequency should I use?</summary>
-		<p>Lower frequencies (25–37 kHz) suit heavy soils and rugged parts; higher frequencies (45–80 kHz) suit delicate items or fine features.</p>
-	</details>
-	<details>
-		<summary>What is Sweep, Pulse, Dynamic, and Eco mode?</summary>
-		<p>Sweep evens out energy for uniform results; Pulse adds bursts for stubborn soils; Dynamic boosts power for throughput; Eco lowers power to reduce noise and energy use.</p>
-	</details>
-	<details>
-		<summary>What liquids can I put in the tank?</summary>
-		<p>Use water with purpose-formulated ultrasonic solutions for the soil and material. Avoid flammable solvents unless the unit is rated explosion-proof.</p>
-	</details>
-	<details>
-		<summary>Can I put dishwashing liquid in the tank?</summary>
-		<p>No, this is not recommended. Use only approved ultrasonic chemistries or tank-safe cleaning solutions.</p>
-	</details>
-	<details>
-		<summary>What temperature should I use?</summary>
-		<p>Follow the chemistry guidance; many detergents work best around 40–60°C. Heat speeds cleaning but confirm compatibility for sensitive parts.</p>
-	</details>
-	<details>
-		<summary>How long should I clean my parts?</summary>
-		<p>Typical cycles run a few to 20 minutes depending on soil load, chemistry, and frequency. Validate on your parts and record the winning recipe.</p>
-	</details>
-	<details>
-		<summary>Do I need a basket?</summary>
-		<p>Yes—keep parts off the tank bottom to protect transducers and improve cavitation. Fixtures also prevent parts from touching each other.</p>
-	</details>
-	<details>
-		<summary>How can I check if my ultrasonic tank is working properly?</summary>
-		<p>Periodically verify with a wattmeter and a foil test: stable power draw and uniform foil pitting indicate healthy cavitation.</p>
-	</details>
-	<details>
-		<summary>How often should I change the cleaning solution?</summary>
-		<p>Change when visibly dirty, oily, or when results slow. Skim oils, filter if available, and refresh to maintain performance.</p>
-	</details>
-</section>
+<div class="acc-section acc-faq" id="ultrasonic-faq">
+	<h2>Ultrasonic Cleaning FAQs</h2>
+	<div class="acc-grid">
+		<div class="acc-card">
+			<h3>How do ultrasonic cleaners work and what is cavitation?</h3>
+			<p>Transducers vibrate the tank to create high-frequency pressure waves. These form and collapse microscopic bubbles (cavitation) that scrub surfaces, including crevices, without abrasion.</p>
+		</div>
+		<div class="acc-card">
+			<h3>What size tank do I need?</h3>
+			<p>Match internal dimensions to the largest part and its basket; allow clearance for solution fill level and avoid resting parts on the tank bottom.</p>
+		</div>
+		<div class="acc-card">
+			<h3>What frequency should I use?</h3>
+			<p>Lower frequencies (25-37 kHz) suit heavy soils and rugged parts; higher frequencies (45-80 kHz) suit delicate items or fine features.</p>
+		</div>
+		<div class="acc-card">
+			<h3>What is Sweep, Pulse, Dynamic, and Eco mode?</h3>
+			<p>Sweep evens out energy for uniform results; Pulse adds bursts for stubborn soils; Dynamic boosts power for throughput; Eco lowers power to reduce noise and energy use.</p>
+		</div>
+		<div class="acc-card">
+			<h3>What liquids can I put in the tank?</h3>
+			<p>Use water with purpose-formulated ultrasonic solutions for the soil and material. Avoid flammable solvents unless the unit is rated explosion-proof.</p>
+		</div>
+		<div class="acc-card">
+			<h3>Can I put dishwashing liquid in the tank?</h3>
+			<p>No, this is not recommended. Use only approved ultrasonic chemistries or tank-safe cleaning solutions.</p>
+		</div>
+		<div class="acc-card">
+			<h3>What temperature should I use?</h3>
+			<p>Follow the chemistry guidance; many detergents work best around 40-60°C. Heat speeds cleaning but confirm compatibility for sensitive parts.</p>
+		</div>
+		<div class="acc-card">
+			<h3>How long should I clean my parts?</h3>
+			<p>Typical cycles run a few to 20 minutes depending on soil load, chemistry, and frequency. Validate on your parts and record the winning recipe.</p>
+		</div>
+		<div class="acc-card">
+			<h3>Do I need a basket?</h3>
+			<p>Yes—keep parts off the tank bottom to protect transducers and improve cavitation. Fixtures also prevent parts from touching each other.</p>
+		</div>
+		<div class="acc-card">
+			<h3>How can I check if my ultrasonic tank is working properly?</h3>
+			<p>Periodically verify with a wattmeter and a foil test: stable power draw and uniform foil pitting indicate healthy cavitation.</p>
+		</div>
+		<div class="acc-card">
+			<h3>How often should I change the cleaning solution?</h3>
+			<p>Change when visibly dirty, oily, or when results slow. Skim oils, filter if available, and refresh to maintain performance.</p>
+		</div>
+	</div>
+</div>
+
+<script type="application/ld+json">
+{
+	"@context": "https://schema.org",
+	"@type": "FAQPage",
+	"mainEntity": [
+		{
+			"@type": "Question",
+			"name": "How do ultrasonic cleaners work and what is cavitation?",
+			"acceptedAnswer": {
+				"@type": "Answer",
+				"text": "Transducers vibrate the tank to create high-frequency pressure waves. These form and collapse microscopic bubbles (cavitation) that scrub surfaces—including crevices—without abrasion."
+			}
+		},
+		{
+			"@type": "Question",
+			"name": "What size tank do I need?",
+			"acceptedAnswer": {
+				"@type": "Answer",
+				"text": "Match internal dimensions to the largest part and its basket; allow clearance for solution fill level and avoid resting parts on the tank bottom."
+			}
+		},
+		{
+			"@type": "Question",
+			"name": "What frequency should I use?",
+			"acceptedAnswer": {
+				"@type": "Answer",
+				"text": "Lower frequencies (25–37 kHz) suit heavy soils and rugged parts; higher frequencies (45–80 kHz) suit delicate items or fine features."
+			}
+		},
+		{
+			"@type": "Question",
+			"name": "What is Sweep, Pulse, Dynamic, and Eco mode?",
+			"acceptedAnswer": {
+				"@type": "Answer",
+				"text": "Sweep evens out energy for uniform results; Pulse adds bursts for stubborn soils; Dynamic boosts power for throughput; Eco lowers power to reduce noise and energy use."
+			}
+		},
+		{
+			"@type": "Question",
+			"name": "What liquids can I put in the tank?",
+			"acceptedAnswer": {
+				"@type": "Answer",
+				"text": "Use water with purpose-formulated ultrasonic solutions for the soil and material. Avoid flammable solvents unless the unit is rated explosion-proof."
+			}
+		},
+		{
+			"@type": "Question",
+			"name": "Can I put dishwashing liquid in the tank?",
+			"acceptedAnswer": {
+				"@type": "Answer",
+				"text": "No, this is not recommended. Use only approved ultrasonic chemistries or tank-safe cleaning solutions."
+			}
+		},
+		{
+			"@type": "Question",
+			"name": "What temperature should I use?",
+			"acceptedAnswer": {
+				"@type": "Answer",
+				"text": "Follow the chemistry guidance; many detergents work best around 40–60°C. Heat speeds cleaning but confirm compatibility for sensitive parts."
+			}
+		},
+		{
+			"@type": "Question",
+			"name": "How long should I clean my parts?",
+			"acceptedAnswer": {
+				"@type": "Answer",
+				"text": "Typical cycles run a few to 20 minutes depending on soil load, chemistry, and frequency. Validate on your parts and record the winning recipe."
+			}
+		},
+		{
+			"@type": "Question",
+			"name": "Do I need a basket?",
+			"acceptedAnswer": {
+				"@type": "Answer",
+				"text": "Yes—keep parts off the tank bottom to protect transducers and improve cavitation. Fixtures also prevent parts from touching each other."
+			}
+		},
+		{
+			"@type": "Question",
+			"name": "How can I check if my ultrasonic tank is working properly?",
+			"acceptedAnswer": {
+				"@type": "Answer",
+				"text": "Periodically verify with a wattmeter and a foil test: stable power draw and uniform foil pitting indicate healthy cavitation."
+			}
+		},
+		{
+			"@type": "Question",
+			"name": "How often should I change the cleaning solution?",
+			"acceptedAnswer": {
+				"@type": "Answer",
+				"text": "Change when visibly dirty, oily, or when results slow. Skim oils, filter if available, and refresh to maintain performance."
+			}
+		}
+	]
+}
+</script>
 
 <section class="uc-cta">
 	<h3>Not sure which cleaner fits?</h3>

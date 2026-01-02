@@ -100,7 +100,7 @@ async function getAllCategories(limit = 250) {
 async function main() {
   const [,, cmd, arg1] = process.argv;
   if (!cmd) {
-    console.log('Usage: node scripts/bc-service.js get-sku <SKU> | patch-product <ID> <json> | patch-category <ID> <json>');
+    console.log('Usage: node scripts/bc-service.js get-sku <SKU> | patch-product <ID> <json> | patch-category <ID> <json> | list-categories | list-categories-meta');
     process.exit(1);
   }
   try {
@@ -120,6 +120,20 @@ async function main() {
     } else if (cmd === 'list-categories') {
       const cats = await getAllCategories();
       console.log(JSON.stringify(cats, null, 2));
+    } else if (cmd === 'list-categories-meta') {
+      const cats = await getAllCategories();
+      const slim = cats.map((c) => ({
+        id: c.id,
+        name: c.name,
+        parent_id: c.parent_id,
+        url: c.url,
+        page_title: c.page_title,
+        meta_title: c.meta_title,
+        meta_description: c.meta_description,
+        meta_keywords: c.meta_keywords,
+        is_visible: c.is_visible
+      }));
+      console.log(JSON.stringify(slim, null, 2));
     } else {
       console.log('Unknown command');
       process.exit(1);

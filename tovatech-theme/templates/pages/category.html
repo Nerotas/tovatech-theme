@@ -556,7 +556,6 @@ category:
           </div>
         {{else}}
           {{#contains category.name 'Accessories'}}
-<div> </div>
           {{else}}
             <div class="subcategory-grid {{#if theme_settings.show_mobile_subcategory_grid '===' true}} visible-on-mobile{{/if}}">
               {{#if theme_settings.visible_subcategoires '==' true}}
@@ -581,13 +580,27 @@ category:
           {{/contains}}
         {{/contains}}
       {{/if}}
+
+
+                {{#contains category.name 'Digital Scales'}}
+              {{> components/category/digital-scales}}
+          {{/contains}}
+                    {{#contains category.name 'HPLC Flow Meters'}}
+              {{> components/category/hplc-flow-meters}}
+          {{/contains}}
                 {{#if category.products}}
                                     {{> components/category/product-listing settings=../settings}}
-
+<div>{{category.name }}</div>
           {{!-- Custom content per ultrasonic line (similar to product router) --}}
-
           {{#contains category.name 'Ultrasonic Cleaners'}}
               {{> components/category/ultrasonic-cleaners}}
+          {{/contains}}
+
+                    {{#contains category.name 'Benchtop'}}
+              {{> components/category/ultrasonic-cleaners/benchtop}}
+          {{/contains}}
+                              {{#contains category.name 'Industrial'}}
+              {{> components/category/ultrasonic-cleaners/industrial}}
           {{/contains}}
           {{#contains category.name 'Elmasonic P'}}
               {{> components/category/elmasonic-pline}}
@@ -624,41 +637,40 @@ category:
           {{#contains category.name 'Moisture Analyzers'}}
               {{> components/category/moisture-analyzers}}
           {{/contains}}
-          {{#contains category.name 'Industrial'}}
+          {{!-- {{#contains category.name 'Industrial'}}
               {{> components/category/industrial}}
-          {{/contains}}
-          {{#contains category.name 'HPLC Flow Meters'}}
-              {{> components/category/hplc-flow-meters}}
-          {{/contains}}
+          {{/contains}} --}}
+
           {{#contains category.name 'Chemicals'}}
               {{> components/category/cleaner-solutions}}
           {{/contains}}
-{{#contains category.name 'Baskets'}}
-		{{> components/category/accessories/baskets-pins}}
-	{{else}}
-		{{#contains category.name 'Solid Pans and Tubs'}}
-			{{> components/category/accessories/acid-tubs}}
-		{{else}}
-			{{#contains category.name 'Lids'}}
-				{{> components/category/accessories/lids}}
-			{{else}}
-				{{#contains category.name 'Other'}}
-					{{> components/category/accessories/others}}
-				{{else}}
-					{{#contains category.name 'Beakers and Supports'}}
-						{{> components/category/accessories/beakers-and-supports}}
-					{{else}}
-						{{#contains category.name 'Mats'}}
-							{{> components/category/accessories/mats}}
-						{{else}}
-							{{#contains category.name 'Drying Units'}}
-								{{> components/category/accessories/drying-units}}
-							{{else}}
-								{{#contains category.name 'Sonifiers'}}
-									{{> components/category/accessories/sonifiers}}
-								{{else}}
+
+              {{#contains category.name 'Baskets'}}
+                  {{> components/category/accessories/baskets-pins}}
+                {{else}}
+                  {{#contains category.name 'Solid Pans and Tubs'}}
+                    {{> components/category/accessories/acid-tubs}}
+                  {{else}}
+                    {{#contains category.name 'Lids'}}
+                      {{> components/category/accessories/lids}}
+                    {{else}}
+                      {{#contains category.name 'Other'}}
+                        {{> components/category/accessories/others}}
+                      {{else}}
+                        {{#contains category.name 'Beakers and Supports'}}
+                          {{> components/category/accessories/beakers-and-supports}}
+                        {{else}}
+                          {{#contains category.name 'Mats'}}
+                            {{> components/category/accessories/mats}}
+                          {{else}}
+                            {{#contains category.name 'Drying Units'}}
+                              {{> components/category/accessories/drying-units}}
+                            {{else}}
+                              {{#contains category.name 'Sonifiers'}}
+                                {{> components/category/accessories/sonifiers}}
+
 									{{> pages/products/default-product}}
-								{{/contains}}
+                  {{/contains}}
 							{{/contains}}
 						{{/contains}}
 					{{/contains}}

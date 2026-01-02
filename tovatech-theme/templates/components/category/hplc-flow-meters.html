@@ -1,100 +1,311 @@
-<div class="hplc-hero" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); color: white; padding: 3rem 2rem; text-align: center; margin-bottom: 3rem;">
-  <h1 style="font-size: 2.5rem; margin: 0 0 1rem 0; color: white;">Digital HPLC Flow Meters</h1>
-  <p style="font-size: 1.1rem; margin: 0; opacity: 0.95; color: white;">Precision measurement and calibration services for HPLC pump verification</p>
-</div>
+<style>
+  .flow-shell {max-width: 1180px; margin: 0 auto; padding: 0 1.5rem 3rem; color: #1f2933;}
+  .flow-hero {display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; align-items: center; background: linear-gradient(135deg, #123d6a 0%, #0f6cbf 100%); color: #fff; padding: 2.75rem 2rem; border-radius: 12px; margin: 0 0 2.5rem; box-shadow: 0 8px 24px rgba(0,0,0,0.12);}
+  .flow-hero h1 {margin: 0 0 0.5rem; font-size: 2.4rem; line-height: 1.1;}
+  .flow-hero p {margin: 0 0 0.75rem; font-size: 1.05rem; opacity: 0.95;}
+  .flow-hero img {width: 100%; max-width: 360px; justify-self: center; border-radius: 10px; box-shadow: 0 8px 18px rgba(0,0,0,0.2); background: #fff; padding: 0.35rem;}
+  .flow-section {margin: 0 0 2.5rem;}
+  .flow-section h2 {font-size: 1.9rem; margin: 0 0 0.75rem; color: #123d6a; text-align: center;}
+  .flow-lead {font-size: 1.05rem; line-height: 1.65; text-align: center; margin: 0 auto 1.5rem; max-width: 960px; color: #31465a;}
+  .flow-two-col {display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.5rem; align-items: center;}
+  .flow-card-grid {display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem;}
+  .flow-card {background: #f8f9fb; border: 1px solid #e3e8ef; border-radius: 10px; padding: 1.25rem; box-shadow: 0 4px 12px rgba(0,0,0,0.05);}
+  .flow-card h3 {margin: 0 0 0.5rem; font-size: 1.1rem; color: #0f6cbf;}
+  .flow-card p {margin: 0; line-height: 1.55; color: #425466; font-size: 0.98rem;}
+  .flow-img {width: 100%; border-radius: 10px; box-shadow: 0 6px 16px rgba(0,0,0,0.08); background: #fff; padding: 0.25rem;}
+  .flow-list {margin: 0.5rem 0 0; padding-left: 1.2rem; color: #2f3f4e; line-height: 1.6;}
+  .flow-specs {display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem; margin-top: 1rem;}
+  .flow-spec {background: #eef5ff; border: 1px solid #d7e4ff; border-radius: 10px; padding: 1rem 1.1rem;}
+  .flow-spec h4 {margin: 0 0 0.35rem; font-size: 1.05rem; color: #0f6cbf;}
+  .flow-spec ul {margin: 0; padding-left: 1.2rem; line-height: 1.55; color: #2f3f4e; font-size: 0.96rem;}
+  .flow-highlight {background: #fef7e5; border: 1px solid #f5e3b3; border-radius: 10px; padding: 1.25rem; color: #4a3b12;}
+  .flow-steps {margin: 0; padding-left: 1.2rem; color: #2f3f4e; line-height: 1.6;}
+  .flow-meta {display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; margin-top: 1.25rem;}
+  .flow-meta-card {background: #f8fbff; border: 1px solid #dce9fb; border-radius: 10px; padding: 1rem 1.1rem;}
+  .flow-meta-card h4 {margin: 0 0 0.35rem; color: #0f6cbf;}
+  .flow-meta-card ul {margin: 0; padding-left: 1.2rem; line-height: 1.55; color: #2f3f4e; font-size: 0.96rem;}
+  .flow-printer {display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.5rem; align-items: center; margin-top: 1.5rem;}
+  .flow-footer {text-align: center; margin-top: 2rem; font-size: 1rem; color: #425466;}
+  @media (max-width: 640px) {
+    .flow-hero h1 {font-size: 2rem;}
+    .flow-hero {padding: 2rem 1.25rem;}
+  }
+    .acc-shell {max-width: 1200px; margin: 0 auto; padding: 0 1.5rem 3rem; color: #1f2933;}
+  .acc-hero {background: linear-gradient(135deg, #1a365d 0%, #2c5282 100%); color: #fff; padding: 3rem 1.5rem; text-align: center; border-radius: 10px; margin: 0 0 2rem;}
+  .acc-hero h1 {margin: 0 0 0.75rem; font-size: 2.4rem; line-height: 1.1;}
+  .acc-hero p {margin: 0; font-size: 1.05rem; opacity: 0.95;}
+  .acc-section {margin: 0 0 2.5rem;}
+  .acc-section h2 {font-size: 1.8rem; margin: 0 0 1rem; color: #1a365d; text-align: center;}
+  .acc-lead {font-size: 1.05rem; line-height: 1.65; text-align: center; margin: 0 auto; max-width: 900px;}
+  .acc-grid {display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem;}
+  .acc-card {background: #f8f9fb; border: 1px solid #e3e8ef; border-radius: 8px; padding: 1.25rem; box-shadow: 0 4px 10px rgba(0,0,0,0.04);}
+  .acc-card h3 {margin: 0 0 0.5rem; font-size: 1.15rem; color: #1a365d;}
+  .acc-card p {margin: 0 0 0.75rem; line-height: 1.55;}
+  .acc-card ul {margin: 0; padding-left: 1.1rem; color: #425466; line-height: 1.55; font-size: 0.95rem;}
+  .acc-band {background: #f1f5f9; border-radius: 10px; padding: 1.75rem; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); align-items: start;}
+  .acc-band h3 {margin: 0 0 0.35rem; color: #1a365d;}
+  .acc-faq {margin-top: 2rem;}
+  .acc-faq h3 {margin: 0 0 0.4rem; font-size: 1.05rem; color: #1a365d;}
+  .acc-faq p {margin: 0 0 0.75rem; color: #425466; line-height: 1.55;}
+  @media (max-width: 640px) {
+    .acc-hero h1 {font-size: 2rem;}
+    .acc-card {padding: 1rem;}
+  }
+</style>
 
-<div class="hplc-intro" style="max-width: 1200px; margin: 0 auto 3rem; padding: 0 2rem; text-align: center;">
-  <p style="font-size: 1.05rem; line-height: 1.6; color: #333;"><strong>Tovatech is your single source for HPLC flow meters and calibration services in the U.S.</strong> Our digital flow meters are used to measure the accuracy of HPLC pumping systems to meet FDA and regulatory requirements for IQ, OQ, and PQ qualification of equipment used in pharmaceutical labs and analytical facilities.</p>
-</div>
+<div class="flow-shell">
 
-<div class="hplc-what-they-do" style="max-width: 1200px; margin: 0 auto 3rem; padding: 0 2rem;">
-  <h2 style="font-size: 1.8rem; margin-bottom: 2rem; text-align: center; color: #004d66;">What HPLC Flow Meters Do</h2>
-  <div style="background: #f0f8ff; padding: 2rem; border-radius: 8px; border-left: 4px solid #4facfe;">
-    <p style="color: #333; line-height: 1.8; margin: 0;">HPLC systems in regulated laboratories require accurate, reproducible column retention times. Accurate retention times depend on precise pump flow rates. Digital flow meters measure HPLC pump accuracy in fractions of milliliters per minute—a critical step in HPLC qualification and verification. Quarterly calibration of pump flow rates is recommended by analytical instrument manufacturers to ensure compliance with regulatory standards.</p>
-  </div>
-</div>
-
-<div class="hplc-why-popular" style="background: #f8f9fa; padding: 3rem 2rem; margin-bottom: 3rem;">
-  <div style="max-width: 1200px; margin: 0 auto;">
-    <h2 style="font-size: 1.8rem; margin-bottom: 2rem; text-align: center; color: #004d66;">Why Digital HPLC Flow Meters are Popular</h2>
-    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem;">
-      <div style="background: white; padding: 1.5rem; border-radius: 6px; box-shadow: 0 2px 4px rgba(0,0,0,0.1);">
-        <h3 style="color: #4facfe; margin-top: 0; font-size: 1.1rem;">Faster Than Manual Methods</h3>
-        <p style="color: #555; line-height: 1.6; font-size: 0.95rem;">Complete flow measurements in seconds, not 10-15 minutes per reading with volumetric or gravimetric methods. Reduce measurement time from hours to minutes.</p>
-      </div>
-      <div style="background: white; padding: 1.5rem; border-radius: 6px; box-shadow: 0 2px 4px rgba(0,0,0,0.1);">
-        <h3 style="color: #4facfe; margin-top: 0; font-size: 1.1rem;">More Accurate Readings</h3>
-        <p style="color: #555; line-height: 1.6; font-size: 0.95rem;">Eliminate operator variability and human error from meniscus reading. Optical sensors provide consistent, reproducible measurements at all flow rates.</p>
-      </div>
-      <div style="background: white; padding: 1.5rem; border-radius: 6px; box-shadow: 0 2px 4px rgba(0,0,0,0.1);">
-        <h3 style="color: #4facfe; margin-top: 0; font-size: 1.1rem;">Portable & Easy to Use</h3>
-        <p style="color: #555; line-height: 1.6; font-size: 0.95rem;">Lightweight design allows one meter to service multiple HPLC systems. Can be transported between client locations for contract analytical labs.</p>
-      </div>
-      <div style="background: white; padding: 1.5rem; border-radius: 6px; box-shadow: 0 2px 4px rgba(0,0,0,0.1);">
-        <h3 style="color: #4facfe; margin-top: 0; font-size: 1.1rem;">Regulatory Compliant</h3>
-        <p style="color: #555; line-height: 1.6; font-size: 0.95rem;">Records data for FDA qualification documentation. Supports IQ, OQ, PQ testing and provides traceable calibration certificates for audit trails.</p>
-      </div>
-    </div>
-  </div>
-</div>
-
-<div class="hplc-flowcal-model" style="max-width: 1200px; margin: 0 auto 3rem; padding: 0 2rem;">
-  <h2 style="font-size: 1.8rem; margin-bottom: 2rem; text-align: center; color: #004d66;">The FlowCal 5000 Digital HPLC Flow Meter</h2>
-  <div style="background: white; border: 1px solid #e0e0e0; border-radius: 8px; overflow: hidden;">
-    <div style="padding: 2rem;">
-      <h3 style="color: #4facfe; margin-top: 0;">Key Specifications & Features</h3>
-      <ul style="color: #555; line-height: 1.8; font-size: 0.95rem;">
-        <li><strong>Accuracy:</strong> ±1% of reading with linearity from 0.05 to 25 mL/minute</li>
-        <li><strong>Measurement Volume:</strong> 140 μL with 250 μL priming volume</li>
-        <li><strong>Display:</strong> 4-digit LCD panel with RS232 output (6-digit precision)</li>
-        <li><strong>Operation Modes:</strong> Printer Mode, Terminal Mode, and Test Mode</li>
-        <li><strong>Calibration:</strong> Supplied with gravimetrically calibrated single-point at 1.0 mL/min</li>
-        <li><strong>Portability:</strong> Compact (5.4 x 3.0 x 1.8 inches), weighs only 12 oz</li>
-        <li><strong>Compatibility:</strong> Works with all standard HPLC solvents and HPLC pump models</li>
-        <li><strong>Optional:</strong> Battery-powered thermal printer for on-site documentation</li>
-      </ul>
-      <p style="color: #666; margin-top: 1.5rem; font-size: 0.9rem;"><em>Includes universal mounting kit, carrying case, cleaning supplies, and UKAS/NIST traceable calibration certificate.</em></p>
-    </div>
-  </div>
-</div>
-
-<div class="hplc-calibration" style="background: #fffbf0; padding: 3rem 2rem; margin-bottom: 3rem; border: 1px solid #ffe0b2;">
-  <div style="max-width: 1200px; margin: 0 auto;">
-    <h2 style="font-size: 1.8rem; margin-bottom: 2rem; text-align: center; color: #004d66;">Flow Meter Recalibration</h2>
-
-    <div style="background: white; border-left: 4px solid #ff9800; padding: 1.5rem; margin-bottom: 2rem; border-radius: 4px;">
-      <p style="color: #333; line-height: 1.8; margin: 0; font-size: 0.95rem;">The FlowCal 5000 is shipped with a traceable calibration certificate valid for <strong>one year</strong>. To ensure accuracy of your flow meter, <strong>annual recalibration is highly recommended</strong>. Even if your flow meter is still operating within specifications, it will be cleaned and adjusted for improved accuracy.</p>
-    </div>
-
-    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-bottom: 2rem;">
-      <div>
-        <h3 style="color: #ff9800; margin-top: 0;">Recalibration Specifications</h3>
-        <ul style="color: #555; font-size: 0.95rem; line-height: 1.8;">
-          <li><strong>Mandatory Point:</strong> All recalibrations must include calibration at <strong>1 mL/min</strong></li>
-          <li><strong>Standard Recalibration:</strong> 3-point calibration at 0.5, 1, and 2 mL/min</li>
-          <li><strong>Custom Points:</strong> Request any additional calibration points between 0.05–25 mL/min</li>
-          <li><strong>As Found Data:</strong> Provided at 1 mL/min only (additional flow rates by special request)</li>
-          <li><strong>Certificates:</strong> UKAS/NIST traceable calibration certificates included</li>
+  <section class="flow-section">
+    <h2>What digital HPLC flow meters do</h2>
+    <p class="flow-lead">Digital flow meters measure HPLC pump accuracy in fractions of milliliters per minute. Accurate flow delivers reproducible retention times and keeps regulated labs compliant.</p>
+    <div class="flow-two-col">
+      <div class="flow-card">
+        <h3>Why it matters</h3>
+        <p>HPLC qualification depends on precise pump flow. Flow meters replace slow volumetric or gravimetric checks with quick, optical readings that remove operator variability.</p>
+        <ul class="flow-list">
+          <li>Supports FDA IQ/OQ/PQ documentation</li>
+          <li>Quarterly pump verification recommended by instrument makers</li>
+          <li>Built for milliliter-per-minute accuracy, not industrial flow ranges</li>
         </ul>
       </div>
+      <img class="flow-img" src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/flowmeter-allparts.jpg" alt="Digital HPLC flow meter with accessories" />
+    </div>
+  </section>
 
-      <div>
-        <h3 style="color: #ff9800; margin-top: 0;">Recalibration Process</h3>
-        <ol style="color: #555; line-height: 1.8; font-size: 0.95rem;">
-          <li>Contact Tovatech for pricing and instructions</li>
-          <li>We'll provide easy steps to follow</li>
-          <li>Ship your flow meter to our Plano, TX facility</li>
-          <li>We clean, test, and recalibrate your unit</li>
-          <li>Receive your meter with updated calibration certificate</li>
-        </ol>
+  <section class="flow-section">
+    <h2>Why labs choose digital meters</h2>
+    <div class="flow-card-grid">
+      <div class="flow-card">
+        <h3>Fast</h3>
+        <p>Readings in seconds instead of 10–15 minutes per point with volumetric or gravimetric methods.</p>
+      </div>
+      <div class="flow-card">
+        <h3>Accurate</h3>
+        <p>Optical sensing removes meniscus reading error; reproducible across the full flow range.</p>
+      </div>
+      <div class="flow-card">
+        <h3>Regulatory ready</h3>
+        <p>Traceable calibration and data output for audit trails and IQ/OQ/PQ packages.</p>
+      </div>
+      <div class="flow-card">
+        <h3>Portable</h3>
+        <p>Lightweight and compact—one meter services multiple systems or sites.</p>
       </div>
     </div>
+  </section>
 
-    <div style="background: #e3f2fd; padding: 1.5rem; border-radius: 4px; border-left: 4px solid #4facfe;">
-      <h4 style="color: #1976d2; margin-top: 0; margin-bottom: 1rem;">Turnaround & Rush Orders</h4>
-      <p style="color: #555; margin: 0; line-height: 1.6; font-size: 0.95rem;"><strong>Typical turnaround time for recalibration is 2 weeks.</strong> Rush orders are usually possible for an additional fee, but don't wait until the last minute! Call <strong>(908) 402-7179</strong> or chat with us for more information on rush recalibration services.</p>
+  <section class="flow-section">
+    <h2>How the FlowCal 5000 works</h2>
+    <div class="flow-two-col">
+      <div class="flow-card">
+        <h3>Measurement sequence</h3>
+        <ol class="flow-steps">
+          <li>Solvent enters the inlet; first optical sensor starts the timer.</li>
+          <li>Meniscus reaches the second sensor; timer stops and tube drains.</li>
+          <li>Reading appears on the 4-digit LCD and can output over RS232.</li>
+          <li>Cycle repeats automatically for fast averaging.</li>
+        </ol>
+      </div>
+      <img class="flow-img" src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/liquid_flowmeter_hero.jpg" alt="Flow meter in use" />
     </div>
+  </section>
+
+  <section class="flow-section">
+    <h2>FlowCal 5000 key specs</h2>
+    <p class="flow-lead">Compact, accurate, and ready for every major HPLC platform.</p>
+    <div class="flow-specs">
+      <div class="flow-spec">
+        <h4>Performance</h4>
+        <ul>
+          <li>Accuracy: +/-1% of reading; linear 0.05–25 mL/min</li>
+          <li>Measurement volume: 140 uL; priming 250 uL</li>
+          <li>Update time: 15 s @ 2 mL/min; 25 s @ 1 mL/min; 45 s @ 0.5 mL/min</li>
+          <li>RS232 output to printer or PC</li>
+        </ul>
+      </div>
+      <div class="flow-spec">
+        <h4>Hardware</h4>
+        <ul>
+          <li>Size: 5.4 x 3.0 x 1.8 in (138 x 76 x 45 mm)</li>
+          <li>Weight: 12 oz (320 g)</li>
+          <li>4-digit LCD with status symbols</li>
+          <li>Compatible with all standard HPLC solvents</li>
+        </ul>
+      </div>
+      <div class="flow-spec">
+        <h4>Included</h4>
+        <ul>
+          <li>UKAS/NIST traceable single-point calibration at 1.0 mL/min</li>
+          <li>Universal mounting kit (bench, wall, stack, bottle top)</li>
+          <li>Carrying case with foam, cleaning kit, RS232 cable</li>
+          <li>Mains power supply (US/EU/UK options)</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="flow-section">
+    <h2>Productivity and modes</h2>
+    <div class="flow-meta">
+      <div class="flow-meta-card">
+        <h4>Use cases</h4>
+        <ul>
+          <li>IQ/OQ/PQ and troubleshooting</li>
+          <li>Detect leaking piston seals or check valves</li>
+          <li>Service multiple systems with one portable meter</li>
+        </ul>
+      </div>
+      <div class="flow-meta-card">
+        <h4>3 operation modes</h4>
+        <ul>
+          <li>Printer Mode: LCD + optional running average + RS232 print</li>
+          <li>Terminal Mode: PC control with averaging commands</li>
+          <li>Test Mode: verify display, valve, RS232, calibration date</li>
+        </ul>
+      </div>
+      <div class="flow-meta-card">
+        <h4>Mounting</h4>
+        <ul>
+          <li>Free-standing, wall, stack system, or bottle-top</li>
+          <li>Optional stack mount bracket available</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="flow-section">
+    <h2>Flow meter recalibration</h2>
+    <div class="flow-highlight">
+      <p><strong>Annual recalibration is highly recommended.</strong> Standard 3-point recalibration at 0.5, 1, and 2 mL/min includes traceable certificates and cleaning. Mandatory point at 1 mL/min; add custom points from 0.05–25 mL/min on request.</p>
+      <p>Typical turnaround: about 2 weeks. Rush service is usually possible for an additional fee.</p>
+    </div>
+    <div class="flow-meta" style="margin-top:1rem;">
+      <div class="flow-meta-card">
+        <h4>Recalibration steps</h4>
+        <ol class="flow-steps">
+          <li>Contact Tovatech for pricing and instructions.</li>
+          <li>Ship your flow meter to our Plano, TX facility.</li>
+          <li>We clean, test, and recalibrate.</li>
+          <li>Receive updated calibration and return shipment.</li>
+        </ol>
+      </div>
+      <div class="flow-meta-card">
+        <h4>Included data</h4>
+        <ul>
+          <li>As-found data at 1 mL/min (additional points by request)</li>
+          <li>UKAS/NIST traceable certificates</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="flow-section">
+    <h2>Thermal printer</h2>
+    <div class="flow-printer">
+      <img class="flow-img" src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/flowcal-flowmeter-printer-0523.jpg" alt="FlowCal flow meter thermal printer" />
+      <div class="flow-card">
+        <h3>Print-ready data</h3>
+        <ul class="flow-list">
+          <li>RS232 interface with rechargeable battery</li>
+          <li>Prints readings and error messages to four decimal places</li>
+          <li>Compact, easy paper loading, rugged case</li>
+          <li>Powered from the flow meter supply; no extra PSU needed</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <div class="acc-section acc-faq" id="flowmeter-faq">
+    <h2>HPLC Flow Meter FAQs</h2>
+    <div class="acc-grid">
+      <div class="acc-card">
+        <h3>How accurate is the FlowCal 5000?</h3>
+        <p>It’s accurate to ±1% of reading with linearity from 0.05–25 mL/min and a standard deviation under ±0.5%. Call us to confirm if that meets your method requirements.</p>
+      </div>
+      <div class="acc-card">
+        <h3>How often should I recalibrate?</h3>
+        <p>Annually. Standard 3-point recalibration (0.5, 1, 2 mL/min) includes traceable certificates. Call to schedule and get shipping instructions.</p>
+      </div>
+      <div class="acc-card">
+        <h3>Can it run inline under pressure?</h3>
+        <p>No—measure at atmospheric pressure at the pump outlet. If you need guidance on setup, call us and we’ll walk you through it.</p>
+      </div>
+      <div class="acc-card">
+        <h3>Is it compatible with my HPLC?</h3>
+        <p>Yes, it works with all standard HPLC solvents and pumps. If you have unusual solvents or flow ranges, call so we can confirm.</p>
+      </div>
+      <div class="acc-card">
+        <h3>What’s the recalibration turnaround?</h3>
+        <p>Typically ~2 weeks. Rush service is usually possible for a fee—call to arrange.</p>
+      </div>
+      <div class="acc-card">
+        <h3>Do I need the thermal printer?</h3>
+        <p>It’s optional. If you need hardcopy audit trails or field printing, we recommend it. Call us and we’ll advise based on your workflow.</p>
+      </div>
+    </div>
+  </div>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How accurate is the FlowCal 5000?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "It’s accurate to ±1% of reading with linearity from 0.05–25 mL/min and a standard deviation under ±0.5%. Call us to confirm if that meets your method requirements."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How often should I recalibrate?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Annually. Standard 3-point recalibration (0.5, 1, 2 mL/min) includes traceable certificates. Call to schedule and get shipping instructions."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can it run inline under pressure?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No—measure at atmospheric pressure at the pump outlet. If you need guidance on setup, call us and we’ll walk you through it."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is it compatible with my HPLC?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes, it works with all standard HPLC solvents and pumps. If you have unusual solvents or flow ranges, call so we can confirm."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What’s the recalibration turnaround?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Typically ~2 weeks. Rush service is usually possible for a fee—call to arrange."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do I need the thermal printer?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "It’s optional. If you need hardcopy audit trails or field printing, we recommend it. Call us and we’ll advise based on your workflow."
+        }
+      }
+    ]
+  }
+  </script>
+
+
+  <div class="flow-footer">
+    <p>Ready to verify your HPLC pumps or schedule recalibration? Call <a href="tel:908-402-7258">(908) 402-7258</a> or chat with our PhD support team.</p>
   </div>
 </div>
 
-{{> components/category/cta-section bgColor="#4facfe" heading="Ready to Ensure Your HPLC Pump Accuracy?" description="Our experts can help you select the right flow meter, discuss calibration services, and answer all your HPLC qualification questions." ctaText="Speak with an Expert" ctaLink="/contact-us/"}}
+{{> components/category/cta-section bgColor="#0f6cbf" heading="Ensure your HPLC pump accuracy" description="We will help you select the right flow meter and schedule recalibration with traceable certificates." ctaText="Talk with an Expert" ctaLink="/contact-us/"}}
