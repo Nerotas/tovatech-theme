@@ -1,3 +1,27 @@
+<style>
+  .acc-shell {max-width: 1200px; margin: 0 auto; padding: 0 1.5rem 3rem; color: #1f2933;}
+  .acc-hero {background: linear-gradient(135deg, #1a365d 0%, #2c5282 100%); color: #fff; padding: 3rem 1.5rem; text-align: center; border-radius: 10px; margin: 0 0 2rem;}
+  .acc-hero h1 {margin: 0 0 0.75rem; font-size: 2.4rem; line-height: 1.1;}
+  .acc-hero p {margin: 0; font-size: 1.05rem; opacity: 0.95;}
+  .acc-section {margin: 0 0 2.5rem;}
+  .acc-section h2 {font-size: 1.8rem; margin: 0 0 1rem; color: #1a365d; text-align: center;}
+  .acc-lead {font-size: 1.05rem; line-height: 1.65; text-align: center; margin: 0 auto; max-width: 900px;}
+  .acc-grid {display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem;}
+  .acc-card {background: #f8f9fb; border: 1px solid #e3e8ef; border-radius: 8px; padding: 1.25rem; box-shadow: 0 4px 10px rgba(0,0,0,0.04);}
+  .acc-card h3 {margin: 0 0 0.5rem; font-size: 1.15rem; color: #1a365d;}
+  .acc-card p {margin: 0 0 0.75rem; line-height: 1.55;}
+  .acc-card ul {margin: 0; padding-left: 1.1rem; color: #425466; line-height: 1.55; font-size: 0.95rem;}
+  .acc-band {background: #f1f5f9; border-radius: 10px; padding: 1.75rem; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); align-items: start;}
+  .acc-band h3 {margin: 0 0 0.35rem; color: #1a365d;}
+  .acc-faq {margin-top: 2rem;}
+  .acc-faq h3 {margin: 0 0 0.4rem; font-size: 1.05rem; color: #1a365d;}
+  .acc-faq p {margin: 0 0 0.75rem; color: #425466; line-height: 1.55;}
+  @media (max-width: 640px) {
+    .acc-hero h1 {font-size: 2rem;}
+    .acc-card {padding: 1rem;}
+  }
+</style>
+
 <section class="digital-scales">
 	<header class="scales-header">
 		<h1>Scientific Scales and Balances</h1>
@@ -53,6 +77,58 @@
 		<h3>Maintaining Your Digital Scales</h3>
 		<p>Regular calibration is important for maintaining accuracy. For more information, see our post on calibrating scientific scales.</p>
 	</section>
+
+  <div class="acc-section acc-faq" id="accessories-faq">
+    <h2>Accessory FAQs</h2>
+    <div class="acc-grid">
+      <div class="acc-card">
+        <h3>How many scales do you offer?</h3>
+        <p>We offer a wide range of digital scales suitable for various scientific and industrial applications. Our selection includes precision balances, analytical scales, and hanging scales to meet your specific needs.</p>
+      </div>
+            <div class="acc-card">
+        <h3>What kind of scale do I need?</h3>
+        <p>Choosing the right scale depends on your specific application, required precision, and capacity. We find many customers need very specific guidance. Contact our experts for guidance tailored to your needs.</p>
+      </div>
+      <div class="acc-card">
+        <h3>How do I purchase one?</h3>
+        <p>We offer too many options to list here. Please contact our sales team for personalized assistance and purchasing options.</p>
+      </div>
+
+    </div>
+  </div>
+
+<script type="application/ld+json">
+{
+	"@context": "https://schema.org",
+	"@type": "FAQPage",
+	"mainEntity": [
+		{
+			"@type": "Question",
+			"name": "How many scales do you offer?",
+			"acceptedAnswer": {
+				"@type": "Answer",
+				"text": "We offer a wide range of digital scales suitable for various scientific and industrial applications. Our selection includes precision balances, analytical scales, and hanging scales to meet your specific needs."
+			}
+		},
+		{
+			"@type": "Question",
+			"name": "How do I purchase one?",
+			"acceptedAnswer": {
+				"@type": "Answer",
+				"text": "We offer too many options to list here. Please contact our sales team for personalized assistance and purchasing options."
+			}
+		},
+		{
+			"@type": "Question",
+			"name": "What kind of scale do I need?",
+			"acceptedAnswer": {
+				"@type": "Answer",
+				"text": "Choosing the right scale depends on your specific application, required precision, and capacity. We find many customers need very specific guidance. Contact our experts for guidance tailored to your needs."
+			}
+		}
+	]
+}
+</script>
 
 	<footer class="scales-footer">
 		<img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/kern-logo.png" alt="Kern Scientific Scales Logo" style="max-width:160px; margin:1rem 0;" />

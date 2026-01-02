@@ -580,6 +580,11 @@ category:
           {{/contains}}
         {{/contains}}
       {{/if}}
+
+
+                {{#contains category.name 'Digital Scales'}}
+              {{> components/category/digital-scales}}
+          {{/contains}}
                 {{#if category.products}}
                                     {{> components/category/product-listing settings=../settings}}
 
@@ -631,9 +636,7 @@ category:
           {{#contains category.name 'Chemicals'}}
               {{> components/category/cleaner-solutions}}
           {{/contains}}
-          {{#contains category.name 'Digital Scales'}}
-              {{> components/category/digital-scales}}
-          {{/contains}}
+
               {{#contains category.name 'Baskets'}}
                   {{> components/category/accessories/baskets-pins}}
                 {{else}}
