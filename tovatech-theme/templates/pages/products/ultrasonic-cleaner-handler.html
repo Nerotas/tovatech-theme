@@ -319,6 +319,10 @@
             border-radius: 4px;
         }
     }
+
+    /* Accordion affordance */
+    #accordion h3 svg.accordion-chevron {transition: transform 0.2s ease;}
+    #accordion h3.is-open svg.accordion-chevron {transform: rotate(90deg);}
 </style>
 
 <script>
@@ -417,6 +421,13 @@
                     }
 
                     if(content) {
+                        header.classList.add('accordion-header','is-open');
+                        header.setAttribute('tabindex','0');
+                        header.setAttribute('role','button');
+                        header.setAttribute('aria-expanded','true');
+                        const chevron=header.querySelector('svg');
+                        if(chevron) chevron.classList.add('accordion-chevron');
+
                         this.panels.push({
                             header: header,
                             content: content,
@@ -424,6 +435,7 @@
                         });
 
                         content.style.display='block';
+                        content.setAttribute('aria-hidden','false');
                         header.style.cursor='pointer';
 
                         header.addEventListener('click',(e) => {
@@ -447,6 +459,9 @@
 
                 panel.isOpen=!panel.isOpen;
                 panel.content.style.display=panel.isOpen? 'block':'none';
+                panel.content.setAttribute('aria-hidden',panel.isOpen? 'false':'true');
+                panel.header.setAttribute('aria-expanded',panel.isOpen? 'true':'false');
+                panel.header.classList.toggle('is-open',panel.isOpen);
             }
         }
 
@@ -464,40 +479,37 @@
 
 {{!-- Route Elmasonic Easy R sieve-cleaning models by SKU to a dedicated template --}}
 {{#if product.sku '===' '112 0118-001'}}
-{{> pages/products/product-sieve-cleaning}}
+    {{> pages/products/product-sieve-cleaning}}
 {{else if product.sku '===' '112 0120'}}
-{{> pages/products/product-sieve-cleaning}}
+    {{> pages/products/product-sieve-cleaning}}
 {{else}}
-
-{{#contains product.category 'Ultrasonic Cleaners/Benchtop/Elmasonic P'}}
-{{> pages/products/product-pline}}
-{{else}}
-{{#contains product.category 'Ultrasonic Cleaners/Benchtop/Elmasonic Select'}}
-{{> pages/products/product-select}}
-{{else}}
-{{#contains product.category 'Ultrasonic Cleaners/Benchtop/Elmasonic E Plus'}}
-{{> pages/products/product-e-plus}}
-{{else}}
-{{#contains product.category 'Ultrasonic Cleaners/Benchtop/Elmasonic xtra TT'}}
-{{> pages/products/product-xtra-tt}}
-{{else}}
-{{#contains product.category
-'Ultrasonic Cleaners/Industrial/Elmasonic xtra ST'}}
-{{> pages/products/product-xtra-st}}
-{{else}}
-{{#contains product.category 'Ultrasonic Cleaners/Benchtop/Elmasonic Xtra'}}
-{{> pages/products/product-xtra}}
-{{else}}
-{{#contains product.category 'Ultrasonic Cleaners/Industrial/Shiraclean'}}
-{{> pages/products/product-shira-clean}}
-{{else}}
-{{> pages/products/default-product}}
-{{/contains}}
-{{/contains}}
-
-{{/contains}}
-{{/contains}}
-{{/contains}}
-{{/contains}}
-{{/contains}}
+    {{#contains product.category 'Ultrasonic Cleaners/Benchtop/Elmasonic P'}}
+        {{> pages/products/product-pline}}
+    {{else}}
+        {{#contains product.category 'Ultrasonic Cleaners/Benchtop/Elmasonic Select'}}
+            {{> pages/products/product-select}}
+        {{else}}
+            {{#contains product.category 'Ultrasonic Cleaners/Benchtop/Elmasonic E Plus'}}
+                {{> pages/products/product-e-plus}}
+            {{else}}
+                {{#contains product.category 'Ultrasonic Cleaners/Benchtop/Elmasonic xtra TT'}}
+                    {{> pages/products/product-xtra-tt}}
+                {{else}}
+                    {{#contains product.category 'Ultrasonic Cleaners/Industrial/Elmasonic xtra ST'}}
+                        {{> pages/products/product-xtra-st}}
+                    {{else}}
+                        {{#contains product.category 'Ultrasonic Cleaners/Benchtop/Elmasonic Xtra'}}
+                            {{> pages/products/product-xtra}}
+                        {{else}}
+                            {{#contains product.category 'Ultrasonic Cleaners/Industrial/Shiraclean'}}
+                                {{> pages/products/product-shira-clean}}
+                            {{else}}
+                                {{> pages/products/default-product}}
+                            {{/contains}}
+                        {{/contains}}
+                    {{/contains}}
+                {{/contains}}
+            {{/contains}}
+        {{/contains}}
+    {{/contains}}
 {{/if}}

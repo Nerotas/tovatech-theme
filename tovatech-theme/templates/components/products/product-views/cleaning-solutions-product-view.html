@@ -1,0 +1,406 @@
+<div class="productView" {{#if settings.data_tag_enabled}} data-event-type="product" data-entity-id="{{product.id}}" data-name="{{product.title}}" data-product-category="{{#each product.category}}{{#if @last}}{{this}}{{else}}{{this}}, {{/if}}{{/each}}" data-product-brand="{{product.brand.name}}" data-product-price="{{#if product.price.with_tax}}{{product.price.with_tax.value}}{{else}}{{product.price.without_tax.value}}{{/if}}" data-product-variant="single-product-option"{{/if}}>
+{{#each product.reviews.messages}}
+        {{#if error}}
+            {{> components/common/alert/alert-error error}}
+        {{/if}}
+        {{#if success}}
+            {{> components/common/alert/alert-success success}}
+        {{/if}}
+    {{/each}}
+
+    <style>
+      .chem-quickfacts {background:#f8f9fa; padding:1.5rem; border-radius:8px; margin:1.5rem 0;}
+      .chem-chip-row {display:flex; flex-wrap:wrap; gap:0.5rem; margin:0 0 1rem;}
+      .chem-chip {display:inline-block; padding:0.35rem 0.65rem; border-radius:16px; background:#e6f3ef; color:#0d5f4a; font-weight:600; font-size:0.9rem;}
+      .chem-fact-grid {display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:1rem;}
+      .chem-fact-grid h4 {margin:0 0 0.25rem; font-size:1rem; color:#0d5f4a;}
+      .chem-fact-grid p {margin:0; color:#333; line-height:1.5;}
+      .chem-line-sizes {margin:1.5rem 0;}
+      .chem-size-list {display:flex; flex-wrap:wrap; gap:0.5rem; list-style:none; padding:0; margin:0.5rem 0 0;}
+      .chem-size-list li {margin:0;}
+      .chem-size-list a {display:inline-block; padding:0.4rem 0.75rem; border:1px solid #d7e6e1; border-radius:20px; color:#0d5f4a; text-decoration:none; font-weight:600; background:#fff;}
+      .chem-size-list .is-active a {background:#0d5f4a; color:#fff; border-color:#0d5f4a;}
+    </style>
+
+    <section class="productView-details">
+        <div class="productView-product">
+            <h1 class="productView-title">{{product.title}}</h1>
+            {{#if product.brand}}
+                <h2 class="productView-brand">
+                    <a href="{{product.brand.url}}"><span>{{product.brand.name}}</span></a>
+                </h2>
+            {{/if}}
+            <div class="productView-rating"{{#if product.num_reviews '>' 0}}{{/if}}>
+                {{#if settings.show_product_rating}}
+                    {{> components/products/ratings rating=product.rating}}
+                    <span class="productView-reviewLink scroll-to-view">
+                        {{#if product.num_reviews '>' 0}}
+                            <a href="{{product.url}}#product-reviews">
+                                {{lang 'products.reviews.link_to_review' total=product.num_reviews}}
+                            </a>
+                        {{else}}
+                            {{lang 'products.reviews.link_to_review' total=product.num_reviews}}
+                        {{/if}}
+                    </span>
+                {{/if}}
+                {{#if settings.show_product_reviews}}
+                    <span class="productView-reviewLink">
+                        <a href="{{product.url}}{{#if is_ajax}}#write_review{{/if}}"
+                           {{#unless is_ajax }}data-reveal-id="modal-review-form"{{/unless}}>
+                           {{lang 'products.reviews.new'}}
+                        </a>
+                    </span>
+                    {{> components/products/modals/writeReview}}
+                {{/if}}
+            </div>
+            {{#if product.call_for_price}}
+                <p class="productView-price">
+                    <span>{{product.call_for_price}}</span>
+                </p>
+            {{/if}}
+            <div class="productView-price">
+                {{#or customer (unless settings.hide_price_from_guests)}}
+                    {{> components/products/price price=product.price schema_org=schema}}
+                {{else}}
+                    {{> components/common/login-for-pricing}}
+                {{/or}}
+            </div>
+
+
+        </div>
+    </section>
+
+    <section class="productView-images" data-image-gallery>
+       {{!--
+           Note that these image sizes are coupled to image sizes used in /assets/js/theme/common/product-details.js
+           for variant/rule image replacement
+       --}}
+       <figure class="productView-image"
+               data-image-gallery-main
+               {{#if product.main_image}}
+               data-zoom-image="{{getImageSrcset product.main_image (cdn theme_settings.default_image_product) 1x=theme_settings.zoom_size }}"
+               {{/if}}
+               >
+           <div class="productView-img-container">
+               {{!-- Remove the surrounding a-element if there is no main image. --}}
+               {{#if product.main_image}}
+                   <a href="{{getImageSrcset product.main_image (cdn theme_settings.default_image_product) 1x=theme_settings.zoom_size}}"
+                       target="_blank">
+               {{/if}}
+               {{> components/common/responsive-img
+                   image=product.main_image
+                   class="productView-image--default"
+                   fallback_size=theme_settings.product_size
+                   lazyload=theme_settings.lazyload_mode
+                   default_image=theme_settings.default_image_product
+                   otherAttributes="data-main-image"
+               }}
+               {{!-- Remove the surrounding a-element if there is no main image. --}}
+               {{#if product.main_image}}
+                   </a>
+               {{/if}}
+           </div>
+       </figure>
+       <ul class="productView-thumbnails"{{#gt product.images.length 5}} data-slick='{
+               "infinite": false,
+               "mobileFirst": true,
+               "slidesToShow": 5,
+               "slidesToScroll": 1
+           }'{{/gt}}>
+           {{#each product.images}}
+               <li class="productView-thumbnail">
+                   <a
+                       class="productView-thumbnail-link"
+                       href="{{getImageSrcset this (cdn ../theme_settings.default_image_product) 1x=../theme_settings.zoom_size}}"
+                       data-image-gallery-item
+                       data-image-gallery-new-image-url="{{getImageSrcset this (cdn ../theme_settings.default_image_product) 1x=../theme_settings.product_size}}"
+                       data-image-gallery-new-image-srcset="{{getImageSrcset this use_default_sizes=true}}"
+                       data-image-gallery-zoom-image-url="{{getImageSrcset this (cdn ../theme_settings.default_image_product) 1x=../theme_settings.zoom_size}}"
+                   >
+                   {{> components/common/responsive-img
+                       image=this
+                       fallback_size=../theme_settings.productview_thumb_size
+                       lazyload=../theme_settings.lazyload_mode
+                   }}
+                   </a>
+               </li>
+           {{/each}}
+       </ul>
+   </section>
+
+
+
+    <section class="productView-details">
+            <dl class="productView-info">
+                {{#if product.sku}}
+                  <div class="line-item-details sku">
+                    <dt class="productView-info-name">{{lang 'products.sku'}}</dt>
+                    <dd class="productView-info-value" data-product-sku>{{product.sku}}</dd>
+                  </div>
+                {{/if}}
+                {{#if product.upc}}
+                <div class="line-item-details upc">
+                    <dt class="productView-info-name">{{lang 'products.upc'}}</dt>
+                    <dd class="productView-info-value" data-product-upc>{{product.upc}}</dd>
+                </div>
+                {{/if}}
+                {{#if product.condition}}
+                <div class="line-item-details condition">
+                    <dt class="productView-info-name">{{lang 'products.condition'}}</dt>
+                    <dd class="productView-info-value">{{product.condition}}</dd>
+                </div>
+                {{/if}}
+                {{#if product.availability}}
+                <div class="line-item-details availability">
+                    <dt class="productView-info-name">{{lang 'products.availability'}}</dt>
+                    <dd class="productView-info-value">{{product.availability}}</dd>
+                </div>
+                {{/if}}
+                {{#all product.weight theme_settings.show_product_weight}}
+                <div class="line-item-details weight">
+                    <dt class="productView-info-name">{{lang 'products.weight'}}</dt>
+                    <dd class="productView-info-value" data-product-weight>{{product.weight}}</dd>
+                </div>
+                {{/all}}
+                {{#all product.width product.height product.depth theme_settings.show_product_dimensions}}
+                <div class="line-item-details width">
+                    <dt class="productView-info-name">{{lang 'products.width'}}</dt>
+                    <dd class="productView-info-value" data-product-width>
+                        {{product.width}}
+                        {{#if settings.measurements.length '==' 'Centimeters'}}
+                        ({{lang 'products.measurement.metric'}})
+                        {{else}}
+                        ({{lang 'products.measurement.imperial'}})
+                        {{/if}}
+                    </dd>
+                  </div>
+                  <div class="line-item-details height">
+                    <dt class="productView-info-name">{{lang 'products.height'}}</dt>
+                    <dd class="productView-info-value" data-product-height>
+                        {{product.height}}
+                        {{#if settings.measurements.length '==' 'Centimeters'}}
+                        ({{lang 'products.measurement.metric'}})
+                        {{else}}
+                        ({{lang 'products.measurement.imperial'}})
+                        {{/if}}
+                    </dd>
+                  </div>
+                  <div class="line-item-details depth">
+                    <dt class="productView-info-name">{{lang 'products.depth'}}</dt>
+                    <dd class="productView-info-value" data-product-depth>
+                        {{product.depth}}
+                        {{#if settings.measurements.length '==' 'Centimeters'}}
+                        ({{lang 'products.measurement.metric'}})
+                        {{else}}
+                        ({{lang 'products.measurement.imperial'}})
+                        {{/if}}
+                    </dd>
+                </div>
+                {{/all}}
+                {{#if product.min_purchase_quantity}}
+                <div class="line-item-details qty">
+                    <dt class="productView-info-name">{{lang 'products.min_purchase_quantity'}}</dt>
+                    <dd class="productView-info-value">{{lang 'products.purchase_units' quantity=product.min_purchase_quantity}}</dd>
+                </div>
+                {{/if}}
+                {{#if product.max_purchase_quantity}}
+                <div class="line-item-details max-purchase">
+                    <dt class="productView-info-name">{{lang 'products.max_purchase_quantity'}}</dt>
+                    <dd class="productView-info-value">{{lang 'products.purchase_units' quantity=product.max_purchase_quantity}}</dd>
+                </div>
+                {{/if}}
+                {{#if product.gift_wrapping_available}}
+                <div class="line-item-details gift-wrapping">
+                    <dt class="productView-info-name">{{lang 'products.gift_wrapping'}}</dt>
+                    <dd class="productView-info-value">{{lang 'products.gift_wrapping_available'}}</dd>
+                </div>
+                {{/if}}
+                {{#if product.shipping}}
+                    {{#if product.shipping.calculated}}
+                    <div class="line-item-details shipping">
+                        <dt class="productView-info-name">{{lang 'products.shipping'}}</dt>
+                        <dd class="productView-info-value">{{lang 'products.shipping_calculated'}}</dd>
+                    </div>
+                    {{else}}
+                        {{#if product.shipping.price.value '===' 0}}
+                        <div class="line-item-details shipping">
+                            <dt class="productView-info-name">{{lang 'products.shipping'}}</dt>
+                            <dd class="productView-info-value">{{lang 'products.shipping_free'}}</dd>
+                        </div>
+                        {{else}}
+                        <div class="line-item-details shipping">
+                            <dt class="productView-info-name">{{lang 'products.shipping'}}</dt>
+                            <dd class="productView-info-value">{{lang 'products.shipping_fixed' amount=product.shipping.price.formatted}}</dd>
+                        </div>
+                        {{/if}}
+                    {{/if}}
+                {{/if}}
+
+                {{#if settings.bulk_discount_enabled}}
+                   <div class="productView-info-bulkPricing">
+                       {{> components/products/bulk-discount-rates bulk_discount_rates=product.bulk_discount_rates}}
+                   </div>
+               {{/if}}
+
+            </dl>
+
+            <div class="chem-quickfacts">
+                <h3>Cleaning solution at a glance</h3>
+                <div class="chem-chip-row">
+                    {{#each product.custom_fields}}
+                        {{#if name '===' 'product_line'}}<span class="chem-chip">{{value}}</span>{{/if}}
+                    {{/each}}
+                    {{#each product.custom_fields}}
+                        {{#if name '===' 'size_label'}}<span class="chem-chip">Package {{value}}</span>{{/if}}
+                    {{/each}}
+                    {{#each product.custom_fields}}
+                        {{#if name '===' 'ph_class'}}<span class="chem-chip">pH {{value}}</span>{{/if}}
+                    {{/each}}
+                    {{#each product.custom_fields}}
+                        {{#if name '===' 'handling'}}<span class="chem-chip">Handling: {{value}}</span>{{/if}}
+                    {{/each}}
+                    {{#each product.custom_fields}}
+                        {{#if name '===' 'dilution_min_pct'}}
+                            <span class="chem-chip">
+                                Dilution {{value}}%{{#each ../product.custom_fields}}{{#if name '===' 'dilution_max_pct'}}–{{value}}%{{/if}}{{/each}}
+                            </span>
+                        {{/if}}
+                    {{/each}}
+                </div>
+                <div class="chem-fact-grid">
+                    <div>
+                        <h4>Best for</h4>
+                        <p>
+                            {{#each product.custom_fields}}
+                                {{#if name '===' 'parts'}}{{value}}{{/if}}
+                            {{/each}}
+                        </p>
+                    </div>
+                    <div>
+                        <h4>Targets</h4>
+                        <p>
+                            {{#each product.custom_fields}}
+                                {{#if name '===' 'soils'}}{{value}}{{/if}}
+                            {{/each}}
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+    <div id="line-sizes" class="chem-line-sizes">
+        <h3>Available sizes in this line</h3>
+        {{#if product.custom_fields}}
+            {{#each product.custom_fields}}
+                {{#if name '===' 'product_line'}}
+                    <ul class="chem-size-list">
+                        {{#if value '===' 'Elma tec clean A4'}}
+                            <li class="{{#if ../../product.sku '===' '800 0132'}}is-active{{/if}}"><a href="/elma-tec-clean-a4-degreaser-02-5l/">2.5L</a></li>
+                            <li class="{{#if ../../product.sku '===' '800 0131'}}is-active{{/if}}"><a href="/elma-tec-clean-a4-degreaser-10l/">10L</a></li>
+                            <li class="{{#if ../../product.sku '===' '800 0130'}}is-active{{/if}}"><a href="/elma-tec-clean-a4-degreaser-25l/">25L</a></li>
+                        {{/if}}
+                        {{#if value '===' 'Elma tec clean A1'}}
+                            <li class="{{#if ../../product.sku '===' '800 0102'}}is-active{{/if}}"><a href="/elma-tec-clean-a1-solution-02-5l/">2.5L</a></li>
+                            <li class="{{#if ../../product.sku '===' '800 0101'}}is-active{{/if}}"><a href="/elma-tec-clean-a1-solution-10l/">10L</a></li>
+                            <li class="{{#if ../../product.sku '===' '800 0100'}}is-active{{/if}}"><a href="/elma-tec-clean-a1-solution-25l/">25L</a></li>
+                        {{/if}}
+                        {{#if value '===' 'Elma Lab Clean N10'}}
+                            <li class="{{#if ../../product.sku '===' '800 0076'}}is-active{{/if}}"><a href="/elma-lab-clean-n10-02-5l/">2.5L</a></li>
+                            <li class="{{#if ../../product.sku '===' '800 0077'}}is-active{{/if}}"><a href="/elma-lab-clean-n10-10l/">10L</a></li>
+                            <li class="{{#if ../../product.sku '===' '800 0075'}}is-active{{/if}}"><a href="/elma-lab-clean-n10-25l/">25L</a></li>
+                        {{/if}}
+                        {{#if value '===' 'Elma tec clean S1'}}
+                            <li class="{{#if ../../product.sku '===' '800 0162'}}is-active{{/if}}"><a href="/elma-tec-s1-corrosion-remover-02-5l/">2.5L</a></li>
+                            <li class="{{#if ../../product.sku '===' '800 0161'}}is-active{{/if}}"><a href="/elma-tec-s1-corrosion-remover-10l/">10L</a></li>
+                        {{/if}}
+                        {{#if value '===' 'Elma tec clean A2'}}
+                            <li class="{{#if ../../product.sku '===' '800 0112'}}is-active{{/if}}"><a href="/elma-tec-clean-a2-ultrasonic-solution-02-5l/">2.5L</a></li>
+                        {{/if}}
+                        {{#if value '===' 'Elma tec clean N1'}}
+                            <li class="{{#if ../../product.sku '===' '800 0152'}}is-active{{/if}}"><a href="/elma-tec-clean-n1-neutral-cleaner-02-5l/">2.5L</a></li>
+                        {{/if}}
+                        {{#if value '===' 'Elma Clean 260'}}
+                            <li class="{{#if ../../product.sku '===' '800 0072'}}is-active{{/if}}"><a href="/elma-tec-clean-260-ultrasonic-solution-02-5l/">2.5L</a></li>
+                            <li class="{{#if ../../product.sku '===' '800 0073'}}is-active{{/if}}"><a href="/elma-clean-260-ultrasonic-solution-10l/">10L</a></li>
+                        {{/if}}
+                        {{#if value '===' 'Elma tec clean KS'}}
+                            <li class="{{#if ../../product.sku '===' '800 0320'}}is-active{{/if}}"><a href="/elma-tec-clean-ks-ultrasonic-solution-02-5l/">2.5L</a></li>
+                            <li class="{{#if ../../product.sku '===' '800 0321'}}is-active{{/if}}"><a href="/elma-ks-ultrasonic-solution-1-0l/">1.0L</a></li>
+                        {{/if}}
+                        {{#if value '===' 'Tovatech CLN-SC75'}}
+                            <li class="{{#if ../../product.sku '===' 'CLN-SC75-1G'}}is-active{{/if}}"><a href="/cln-sc75-1-gallon/">1Gal</a></li>
+                            <li class="{{#if ../../product.sku '===' 'CLN-SC75-5G'}}is-active{{/if}}"><a href="/cln-sc75-5-gallon/">5Gal</a></li>
+                        {{/if}}
+                        {{#if value '===' 'Mold Cleaning Concentrate'}}
+                            <li class="{{#if ../../product.sku '===' 'CLN-OM-S27'}}is-active{{/if}}"><a href="/mold-cleaning-concentrate-5-gallon/">5Gal</a></li>
+                        {{/if}}
+                        {{#if value '===' 'Shellac-Buster RS75'}}
+                            <li class="{{#if ../../product.sku '===' 'CLN-SH RS75'}}is-active{{/if}}"><a href="/shellac-buster-cln-sh-rs75-cleaner-1g/">1Gal</a></li>
+                            <li class="{{#if ../../product.sku '===' 'CLN-SHR7-5-5'}}is-active{{/if}}"><a href="/shellac-buster-cln-sh-rs75-cleaner-5g/">5Gal</a></li>
+                        {{/if}}
+                        {{#if value '===' 'GunClean L6'}}
+                            <li class="{{#if ../../product.sku '===' 'CLN-LR215'}}is-active{{/if}}"><a href="/gunclean-l6-firearm-ultrasonic-cleaner-concentrate-1gal/">1Gal</a></li>
+                        {{/if}}
+                        {{#if value '===' 'GunLube L5'}}
+                            <li class="{{#if ../../product.sku '===' 'CLN-LR212'}}is-active{{/if}}"><a href="/gunlube-l5-ultrasonic-firearm-lubricating-solution-1gal/">1Gal</a></li>
+                        {{/if}}
+                        {{#if value '===' 'Hydro-Sonic Non-ammoniated'}}
+                            <li class="{{#if ../../product.sku '===' 'LRHYDRO'}}is-active{{/if}}"><a href="/hydro-sonic-non-ammoniated-cleaning-concentrate-1g/">1Gal</a></li>
+                        {{/if}}
+                        {{#if value '===' 'JewelryClean S8'}}
+                            <li class="{{#if ../../product.sku '===' 'CLN-SH-JWL'}}is-active{{/if}}"><a href="/jewelryclean-s8-precious-metals-gems-cleaner-2qt/">2Qt</a></li>
+                        {{/if}}
+                        {{#if value '===' 'MedClean C7'}}
+                            <li class="{{#if ../../product.sku '===' '7014EZC'}}is-active{{/if}}"><a href="/medclean-c7-medical-and-surgical-instrument-cleaner-4x1gal/">4x1Gal</a></li>
+                        {{/if}}
+                        {{#if value '===' 'Tovatech NTB-100'}}
+                            <li class="{{#if ../../product.sku '===' 'NTB-100-1G'}}is-active{{/if}}"><a href="/tovatech-ntb-100-1-gallon/">1Gal</a></li>
+                            <li class="{{#if ../../product.sku '===' 'NTB-100-5G'}}is-active{{/if}}"><a href="/tovatech-ntb-100-5-gallon/">5Gal</a></li>
+                        {{/if}}
+                    </ul>
+                {{/if}}
+            {{/each}}
+        {{else}}
+            <p>Package options display when product line data is present.</p>
+        {{/if}}
+    </div>
+
+        <div class="productView-options">
+            {{#if product.release_date }}
+                <p>{{product.release_date}}</p>
+            {{/if}}
+            <form class="form" method="post" action="{{product.cart_url}}" enctype="multipart/form-data"
+                  data-cart-item-add>
+                <input type="hidden" name="action" value="add">
+                <input type="hidden" name="product_id" value="{{product.id}}"/>
+                <div class="form-field form-field--stock{{#unless product.stock_level}} u-hiddenVisually{{/unless}}">
+                    <label class="form-label form-label--alternate">
+                        {{lang 'products.current_stock'}}
+                        <span data-product-stock>{{product.stock_level}}</span>
+                    </label>
+                </div>
+                {{> components/products/add-to-cart with_wallet_buttons=true}}
+                {{#if product.out_of_stock}}
+                    {{#if product.out_of_stock_message}}
+                        {{> components/common/alert/alert-error product.out_of_stock_message}}
+                    {{else}}
+                        {{> components/common/alert/alert-error (lang 'products.sold_out')}}
+                    {{/if}}
+                {{/if}}
+            </form>
+            {{#if settings.show_wishlist}}
+                {{> components/common/wishlist-dropdown}}
+            {{/if}}
+        </div>
+
+        {{> components/common/share url=product.url}}
+        {{{snippet 'product_details'}}}
+    </section>
+</div>
+
+<div id="previewModal" class="modal modal--large" data-reveal>
+    <a href="#" class="modal-close" aria-label="{{lang 'common.close'}}" role="button">
+        <span aria-hidden="true">&#215;</span>
+    </a>
+    <div class="modal-content"></div>
+    <div class="loadingOverlay"></div>
+</div>

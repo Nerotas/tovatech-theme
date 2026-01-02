@@ -81,6 +81,21 @@ async function updateCategory(id, patch) {
   return apiRequest('PUT', `/v3/catalog/categories/${id}`, patch);
 }
 
+// Fetch all categories with pagination
+async function getAllCategories(limit = 250) {
+  let page = 1;
+  const items = [];
+  while (true) {
+    const resp = await apiRequest('GET', `/v3/catalog/categories?page=${page}&limit=${limit}`);
+    const chunk = (resp && resp.data) ? resp.data : [];
+    if (!chunk.length) break;
+    items.push(...chunk);
+    if (chunk.length < limit) break;
+    page += 1;
+  }
+  return items;
+}
+
 // Example CLI usage (node scripts/bc-service.js get-sku TVT-025G)
 async function main() {
   const [,, cmd, arg1] = process.argv;
@@ -102,6 +117,9 @@ async function main() {
       const patch = JSON.parse(process.argv[4] || '{}');
       const resp = await updateCategory(id, patch);
       console.log(JSON.stringify(resp, null, 2));
+    } else if (cmd === 'list-categories') {
+      const cats = await getAllCategories();
+      console.log(JSON.stringify(cats, null, 2));
     } else {
       console.log('Unknown command');
       process.exit(1);
@@ -116,4 +134,4 @@ if (require.main === module) {
   main();
 }
 
-module.exports = { apiRequest, getProductBySku, updateProduct, updateCategory };
+module.exports = { apiRequest, getProductBySku, updateProduct, updateCategory, getAllCategories };

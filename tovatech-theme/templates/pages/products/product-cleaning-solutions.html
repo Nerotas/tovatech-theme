@@ -1,0 +1,667 @@
+<style>
+    /* Shared Ultrasonic Cleaner Product Line Styles */
+
+    /* Button Styles */
+    .fl-button {
+        display: block;
+        padding: 8px 16px;
+        text-decoration: none;
+        color: #ffffff !important;
+        background-color: #663399;
+        border-radius: 4px;
+        text-align: center;
+        font-family: Arial, sans-serif;
+        font-size: 12px !important;
+        font-weight: 600;
+        line-height: 1.3;
+        transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.3s;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+        min-height: 36px;
+        min-width: 100px;
+        width: auto;
+        margin: 10px auto 0;
+        border: none;
+    }
+
+    /* Add inline style for important text on .fl-button */
+    .fl-button[style] {
+        font-size: 12px !important;
+    }
+
+    .fl-button p {
+        color: #ffffff !important;
+        margin: 0;
+        text-align: center;
+    }
+
+    .fl-button:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        background-color: #52297a;
+        color: #ffffff !important;
+        text-decoration: none;
+    }
+
+    .fl-button:hover p {
+        color: #ffffff !important;
+    }
+
+    .fl-button:focus-visible {
+        outline: 3px solid #ffb300;
+        outline-offset: 2px;
+    }
+
+    /* Product Line Button Group Styles */
+    h3+.pline-button-group {
+        display: inline-flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        align-items: baseline;
+        margin: 0 0 10px 12px;
+        vertical-align: baseline;
+    }
+
+    .pline-button-group {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin: 15px 0;
+    }
+
+    .pline-button-group a {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 8px 16px;
+        text-decoration: none;
+        color: #ffffff;
+        background-color: #023373;
+        border-radius: 16px;
+        text-align: center;
+        font-family: Arial, sans-serif;
+        font-size: 14px;
+        line-height: 1.4;
+        transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.3s ease;
+        box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+        min-height: 44px;
+        min-width: 44px;
+        border: 2px solid transparent;
+    }
+
+    .pline-button-group a:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+        background-color: #0D5F4A;
+        color: #ffffff;
+    }
+
+    .pline-button-group a.active,
+    .pline-button-group a[aria-current="page"] {
+        background-color: #0A4D3C;
+        border-color: #0D5F4A;
+        font-weight: bold;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+    }
+
+    .pline-button-group a:focus-visible {
+        outline: 3px solid #ffb300;
+        outline-offset: 2px;
+    }
+
+    /* Table styling */
+    .desc_table {
+        margin: 20px 0;
+    }
+
+    .desc_table ul {
+        list-style-type: disc;
+        padding-left: 20px;
+        line-height: 1.8;
+        margin: 15px 0;
+    }
+
+    .desc_table ul li {
+        margin-bottom: 8px;
+        color: #333;
+    }
+
+    /* Hide product option elements */
+    [data-product-option-change] {
+        display: none !important;
+    }
+
+    .line-item-details.custom-fields {
+        display: none !important;
+    }
+
+    [data-product-option-change][aria-hidden="true"],
+    .line-item-details.custom-fields[aria-hidden="true"] {
+        pointer-events: none;
+        user-select: none;
+    }
+
+    /* Info Box Grid */
+    .info-box-container {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 1.5rem;
+        justify-content: center;
+        margin: 20px 0;
+    }
+
+    .info-box {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 1.5rem;
+        border-radius: 8px;
+        background-color: #f9f9f9;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .info-box:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 6px 10px rgba(0, 0, 0, 0.15);
+    }
+
+    .info-box span {
+        font-size: 2.5rem;
+        margin-bottom: 1rem;
+        color: #023373;
+    }
+
+    .info-box h3 {
+        font-size: 1.75rem;
+        margin: 0.5rem 0;
+        color: #333;
+    }
+
+    .info-box p {
+        font-size: 1rem;
+        line-height: 1.6;
+        color: #555;
+        margin-bottom: 1rem;
+    }
+
+    .info-box img {
+        max-width: 150px;
+        height: auto;
+        margin-bottom: 1rem;
+    }
+
+    /* Table Styles */
+    .table-container {
+        margin: 20px 0;
+        overflow-x: auto;
+    }
+
+    .table-container table {
+        width: 100%;
+        border-collapse: collapse;
+        font-family: Arial, sans-serif;
+        background-color: #fff;
+    }
+
+    .table-container caption {
+        font-weight: bold;
+        font-size: 1.1em;
+        margin-bottom: 10px;
+        text-align: left;
+        color: #333;
+    }
+
+    .table-container th,
+    .table-container td {
+        border: 1px solid #ddd;
+        padding: 12px;
+        text-align: left;
+    }
+
+    .table-container th {
+        background-color: #023373;
+        color: #ffffff;
+        font-weight: bold;
+    }
+
+    .table-container tr:nth-child(even) {
+        background-color: #f9f9f9;
+    }
+
+    .table-container tr:hover {
+        background-color: #f1f1f1;
+    }
+
+    /* Tab Navigation */
+    .tab-navigation {
+        margin: 20px 0;
+        border-bottom: 2px solid #e0e0e0;
+        background-color: transparent;
+    }
+
+    .tab-navigation ul {
+        list-style-type: none;
+        padding: 0;
+        margin: 0;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .tab-navigation li {
+        margin: 0;
+    }
+
+    .tab-navigation a {
+        display: inline-block;
+        text-decoration: none;
+        color: #023373;
+        font-weight: 500;
+        padding: 10px 15px;
+        border-radius: 4px 4px 0 0;
+        transition: background-color 0.3s ease, color 0.3s ease;
+        border: 1px solid transparent;
+    }
+
+    .tab-navigation a:hover {
+        background-color: #f0f0f0;
+        color: #0D5F4A;
+    }
+
+    .tab-navigation a[aria-current="true"],
+    .tab-navigation a.active {
+        background-color: #023373;
+        color: #ffffff;
+        font-weight: bold;
+        border-bottom: 2px solid #0D5F4A;
+    }
+
+    .tab-navigation a:focus-visible {
+        outline: 3px solid #ffb300;
+        outline-offset: 2px;
+    }
+
+    @media (min-width: 768px) {
+        .info-box span {
+            font-size: 3rem;
+        }
+
+        .info-box h3 {
+            font-size: 2rem;
+        }
+
+        .info-box p {
+            font-size: 1.125rem;
+        }
+    }
+
+    @media (max-width: 768px) {
+        .pline-button-group {
+            justify-content: center;
+        }
+
+        h3+.pline-button-group {
+            margin-left: 0;
+            display: flex;
+        }
+
+        .tab-navigation ul {
+            flex-direction: column;
+            align-items: stretch;
+        }
+
+        .tab-navigation a {
+            text-align: center;
+            border-radius: 4px;
+        }
+    }
+        /* Accordion affordance */
+    #accordion h3 svg.accordion-chevron {transition: transform 0.2s ease;}
+    #accordion h3.is-open svg.accordion-chevron {transform: rotate(90deg);}
+</style>
+
+<script>
+    // Shared scroll-to-accordion functionality with event delegation for SEO
+    function scrollToAccordion(id,event) {
+        if(event) {
+            event.preventDefault();
+        }
+        const element=document.getElementById(id);
+        if(element) {
+            element.scrollIntoView({behavior: 'smooth',block: 'start'});
+
+            const nav=document.querySelector('.tab-navigation');
+            if(nav) {
+                nav.querySelectorAll('a[href^="#"]').forEach(a => a.removeAttribute('aria-current'));
+                const activeLink=nav.querySelector(`a[href="#${CSS.escape(id)}"]`);
+                if(activeLink) activeLink.setAttribute('aria-current','true');
+            }
+
+            const header=element.querySelector('.accordion-header');
+            if(header) {
+                header.setAttribute('tabindex','0');
+                header.focus({preventScroll: true});
+            } else {
+                element.setAttribute('tabindex','-1');
+                element.focus({preventScroll: true});
+            }
+        }
+    }
+
+    // Set up event listeners for tab navigation links
+    document.addEventListener('DOMContentLoaded',() => {
+        const nav=document.querySelector('.tab-navigation');
+        if(nav) {
+            nav.addEventListener('click',(e) => {
+                const link=e.target.closest('a[href^="#"]');
+                if(link) {
+                    const id=link.getAttribute('href').substring(1);
+                    scrollToAccordion(id,e);
+                }
+            });
+        }
+    });
+
+    // Active button state and option hiding
+    document.addEventListener("DOMContentLoaded",() => {
+        const currentPage=window.location.pathname;
+        const buttons=document.querySelectorAll(".pline-button-group a");
+
+        buttons.forEach(button => {
+            const buttonPath=button.getAttribute("href").replace(/^\/|\/$/g,'');
+            const pagePath=currentPage.replace(/^\/|\/$/g,'');
+            if(buttonPath===pagePath) {
+                button.classList.add("active");
+                button.setAttribute('aria-current','page');
+            } else {
+                button.classList.remove("active");
+                button.removeAttribute('aria-current');
+            }
+        });
+
+        // Hide product options and custom fields
+        const optionContainer=document.querySelector('[data-product-option-change]');
+        if(optionContainer) {
+            optionContainer.setAttribute('aria-hidden','true');
+            optionContainer.setAttribute('inert','');
+            optionContainer.querySelectorAll('input,button,select,a,textarea').forEach(el => {
+                el.setAttribute('tabindex','-1');
+            });
+        }
+
+        const customFields=document.querySelector('.line-item-details.custom-fields');
+        if(customFields) {
+            customFields.setAttribute('aria-hidden','true');
+            customFields.setAttribute('inert','');
+            customFields.querySelectorAll('input,button,select,a,textarea').forEach(el => {
+                el.setAttribute('tabindex','-1');
+            });
+        }
+    });
+
+    // Shared accordion initialization
+    (function() {
+        class UltrasonicAccordion {
+            constructor(containerId) {
+                this.container=document.getElementById(containerId);
+                if(!this.container) return;
+
+                this.headers=Array.from(this.container.children).filter(el => el.tagName==='H3');
+                this.panels=[];
+
+                this.headers.forEach((header) => {
+                    let content=header.nextElementSibling;
+                    while(content&&content.tagName!=='DIV') {
+                        content=content.nextElementSibling;
+                    }
+
+                    if(content) {
+                        header.classList.add('accordion-header','is-open');
+                        header.setAttribute('tabindex','0');
+                        header.setAttribute('role','button');
+                        header.setAttribute('aria-expanded','true');
+                        const chevron=header.querySelector('svg');
+                        if(chevron) chevron.classList.add('accordion-chevron');
+
+                        this.panels.push({
+                            header: header,
+                            content: content,
+                            isOpen: true
+                        });
+
+                        content.style.display='block';
+                        content.setAttribute('aria-hidden','false');
+                        header.style.cursor='pointer';
+
+                        header.addEventListener('click',(e) => {
+                            const index=this.panels.findIndex(p => p.header===header);
+                            this.togglePanel(index);
+                        });
+                        header.addEventListener('keydown',(e) => {
+                            if(e.key==='Enter'||e.key===' ') {
+                                e.preventDefault();
+                                const index=this.panels.findIndex(p => p.header===header);
+                                this.togglePanel(index);
+                            }
+                        });
+                    }
+                });
+            }
+
+            togglePanel(index) {
+                const panel=this.panels[index];
+                if(!panel) return;
+
+                panel.isOpen=!panel.isOpen;
+                panel.content.style.display=panel.isOpen? 'block':'none';
+                panel.content.setAttribute('aria-hidden',panel.isOpen? 'false':'true');
+                panel.header.setAttribute('aria-expanded',panel.isOpen? 'true':'false');
+                panel.header.classList.toggle('is-open',panel.isOpen);
+            }
+        }
+
+        function init() {
+            new UltrasonicAccordion('accordion');
+        }
+
+        if(document.readyState==='loading') {
+            document.addEventListener('DOMContentLoaded',init);
+        } else {
+            init();
+        }
+    })();
+</script>
+
+
+{{> components/common/breadcrumbs breadcrumbs=breadcrumbs}}
+{{#each product.shipping_messages}}
+  {{> components/common/alert/alert-info message}}
+{{/each}}
+
+<div>
+  {{!-- Cleaning Solutions specific product view --}}
+  {{> components/products/product-views/cleaning-solutions-product-view settings=../settings schema=true}}
+
+  <nav class="tab-navigation" role="navigation" aria-label="Product sections">
+    <ul>
+      <li><a href="#tab-related">Related Products</a></li>
+      <li><a href="#line-sizes">Sizes &amp; Packages</a></li>
+      <li><a href="#solution-overview">Solution Overview</a></li>
+      <li><a href="#solution-specs">Solution Specifications</a></li>
+      <li><a href="#usage-guidance">Usage Guidance</a></li>
+      <li><a href="#downloads">Downloads</a></li>
+    </ul>
+  </nav>
+
+  <div class="related-product-section" id="tab-related">{{> components/products/tabs}}</div>
+
+  <!-- Accordion Container -->
+  <div id="accordion" data-chem-line="true">
+    <!-- Section 1: Solution Overview -->
+    <h3 id="solution-overview">
+      <svg aria-hidden="true" style="width: 20px; height: 20px; vertical-align: middle; margin-right: 8px;">
+        <use xlink:href="#icon-chevron-right"></use>
+      </svg>
+      Solution Overview
+    </h3>
+    <div>
+      <div class="info-box-container">
+        <div class="info-box">
+          <span aria-hidden="true">🧪</span>
+          <h3>pH &amp; Handling</h3>
+          <p>
+            {{#each product.custom_fields}}
+              {{#if name '===' 'ph_class'}}<strong>pH class:</strong> {{value}}. {{/if}}
+            {{/each}}
+            {{#each product.custom_fields}}
+              {{#if name '===' 'handling'}}<strong>Handling:</strong> {{value}}.{{/if}}
+            {{/each}}
+          </p>
+        </div>
+        <div class="info-box">
+          <span aria-hidden="true">📏</span>
+          <h3>Dilution Range</h3>
+          <p>
+            Use
+            {{#each product.custom_fields}}{{#if name '===' 'dilution_min_pct'}}{{value}}%{{/if}}{{/each}}
+            {{#each product.custom_fields}}{{#if name '===' 'dilution_max_pct'}}–{{value}}%{{/if}}{{/each}}
+            depending on soil load.
+          </p>
+        </div>
+        <div class="info-box">
+          <span aria-hidden="true">🛡️</span>
+          <h3>Compatible Materials</h3>
+          <p>
+            {{#each product.custom_fields}}
+              {{#if name '===' 'parts'}}{{value}}{{/if}}
+            {{/each}}
+          </p>
+        </div>
+        <div class="info-box">
+          <span aria-hidden="true">🧹</span>
+          <h3>Targets</h3>
+          <p>
+            {{#each product.custom_fields}}
+              {{#if name '===' 'soils'}}{{value}}{{/if}}
+            {{/each}}
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Section 2: Solution Specifications -->
+    <h3 id="solution-specs">
+      <svg aria-hidden="true" style="width: 20px; height: 20px; vertical-align: middle; margin-right: 8px;">
+        <use xlink:href="#icon-chevron-right"></use>
+      </svg>
+      Solution Specifications
+    </h3>
+    <div>
+      <div class="table-container">
+        <table>
+          <tbody>
+            {{#each product.custom_fields}}
+              {{#if name '===' 'product_line'}}<tr><th>Product line</th><td>{{value}}</td></tr>{{/if}}
+            {{/each}}
+            {{#each product.custom_fields}}
+              {{#if name '===' 'size_label'}}<tr><th>Package size</th><td>{{value}}</td></tr>{{/if}}
+            {{/each}}
+            {{#each product.custom_fields}}
+              {{#if name '===' 'ph_class'}}<tr><th>pH class</th><td>{{value}}</td></tr>{{/if}}
+            {{/each}}
+            {{#each product.custom_fields}}
+              {{#if name '===' 'handling'}}<tr><th>Handling</th><td>{{value}}</td></tr>{{/if}}
+            {{/each}}
+            {{#each product.custom_fields}}
+              {{#if name '===' 'dilution_min_pct'}}
+                <tr><th>Typical dilution</th>
+                  <td>
+                    {{value}}%{{#each ../product.custom_fields}}{{#if name '===' 'dilution_max_pct'}}–{{value}}%{{/if}}{{/each}}
+                  </td>
+                </tr>
+              {{/if}}
+            {{/each}}
+            {{#each product.custom_fields}}
+              {{#if name '===' 'parts'}}<tr><th>Parts/materials</th><td>{{value}}</td></tr>{{/if}}
+            {{/each}}
+            {{#each product.custom_fields}}
+              {{#if name '===' 'soils'}}<tr><th>Soils removed</th><td>{{value}}</td></tr>{{/if}}
+            {{/each}}
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Section 3: Usage Guidance -->
+    <h3 id="usage-guidance">
+      <svg aria-hidden="true" style="width: 20px; height: 20px; vertical-align: middle; margin-right: 8px;">
+        <use xlink:href="#icon-chevron-right"></use>
+      </svg>
+      Usage Guidance
+    </h3>
+    <div>
+      <ul class="cs-list" style="margin:0 0 1rem 1.25rem;">
+        <li>Mix within the recommended dilution band; start at the low end for light soils.</li>
+        <li>Degas fresh baths before production use; keep temperatures within the SDS guidance.</li>
+        <li>For demulsifying products, skim floating oils to extend bath life.</li>
+        <li>Rinse parts after cleaning when residues must be removed; dry promptly to avoid spotting.</li>
+      </ul>
+    </div>
+
+    <!-- Section 4: Downloads & Resources -->
+    <h3 id="downloads">
+      <svg aria-hidden="true" style="width: 20px; height: 20px; vertical-align: middle; margin-right: 8px;">
+        <use xlink:href="#icon-chevron-right"></use>
+      </svg>
+      Downloads &amp; Resources
+    </h3>
+    <div>
+      <div class="info-box-container">
+                  {{#each product.custom_fields}}
+            {{#if name '===' 'sds_url'}}
+        <div class="info-box">
+          <span aria-hidden="true">📄</span>
+          <h3>Safety Data Sheet</h3>
+          <p>Safety, handling, and disposal guidance.</p>
+
+              <a href="{{value}}" target="_blank" class="fl-button" rel="noopener"><p class="fl-button-text">Download SDS</p></a>
+
+        </div>
+                    {{/if}}
+          {{/each}}
+                    {{#each product.custom_fields}}
+            {{#if name '===' 'brochure_url'}}
+        <div class="info-box">
+          <span aria-hidden="true">📘</span>
+          <h3>Product Brochure</h3>
+          <p>Overview, applications, and usage tips.</p>
+
+              <a href="{{value}}" target="_blank" class="fl-button" rel="noopener"><p class="fl-button-text">Download Brochure</p></a>
+
+        </div>
+                    {{/if}}
+          {{/each}}
+                    {{#each product.custom_fields}}
+            {{#if name '===' 'spec_sheet_url'}}
+        <div class="info-box">
+          <span aria-hidden="true">🧾</span>
+          <h3>Spec Sheet</h3>
+          <p>Technical details and recommended parameters.</p>
+
+              <a href="{{value}}" target="_blank" class="fl-button" rel="noopener"><p class="fl-button-text">Download Spec Sheet</p></a>
+
+        </div>
+      </div>
+                    {{/if}}
+          {{/each}}
+    </div>
+  </div>
+
+  {{{region name="product_below_content"}}}
+
+</div>
+
+  {{> components/products/schema}}
+</div>
