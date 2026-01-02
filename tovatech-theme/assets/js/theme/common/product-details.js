@@ -100,6 +100,7 @@ export default class ProductDetails extends ProductDetailsBase {
       const wrappedCallback = (err, response) => {
         optionChangeCallback(err, response);
         this.updatePageTitle();
+        this.updateProductDescription();
       };
 
       utils.api.productAttributes.optionChange(
@@ -113,12 +114,14 @@ export default class ProductDetails extends ProductDetailsBase {
       bannerUtils.dispatchProductBannerEvent(productAttributesData);
       // Ensure title is updated/logged even when no options are present
       this.updatePageTitle();
+      this.updateProductDescription();
     }
 
     $productOptionsElement.show();
 
     // Initial title update/log for pages without option changes
     this.updatePageTitle();
+    this.updateProductDescription();
 
     this.previewModal = modalFactory("#previewModal")[0];
   }
@@ -313,6 +316,7 @@ export default class ProductDetails extends ProductDetailsBase {
         this.updateProductDetailsData();
         bannerUtils.dispatchProductBannerEvent(productAttributesData);
           this.updatePageTitle();
+          this.updateProductDescription();
 
         if (!this.checkIsQuickViewChild($form)) {
           const $context = $form.parents(".productView").find(".productView-info");
@@ -350,6 +354,16 @@ export default class ProductDetails extends ProductDetailsBase {
       newTitle += suffix;
     }
     document.title = newTitle;
+  }
+
+  updateProductDescription() {
+    const descEl = $(".productView-description")[0];
+    if (!descEl) return;
+    const current = descEl.innerHTML;
+    const updated = current.replace(/iultrasonic/gi, "Tovatech");
+    if (updated !== current) {
+      descEl.innerHTML = updated;
+    }
   }
 
   /**
