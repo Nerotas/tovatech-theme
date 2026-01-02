@@ -590,10 +590,17 @@ category:
           {{/contains}}
                 {{#if category.products}}
                                     {{> components/category/product-listing settings=../settings}}
-
+<div>{{category.name }}</div>
           {{!-- Custom content per ultrasonic line (similar to product router) --}}
           {{#contains category.name 'Ultrasonic Cleaners'}}
               {{> components/category/ultrasonic-cleaners}}
+          {{/contains}}
+
+                    {{#contains category.name 'Benchtop'}}
+              {{> components/category/ultrasonic-cleaners/benchtop}}
+          {{/contains}}
+                              {{#contains category.name 'Industrial'}}
+              {{> components/category/ultrasonic-cleaners/industrial}}
           {{/contains}}
           {{#contains category.name 'Elmasonic P'}}
               {{> components/category/elmasonic-pline}}
