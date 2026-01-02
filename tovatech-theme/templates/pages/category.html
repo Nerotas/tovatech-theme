@@ -585,6 +585,9 @@ category:
                 {{#contains category.name 'Digital Scales'}}
               {{> components/category/digital-scales}}
           {{/contains}}
+                    {{#contains category.name 'HPLC Flow Meters'}}
+              {{> components/category/hplc-flow-meters}}
+          {{/contains}}
                 {{#if category.products}}
                                     {{> components/category/product-listing settings=../settings}}
 
@@ -630,9 +633,7 @@ category:
           {{#contains category.name 'Industrial'}}
               {{> components/category/industrial}}
           {{/contains}}
-          {{#contains category.name 'HPLC Flow Meters'}}
-              {{> components/category/hplc-flow-meters}}
-          {{/contains}}
+
           {{#contains category.name 'Chemicals'}}
               {{> components/category/cleaner-solutions}}
           {{/contains}}
