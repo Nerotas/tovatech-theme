@@ -674,9 +674,14 @@ category:
               {{/contains}}
             {{#contains category.name 'Sonifiers'}}
                     {{> components/category/accessories/sonifiers}}
+          {{/contains}}
+            {{#contains category.name 'Explosion Proof Cleaners'}}
+                {{> components/category/explosion-proof}}
             {{/contains}}
 
                                                     {{!-- Fallback when no category-specific partial matched --}}
+                                                                                                        {{#contains category.name 'Explosion Proof Cleaners'}}
+                                                    {{else}}
                                                     {{#contains category.name 'Digital Scales'}}
                                                     {{else}}
                                                         {{#contains category.name 'HPLC Flow Meters'}}
@@ -729,6 +734,8 @@ category:
                                                                                                                                                     {{else}}
                                                                                                                                                         {{> pages/products/default-product}}
                                                                                                                                                     {{/contains}}
+                                                                                                                                                                                                                                                                                                    {{/contains}}
+
                                                                                                                                                 {{/contains}}
                                                                                                                                             {{/contains}}
                                                                                                                                         {{/contains}}

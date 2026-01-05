@@ -1,0 +1,201 @@
+<style>
+  .xp-shell {max-width: 1200px; margin: 0 auto; padding: 0 1.5rem 3rem; color: #1f2933;}
+  .xp-hero {background: linear-gradient(135deg, #0f172a 0%, #1d4ed8 55%, #38bdf8 100%); color: #fff; padding: 3rem 1.5rem; text-align: center; border-radius: 12px; margin: 0 0 2.5rem; box-shadow: 0 10px 30px rgba(0,0,0,0.12);}
+  .xp-hero h1 {margin: 0 0 0.75rem; font-size: 2.5rem; line-height: 1.08;}
+  .xp-hero p {margin: 0.35rem 0 0; font-size: 1.05rem; opacity: 0.95;}
+  .xp-warning {margin: 1rem auto 0; max-width: 940px; background: rgba(248, 180, 0, 0.12); color: #1f2933; border: 1px solid #f59e0b; border-radius: 10px; padding: 0.9rem 1.2rem; font-weight: 600;}
+  .xp-grid {display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; margin: 2rem 0;}
+  .xp-card {background: #f8fafc; border: 1px solid #e5e7eb; border-radius: 10px; padding: 1.25rem; text-decoration: none; color: inherit; box-shadow: 0 6px 14px rgba(0,0,0,0.06); transition: transform 0.2s ease, box-shadow 0.2s ease; display: flex; flex-direction: column; gap: 0.4rem;}
+  .xp-card:hover {transform: translateY(-4px); box-shadow: 0 12px 24px rgba(0,0,0,0.08);}
+  .xp-card h3 {margin: 0; color: #0f172a; font-size: 1.15rem;}
+  .xp-card p {margin: 0; line-height: 1.55;}
+  .xp-card ul {margin: 0.35rem 0 0; padding-left: 1.1rem; line-height: 1.5; color: #334155;}
+  .xp-band {background: #0b1223; color: #e2e8f0; border-radius: 12px; padding: 1.75rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; align-items: start; box-shadow: 0 10px 30px rgba(0,0,0,0.18);}
+  .xp-band h3 {margin: 0 0 0.35rem; color: #f8fafc;}
+  .xp-band p {margin: 0; line-height: 1.55; color: #cbd5e1;}
+  .xp-section {margin: 0 0 2.5rem;}
+  .xp-section h2 {text-align: center; font-size: 1.9rem; color: #0f172a; margin: 0 0 0.35rem;}
+  .xp-lead {text-align: center; max-width: 900px; margin: 0 auto 1.5rem; line-height: 1.65; color: #334155;}
+  .xp-resource-list {list-style: none; padding: 0; margin: 1.25rem 0 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 0.75rem;}
+  .xp-resource-list li {border: 1px solid #e2e8f0; border-radius: 8px; padding: 0.9rem 1rem; background: #f8fafc;}
+  .xp-resource-list a {text-decoration: none; color: #0f172a; font-weight: 600;}
+  .xp-faq {margin-top: 1.5rem;}
+  .xp-faq details {border: 1px solid #e5e7eb; border-radius: 10px; padding: 0.9rem 1rem; background: #f8fafc;}
+  .xp-faq summary {font-weight: 700; cursor: pointer; color: #0f172a;}
+  .xp-faq p {margin: 0.5rem 0 0; color: #334155; line-height: 1.55;}
+  .xp-cta {text-align: center; margin: 3rem 0 1rem;}
+  .xp-cta a {display: inline-flex; align-items: center; justify-content: center; padding: 0.75rem 1.2rem; border-radius: 999px; border: 1px solid #0f172a; background: #0f172a; color: #fff; text-decoration: none; font-weight: 700; margin: 0 0.35rem 0.5rem; box-shadow: 0 8px 20px rgba(0,0,0,0.12);}
+  .xp-cta a.secondary {background: #fff; color: #0f172a;}
+  @media (max-width: 640px) {
+    .xp-hero h1 {font-size: 2.1rem;}
+    .xp-card {padding: 1rem;}
+  }
+</style>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    const noProductsMsg = document.querySelector('.category-no-products');
+    if (noProductsMsg) {
+        noProductsMsg.remove();
+    }
+});
+</script>
+
+<div class="xp-shell">
+  <div class="xp-hero">
+    <h1>Explosion-Proof Ultrasonic Cleaners</h1>
+    <p>Handle flammable solvents safely with sealed vessels, vapor capture, and ignition protection.</p>
+    <div class="xp-warning">Never run flammable solvents in an open ultrasonic tank. Use explosion-proof systems and the correct chemistry routing.</div>
+    <div class="xp-cta">
+      <a href="/ultrasonic-cleaners/cleaning-with-flammable-solvents/">See solvent safety guide</a>
+      <a class="secondary" href="/ultrasonic-cleaners/chemicals/">Shop ultrasonic chemicals</a>
+      <a href="/contact-us/">Talk to a specialist</a>
+    </div>
+  </div>
+
+  <div class="xp-section">
+    <h2>Shop Explosion-Proof Solutions</h2>
+    <p class="xp-lead">Three paths depending on solvent volume, workflow, and validation needs. Choose the route that keeps vapors contained and ignition sources controlled.</p>
+    <div class="xp-grid">
+      <a class="xp-card" href="/ultrasonic-cleaners/explosion-proof/sol-xp/">
+        <h3>SOL XP Tanks</h3>
+        <p>Explosion-proof floor units with sealed lids, vapor management, and controls for production use.</p>
+        <ul>
+          <li>For higher solvent volumes and frequent duty</li>
+          <li>Hard-wired safety, ventilation, and interlocks</li>
+          <li>Best for industrial maintenance and MRO cells</li>
+        </ul>
+      </a>
+      <a class="xp-card" href="/ultrasonic-cleaners/explosion-proof/beaker-kits/">
+        <h3>Beaker Kits</h3>
+        <p>Use sealed beakers inside a water bath to isolate small volumes of solvent.</p>
+        <ul>
+          <li>Great for labs and R&D with small batches</li>
+          <li>Limits vapor to sealed glassware and lids</li>
+          <li>Swap chemistries quickly without draining the tank</li>
+        </ul>
+      </a>
+      <a class="xp-card" href="/ultrasonic-cleaners/explosion-proof/elmasolvex/">
+        <h3>Elmasolvex</h3>
+        <p>Closed-loop automated solvent cleaning with rotation and filtration for delicate parts.</p>
+        <ul>
+          <li>Designed for precision parts and watchmaking</li>
+          <li>Solvent reclamation and tight vapor containment</li>
+          <li>Programmable cycles with validated repeatability</li>
+        </ul>
+      </a>
+    </div>
+  </div>
+
+  <div class="xp-band">
+    <div>
+      <h3>When you must go explosion-proof</h3>
+      <p>Any flammable or combustible solvent requires a sealed process and ignition control. NFPA guidance, OSHA regs, and insurance policies all expect explosion-proof equipment, proper ventilation, and grounded fixtures.</p>
+    </div>
+    <div>
+      <h3>Key safety practices</h3>
+      <p>Use sealed lids and beakers, keep vapors below LEL, bond and ground tanks and fixtures, ventilate per your EHS plan, and keep ignition sources outside the classified area.</p>
+    </div>
+    <div>
+      <h3>Chemistry matters</h3>
+      <p>Use only approved solvents and water-based alternatives. See our ultrasonic chemicals or ask us to match chemistry to your soil and materials.</p>
+    </div>
+  </div>
+
+  <div class="xp-section">
+    <h2>Selecting the Right Path</h2>
+    <p class="xp-lead">Match the approach to solvent volume, throughput, and validation requirements.</p>
+    <div class="xp-grid">
+      <div class="xp-card">
+        <h3>Lower volume or R&D</h3>
+        <p>Beaker kits keep a few ounces of solvent sealed while the water bath supplies ultrasonic energy.</p>
+      </div>
+      <div class="xp-card">
+        <h3>Production with flammables</h3>
+        <p>SOL XP tanks provide classified-area controls, ventilation, and rugged uptime for daily shifts.</p>
+      </div>
+      <div class="xp-card">
+        <h3>Precision assemblies</h3>
+        <p>Elmasolvex automates agitation and filtration, keeping sensitive parts and solvents contained.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="xp-section">
+    <h2>Helpful Resources</h2>
+    <ul class="xp-resource-list">
+      <li><a href="/ultrasonic-cleaners/cleaning-with-flammable-solvents/">Explosion-proof ultrasonic overview</a></li>
+      <li><a href="https://tovatech.com/blog/27841/explosion-proof-ultrasonic-cleaners/ultimate-resource-ultrasonic-cleaning-flammable-solvents" target="_blank" rel="noopener">Ultimate guide: cleaning with flammable solvents</a></li>
+      <li><a href="/ultrasonic-cleaners/chemicals/">Ultrasonic cleaning solutions (solvent and aqueous)</a></li>
+      <li><a href="/contact-us/">Ask an ultrasonic specialist</a></li>
+    </ul>
+  </div>
+
+  <div class="xp-section">
+    <h2>FAQs: Flammable Solvents and Ultrasonics</h2>
+    <div class="xp-faq">
+      <details>
+        <summary>Can I run flammable solvent in a standard ultrasonic cleaner?</summary>
+        <p>No. Open tanks and non-rated controls can ignite solvent vapors. Use explosion-proof systems with sealed vessels and proper ventilation.</p>
+      </details>
+      <details>
+        <summary>When do I need an explosion-proof unit?</summary>
+        <p>Any time you use flammable or combustible solvents, or when your EHS, NFPA, or insurance requirements specify ignition control and vapor management.</p>
+      </details>
+      <details>
+        <summary>How do beaker kits make solvents safer?</summary>
+        <p>Solvent stays inside sealed beakers with lids while ultrasonic energy couples through a water bath. Vapors remain contained and solvent volume is minimized.</p>
+      </details>
+      <details>
+        <summary>What makes SOL XP different?</summary>
+        <p>SOL XP tanks add explosion-proof controls, grounded fixtures, sealed lids, and ventilation connections so you can process larger solvent volumes with compliance in mind.</p>
+      </details>
+      <details>
+        <summary>Can I reclaim or filter solvent?</summary>
+        <p>Elmasolvex systems include filtration and closed-loop handling. For other setups, plan for safe solvent change-out, storage, and disposal per your safety program.</p>
+      </details>
+      <details>
+        <summary>Do I still need ventilation?</summary>
+        <p>Yes. Use local exhaust or a hood to keep vapors below LEL. Follow your facility safety officer's guidance for airflow, monitoring, and classification.</p>
+      </details>
+    </div>
+  </div>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Can I run flammable solvent in a standard ultrasonic cleaner?",
+        "acceptedAnswer": {"@type": "Answer", "text": "No. Open tanks and non-rated controls can ignite solvent vapors. Use explosion-proof systems with sealed vessels and proper ventilation."}
+      },
+      {
+        "@type": "Question",
+        "name": "When do I need an explosion-proof unit?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Any time you use flammable or combustible solvents, or when your EHS, NFPA, or insurance requirements specify ignition control and vapor management."}
+      },
+      {
+        "@type": "Question",
+        "name": "How do beaker kits make solvents safer?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Solvent stays inside sealed beakers with lids while ultrasonic energy couples through a water bath. Vapors remain contained and solvent volume is minimized."}
+      },
+      {
+        "@type": "Question",
+        "name": "What makes SOL XP different?",
+        "acceptedAnswer": {"@type": "Answer", "text": "SOL XP tanks add explosion-proof controls, grounded fixtures, sealed lids, and ventilation connections so you can process larger solvent volumes with compliance in mind."}
+      },
+      {
+        "@type": "Question",
+        "name": "Can I reclaim or filter solvent?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Elmasolvex systems include filtration and closed-loop handling. For other setups, plan for safe solvent change-out, storage, and disposal per your safety program."}
+      },
+      {
+        "@type": "Question",
+        "name": "Do I still need ventilation?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Yes. Use local exhaust or a hood to keep vapors below LEL. Follow your facility safety officer's guidance for airflow, monitoring, and classification."}
+      }
+    ]
+  }
+  </script>
+</div>
