@@ -21,7 +21,14 @@
     .acc-card {padding: 1rem;}
   }
 </style>
-
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    const noProductsMsg = document.querySelector('.category-no-products');
+    if (noProductsMsg) {
+        noProductsMsg.remove();
+    }
+});
+</script>
 <section class="digital-scales">
 	<header class="scales-header">
 		<h1>Scientific Scales and Balances</h1>

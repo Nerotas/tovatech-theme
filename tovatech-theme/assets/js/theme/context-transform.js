@@ -5,17 +5,20 @@
 
 function getReplaceConfig(context) {
   // Prefer explicit global config
-  const g = typeof window !== 'undefined' ? window.__TITLE_REPLACE__ : null;
-  if (g && (g.find || g.regex) && typeof g.replace === 'string') {
+  const g = typeof window !== "undefined" ? window.__TITLE_REPLACE__ : null;
+  if (g && (g.find || g.regex) && typeof g.replace === "string") {
     const find = g.find || g.regex;
-    const matcher = typeof find === 'string' ? new RegExp(find, 'g') : find;
+    const matcher = typeof find === "string" ? new RegExp(find, "g") : find;
     return { matcher, replace: g.replace };
   }
 
   // Fallback to theme settings if present (simple string match)
   const ts = context && context.themeSettings;
   if (ts && ts.titleReplaceFind && ts.titleReplaceReplace) {
-    return { matcher: new RegExp(ts.titleReplaceFind, 'g'), replace: String(ts.titleReplaceReplace) };
+    return {
+      matcher: new RegExp(ts.titleReplaceFind, "g"),
+      replace: String(ts.titleReplaceReplace),
+    };
   }
 
   return null;

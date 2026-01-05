@@ -1,0 +1,189 @@
+<style>
+	.acc-shell {max-width: 1200px; margin: 0 auto; padding: 0 1.5rem 3rem; color: #1f2933;}
+	.acc-hero {background: linear-gradient(135deg, #0f3b68 0%, #0f766e 100%); color: #fff; padding: 3rem 1.5rem; text-align: center; border-radius: 10px; margin: 0 0 2rem;}
+	.acc-hero h1 {margin: 0 0 0.75rem; font-size: 2.4rem; line-height: 1.1;}
+	.acc-hero p {margin: 0; font-size: 1.05rem; opacity: 0.95;}
+	.acc-section {margin: 0 0 2.5rem;}
+	.acc-section h2 {font-size: 1.8rem; margin: 0 0 1rem; color: #0f3b68; text-align: center;}
+	.acc-lead {font-size: 1.05rem; line-height: 1.65; text-align: center; margin: 0 auto; max-width: 900px;}
+	.acc-grid {display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem;}
+	.acc-card {background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 1.25rem; box-shadow: 0 4px 10px rgba(0,0,0,0.04);}
+	.acc-card h3 {margin: 0 0 0.5rem; font-size: 1.15rem; color: #0f3b68;}
+	.acc-card p {margin: 0 0 0.75rem; line-height: 1.55;}
+	.acc-card ul {margin: 0; padding-left: 1.1rem; color: #425466; line-height: 1.55; font-size: 0.95rem;}
+	.acc-band {background: #f1f5f9; border-radius: 10px; padding: 1.75rem; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); align-items: start;}
+	.acc-band h3 {margin: 0 0 0.35rem; color: #0f3b68;}
+	.acc-faq {margin-top: 2rem;}
+	.acc-faq h3 {margin: 0 0 0.4rem; font-size: 1.05rem; color: #0f3b68;}
+	.acc-faq p {margin: 0 0 0.75rem; color: #425466; line-height: 1.55;}
+	.optics-shell {max-width: 1100px; margin: 0 auto; background: #fff; border-radius: 12px; box-shadow: 0 2px 16px rgba(0,0,0,0.07); padding: 2rem;}
+	.optics-header {text-align: center; margin-bottom: 2rem;}
+	.optics-header h1 {font-size: 2.2rem; color: #0f3b68; margin-bottom: 0.5rem;}
+	.optics-grid {display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1.25rem; margin: 2rem 0;}
+	.optics-card {background: #f7fafd; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.07); padding: 1.4rem; text-align: center; transition: box-shadow 0.2s, transform 0.2s;}
+	.optics-card:hover {transform: translateY(-2px); box-shadow: 0 6px 14px rgba(0,0,0,0.09);}
+	.optics-card img {max-width: 170px; margin: 1rem auto; display: block; border-radius: 6px; box-shadow: 0 1px 6px rgba(0,0,0,0.08);}
+	.optics-card h3 {color: #0f766e; font-size: 1.15rem; margin-bottom: 0.5rem;}
+	.optics-card p {font-size: 0.98rem; color: #4a5568;}
+	.optics-footer {text-align: center; margin-top: 2rem; font-size: 1rem; color: #4a5568;}
+	.optics-cta {font-weight: 700; color: #0f3b68;}
+	@media (max-width: 900px) {
+		.optics-shell {padding: 1rem;}
+		.optics-grid {grid-template-columns: 1fr; gap: 1rem;}
+	}
+	@media (max-width: 640px) {
+		.acc-hero h1 {font-size: 2rem;}
+		.acc-card, .optics-card {padding: 1rem;}
+	}
+</style>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    const noProductsMsg = document.querySelector('.category-no-products');
+    if (noProductsMsg) {
+        noProductsMsg.remove();
+    }
+});
+</script>
+
+
+<section class="optics-shell">
+	<header class="optics-header">
+		<h1>Microscopes &amp; Refractometers</h1>
+		<img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/logo-tovatech-portrait-v2.png" alt="Tovatech Logo" style="max-width:180px; margin:1rem 0;" />
+		<p>Tovatech offers Kern microscopes and refractometers for research, quality control, and teaching labs across pharmaceuticals, food, metalworking, and manufacturing.</p>
+		<p class="optics-cta">For expert guidance, call <a href="tel:908-402-7179">(908) 402-7179</a> or <a href="#">chat with an expert</a>. We will help you pinpoint the right instrument in minutes.</p>
+	</header>
+
+	<section class="acc-section">
+		<div class="acc-hero">
+			<h1 style="color:#ffffff">Optics built for clarity and confidence</h1>
+			<p>From compound to stereo microscopes and maintenance-free digital refractometers, Kern delivers durable optics, LED and halogen illumination, and ergonomic controls that keep your team productive.</p>
+		</div>
+	</section>
+
+	<section class="optics-types">
+		<h2>Choose the right instrument for your workflow</h2>
+		<div class="optics-grid">
+			<article class="optics-card">
+				<h3>Compound Microscopes</h3>
+				<p>High-contrast imaging for transparent or translucent samples. Ideal for routine lab work, classrooms, and quality control.</p>
+				<ul>
+					<li>Philips halogen or LED illumination</li>
+					<li>Achromatic and plan objectives</li>
+					<li>Optional binocular/trinocular heads</li>
+				</ul>
+			</article>
+			<article class="optics-card">
+				<h3>Stereo Microscopes</h3>
+				<p>3-D surface observation with wide working distance for assembly, inspection, and education.</p>
+				<ul>
+					<li>Zoom and fixed magnification options</li>
+					<li>Robust stands for larger parts</li>
+					<li>LED illumination to reduce heat</li>
+				</ul>
+			</article>
+			<article class="optics-card">
+				<h3>Specialized Microscopes</h3>
+				<p>Purpose-built configurations for advanced contrast and material analysis.</p>
+				<ul>
+					<li>Phase contrast for low-contrast specimens</li>
+					<li>Fluorescence for tagged structures</li>
+					<li>Polarization and metallurgical for anisotropic or reflective surfaces</li>
+				</ul>
+			</article>
+			<article class="optics-card">
+				<h3>Inverted Microscopes</h3>
+				<p>View live cultures in flasks and plates without disturbing samples, with ergonomic controls for long sessions.</p>
+			</article>
+			<article class="optics-card">
+				<h3>Microscope Cameras</h3>
+				<p>C-mount, eyepiece, and tablet cameras for documentation, training, and remote collaboration.</p>
+			</article>
+			<article class="optics-card">
+				<h3>Digital Refractometers</h3>
+				<p>Maintenance-free hand-held units with automatic temperature compensation and IP65 protection.</p>
+				<ul>
+					<li>Fast readings for honey, wine, beer, coffee, sugar, and salts</li>
+					<li>Easy-to-read display and simple calibration</li>
+					<li>Includes prism cover, pipette, storage case, AAA battery</li>
+				</ul>
+			</article>
+		</div>
+	</section>
+
+	<section class="acc-section">
+		<h2>How we help you choose</h2>
+		<p class="acc-lead">Tell us your sample type, contrast needs, and throughput. Our PhD support team will match optical configuration, illumination, and accessories so you get reliable results without overbuying.</p>
+		<div class="acc-band">
+			<div>
+				<h3>Optical performance</h3>
+				<p>Plan and achromat optics deliver sharp fields; LED and halogen illumination keep colors true.</p>
+			</div>
+			<div>
+				<h3>Workflow fit</h3>
+				<p>Ergonomic stands, long working distances, and trinocular ports support imaging, teaching, and QA documentation.</p>
+			</div>
+			<div>
+				<h3>Durability</h3>
+				<p>Kern instruments are engineered for daily lab use with stable frames, smooth focus controls, and sealed electronics on refractometers.</p>
+			</div>
+		</div>
+	</section>
+
+	<div class="acc-section acc-faq" id="optics-faq">
+		<h2>Microscopes &amp; Refractometers FAQs</h2>
+		<div class="acc-grid">
+			<div class="acc-card">
+				<h3>Which microscope type do I need?</h3>
+				<p>Compound microscopes excel for thin, translucent samples. Stereo models give 3-D views of parts and assemblies. For minimal contrast samples, choose phase contrast; for tagged structures, use fluorescence.</p>
+			</div>
+			<div class="acc-card">
+				<h3>Do you offer digital refractometers?</h3>
+				<p>Yes. Kern ORM digital hand-held refractometers provide fast, everyday measurements with automatic temperature compensation and IP65 protection against moisture and dust.</p>
+			</div>
+			<div class="acc-card">
+				<h3>Can you help me configure a system?</h3>
+				<p>Absolutely. Share your sample, required magnification, and documentation needs. We will recommend optics, cameras, and accessories so you get accurate, repeatable results.</p>
+			</div>
+		</div>
+	</div>
+
+	<script type="application/ld+json">
+	{
+		"@context": "https://schema.org",
+		"@type": "FAQPage",
+		"mainEntity": [
+			{
+				"@type": "Question",
+				"name": "Which microscope type do I need?",
+				"acceptedAnswer": {
+					"@type": "Answer",
+					"text": "Compound microscopes excel for thin, translucent samples. Stereo models give 3-D views of parts and assemblies. For minimal contrast samples, choose phase contrast; for tagged structures, use fluorescence."
+				}
+			},
+			{
+				"@type": "Question",
+				"name": "Do you offer digital refractometers?",
+				"acceptedAnswer": {
+					"@type": "Answer",
+					"text": "Yes. Kern ORM digital hand-held refractometers provide fast, everyday measurements with automatic temperature compensation and IP65 protection against moisture and dust."
+				}
+			},
+			{
+				"@type": "Question",
+				"name": "Can you help me configure a system?",
+				"acceptedAnswer": {
+					"@type": "Answer",
+					"text": "Absolutely. Share your sample, required magnification, and documentation needs. We will recommend optics, cameras, and accessories so you get accurate, repeatable results."
+				}
+			}
+		]
+	}
+	</script>
+
+	<footer class="optics-footer">
+		<img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/kern-logo.png" alt="Kern Scientific Logo" style="max-width:160px; margin:1rem 0;" />
+		<p>Let us match you with the right Kern instrument for your application and budget.</p>
+		<p class="optics-cta">Call <a href="tel:908-402-7179">(908) 402-7179</a> or <a href="#">chat with an expert</a> to get recommendations now.</p>
+	</footer>
+</section>

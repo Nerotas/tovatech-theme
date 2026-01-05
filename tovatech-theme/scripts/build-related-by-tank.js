@@ -1,22 +1,25 @@
-const fs = require('fs');
-const path = require('path');
+const fs = require("fs");
+const path = require("path");
 
 function readCSV(filePath) {
-  const raw = fs.readFileSync(filePath, 'utf8');
-  return raw.split(/\r?\n/).filter(Boolean).map(line => line.split(','));
+  const raw = fs.readFileSync(filePath, "utf8");
+  return raw
+    .split(/\r?\n/)
+    .filter(Boolean)
+    .map((line) => line.split(","));
 }
 
 function loadProducts(jsonPath) {
-  return JSON.parse(fs.readFileSync(jsonPath, 'utf8'));
+  return JSON.parse(fs.readFileSync(jsonPath, "utf8"));
 }
 
 function buildUrlToId(products) {
   const map = new Map();
   for (const p of products) {
-    if (p && p.custom_url && p.custom_url.url && typeof p.id === 'number') {
+    if (p && p.custom_url && p.custom_url.url && typeof p.id === "number") {
       let url = p.custom_url.url.trim();
-      if (!url.endsWith('/')) url += '/';
-      map.set(url, { id: p.id, name: p.name || 'Unknown' });
+      if (!url.endsWith("/")) url += "/";
+      map.set(url, { id: p.id, name: p.name || "Unknown" });
     }
   }
   return map;
@@ -33,11 +36,11 @@ function extractAllTankSizes(products) {
     // Xtra 40, Xtra 60, Xtra 120, Xtra 300 (Xtra)
     // Xtra ST 300H, Xtra ST 500H, Xtra ST 600H, etc (Xtra ST)
     const patterns = [
-      /\bP(\d+)H\b/i,           // P-Line
-      /\bEP(\d+)H?\b/i,         // E Plus
-      /\bSelect\s+(\d+)\b/i,    // Select
-      /\bXtra\s+(\d+)\b/i,      // Xtra
-      /\bXtra\s+ST\s+(\d+)H?\b/i // Xtra ST
+      /\bP(\d+)H\b/i, // P-Line
+      /\bEP(\d+)H?\b/i, // E Plus
+      /\bSelect\s+(\d+)\b/i, // Select
+      /\bXtra\s+(\d+)\b/i, // Xtra
+      /\bXtra\s+ST\s+(\d+)H?\b/i, // Xtra ST
     ];
 
     for (const pattern of patterns) {
@@ -54,14 +57,14 @@ function extractAllTankSizes(products) {
 function groupProductsByTankSize(products) {
   const bySize = new Map();
   for (const p of products) {
-    if (!p || !p.name || typeof p.id !== 'number') continue;
+    if (!p || !p.name || typeof p.id !== "number") continue;
 
     const patterns = [
-      { regex: /\bP(\d+)H\b/i, line: 'P-Line' },
-      { regex: /\bEP(\d+)H?\b/i, line: 'E Plus' },
-      { regex: /\bSelect\s+(\d+)\b/i, line: 'Select' },
-      { regex: /\bXtra\s+(\d+)\b/i, line: 'Xtra' },
-      { regex: /\bXtra\s+ST\s+(\d+)H?\b/i, line: 'Xtra ST' }
+      { regex: /\bP(\d+)H\b/i, line: "P-Line" },
+      { regex: /\bEP(\d+)H?\b/i, line: "E Plus" },
+      { regex: /\bSelect\s+(\d+)\b/i, line: "Select" },
+      { regex: /\bXtra\s+(\d+)\b/i, line: "Xtra" },
+      { regex: /\bXtra\s+ST\s+(\d+)H?\b/i, line: "Xtra ST" },
     ];
 
     for (const { regex, line } of patterns) {
@@ -82,23 +85,23 @@ function normalizeUrl(url) {
   try {
     const u = new URL(url);
     const pathOnly = u.pathname;
-    return pathOnly.endsWith('/') ? pathOnly : pathOnly + '/';
+    return pathOnly.endsWith("/") ? pathOnly : pathOnly + "/";
   } catch {
     const s = url.trim();
     if (!s) return null;
-    let pathOnly = s.startsWith('/') ? s : '/' + s;
-    return pathOnly.endsWith('/') ? pathOnly : pathOnly + '/';
+    let pathOnly = s.startsWith("/") ? s : "/" + s;
+    return pathOnly.endsWith("/") ? pathOnly : pathOnly + "/";
   }
 }
 
 function main() {
-  const csvPath = path.join(__dirname, '../../productData/RelatedProducts.csv');
-  const productsPath = path.join(__dirname, '../exports/products-2025-12-15.json');
-  const outPath = path.join(__dirname, '../exports/related_by_tank.json');
+  const csvPath = path.join(__dirname, "../../productData/RelatedProducts.csv");
+  const productsPath = path.join(__dirname, "../exports/products-2025-12-15.json");
+  const outPath = path.join(__dirname, "../exports/related_by_tank.json");
 
   const rows = readCSV(csvPath);
   if (rows.length < 2) {
-    console.error('CSV is empty or header only');
+    console.error("CSV is empty or header only");
     process.exit(1);
   }
 
@@ -120,16 +123,18 @@ function main() {
 
   // Common products for all tank sizes
   const commonUrls = [
-    'https://iultrasonic.com/beaker-1-liter-w-rubber-ring/',
-    'https://iultrasonic.com/fine-mesh-basket-3-3-diameter/',
-    'https://iultrasonic.com/fine-mesh-basket-2-3-diameter/',
-    'https://iultrasonic.com/beaker-600-ml/',
-    'https://iultrasonic.com/rubber-positioning-ring/',
-    'https://iultrasonic.com/1000-ml-flask-clamp/',
-    'https://iultrasonic.com/500-ml-flask-clamp/',
-    'https://iultrasonic.com/250-ml-flask-clamp/',
-    'https://iultrasonic.com/50-ml-flask-clamp/'
-  ].map(normalizeUrl).filter(Boolean);
+    "https://iultrasonic.com/beaker-1-liter-w-rubber-ring/",
+    "https://iultrasonic.com/fine-mesh-basket-3-3-diameter/",
+    "https://iultrasonic.com/fine-mesh-basket-2-3-diameter/",
+    "https://iultrasonic.com/beaker-600-ml/",
+    "https://iultrasonic.com/rubber-positioning-ring/",
+    "https://iultrasonic.com/1000-ml-flask-clamp/",
+    "https://iultrasonic.com/500-ml-flask-clamp/",
+    "https://iultrasonic.com/250-ml-flask-clamp/",
+    "https://iultrasonic.com/50-ml-flask-clamp/",
+  ]
+    .map(normalizeUrl)
+    .filter(Boolean);
 
   const commonItems = [];
   for (const u of commonUrls) {
@@ -144,7 +149,7 @@ function main() {
     if (!tankSize) continue;
 
     const urls = [r[idx.basket], r[idx.tub], r[idx.elmadry], r[idx.coil], r[idx.lid]]
-      .map(u => (u && u.trim().toLowerCase() === 'none' ? '' : u))
+      .map((u) => (u && u.trim().toLowerCase() === "none" ? "" : u))
       .map(normalizeUrl)
       .filter(Boolean);
 
@@ -161,28 +166,30 @@ function main() {
 
     result.push({
       tank_size: tankSize,
-      related_products: allItems.map(e => e.id),
-      _names: allItems.map(e => e.name),
-      _products_to_update: productsForSize.map(p => ({ id: p.id, name: p.name, line: p.line }))
+      related_products: allItems.map((e) => e.id),
+      _names: allItems.map((e) => e.name),
+      _products_to_update: productsForSize.map((p) => ({ id: p.id, name: p.name, line: p.line })),
     });
   }
 
   // Check for missing sizes across all lines
-  const csvSizes = new Set(result.map(r => r.tank_size));
-  const missingSizes = allSizes.filter(s => !csvSizes.has(s));
+  const csvSizes = new Set(result.map((r) => r.tank_size));
+  const missingSizes = allSizes.filter((s) => !csvSizes.has(s));
 
   fs.writeFileSync(outPath, JSON.stringify({ by_tank: result }, null, 2));
   console.log(`Wrote ${outPath} with ${result.length} tank sizes.`);
   for (const row of result) {
     const productCount = row._products_to_update.length;
-    console.log(`Tank ${row.tank_size}: ${row.related_products.length} related items, ${productCount} products to update`);
+    console.log(
+      `Tank ${row.tank_size}: ${row.related_products.length} related items, ${productCount} products to update`
+    );
   }
 
-  console.log(`\nAll product line tank sizes found: ${allSizes.join(', ')}`);
+  console.log(`\nAll product line tank sizes found: ${allSizes.join(", ")}`);
   if (missingSizes.length) {
-    console.log(`⚠️  Missing in CSV: ${missingSizes.join(', ')}`);
+    console.log(`⚠️  Missing in CSV: ${missingSizes.join(", ")}`);
   } else {
-    console.log('✓ All tank sizes covered');
+    console.log("✓ All tank sizes covered");
   }
 }
 

@@ -315,8 +315,8 @@ export default class ProductDetails extends ProductDetailsBase {
         this.updateView(productAttributesData, productAttributesContent);
         this.updateProductDetailsData();
         bannerUtils.dispatchProductBannerEvent(productAttributesData);
-          this.updatePageTitle();
-          this.updateProductDescription();
+        this.updatePageTitle();
+        this.updateProductDescription();
 
         if (!this.checkIsQuickViewChild($form)) {
           const $context = $form.parents(".productView").find(".productView-info");

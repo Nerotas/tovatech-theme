@@ -1,17 +1,17 @@
-const fs = require('fs');
-const path = require('path');
-const { updateProduct } = require('./bc-service');
+const fs = require("fs");
+const path = require("path");
+const { updateProduct } = require("./bc-service");
 
 function loadJSON(p) {
-  return JSON.parse(fs.readFileSync(p, 'utf8'));
+  return JSON.parse(fs.readFileSync(p, "utf8"));
 }
 
 async function main() {
-  const dataPath = path.join(__dirname, '../exports/30-Type-Relate-Products.json');
+  const dataPath = path.join(__dirname, "../exports/30-Type-Relate-Products.json");
   const defs = loadJSON(dataPath);
   const related = Array.isArray(defs.related_products) ? defs.related_products : [];
   if (!related.length) {
-    console.error('No related_products found in 30-Type-Relate-Products.json');
+    console.error("No related_products found in 30-Type-Relate-Products.json");
     process.exit(1);
   }
 
@@ -19,7 +19,9 @@ async function main() {
   // EP30, EP30H, P30H, Select 30 (TT excluded by policy)
   const type30CleanerIds = [400, 224, 179, 359];
 
-  console.log(`Setting ${related.length} related products for ${type30CleanerIds.length} Type-30 cleaners...`);
+  console.log(
+    `Setting ${related.length} related products for ${type30CleanerIds.length} Type-30 cleaners...`
+  );
 
   for (const pid of type30CleanerIds) {
     try {
@@ -33,7 +35,7 @@ async function main() {
     }
   }
 
-  console.log('Done.');
+  console.log("Done.");
 }
 
 if (require.main === module) {
