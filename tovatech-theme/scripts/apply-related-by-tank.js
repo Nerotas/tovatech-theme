@@ -1,49 +1,49 @@
-const fs = require('fs');
-const https = require('https');
-const path = require('path');
-require('dotenv').config({ path: path.join(__dirname, '../.env') });
+const fs = require("fs");
+const https = require("https");
+const path = require("path");
+require("dotenv").config({ path: path.join(__dirname, "../.env") });
 
 // Load API config from environment variables
 const config = {
   storeHash: process.env.BC_STORE_HASH,
   accessToken: process.env.BC_ACCESS_TOKEN,
-  clientId: process.env.BC_CLIENT_ID
+  clientId: process.env.BC_CLIENT_ID,
 };
 
 // Validate config
 if (!config.storeHash || !config.accessToken || !config.clientId) {
-  console.error('❌ Missing BigCommerce API credentials in .env file');
-  console.error('Required: BC_STORE_HASH, BC_ACCESS_TOKEN, BC_CLIENT_ID');
+  console.error("❌ Missing BigCommerce API credentials in .env file");
+  console.error("Required: BC_STORE_HASH, BC_ACCESS_TOKEN, BC_CLIENT_ID");
   process.exit(1);
 }
 
 // Load related products mapping
-const relatedPath = path.join(__dirname, '../exports/related_by_tank.json');
-const relatedData = JSON.parse(fs.readFileSync(relatedPath, 'utf8'));
+const relatedPath = path.join(__dirname, "../exports/related_by_tank.json");
+const relatedData = JSON.parse(fs.readFileSync(relatedPath, "utf8"));
 
-const dryRun = process.argv.includes('--dry-run');
-const verbose = process.argv.includes('--verbose');
+const dryRun = process.argv.includes("--dry-run");
+const verbose = process.argv.includes("--verbose");
 
 function apiRequest(method, apiPath, body = null) {
   return new Promise((resolve, reject) => {
     const data = body ? JSON.stringify(body) : null;
     const options = {
-      hostname: 'api.bigcommerce.com',
+      hostname: "api.bigcommerce.com",
       path: `/stores/${config.storeHash}${apiPath}`,
       method,
       headers: {
-        'X-Auth-Token': config.accessToken,
-        'X-Auth-Client': config.clientId,
-        'Accept': 'application/json',
-        'Content-Type': 'application/json'
-      }
+        "X-Auth-Token": config.accessToken,
+        "X-Auth-Client": config.clientId,
+        Accept: "application/json",
+        "Content-Type": "application/json",
+      },
     };
-    if (data) options.headers['Content-Length'] = Buffer.byteLength(data);
+    if (data) options.headers["Content-Length"] = Buffer.byteLength(data);
 
     const req = https.request(options, (res) => {
-      let buf = '';
-      res.on('data', (chunk) => (buf += chunk));
-      res.on('end', () => {
+      let buf = "";
+      res.on("data", (chunk) => (buf += chunk));
+      res.on("end", () => {
         if (res.statusCode >= 200 && res.statusCode < 300) {
           try {
             resolve(JSON.parse(buf));
@@ -56,7 +56,7 @@ function apiRequest(method, apiPath, body = null) {
       });
     });
 
-    req.on('error', reject);
+    req.on("error", reject);
     if (data) req.write(data);
     req.end();
   });
@@ -64,20 +64,24 @@ function apiRequest(method, apiPath, body = null) {
 
 async function updateProduct(productId, relatedProductIds, productName) {
   const payload = {
-    related_products: relatedProductIds
+    related_products: relatedProductIds,
   };
 
   if (verbose) {
-    console.log(`  Updating product ${productId} (${productName}) with ${relatedProductIds.length} related items`);
+    console.log(
+      `  Updating product ${productId} (${productName}) with ${relatedProductIds.length} related items`
+    );
   }
 
   if (dryRun) {
-    console.log(`  [DRY RUN] Would update: ${productId} with related_products: [${relatedProductIds.join(', ')}]`);
+    console.log(
+      `  [DRY RUN] Would update: ${productId} with related_products: [${relatedProductIds.join(", ")}]`
+    );
     return true;
   }
 
   try {
-    await apiRequest('PUT', `/v3/catalog/products/${productId}`, payload);
+    await apiRequest("PUT", `/v3/catalog/products/${productId}`, payload);
     return true;
   } catch (error) {
     console.error(`  ❌ Error updating product ${productId}: ${error.message}`);
@@ -86,9 +90,9 @@ async function updateProduct(productId, relatedProductIds, productName) {
 }
 
 async function main() {
-  console.log(`\n${'='.repeat(70)}`);
-  console.log(`Related Products API Update ${dryRun ? '(DRY RUN)' : ''}`);
-  console.log(`${'='.repeat(70)}\n`);
+  console.log(`\n${"=".repeat(70)}`);
+  console.log(`Related Products API Update ${dryRun ? "(DRY RUN)" : ""}`);
+  console.log(`${"=".repeat(70)}\n`);
 
   let totalProducts = 0;
   let successCount = 0;
@@ -118,23 +122,23 @@ async function main() {
       }
 
       // Rate limiting - small delay between requests
-      await new Promise(resolve => setTimeout(resolve, 100));
+      await new Promise((resolve) => setTimeout(resolve, 100));
     }
   }
 
-  console.log(`\n${'='.repeat(70)}`);
+  console.log(`\n${"=".repeat(70)}`);
   console.log(`Summary:`);
-  console.log(`${'='.repeat(70)}`);
+  console.log(`${"=".repeat(70)}`);
   console.log(`Total products: ${totalProducts}`);
   console.log(`✓ Successful: ${successCount}`);
   if (errorCount > 0) {
     console.log(`✗ Errors: ${errorCount}`);
   }
-  console.log(`${dryRun ? '[DRY RUN - No changes made]' : '[Changes applied]'}`);
-  console.log(`${'='.repeat(70)}\n`);
+  console.log(`${dryRun ? "[DRY RUN - No changes made]" : "[Changes applied]"}`);
+  console.log(`${"=".repeat(70)}\n`);
 }
 
-main().catch(error => {
-  console.error('Fatal error:', error);
+main().catch((error) => {
+  console.error("Fatal error:", error);
   process.exit(1);
 });

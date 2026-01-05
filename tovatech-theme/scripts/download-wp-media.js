@@ -1,22 +1,24 @@
 #!/usr/bin/env node
 // Download all WordPress media images to a local folder via WP REST API
-const fs = require('fs');
-const path = require('path');
-const https = require('https');
+const fs = require("fs");
+const path = require("path");
+const https = require("https");
 
 const args = process.argv.slice(2);
 
 function parseArgs() {
-  const out = { site: null, outDir: 'downloads/wp-media', concurrency: 4 };
+  const out = { site: null, outDir: "downloads/wp-media", concurrency: 4 };
   for (let i = 0; i < args.length; i += 1) {
     const key = args[i];
     const val = args[i + 1];
-    if (key === '--site' && val) out.site = val.replace(/\/$/, '');
-    if (key === '--out' && val) out.outDir = val;
-    if (key === '--concurrency' && val) out.concurrency = Number(val) || out.concurrency;
+    if (key === "--site" && val) out.site = val.replace(/\/$/, "");
+    if (key === "--out" && val) out.outDir = val;
+    if (key === "--concurrency" && val) out.concurrency = Number(val) || out.concurrency;
   }
   if (!out.site) {
-    console.error('Usage: node scripts/download-wp-media.js --site https://example.com [--out path] [--concurrency 4]');
+    console.error(
+      "Usage: node scripts/download-wp-media.js --site https://example.com [--out path] [--concurrency 4]"
+    );
     process.exit(1);
   }
   return out;
@@ -29,12 +31,12 @@ function ensureDir(dir) {
 function fetchJson(url) {
   return new Promise((resolve, reject) => {
     https
-      .get(url, { headers: { 'User-Agent': 'wp-media-downloader' } }, (res) => {
-        let body = '';
-        res.on('data', (chunk) => {
+      .get(url, { headers: { "User-Agent": "wp-media-downloader" } }, (res) => {
+        let body = "";
+        res.on("data", (chunk) => {
           body += chunk;
         });
-        res.on('end', () => {
+        res.on("end", () => {
           if (res.statusCode && res.statusCode >= 200 && res.statusCode < 300) {
             try {
               const json = JSON.parse(body);
@@ -49,7 +51,7 @@ function fetchJson(url) {
           }
         });
       })
-      .on('error', reject);
+      .on("error", reject);
   });
 }
 
@@ -57,22 +59,27 @@ function downloadFile(fileUrl, destPath) {
   return new Promise((resolve, reject) => {
     const fileStream = fs.createWriteStream(destPath);
     https
-      .get(fileUrl, { headers: { 'User-Agent': 'wp-media-downloader' } }, (res) => {
-        if (res.statusCode && res.statusCode >= 300 && res.statusCode < 400 && res.headers.location) {
+      .get(fileUrl, { headers: { "User-Agent": "wp-media-downloader" } }, (res) => {
+        if (
+          res.statusCode &&
+          res.statusCode >= 300 &&
+          res.statusCode < 400 &&
+          res.headers.location
+        ) {
           // follow redirect
           downloadFile(res.headers.location, destPath).then(resolve).catch(reject);
           return;
         }
         if (!res.statusCode || res.statusCode < 200 || res.statusCode >= 300) {
-          reject(new Error(`Download failed ${res.statusCode || 'no status'} for ${fileUrl}`));
+          reject(new Error(`Download failed ${res.statusCode || "no status"} for ${fileUrl}`));
           return;
         }
         res.pipe(fileStream);
-        fileStream.on('finish', () => {
+        fileStream.on("finish", () => {
           fileStream.close(resolve);
         });
       })
-      .on('error', (err) => {
+      .on("error", (err) => {
         fs.unlink(destPath, () => reject(err));
       });
   });

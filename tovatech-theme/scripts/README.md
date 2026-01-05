@@ -15,16 +15,19 @@ This directory contains utility scripts for interacting with the BigCommerce API
 General-purpose API helper with CLI interface.
 
 **Get product by SKU:**
+
 ```bash
 node scripts/bc-service.js get-sku TVT-025G
 ```
 
 **Update product:**
+
 ```bash
 node scripts/bc-service.js patch-product 428 '{"price": 5999}'
 ```
 
 **Update category:**
+
 ```bash
 node scripts/bc-service.js patch-category 127 '{"page_title": "New Title"}'
 ```

@@ -1,18 +1,18 @@
 #!/usr/bin/env node
 // Apply price updates from exports/price-updates-2026.json (generated from _tova_2026_number)
 
-const fs = require('fs');
-const path = require('path');
-const { updateProduct } = require('./bc-service');
+const fs = require("fs");
+const path = require("path");
+const { updateProduct } = require("./bc-service");
 
 async function run() {
   const args = process.argv.slice(2);
-  const dryRun = args.includes('--dry-run');
-  const fileIdx = args.indexOf('--file');
-  const file = fileIdx !== -1 ? args[fileIdx + 1] : 'exports/price-updates-2026.json';
+  const dryRun = args.includes("--dry-run");
+  const fileIdx = args.indexOf("--file");
+  const file = fileIdx !== -1 ? args[fileIdx + 1] : "exports/price-updates-2026.json";
 
-  const updatesPath = path.resolve(__dirname, '..', file);
-  const json = JSON.parse(fs.readFileSync(updatesPath, 'utf8'));
+  const updatesPath = path.resolve(__dirname, "..", file);
+  const json = JSON.parse(fs.readFileSync(updatesPath, "utf8"));
   const updates = Array.isArray(json) ? json : [];
 
   let success = 0;
@@ -23,7 +23,7 @@ async function run() {
     const { id, sku, new_price: price } = entry;
     if (!id || !Number.isFinite(price)) {
       skipped += 1;
-      console.warn('Skipping entry without id/price:', entry);
+      console.warn("Skipping entry without id/price:", entry);
       continue;
     }
 
