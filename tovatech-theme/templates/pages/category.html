@@ -588,6 +588,9 @@ category:
                     {{#contains category.name 'HPLC Flow Meters'}}
               {{> components/category/hplc-flow-meters}}
           {{/contains}}
+                          {{#contains category.name 'Optical'}}
+              {{> components/category/optical}}
+          {{/contains}}
                 {{#if category.products}}
                                     {{> components/category/product-listing settings=../settings}}
 <div>{{category.name }}</div>
@@ -679,15 +682,16 @@ category:
 		{{/contains}}
 	{{/contains}}
 
-        {{else}}
-          <p>{{lang 'categories.no_products'}}</p>
-        {{/if}}
+                {{else}}
+                    <p class="category-no-products">{{lang 'categories.no_products'}}</p>
+                {{/if}}
         {{{region name="category_below_content"}}}
     </main>
 
         <a class="navUser-action navUser-item--compare bottom" href="{{urls.compare}}" data-compare-nav>{{lang 'Compare Selected'}}<span class="countPill countPill--positive countPill--alt compare"></span></a>
 
 </div>
+
 
 {{/partial}}
 {{> layout/base}}

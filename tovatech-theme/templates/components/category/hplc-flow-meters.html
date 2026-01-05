@@ -53,6 +53,15 @@
   }
 </style>
 
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    const noProductsMsg = document.querySelector('.category-no-products');
+    if (noProductsMsg) {
+        noProductsMsg.remove();
+    }
+});
+</script>
+
 <div class="flow-shell">
 
   <section class="flow-section">
