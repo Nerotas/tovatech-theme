@@ -648,40 +648,111 @@ category:
               {{> components/category/cleaner-solutions}}
           {{/contains}}
 
-              {{#contains category.name 'Baskets'}}
+          {{#contains category.name 'Baskets'}}
                   {{> components/category/accessories/baskets-pins}}
-                {{else}}
-                  {{#contains category.name 'Solid Pans and Tubs'}}
-                    {{> components/category/accessories/acid-tubs}}
-                  {{else}}
-                    {{#contains category.name 'Lids'}}
-                      {{> components/category/accessories/lids}}
-                    {{else}}
-                      {{#contains category.name 'Other'}}
-                        {{> components/category/accessories/others}}
-                      {{else}}
-                        {{#contains category.name 'Beakers and Supports'}}
-                          {{> components/category/accessories/beakers-and-supports}}
-                        {{else}}
-                          {{#contains category.name 'Mats'}}
-                            {{> components/category/accessories/mats}}
-                          {{else}}
-                            {{#contains category.name 'Drying Units'}}
-                              {{> components/category/accessories/drying-units}}
-                            {{else}}
-                              {{#contains category.name 'Sonifiers'}}
-                                {{> components/category/accessories/sonifiers}}
+          {{/contains}}
 
-									{{> pages/products/default-product}}
-                  {{/contains}}
-							{{/contains}}
-						{{/contains}}
-					{{/contains}}
-				{{/contains}}
-			{{/contains}}
-		{{/contains}}
-	{{/contains}}
+          {{#contains category.name 'Solid Pans and Tubs'}}
+                  {{> components/category/accessories/acid-tubs}}
+        {{/contains}}
 
+          {{#contains category.name 'Lids'}}
+                  {{> components/category/accessories/lids}}
+        {{/contains}}
+
+        {{#contains category.name 'Other'}}
+                {{> components/category/accessories/others}}
+          {{/contains}}
+          {{#contains category.name 'Beakers and Supports'}}
+                  {{> components/category/accessories/beakers-and-supports}}
+            {{/contains}}
+            {{#contains category.name 'Mats'}}
+                    {{> components/category/accessories/mats}}
+              {{/contains}}
+              {{#contains category.name 'Drying Units'}}
+                      {{> components/category/accessories/drying-units}}
+              {{/contains}}
+            {{#contains category.name 'Sonifiers'}}
+                    {{> components/category/accessories/sonifiers}}
+            {{/contains}}
+
+                                                    {{!-- Fallback when no category-specific partial matched --}}
+                                                    {{#contains category.name 'Digital Scales'}}
+                                                    {{else}}
+                                                        {{#contains category.name 'HPLC Flow Meters'}}
+                                                        {{else}}
+                                                            {{#contains category.name 'Optical'}}
+                                                            {{else}}
+                                                                {{#contains category.name 'Ultrasonic Cleaners'}}
+                                                                {{else}}
+                                                                    {{#contains category.name 'Benchtop'}}
+                                                                    {{else}}
+                                                                        {{#contains category.name 'Industrial'}}
+                                                                        {{else}}
+                                                                            {{#contains category.name 'Elmasonic P'}}
+                                                                            {{else}}
+                                                                                {{#contains category.name 'Elmasonic E Plus'}}
+                                                                                {{else}}
+                                                                                    {{#contains category.name 'Elmasonic Select'}}
+                                                                                    {{else}}
+                                                                                        {{#contains category.name 'Elmasonic xtra TT'}}
+                                                                                        {{else}}
+                                                                                            {{#contains category.name 'Elmasonic xtra ST'}}
+                                                                                            {{else}}
+                                                                                                {{#contains category.name 'Elmasonic Xtra'}}
+                                                                                                {{else}}
+                                                                                                    {{#contains category.name 'Shiraclean'}}
+                                                                                                    {{else}}
+                                                                                                        {{#contains category.name 'Accessories'}}
+                                                                                                        {{else}}
+                                                                                                            {{#contains category.name 'Baskets'}}
+                                                                                                            {{else}}
+                                                                                                                {{#contains category.name 'Solid Pans and Tubs'}}
+                                                                                                                {{else}}
+                                                                                                                    {{#contains category.name 'Lids'}}
+                                                                                                                    {{else}}
+                                                                                                                        {{#contains category.name 'Other'}}
+                                                                                                                        {{else}}
+                                                                                                                            {{#contains category.name 'Beakers and Supports'}}
+                                                                                                                            {{else}}
+                                                                                                                                {{#contains category.name 'Mats'}}
+                                                                                                                                {{else}}
+                                                                                                                                    {{#contains category.name 'Drying Units'}}
+                                                                                                                                    {{else}}
+                                                                                                                                        {{#contains category.name 'Sonifiers'}}
+                                                                                                                                        {{else}}
+                                                                                                                                            {{#contains category.name 'Steam Jet Dryers'}}
+                                                                                                                                            {{else}}
+                                                                                                                                                {{#contains category.name 'Moisture Analyzers'}}
+                                                                                                                                                {{else}}
+                                                                                                                                                    {{#contains category.name 'Chemicals'}}
+                                                                                                                                                    {{else}}
+                                                                                                                                                        {{> pages/products/default-product}}
+                                                                                                                                                    {{/contains}}
+                                                                                                                                                {{/contains}}
+                                                                                                                                            {{/contains}}
+                                                                                                                                        {{/contains}}
+                                                                                                                                    {{/contains}}
+                                                                                                                                {{/contains}}
+                                                                                                                            {{/contains}}
+                                                                                                                        {{/contains}}
+                                                                                                                    {{/contains}}
+                                                                                                                {{/contains}}
+                                                                                                            {{/contains}}
+                                                                                                        {{/contains}}
+                                                                                                    {{/contains}}
+                                                                                                {{/contains}}
+                                                                                            {{/contains}}
+                                                                                        {{/contains}}
+                                                                                    {{/contains}}
+                                                                                {{/contains}}
+                                                                            {{/contains}}
+                                                                        {{/contains}}
+                                                                    {{/contains}}
+                                                                {{/contains}}
+                                                            {{/contains}}
+                                                        {{/contains}}
+                                                    {{/contains}}
                 {{else}}
                     <p class="category-no-products">{{lang 'categories.no_products'}}</p>
                 {{/if}}
