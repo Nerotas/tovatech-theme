@@ -39,7 +39,80 @@
 .acc-card h3 { margin: 0 0 0.5rem; font-size: 1.05rem; color: #1a365d; }
 .acc-card p { margin: 0; line-height: 1.55; color: #425466; font-size: 0.95rem; }
 .acc-faq { margin-top: 2rem; }
+.bt-hero {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	background: url('https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/Elmasonic_Select_Hero_v1.jpg') center/cover no-repeat;
+	padding: 3rem 2rem;
+	border-radius: 18px;
+	margin: 2.5rem 0 2rem;
+	min-height: 340px;
+	box-shadow: 0 4px 24px rgba(0,0,0,0.10);
+}
+.bt-hero > div {
+	max-width: 540px;
+	color: #fff;
+	background: rgba(0,0,0,0.38);
+	padding: 2rem 2.5rem 2rem 2rem;
+	border-radius: 12px;
+	box-shadow: 0 2px 8px rgba(0,0,0,0.10);
+}
+.bt-hero h1 {
+	color: #fff;
+	font-size: 2.2rem;
+	margin-bottom: 0.7rem;
+}
+.bt-hero p {
+	color: #fff;
+	font-size: 1.15rem;
+	margin-bottom: 1.5rem;
+}
+.bt-cta-row {
+	display: flex;
+	gap: 1rem;
+	flex-wrap: wrap;
+}
+.bt-btn {
+	display: inline-block;
+	background: #0b4d7a;
+	color: #fff;
+	font-weight: 600;
+	padding: 0.75rem 1.5rem;
+	border-radius: 999px;
+	text-decoration: none;
+	font-size: 1rem;
+	transition: background 0.2s, color 0.2s;
+	border: none;
+	box-shadow: 0 2px 8px rgba(0,0,0,0.10);
+}
+.bt-btn.secondary {
+	background: #fff;
+	color: #0b4d7a;
+	border: 2px solid #0b4d7a;
+}
+.bt-btn:hover {
+	background: #095f94;
+	color: #fff;
+}
+.bt-btn.secondary:hover {
+	background: #eaf3fa;
+	color: #0b4d7a;
+}
+.bt-hero img {
+	max-width: 160px;
+	height: auto;
+	margin-left: 2.5rem;
+	border-radius: 12px;
+	background: #fff;
+	box-shadow: 0 2px 8px rgba(0,0,0,0.10);
+}
+@media (max-width: 900px) {
+	.bt-hero { flex-direction: column; align-items: flex-start; }
+	.bt-hero img { margin: 2rem 0 0 0; }
+}
 </style>
+
 <section class="uc-tiles">
 	<a class="uc-tile" href="/ultrasonic-cleaners/benchtop/">
 		<h3>Benchtop Ultrasonic Cleaners</h3>
