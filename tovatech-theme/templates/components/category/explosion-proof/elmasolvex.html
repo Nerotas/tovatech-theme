@@ -1,0 +1,149 @@
+<style>
+	.xp-shell {max-width: 1100px; margin: 0 auto; padding: 0 1.5rem 3rem; color: #1f2933;}
+	.xp-hero {background: linear-gradient(135deg, #0f172a 0%, #1d4ed8 60%, #38bdf8 100%); color: #fff; padding: 2.75rem 1.5rem; text-align: center; border-radius: 12px; margin: 0 0 2.25rem; box-shadow: 0 10px 26px rgba(0,0,0,0.12);}
+	.xp-hero h1 {margin: 0 0 0.6rem; font-size: 2.3rem; line-height: 1.1;}
+	.xp-hero p {margin: 0; font-size: 1.05rem; opacity: 0.95;}
+	.xp-warning {margin: 1rem auto 0; max-width: 900px; background: rgba(248, 180, 0, 0.14); color: #1f2933; border: 1px solid #f59e0b; border-radius: 10px; padding: 0.85rem 1.1rem; font-weight: 600;}
+	.xp-section {margin: 0 0 2.25rem;}
+	.xp-section h2 {text-align: center; font-size: 1.8rem; margin: 0 0 0.5rem; color: #0f172a;}
+	.xp-lead {text-align: center; max-width: 880px; margin: 0 auto 1.5rem; line-height: 1.65; color: #334155;}
+	.xp-grid {display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem;}
+	.xp-card {background: #f8fafc; border: 1px solid #e5e7eb; border-radius: 10px; padding: 1.2rem; box-shadow: 0 6px 14px rgba(0,0,0,0.06);}
+	.xp-card h3 {margin: 0 0 0.35rem; font-size: 1.1rem; color: #0f172a;}
+	.xp-card p {margin: 0 0 0.5rem; line-height: 1.55; color: #334155;}
+	.xp-card ul {margin: 0.35rem 0 0; padding-left: 1.05rem; line-height: 1.5; color: #334155;}
+	.xp-steps {counter-reset: step; display: grid; gap: 0.8rem;}
+	.xp-step {background: #0f172a; color: #e2e8f0; border-radius: 10px; padding: 0.9rem 1.05rem; box-shadow: 0 8px 20px rgba(0,0,0,0.12);}
+	.xp-step strong {display: block; margin-bottom: 0.25rem;}
+	.xp-cta {text-align: center; margin: 2.5rem 0 1rem;}
+	.xp-cta a {display: inline-flex; align-items: center; justify-content: center; padding: 0.75rem 1.2rem; border-radius: 999px; border: 1px solid #0f172a; background: #0f172a; color: #fff; text-decoration: none; font-weight: 700; margin: 0 0.35rem 0.5rem;}
+	.xp-cta a.secondary {background: #fff; color: #0f172a;}
+	.xp-faq details {border: 1px solid #e5e7eb; border-radius: 10px; padding: 0.9rem 1rem; background: #f8fafc; margin-bottom: 0.75rem;}
+	.xp-faq summary {font-weight: 700; cursor: pointer; color: #0f172a;}
+	.xp-faq p {margin: 0.45rem 0 0; color: #334155; line-height: 1.55;}
+	.xp-resource-list {list-style: none; padding: 0; margin: 1rem 0 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 0.75rem;}
+	.xp-resource-list li {border: 1px solid #e2e8f0; border-radius: 8px; padding: 0.85rem 1rem; background: #f8fafc;}
+	.xp-resource-list a {text-decoration: none; color: #0f172a; font-weight: 600;}
+	@media (max-width: 640px) {
+		.xp-hero h1 {font-size: 2rem;}
+		.xp-card {padding: 1rem;}
+	}
+</style>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+		const noProductsMsg = document.querySelector('.category-no-products');
+		if (noProductsMsg) {
+				noProductsMsg.remove();
+		}
+});
+</script>
+
+<div class="xp-shell">
+	<div class="xp-hero">
+		<h1>Elmasolvex Explosion-Proof Tabletop Cleaner</h1>
+		<p>Closed-loop solvent cleaning with agitation, filtration, and vapor containment for precision parts.</p>
+		<div class="xp-warning">Flammable solvents must stay sealed. Elmasolvex keeps vapors contained and controls ignition sources in a compact footprint.</div>
+		<div class="xp-cta">
+			<a href="/ultrasonic-cleaners/elmasolvex-va-explosion-proof-tabletop-ultrasonic-cleaner">See Elmasolvex overview</a>
+			<a class="secondary" href="/ultrasonic-cleaners/chemicals/">Shop ultrasonic chemicals</a>
+			<a href="/contact-us/">Talk to a specialist</a>
+		</div>
+	</div>
+
+	<div class="xp-section">
+		<h2>Why Elmasolvex</h2>
+		<p class="xp-lead">For small precision parts and validated processes, Elmasolvex combines sealed solvent handling, programmable cycles, and tabletop convenience.</p>
+		<div class="xp-grid">
+			<div class="xp-card">
+				<h3>Sealed process</h3>
+				<p>Closed chamber, vapor containment, and filtration keep solvent where it belongs.</p>
+			</div>
+			<div class="xp-card">
+				<h3>Programmable cycles</h3>
+				<p>Set time, agitation, and sequences for repeatable cleaning and rinsing.</p>
+			</div>
+			<div class="xp-card">
+				<h3>Tabletop footprint</h3>
+				<p>Fits labs and service benches that need solvent cleaning without a floor unit.</p>
+			</div>
+		</div>
+	</div>
+
+	<div class="xp-section">
+		<h2>How it Works</h2>
+		<div class="xp-steps">
+			<div class="xp-step"><strong>1) Load basket and solvent</strong>Place parts in the basket and fill the chamber with approved solvent per spec.</div>
+			<div class="xp-step"><strong>2) Program the cycle</strong>Select agitation, timing, and drying steps to match your parts and soil.</div>
+			<div class="xp-step"><strong>3) Run sealed</strong>The chamber contains vapors while the unit agitates, filters, and cycles solvent.</div>
+			<div class="xp-step"><strong>4) Drain and reclaim</strong>Use built-in filtration and drains to manage solvent change-out safely.</div>
+		</div>
+	</div>
+
+	<div class="xp-section">
+		<h2>Best For</h2>
+		<div class="xp-grid">
+			<div class="xp-card">
+				<h3>Watch and micro parts</h3>
+				<p>Fine mechanisms that need solvent cleaning without open-tank exposure.</p>
+			</div>
+			<div class="xp-card">
+				<h3>Medical and optics assemblies</h3>
+				<p>Delicate components that require controlled solvent handling.</p>
+			</div>
+			<div class="xp-card">
+				<h3>Validation-heavy workflows</h3>
+				<p>Documented cycles, filtration, and repeatable recipes for regulated environments.</p>
+			</div>
+		</div>
+	</div>
+
+	<div class="xp-section">
+		<h2>Resources</h2>
+		<ul class="xp-resource-list">
+			<li><a href="/ultrasonic-cleaners/elmasolvex-va-explosion-proof-tabletop-ultrasonic-cleaner">Elmasolvex product page</a></li>
+			<li><a href="/ultrasonic-cleaners/cleaning-with-flammable-solvents/">Flammable solvent safety guide</a></li>
+			<li><a href="/ultrasonic-cleaners/chemicals/">Ultrasonic chemicals</a></li>
+			<li><a href="/contact-us/">Ask an ultrasonic specialist</a></li>
+		</ul>
+	</div>
+
+	<div class="xp-section">
+		<h2>FAQs</h2>
+		<div class="xp-faq">
+			<details>
+				<summary>What makes Elmasolvex explosion-proof?</summary>
+				<p>It uses sealed chambers, rated controls, and vapor handling to isolate flammable solvent during cleaning.</p>
+			</details>
+			<details>
+				<summary>Is it for production or lab use?</summary>
+				<p>Best for labs, service benches, and small-batch production that need validated solvent cleaning in a compact unit.</p>
+			</details>
+			<details>
+				<summary>Can it filter and reuse solvent?</summary>
+				<p>Yes. Built-in filtration helps extend solvent life; follow your change-out schedule for compliance.</p>
+			</details>
+			<details>
+				<summary>What parts fit well?</summary>
+				<p>Small precision parts such as watch components, optics, connectors, and medical subassemblies.</p>
+			</details>
+			<details>
+				<summary>Do I still need ventilation?</summary>
+				<p>Use per your EHS plan. Even with containment, ensure ventilation keeps vapors below limits and follow facility policies.</p>
+			</details>
+		</div>
+	</div>
+
+	<script type="application/ld+json">
+	{
+		"@context": "https://schema.org",
+		"@type": "FAQPage",
+		"mainEntity": [
+			{"@type": "Question","name": "What makes Elmasolvex explosion-proof?","acceptedAnswer": {"@type": "Answer","text": "It uses sealed chambers, rated controls, and vapor handling to isolate flammable solvent during cleaning."}},
+			{"@type": "Question","name": "Is it for production or lab use?","acceptedAnswer": {"@type": "Answer","text": "Best for labs, service benches, and small-batch production that need validated solvent cleaning in a compact unit."}},
+			{"@type": "Question","name": "Can it filter and reuse solvent?","acceptedAnswer": {"@type": "Answer","text": "Yes. Built-in filtration helps extend solvent life; follow your change-out schedule for compliance."}},
+			{"@type": "Question","name": "What parts fit well?","acceptedAnswer": {"@type": "Answer","text": "Small precision parts such as watch components, optics, connectors, and medical subassemblies."}},
+			{"@type": "Question","name": "Do I still need ventilation?","acceptedAnswer": {"@type": "Answer","text": "Use per your EHS plan. Even with containment, ensure ventilation keeps vapors below limits and follow facility policies."}}
+		]
+	}
+	</script>
+</div>

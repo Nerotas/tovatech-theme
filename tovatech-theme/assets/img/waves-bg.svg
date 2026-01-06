@@ -1,0 +1,27 @@
+<svg width="1600" height="600" viewBox="0 0 1600 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#E5E7EB" />
+      <stop offset="100%" stop-color="#D1D5DB" />
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="600" fill="#F8FAFC"/>
+  <g stroke="url(#g)" stroke-width="1.2" fill="none" opacity="0.85">
+    <path d="M0 360 Q200 300 400 340 T800 320 T1200 360 T1600 330" />
+    <path d="M0 330 Q220 270 440 320 T820 300 T1180 350 T1600 310" opacity="0.75"/>
+    <path d="M0 390 Q210 330 420 350 T800 340 T1180 370 T1600 340" opacity="0.6"/>
+    <path d="M0 300 Q240 250 480 310 T840 280 T1200 330 T1600 290" opacity="0.45"/>
+  </g>
+  <g stroke="#CBD5E1" stroke-width="0.8" fill="none" opacity="0.6">
+    <path d="M80 0 V600" />
+    <path d="M240 0 V600" />
+    <path d="M400 0 V600" />
+    <path d="M560 0 V600" />
+    <path d="M720 0 V600" />
+    <path d="M880 0 V600" />
+    <path d="M1040 0 V600" />
+    <path d="M1200 0 V600" />
+    <path d="M1360 0 V600" />
+    <path d="M1520 0 V600" />
+  </g>
+</svg>
