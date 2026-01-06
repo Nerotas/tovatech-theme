@@ -6,15 +6,16 @@ const fs = require('fs');
 const path = require('path');
 
 const people = [
-  'Chaya.jpeg',
-  'Dami.jpeg',
-  'Jay.png',
-  'Justin02.jpg',
-  'Moshe.jpeg',
-  'Rachel.jpeg',
-  'Raffi.jpg',
-  'Build-Front.jpeg',
-  'Warehouse.jpeg',
+  // 'Chaya.jpeg',
+  // 'Dami.jpeg',
+  // 'Jay.png',
+  // 'Justin02.jpg',
+  // 'Moshe.jpeg',
+  // 'Rachel.jpeg',
+  // 'Raffi.jpg',
+  // 'Build-Front.jpeg',
+  // 'Warehouse.jpeg',
+  'Moshe.png'
 ];
 
 const SIZE = 600; // Output square size
