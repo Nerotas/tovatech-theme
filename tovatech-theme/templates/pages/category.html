@@ -672,7 +672,7 @@ category:
               {{> components/category/elmasonic-xtra}}
           {{/contains}}
         {{#contains category.name 'Shiraclean'}}
-              {{> components/category/elmasonic-sieve-shiraclean}}
+              {{> components/category/shiraclean}}
           {{/contains}}
           {{!-- Custom landing pages for equipment categories --}}
           {{#contains category.name 'Accessories'}}
@@ -735,10 +735,16 @@ category:
             {{#contains category.name 'Beaker Kits'}}
                 {{> components/category/explosion-proof/beaker-kit}}
             {{/contains}}
+            {{#contains category.name 'Elmasonic Sieve Cleaners'}}
+                {{> components/category/elmasonic-sieve-cleaning}}
+            {{/contains}}
 
 
                                                     {{!-- Fallback when no category-specific partial matched --}}
                                                     {{!-- This giant block of code is ugly, stencil doesn't allow for much else --}}
+                                                {{#contains category.name 'Elmasonic Sieve Cleaners'}}
+                                                    {{else}}
+
                                                 {{#contains category.name 'Beaker Kits'}}
                                                     {{else}}
                                                 {{#contains category.name 'Elmasolvex'}}
@@ -827,7 +833,8 @@ category:
                                                     {{/contains}}
                                                 {{/contains}}
                                                 {{/contains}}
-                                                                                                {{/contains}}
+                                                {{/contains}}
+                                                {{/contains}}
 
 
                 {{else}}
