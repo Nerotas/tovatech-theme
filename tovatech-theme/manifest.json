@@ -84,6 +84,23 @@
         "name": "ssl_site_seal--global"
       }
     ],
+    "pages/custom/category/ultrasonic-cleaners": [
+      {
+        "name": "header_below_nav--global"
+      },
+      {
+        "name": "category_below_header"
+      },
+      {
+        "name": "category_below_content"
+      },
+      {
+        "name": "footer_above_full_width--global"
+      },
+      {
+        "name": "ssl_site_seal--global"
+      }
+    ],
     "pages/checkout-theme": [
       {
         "name": "header_below_nav--global"
@@ -591,6 +608,7 @@
     "pages/brands",
     "pages/cart",
     "pages/category",
+    "pages/custom/category/ultrasonic-cleaners",
     "pages/checkout-theme",
     "pages/checkout",
     "pages/compare",

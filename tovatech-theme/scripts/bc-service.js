@@ -2,10 +2,14 @@ const fs = require("fs");
 const path = require("path");
 const https = require("https");
 
+let cachedConfig = null;
+
 // Load config from environment variables
 // Create a .env file in tovatech-theme/ directory (see .env.example)
 // You can use dotenv package or export vars manually
 function loadConfig() {
+  if (cachedConfig) return cachedConfig;
+
   // Try to load .env file if dotenv is available
   try {
     require("dotenv").config({ path: path.join(__dirname, "../.env") });
@@ -27,7 +31,26 @@ function loadConfig() {
       throw new Error(`Missing ${key} - check .env file or environment variables`);
     }
   }
-  return cfg;
+
+  cachedConfig = cfg;
+  return cachedConfig;
+}
+
+function collectCategoryIdsFromTreeNodes(nodes) {
+  const ids = new Set();
+
+  (function walk(list) {
+    if (!Array.isArray(list)) return;
+    for (const node of list) {
+      const idNum = Number(node && node.id);
+      if (Number.isFinite(idNum)) ids.add(idNum);
+      if (node && Array.isArray(node.children) && node.children.length) {
+        walk(node.children);
+      }
+    }
+  })(nodes);
+
+  return Array.from(ids);
 }
 
 function apiRequest(method, apiPath, body) {
@@ -44,6 +67,12 @@ function apiRequest(method, apiPath, body) {
       "Content-Type": "application/json",
     },
   };
+
+  // Some BigCommerce endpoints also honor channel scoping via header.
+  if (cfg.channelId) {
+    options.headers["X-BC-Channel-Id"] = String(cfg.channelId);
+  }
+
   if (data) options.headers["Content-Length"] = Buffer.byteLength(data);
 
   return new Promise((resolve, reject) => {
@@ -77,8 +106,72 @@ async function updateProduct(id, patch) {
   return apiRequest("PUT", `/v3/catalog/products/${id}`, patch);
 }
 
+async function createProduct(productData) {
+  const resp = await apiRequest("POST", `/v3/catalog/products`, productData);
+  return resp && resp.data ? resp.data : resp;
+}
+
 async function updateCategory(id, patch) {
   return apiRequest("PUT", `/v3/catalog/categories/${id}`, patch);
+}
+
+async function getCategoryById(id) {
+  const resp = await apiRequest("GET", `/v3/catalog/categories/${id}`);
+  return resp && resp.data ? resp.data : resp;
+}
+
+async function getChannel(channelId) {
+  return apiRequest("GET", `/v3/channels/${channelId}`);
+}
+
+async function getCategoryTreeIdForChannel(channelId) {
+  // BigCommerce does not expose category_tree_id on the channel record.
+  // Instead, catalog trees are mapped to channels via `/v3/catalog/trees`.
+  // (Some older docs/SDKs reference channel.category_tree_id, but it's not present here.)
+
+  // 1) Best-effort: if the API ever starts returning it directly, honor it.
+  try {
+    const resp = await getChannel(channelId);
+    const data = resp && resp.data ? resp.data : resp;
+    const directTreeId = data && data.category_tree_id ? Number(data.category_tree_id) : null;
+    if (directTreeId) return directTreeId;
+  } catch (e) {
+    // Ignore; we'll fall back to tree lookup.
+  }
+
+  // 2) Resolve via trees list
+  const treesResp = await apiRequest("GET", `/v3/catalog/trees?limit=250`);
+  const trees = treesResp && treesResp.data ? treesResp.data : [];
+  const matches = trees.filter((t) => Array.isArray(t.channels) && t.channels.includes(Number(channelId)));
+
+  if (!matches.length) {
+    throw new Error(`No catalog tree found for channel ${channelId}`);
+  }
+  if (matches.length > 1) {
+    throw new Error(
+      `Multiple catalog trees found for channel ${channelId}: ${matches.map((m) => m.id).join(", ")}`
+    );
+  }
+
+  return Number(matches[0].id);
+}
+
+// Fetch category tree nodes for a given tree id
+async function getCategoryTreeCategories(treeId, limit = 250) {
+  let page = 1;
+  const items = [];
+  while (true) {
+    const resp = await apiRequest(
+      "GET",
+      `/v3/catalog/trees/${treeId}/categories?page=${page}&limit=${limit}`
+    );
+    const chunk = resp && resp.data ? resp.data : [];
+    if (!chunk.length) break;
+    items.push(...chunk);
+    if (chunk.length < limit) break;
+    page += 1;
+  }
+  return items;
 }
 
 // Fetch all categories with pagination
@@ -150,4 +243,16 @@ if (require.main === module) {
   main();
 }
 
-module.exports = { apiRequest, getProductBySku, updateProduct, updateCategory, getAllCategories };
+module.exports = {
+  apiRequest,
+  getProductBySku,
+  getCategoryById,
+  updateProduct,
+  createProduct,
+  updateCategory,
+  getAllCategories,
+  getChannel,
+  getCategoryTreeIdForChannel,
+  getCategoryTreeCategories,
+  collectCategoryIdsFromTreeNodes,
+};

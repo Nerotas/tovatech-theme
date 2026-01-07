@@ -1,0 +1,170 @@
+<style>
+	.xp-shell {max-width: 1100px; margin: 0 auto; padding: 0 1.5rem 3rem; color: #1f2933;}
+	.xp-hero {background: linear-gradient(135deg, #0f172a 0%, #1d4ed8 60%, #38bdf8 100%); color: #fff; padding: 2.75rem 1.5rem; text-align: center; border-radius: 12px; margin: 0 0 2.25rem; box-shadow: 0 10px 26px rgba(0,0,0,0.12);}
+	.xp-hero h1 {margin: 0 0 0.6rem; font-size: 2.3rem; line-height: 1.1;}
+	.xp-hero p {margin: 0; font-size: 1.05rem; opacity: 0.95;}
+	.xp-warning {margin: 1rem auto 0; max-width: 900px; background: rgba(248, 180, 0, 0.14); color: #1f2933; border: 1px solid #f59e0b; border-radius: 10px; padding: 0.85rem 1.1rem; font-weight: 600;}
+	.xp-section {margin: 0 0 2.25rem;}
+	.xp-section h2 {text-align: center; font-size: 1.8rem; margin: 0 0 0.5rem; color: #0f172a;}
+	.xp-lead {text-align: center; max-width: 880px; margin: 0 auto 1.5rem; line-height: 1.65; color: #334155;}
+	.xp-grid {display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem;}
+	.xp-card {background: #f8fafc; border: 1px solid #e5e7eb; border-radius: 10px; padding: 1.2rem; box-shadow: 0 6px 14px rgba(0,0,0,0.06);}
+	.xp-card h3 {margin: 0 0 0.35rem; font-size: 1.1rem; color: #0f172a;}
+	.xp-card p {margin: 0 0 0.5rem; line-height: 1.55; color: #334155;}
+	.xp-card ul {margin: 0.35rem 0 0; padding-left: 1.05rem; line-height: 1.5; color: #334155;}
+	.xp-steps {counter-reset: step; display: grid; gap: 0.8rem;}
+	.xp-step {background: #0f172a; color: #e2e8f0; border-radius: 10px; padding: 0.85rem 1rem; box-shadow: 0 8px 20px rgba(0,0,0,0.12);}
+	.xp-step strong {display: block; margin-bottom: 0.25rem;}
+	.xp-cta {text-align: center; margin: 2.5rem 0 1rem;}
+	.xp-cta a {display: inline-flex; align-items: center; justify-content: center; padding: 0.75rem 1.2rem; border-radius: 999px; border: 1px solid #0f172a; background: #0f172a; color: #fff; text-decoration: none; font-weight: 700; margin: 0 0.35rem 0.5rem;}
+	.xp-cta a.secondary {background: #fff; color: #0f172a;}
+	.xp-faq details {border: 1px solid #e5e7eb; border-radius: 10px; padding: 0.9rem 1rem; background: #f8fafc; margin-bottom: 0.75rem;}
+	.xp-faq summary {font-weight: 700; cursor: pointer; color: #0f172a;}
+	.xp-faq p {margin: 0.45rem 0 0; color: #334155; line-height: 1.55;}
+	.xp-resource-list {list-style: none; padding: 0; margin: 1rem 0 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 0.75rem;}
+	.xp-resource-list li {border: 1px solid #e2e8f0; border-radius: 8px; padding: 0.85rem 1rem; background: #f8fafc;}
+	.xp-resource-list a {text-decoration: none; color: #0f172a; font-weight: 600;}
+	@media (max-width: 640px) {
+		.xp-hero h1 {font-size: 2rem;}
+		.xp-card {padding: 1rem;}
+	}
+</style>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+		const noProductsMsg = document.querySelector('.category-no-products');
+		if (noProductsMsg) {
+				noProductsMsg.remove();
+		}
+});
+</script>
+
+<div class="xp-shell">
+
+	<div class="xp-section">
+		<h2>Why Beaker Kits</h2>
+		<p class="xp-lead">For labs and light production that handle ounces of flammable solvent, sealed beaker kits isolate vapor while still giving you ultrasonic performance.</p>
+		<div class="xp-grid">
+			<div class="xp-card">
+				<h3>Safer solvent handling</h3>
+				<p>Solvent stays inside capped glass beakers; only water fills the main tank.</p>
+			</div>
+			<div class="xp-card">
+				<h3>Flexible chemistry swaps</h3>
+				<p>Change solvents by swapping beakers; keep the bath water and tank in place.</p>
+			</div>
+			<div class="xp-card">
+				<h3>Great for small batches</h3>
+				<p>Ideal when you clean small parts, prototypes, or R&D samples with flammable solvents.</p>
+			</div>
+		</div>
+	</div>
+
+	<div class="xp-section">
+		<h2>What is in the Kit</h2>
+		<div class="xp-grid">
+			<div class="xp-card">
+				<h3>Sealed beakers and lids</h3>
+				<ul>
+					<li>Multiple beaker sizes to match part volume</li>
+					<li>Caps or watch-glass lids to contain vapor</li>
+					<li>Labeling space for chemistry ID and date</li>
+				</ul>
+			</div>
+			<div class="xp-card">
+				<h3>Rack or tray</h3>
+				<ul>
+					<li>Holds beakers upright in the water bath</li>
+					<li>Transfers ultrasonic energy evenly to each beaker</li>
+					<li>Easy in/out for chemistry changes</li>
+				</ul>
+			</div>
+			<div class="xp-card">
+				<h3>Water bath tank</h3>
+				<ul>
+					<li>Ultrasonic energy couples through water, not solvent</li>
+					<li>Keeps solvent volume low and contained</li>
+					<li>Pair with a rated unit when required by your EHS</li>
+				</ul>
+			</div>
+		</div>
+	</div>
+
+	<div class="xp-section">
+		<h2>How to Run a Beaker Kit</h2>
+		<div class="xp-steps">
+			<div class="xp-step"><strong>1) Fill beakers and cap them</strong>Measure solvent into the beakers, add parts, and cap with supplied lids.</div>
+			<div class="xp-step"><strong>2) Fill the tank with water</strong>Bring the water level to match the solvent fill level for efficient energy transfer.</div>
+			<div class="xp-step"><strong>3) Set time and frequency</strong>Use your ultrasonic cleaner settings per chemistry guidance; keep lids on during the cycle.</div>
+			<div class="xp-step"><strong>4) Cool, remove, and recap</strong>Let vapors settle, then remove beakers; recap and store solvent per your safety plan.</div>
+		</div>
+	</div>
+
+	<div class="xp-section">
+		<h2>Best Fits</h2>
+		<div class="xp-grid">
+			<div class="xp-card">
+				<h3>Labs and R&D</h3>
+				<p>Small volumes, frequent chemistry changes, and tight vapor control.</p>
+			</div>
+			<div class="xp-card">
+				<h3>Precision parts</h3>
+				<p>Optics, electronics, medical components, and watch parts that need solvent cleaning.</p>
+			</div>
+			<div class="xp-card">
+				<h3>Bridge to larger systems</h3>
+				<p>Validate solvent recipes before scaling to SOL XP floor units or closed-loop systems.</p>
+			</div>
+		</div>
+	</div>
+
+	<div class="xp-section">
+		<h2>Resources</h2>
+		<ul class="xp-resource-list">
+			<li><a href="https://cdn11.bigcommerce.com/s-ladgb845w3/content/explosion_proof/2026_Flammable-solvent-beaker-kits.pdf">Flammable solvent beaker kits (2026 PDF)</a></li>
+			<li><a href="/ultrasonic-cleaners/ultrasonic-cleaning-using-flammable-solvents-beaker-kits">Beaker kit overview</a></li>
+			<li><a href="/ultrasonic-cleaners/cleaning-with-flammable-solvents/">Flammable solvent safety guide</a></li>
+			<li><a href="/ultrasonic-cleaners/chemicals/">Ultrasonic chemicals</a></li>
+			<li><a href="/contact-us/">Ask an ultrasonic specialist</a></li>
+		</ul>
+	</div>
+
+	<div class="xp-section">
+		<h2>FAQs</h2>
+		<div class="xp-faq">
+			<details>
+				<summary>Why use beaker kits for flammable solvents?</summary>
+				<p>They isolate solvent inside sealed beakers while the tank holds only water, reducing vapor exposure and ignition risk.</p>
+			</details>
+			<details>
+				<summary>Do I need an explosion-proof tank with beakers?</summary>
+				<p>Follow your EHS requirements. Beakers reduce risk, but classified areas may still require an explosion-proof rated unit.</p>
+			</details>
+			<details>
+				<summary>How much solvent can I run?</summary>
+				<p>Typically ounces per beaker. Keep volumes low, lids on, and match water level to solvent height.</p>
+			</details>
+			<details>
+				<summary>Can I run different solvents at once?</summary>
+				<p>Yes—separate beakers allow different chemistries in the same water bath. Label each beaker and keep lids on.</p>
+			</details>
+			<details>
+				<summary>How often should I change the water bath?</summary>
+				<p>Refresh when cloudy, oily, or after heavy use. Keep the bath clean to maintain ultrasonic coupling.</p>
+			</details>
+		</div>
+	</div>
+
+	<script type="application/ld+json">
+	{
+		"@context": "https://schema.org",
+		"@type": "FAQPage",
+		"mainEntity": [
+			{"@type": "Question","name": "Why use beaker kits for flammable solvents?","acceptedAnswer": {"@type": "Answer","text": "They isolate solvent inside sealed beakers while the tank holds only water, reducing vapor exposure and ignition risk."}},
+			{"@type": "Question","name": "Do I need an explosion-proof tank with beakers?","acceptedAnswer": {"@type": "Answer","text": "Follow your EHS requirements. Beakers reduce risk, but classified areas may still require an explosion-proof rated unit."}},
+			{"@type": "Question","name": "How much solvent can I run?","acceptedAnswer": {"@type": "Answer","text": "Typically ounces per beaker. Keep volumes low, lids on, and match water level to solvent height."}},
+			{"@type": "Question","name": "Can I run different solvents at once?","acceptedAnswer": {"@type": "Answer","text": "Yes—separate beakers allow different chemistries in the same water bath. Label each beaker and keep lids on."}},
+			{"@type": "Question","name": "How often should I change the water bath?","acceptedAnswer": {"@type": "Answer","text": "Refresh when cloudy, oily, or after heavy use. Keep the bath clean to maintain ultrasonic coupling."}}
+		]
+	}
+	</script>
+</div>

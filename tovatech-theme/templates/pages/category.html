@@ -4,9 +4,68 @@ category:
     products:
         limit: {{theme_settings.categorypage_products_per_page}}
 ---
+<!-- DEBUG: DEFAULT PAGE TEMPLATE RENDERED -->
 
 <style>
     /* Shared Ultrasonic Cleaner Product Line Styles */
+
+    /* Subcategory card grid (used for Ultrasonic Cleaners + default subcategories) */
+    .uc-subcat-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 1rem;
+        margin: 1.25rem 0 2rem;
+    }
+
+    .uc-subcat-card {
+        display: block;
+        text-decoration: none;
+        color: inherit;
+        background: #ffffff;
+        border: 1px solid #e0e0e0;
+        border-radius: 10px;
+        padding: 1rem;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+        transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+    }
+
+    .uc-subcat-card:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 6px 18px rgba(0, 0, 0, 0.10);
+        border-color: #cfcfcf;
+    }
+
+    .uc-subcat-card:focus-visible {
+        outline: 3px solid #ffb300;
+        outline-offset: 2px;
+    }
+
+    .uc-subcat-card-img {
+        width: 100%;
+        aspect-ratio: 16 / 9;
+        border-radius: 8px;
+        margin: 0 0 0.75rem;
+        background-color: #f3f4f6;
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: 50% 50%;
+    }
+
+    .uc-subcat-card-img.placeholder {
+        background-image: linear-gradient(135deg, #f3f4f6 0%, #ffffff 50%, #f3f4f6 100%);
+    }
+
+    .uc-subcat-card h3 {
+        margin: 0 0 0.35rem;
+        font-size: 1.15rem;
+        color: #023373;
+    }
+
+    .uc-subcat-card p {
+        margin: 0;
+        color: #555;
+        line-height: 1.5;
+    }
 
     /* Button Styles */
     .fl-button {
@@ -482,7 +541,6 @@ category:
     })();
 </script>
 
-
 {{inject "categoryProductsPerPage" theme_settings.categorypage_products_per_page}}
 {{#partial "head"}}
     {{#if pagination.category.previous}}
@@ -527,61 +585,51 @@ category:
     <main class="page-content" id="product-listing-container">
       <h1 class="page-heading">{{category.name}}</h1>
       {{{region name="category_below_header"}}}
-      {{{category.description}}}
+      {{!-- {{{category.description}} --}}
       <!--LONE STAR CUSTOM SUBCATEGORY GRID-->
       {{#if category.subcategories}}
-        {{#contains category.name 'Ultrasonic Cleaners'}}
-          {{> components/category/header/ultrasonic-cleaners-header}}
-          <div class="uc-subcat-grid" aria-label="Ultrasonic cleaners subcategories">
-            <a class="uc-subcat-card" href="/ultrasonic-cleaners/benchtop/">
-              <h3>Benchtop</h3>
-              <p>Compact tanks for labs, service benches, and light production.</p>
-            </a>
-            <a class="uc-subcat-card" href="/ultrasonic-cleaners/industrial/">
-              <h3>Industrial</h3>
-              <p>Floor-standing and heavy-duty systems for production workloads.</p>
-            </a>
-            <a class="uc-subcat-card" href="/ultrasonic-cleaners/accessories/">
-              <h3>Accessories</h3>
-              <p>Baskets, lids, racks, and fixtures matched to your tank sizes.</p>
-            </a>
-            <a class="uc-subcat-card" href="/ultrasonic-cleaners/chemicals/">
-              <h3>Chemicals</h3>
-              <p>Cleaning concentrates formulated for metals, plastics, and delicate parts.</p>
-            </a>
-            <a class="uc-subcat-card" href="/ultrasonic-cleaners/kits/">
-              <h3>Kits</h3>
-              <p>Bundled tanks, baskets, and chemistries to get started quickly.</p>
-            </a>
-          </div>
-        {{else}}
-          {{#contains category.name 'Accessories'}}
-          {{else}}
+
             <div class="subcategory-grid {{#if theme_settings.show_mobile_subcategory_grid '===' true}} visible-on-mobile{{/if}}">
-              {{#if theme_settings.visible_subcategoires '==' true}}
-                <ul class="navList">
-                    {{#each category.subcategories}}
-                        <li class="subcategory-item">
-                            <div class="subcategory-link-container">
-                                <a class="subcateogory-image-link" href="{{url}}" alt="{{name}}">
-                                  {{#if image}}
-                                        <div class="subcategory-image uploaded" style="background-image: url('{{getImage image}}');"><br /></div></a>
-                                      {{else}}
-                                        <div class="subcategory-image placeholder-image zoom-image-container"><br /></div></a>
-                                  {{/if}}
-                            </div>
-                                <a class="subcategory-link" href="{{url}}" alt="{{name}}"><span class="subcategory-name">{{name}}</span></a>
-                            <div class="clear"></div>
-                        </li>
-                    {{/each}}
-                </ul>
-              {{/if}}
+                {{#if theme_settings.visible_subcategories}}
+                    {{#if theme_settings.visible_subcategories '==' true}}
+                        <div class="uc-subcat-grid custom-subcat-grid" aria-label="Subcategories">
+                            {{#each category.subcategories}}
+                                <a class="uc-subcat-card" href="{{url}}">
+                                    {{#if image}}
+                                        <div class="uc-subcat-card-img" style="background-image: url('{{getImage image}}');"></div>
+                                    {{else}}
+                                        <div class="uc-subcat-card-img placeholder"></div>
+                                    {{/if}}
+                                    <h3>{{name}}</h3>
+                                    {{#if description}}
+                                        <p>{{{description}}}</p>
+                                    {{/if}}
+                                </a>
+                            {{/each}}
+                        </div>
+                    {{/if}}
+                {{else}}
+                    <div class="uc-subcat-grid custom-subcat-grid" aria-label="Subcategories">
+                        {{#each category.subcategories}}
+                            <a class="uc-subcat-card" href="{{url}}">
+                                {{#if image}}
+                                    <div class="uc-subcat-card-img" style="background-image: url('{{getImage image}}');"></div>
+                                {{else}}
+                                    <div class="uc-subcat-card-img placeholder"></div>
+                                {{/if}}
+                                <h3>{{name}}</h3>
+                                {{#if description}}
+                                    <p>{{{description}}}</p>
+                                {{/if}}
+                            </a>
+                        {{/each}}
+                    </div>
+                {{/if}}
             </div>
-          {{/contains}}
-        {{/contains}}
+
       {{/if}}
 
-
+{{!-- Productless pages --}}
                 {{#contains category.name 'Digital Scales'}}
               {{> components/category/digital-scales}}
           {{/contains}}
@@ -591,9 +639,12 @@ category:
                           {{#contains category.name 'Optical'}}
               {{> components/category/optical}}
           {{/contains}}
+                                {{#contains category.name 'SOL XP'}}
+                {{> components/category/explosion-proof/sol-xp}}
+            {{/contains}}
                 {{#if category.products}}
                                     {{> components/category/product-listing settings=../settings}}
-<div>{{category.name }}</div>
+{{!-- <div>{{category.name }}</div> --}}
           {{!-- Custom content per ultrasonic line (similar to product router) --}}
           {{#contains category.name 'Ultrasonic Cleaners'}}
               {{> components/category/ultrasonic-cleaners}}
@@ -624,7 +675,7 @@ category:
               {{> components/category/elmasonic-xtra}}
           {{/contains}}
         {{#contains category.name 'Shiraclean'}}
-              {{> components/category/elmasonic-sieve-shiraclean}}
+              {{> components/category/shiraclean}}
           {{/contains}}
           {{!-- Custom landing pages for equipment categories --}}
           {{#contains category.name 'Accessories'}}
@@ -674,9 +725,35 @@ category:
               {{/contains}}
             {{#contains category.name 'Sonifiers'}}
                     {{> components/category/accessories/sonifiers}}
+          {{/contains}}
+            {{#contains category.name 'Explosion Proof Cleaners'}}
+                {{> components/category/explosion-proof}}
             {{/contains}}
 
+            {{#contains category.name 'Elmasolvex'}}
+                {{> components/category/explosion-proof/elmasolvex}}
+            {{/contains}}
+            {{#contains category.name 'Beaker Kits'}}
+                {{> components/category/explosion-proof/beaker-kit}}
+            {{/contains}}
+            {{#contains category.name 'Elmasonic Sieve Cleaners'}}
+                {{> components/category/elmasonic-sieve-cleaning}}
+            {{/contains}}
+
+
                                                     {{!-- Fallback when no category-specific partial matched --}}
+                                                    {{!-- This giant block of code is ugly, stencil doesn't allow for much else --}}
+                                                {{#contains category.name 'Elmasonic Sieve Cleaners'}}
+                                                    {{else}}
+
+                                                {{#contains category.name 'Beaker Kits'}}
+                                                    {{else}}
+                                                {{#contains category.name 'Elmasolvex'}}
+                                                    {{else}}
+                                                {{#contains category.name 'SOL XP'}}
+                                                    {{else}}
+                                                     {{#contains category.name 'Explosion Proof Cleaners'}}
+                                                    {{else}}
                                                     {{#contains category.name 'Digital Scales'}}
                                                     {{else}}
                                                         {{#contains category.name 'HPLC Flow Meters'}}
@@ -729,6 +806,8 @@ category:
                                                                                                                                                     {{else}}
                                                                                                                                                         {{> pages/products/default-product}}
                                                                                                                                                     {{/contains}}
+                                                                                                                                                                                                                                                                                                    {{/contains}}
+
                                                                                                                                                 {{/contains}}
                                                                                                                                             {{/contains}}
                                                                                                                                         {{/contains}}
@@ -753,6 +832,12 @@ category:
                                                             {{/contains}}
                                                         {{/contains}}
                                                     {{/contains}}
+                                                {{/contains}}
+                                                {{/contains}}
+                                                {{/contains}}
+                                                {{/contains}}
+
+
                 {{else}}
                     <p class="category-no-products">{{lang 'categories.no_products'}}</p>
                 {{/if}}

@@ -1,0 +1,689 @@
+{{!-- Central router for Ultrasonic Cleaners product lines --}}
+
+<style>
+    /* Shared Ultrasonic Cleaner Product Line Styles */
+
+    /* Button Styles */
+    .fl-button {
+        display: block;
+        padding: 8px 16px;
+        text-decoration: none;
+        color: #ffffff !important;
+        background-color: #663399;
+        border-radius: 4px;
+        text-align: center;
+        font-family: Arial, sans-serif;
+        font-size: 12px !important;
+        font-weight: 600;
+        line-height: 1.3;
+        transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.3s;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+        min-height: 36px;
+        min-width: 100px;
+        width: auto;
+        margin: 10px auto 0;
+        border: none;
+    }
+
+    /* Add inline style for important text on .fl-button */
+    .fl-button[style] {
+        font-size: 12px !important;
+    }
+
+    .fl-button p {
+        color: #ffffff !important;
+        margin: 0;
+        text-align: center;
+    }
+
+    .fl-button:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        background-color: #52297a;
+        color: #ffffff !important;
+        text-decoration: none;
+    }
+
+    .fl-button:hover p {
+        color: #ffffff !important;
+    }
+
+    .fl-button:focus-visible {
+        outline: 3px solid #ffb300;
+        outline-offset: 2px;
+    }
+
+    /* Product Line Button Group Styles */
+    h3+.pline-button-group {
+        display: inline-flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        align-items: baseline;
+        margin: 0 0 10px 12px;
+        vertical-align: baseline;
+    }
+
+    .pline-button-group {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin: 15px 0;
+    }
+
+    .pline-button-group a {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 8px 16px;
+        text-decoration: none;
+        color: #ffffff;
+        background-color: #023373;
+        border-radius: 16px;
+        text-align: center;
+        font-family: Arial, sans-serif;
+        font-size: 14px;
+        line-height: 1.4;
+        transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.3s ease;
+        box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+        min-height: 44px;
+        min-width: 44px;
+        border: 2px solid transparent;
+    }
+
+    .pline-button-group a:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+        background-color: #0D5F4A;
+        color: #ffffff;
+    }
+
+    .pline-button-group a.active,
+    .pline-button-group a[aria-current="page"] {
+        background-color: #0A4D3C;
+        border-color: #0D5F4A;
+        font-weight: bold;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+    }
+
+    .pline-button-group a:focus-visible {
+        outline: 3px solid #ffb300;
+        outline-offset: 2px;
+    }
+
+    /* Table styling */
+    .desc_table {
+        margin: 20px 0;
+    }
+
+    .desc_table ul {
+        list-style-type: disc;
+        padding-left: 20px;
+        line-height: 1.8;
+        margin: 15px 0;
+    }
+
+    .desc_table ul li {
+        margin-bottom: 8px;
+        color: #333;
+    }
+
+    /* Hide product option elements */
+    [data-product-option-change] {
+        display: none !important;
+    }
+
+    .line-item-details.custom-fields {
+        display: none !important;
+    }
+
+    [data-product-option-change][aria-hidden="true"],
+    .line-item-details.custom-fields[aria-hidden="true"] {
+        pointer-events: none;
+        user-select: none;
+    }
+
+    /* Info Box Grid */
+    .info-box-container {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 1.5rem;
+        justify-content: center;
+        margin: 20px 0;
+    }
+
+    .info-box {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 1.5rem;
+        border-radius: 8px;
+        background-color: #f9f9f9;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .info-box:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 6px 10px rgba(0, 0, 0, 0.15);
+    }
+
+    .info-box span {
+        font-size: 2.5rem;
+        margin-bottom: 1rem;
+        color: #023373;
+    }
+
+    .info-box h3 {
+        font-size: 1.75rem;
+        margin: 0.5rem 0;
+        color: #333;
+    }
+
+    .info-box p {
+        font-size: 1rem;
+        line-height: 1.6;
+        color: #555;
+        margin-bottom: 1rem;
+    }
+
+    .info-box img {
+        max-width: 150px;
+        height: auto;
+        margin-bottom: 1rem;
+    }
+
+    /* Table Styles */
+    .table-container {
+        margin: 20px 0;
+        overflow-x: auto;
+    }
+
+    .table-container table {
+        width: 100%;
+        border-collapse: collapse;
+        font-family: Arial, sans-serif;
+        background-color: #fff;
+    }
+
+    .table-container caption {
+        font-weight: bold;
+        font-size: 1.1em;
+        margin-bottom: 10px;
+        text-align: left;
+        color: #333;
+    }
+
+    .table-container th,
+    .table-container td {
+        border: 1px solid #ddd;
+        padding: 12px;
+        text-align: left;
+    }
+
+    .table-container th {
+        background-color: #023373;
+        color: #ffffff;
+        font-weight: bold;
+    }
+
+    .table-container tr:nth-child(even) {
+        background-color: #f9f9f9;
+    }
+
+    .table-container tr:hover {
+        background-color: #f1f1f1;
+    }
+
+    /* Tab Navigation */
+    .tab-navigation {
+        margin: 20px 0;
+        border-bottom: 2px solid #e0e0e0;
+        background-color: transparent;
+    }
+
+    .tab-navigation ul {
+        list-style-type: none;
+        padding: 0;
+        margin: 0;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .tab-navigation li {
+        margin: 0;
+    }
+
+    .tab-navigation a {
+        display: inline-block;
+        text-decoration: none;
+        color: #023373;
+        font-weight: 500;
+        padding: 10px 15px;
+        border-radius: 4px 4px 0 0;
+        transition: background-color 0.3s ease, color 0.3s ease;
+        border: 1px solid transparent;
+    }
+
+    .tab-navigation a:hover {
+        background-color: #f0f0f0;
+        color: #0D5F4A;
+    }
+
+    .tab-navigation a[aria-current="true"],
+    .tab-navigation a.active {
+        background-color: #023373;
+        color: #ffffff;
+        font-weight: bold;
+        border-bottom: 2px solid #0D5F4A;
+    }
+
+    .tab-navigation a:focus-visible {
+        outline: 3px solid #ffb300;
+        outline-offset: 2px;
+    }
+
+    @media (min-width: 768px) {
+        .info-box span {
+            font-size: 3rem;
+        }
+
+        .info-box h3 {
+            font-size: 2rem;
+        }
+
+        .info-box p {
+            font-size: 1.125rem;
+        }
+    }
+
+    @media (max-width: 768px) {
+        .pline-button-group {
+            justify-content: center;
+        }
+
+        h3+.pline-button-group {
+            margin-left: 0;
+            display: flex;
+        }
+
+        .tab-navigation ul {
+            flex-direction: column;
+            align-items: stretch;
+        }
+
+        .tab-navigation a {
+            text-align: center;
+            border-radius: 4px;
+        }
+    }
+
+    /* Accordion affordance */
+    #accordion h3 svg.accordion-chevron {transition: transform 0.2s ease;}
+    #accordion h3.is-open svg.accordion-chevron {transform: rotate(90deg);}
+</style>
+
+<script>
+    // Shared scroll-to-accordion functionality with event delegation for SEO
+    function scrollToAccordion(id,event) {
+        if(event) {
+            event.preventDefault();
+        }
+        const element=document.getElementById(id);
+        if(element) {
+            element.scrollIntoView({behavior: 'smooth',block: 'start'});
+
+            const nav=document.querySelector('.tab-navigation');
+            if(nav) {
+                nav.querySelectorAll('a[href^="#"]').forEach(a => a.removeAttribute('aria-current'));
+                const activeLink=nav.querySelector(`a[href="#${CSS.escape(id)}"]`);
+                if(activeLink) activeLink.setAttribute('aria-current','true');
+            }
+
+            const header=element.querySelector('.accordion-header');
+            if(header) {
+                header.setAttribute('tabindex','0');
+                header.focus({preventScroll: true});
+            } else {
+                element.setAttribute('tabindex','-1');
+                element.focus({preventScroll: true});
+            }
+        }
+    }
+
+    // Set up event listeners for tab navigation links
+    document.addEventListener('DOMContentLoaded',() => {
+        const nav=document.querySelector('.tab-navigation');
+        if(nav) {
+            nav.addEventListener('click',(e) => {
+                const link=e.target.closest('a[href^="#"]');
+                if(link) {
+                    const id=link.getAttribute('href').substring(1);
+                    scrollToAccordion(id,e);
+                }
+            });
+        }
+    });
+
+    // Active button state and option hiding
+    document.addEventListener("DOMContentLoaded",() => {
+        const currentPage=window.location.pathname;
+        const buttons=document.querySelectorAll(".pline-button-group a");
+
+        buttons.forEach(button => {
+            const buttonPath=button.getAttribute("href").replace(/^\/|\/$/g,'');
+            const pagePath=currentPage.replace(/^\/|\/$/g,'');
+            if(buttonPath===pagePath) {
+                button.classList.add("active");
+                button.setAttribute('aria-current','page');
+            } else {
+                button.classList.remove("active");
+                button.removeAttribute('aria-current');
+            }
+        });
+
+        // Hide product options and custom fields
+        const optionContainer=document.querySelector('[data-product-option-change]');
+        if(optionContainer) {
+            optionContainer.setAttribute('aria-hidden','true');
+            optionContainer.setAttribute('inert','');
+            optionContainer.querySelectorAll('input,button,select,a,textarea').forEach(el => {
+                el.setAttribute('tabindex','-1');
+            });
+        }
+
+        const customFields=document.querySelector('.line-item-details.custom-fields');
+        if(customFields) {
+            customFields.setAttribute('aria-hidden','true');
+            customFields.setAttribute('inert','');
+            customFields.querySelectorAll('input,button,select,a,textarea').forEach(el => {
+                el.setAttribute('tabindex','-1');
+            });
+        }
+    });
+
+    // Shared accordion initialization
+    (function() {
+        class UltrasonicAccordion {
+            constructor(containerId) {
+                this.container=document.getElementById(containerId);
+                if(!this.container) return;
+
+                this.headers=Array.from(this.container.children).filter(el => el.tagName==='H3');
+                this.panels=[];
+
+                this.headers.forEach((header) => {
+                    let content=header.nextElementSibling;
+                    while(content&&content.tagName!=='DIV') {
+                        content=content.nextElementSibling;
+                    }
+
+                    if(content) {
+                        header.classList.add('accordion-header','is-open');
+                        header.setAttribute('tabindex','0');
+                        header.setAttribute('role','button');
+                        header.setAttribute('aria-expanded','true');
+                        const chevron=header.querySelector('svg');
+                        if(chevron) chevron.classList.add('accordion-chevron');
+
+                        this.panels.push({
+                            header: header,
+                            content: content,
+                            isOpen: true
+                        });
+
+                        content.style.display='block';
+                        content.setAttribute('aria-hidden','false');
+                        header.style.cursor='pointer';
+
+                        header.addEventListener('click',(e) => {
+                            const index=this.panels.findIndex(p => p.header===header);
+                            this.togglePanel(index);
+                        });
+                        header.addEventListener('keydown',(e) => {
+                            if(e.key==='Enter'||e.key===' ') {
+                                e.preventDefault();
+                                const index=this.panels.findIndex(p => p.header===header);
+                                this.togglePanel(index);
+                            }
+                        });
+                    }
+                });
+            }
+
+            togglePanel(index) {
+                const panel=this.panels[index];
+                if(!panel) return;
+
+                panel.isOpen=!panel.isOpen;
+                panel.content.style.display=panel.isOpen? 'block':'none';
+                panel.content.setAttribute('aria-hidden',panel.isOpen? 'false':'true');
+                panel.header.setAttribute('aria-expanded',panel.isOpen? 'true':'false');
+                panel.header.classList.toggle('is-open',panel.isOpen);
+            }
+        }
+
+        function init() {
+            new UltrasonicAccordion('accordion');
+        }
+
+        if(document.readyState==='loading') {
+            document.addEventListener('DOMContentLoaded',init);
+        } else {
+            init();
+        }
+    })();
+</script>
+
+
+{{> components/common/breadcrumbs breadcrumbs=breadcrumbs}}
+{{#each product.shipping_messages}}
+  {{> components/common/alert/alert-info message}}
+{{/each}}
+
+<div>
+  {{!-- Beaker Kits specific product view --}}
+  {{> components/products/product-views/beaker-kits-product-view settings=../settings schema=true}}
+
+  <nav class="tab-navigation" role="navigation" aria-label="Product sections">
+    <ul>
+      <li><a href="#tab-related">Related Products</a></li>
+      <li><a href="#overview">Overview</a></li>
+      <li><a href="#kit-contents">Kit Contents</a></li>
+      <li><a href="#comparison">Beaker Kit Comparison</a></li>
+      <li><a href="#downloads">Downloads</a></li>
+    </ul>
+  </nav>
+
+  <div class="related-product-section" id="tab-related">{{> components/products/tabs}}</div>
+
+  <div id="accordion" data-beaker-kits="true">
+    <h3 id="overview">
+      <svg aria-hidden="true" style="width: 20px; height: 20px; vertical-align: middle; margin-right: 8px;">
+        <use xlink:href="#icon-chevron-right"></use>
+      </svg>
+      Product Line Overview
+    </h3>
+    <div>
+      <div class="info-box-container">
+        <div class="info-box">
+          <span class="material-icons" aria-hidden="true">safety_check</span>
+          <h3>Safer Solvent Handling</h3>
+          <p>Run ounces of flammable solvent in sealed beakers while the tank contains only water to couple ultrasonic energy.</p>
+        </div>
+        <div class="info-box">
+          <span class="material-icons" aria-hidden="true">browse_gallery</span>
+          <h3>Flexible Configurations</h3>
+          <p>Choose beaker counts and sizes to fit your parts and processes; swap chemistries quickly between runs.</p>
+        </div>
+        <div class="info-box">
+          <span class="material-icons" aria-hidden="true">rule_settings</span>
+          <h3>Lab-Friendly</h3>
+          <p>Compatible with commonly used ultrasonic tanks; pair with explosion-proof units where required by EHS.</p>
+        </div>
+      </div>
+    </div>
+
+    <h3 id="kit-contents">
+      <svg aria-hidden="true" style="width: 20px; height: 20px; vertical-align: middle; margin-right: 8px;">
+        <use xlink:href="#icon-chevron-right"></use>
+      </svg>
+      Typical Kit Contents
+    </h3>
+    <div>
+      <div class="table-container">
+        <table>
+          <thead>
+            <tr>
+              <th>Component</th>
+              <th>Description</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Beakers + Lids</td>
+              <td>Glass beakers with caps/watch-glass lids sized to your application; labeled for chemistry ID.</td>
+            </tr>
+            <tr>
+              <td>Rack/Tray</td>
+              <td>Holds beakers upright and couples energy evenly across positions.</td>
+            </tr>
+            <tr>
+              <td>Water Bath</td>
+              <td>Ultrasonic tank filled with water; solvent remains isolated within sealed beakers.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <h3 id="comparison">
+      <svg aria-hidden="true" style="width: 20px; height: 20px; vertical-align: middle; margin-right: 8px;">
+        <use xlink:href="#icon-chevron-right"></use>
+      </svg>
+      Beaker Kit Comparison
+    </h3>
+    <div>
+      {{!--
+        NOTE: Populate this table with all FS beaker kits in the category.
+        Source candidates:
+          - exports CSV at tovatech-theme/exports/products-2026-01-07.csv
+          - PDF summary: 2026_Flammable-solvent-beaker-kits.pdf
+        Suggested columns: Kit, Tank Size Fit, Beakers Included, Lid Type, Rack/Tray, SKU, Price, Link
+      --}}
+      <div class="table-container">
+        <table>
+          <thead>
+            <tr>
+              <th>Kit</th>
+              <th>Tank Size Fit</th>
+              <th>Beakers Included</th>
+              <th>Lid Type</th>
+              <th>Rack/Tray</th>
+              <th>SKU</th>
+              <th>Price</th>
+              <th>Product Page</th>
+            </tr>
+          </thead>
+          <tbody>
+            {{!-- FS Beaker Kits from products-2026-01-07.csv --}}
+            <tr>
+              <td>FS EP10 Kit: 2 × 600 mL beakers</td>
+              <td>EP10</td>
+              <td>2 × 600 mL</td>
+              <td>Plastic lids</td>
+              <td>Stainless beaker rack</td>
+              <td>FSEP10</td>
+              <td>$823</td>
+              <td><a href="/fs-ep10-kit-2-x-600-ml-beakers/">View</a></td>
+            </tr>
+            <tr>
+              <td>FS EP10 Kit: 2 × 600 mL beakers (Liposomal)</td>
+              <td>EP10</td>
+              <td>2 × 600 mL</td>
+              <td>Plastic lids</td>
+              <td>Stainless beaker rack</td>
+              <td>FSEP10-L</td>
+              <td>$823</td>
+              <td><a href="/fs-ep10-kit-2-x-600-ml-beakers-liposomal-vitamin-c/">View</a></td>
+            </tr>
+            <tr>
+              <td>FS EP30 Kit: 2 × 1000 mL beakers</td>
+              <td>EP30</td>
+              <td>2 × 1000 mL</td>
+              <td>Plastic lids</td>
+              <td>Stainless beaker rack</td>
+              <td>FSEP30</td>
+              <td>$1177</td>
+              <td><a href="/fs-ep30-kit/">View</a></td>
+            </tr>
+            <tr>
+              <td>FS EP30 Kit: 2 × 1000 mL beakers (Liposomal)</td>
+              <td>EP30</td>
+              <td>2 × 1000 mL</td>
+              <td>Plastic lids</td>
+              <td>Stainless beaker rack</td>
+              <td>FSEP30-L</td>
+              <td>$1177</td>
+              <td><a href="/fs-ep30-kit-2-x-1000-ml-beakers-liposomal-vitamin-c">View</a></td>
+            </tr>
+            <tr>
+              <td>FS P30SE Kit: HI POWER: 2 × 1000 mL beakers</td>
+              <td>P30SE</td>
+              <td>2 × 1000 mL</td>
+              <td>Plastic lids</td>
+              <td>Stainless beaker rack</td>
+              <td>FSP30SE</td>
+              <td>$2164</td>
+              <td><a href="/fs-p30se-kit-hi-power-2-x-1000-ml-beakers/">View</a></td>
+            </tr>
+            <tr>
+              <td>FS P30SE Kit: HI POWER: 2 × 1000 mL beakers (Liposomal)</td>
+              <td>P30SE</td>
+              <td>2 × 1000 mL</td>
+              <td>Plastic lids</td>
+              <td>Stainless beaker rack</td>
+              <td>FSP30SE-L</td>
+              <td>$2164</td>
+              <td><a href="/fs-p30se-kit-hi-power-2-x-1000-ml-beakers-liposomal-vitamin-c/">View</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <h3 id="downloads">
+      <svg aria-hidden="true" style="width: 20px; height: 20px; vertical-align: middle; margin-right: 8px;">
+        <use xlink:href="#icon-chevron-right"></use>
+      </svg>
+      Downloads & Resources
+    </h3>
+    <div>
+      <div class="info-box-container">
+        <div class="info-box">
+          <span class="material-icons" aria-hidden="true">menu_book</span>
+          <h3>Beaker Kit Overview</h3>
+          <p>How beaker kits isolate solvent and couple ultrasonic energy effectively.</p>
+          <p><a href="/ultrasonic-cleaners/ultrasonic-cleaning-using-flammable-solvents-beaker-kits" rel="noopener">Read the overview article</a></p>
+        </div>
+        <div class="info-box">
+          <span class="material-icons" aria-hidden="true">description</span>
+          <h3>FS Beaker Kits (2026)</h3>
+          <p>Current lineup of flammable-solvent beaker kits and configuration details.</p>
+          <p><a href="https://cdn11.bigcommerce.com/s-ladgb845w3/content/explosion_proof/2026_Flammable-solvent-beaker-kits.pdf" rel="noopener">Download the 2026 PDF</a></p>
+        </div>
+        <div class="info-box">
+          <span class="material-icons" aria-hidden="true">support_agent</span>
+          <h3>Talk to a Specialist</h3>
+          <p>Unsure about solvent compatibility or EHS requirements? We can help.</p>
+          <p><a href="/contact-us/" rel="noopener">Contact us</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  {{{region name="product_below_content"}}}
+  {{> components/products/schema}}
+</div>
