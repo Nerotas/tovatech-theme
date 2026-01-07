@@ -726,9 +726,25 @@ category:
             {{#contains category.name 'Explosion Proof Cleaners'}}
                 {{> components/category/explosion-proof}}
             {{/contains}}
+                      {{#contains category.name 'SOL XP'}}
+                {{> components/category/explosion-proof/sol-xp}}
+            {{/contains}}
+            {{#contains category.name 'Elmasolvex'}}
+                {{> components/category/explosion-proof/elmasolvex}}
+            {{/contains}}
+            {{#contains category.name 'Beaker Kits'}}
+                {{> components/category/explosion-proof/beaker-kit}}
+            {{/contains}}
+
 
                                                     {{!-- Fallback when no category-specific partial matched --}}
-                                                                                                        {{#contains category.name 'Explosion Proof Cleaners'}}
+                                                {{#contains category.name 'Beaker Kits'}}
+                                                    {{else}}
+                                                {{#contains category.name 'Elmasolvex'}}
+                                                    {{else}}
+                                                {{#contains category.name 'SOL XP'}}
+                                                    {{else}}
+                                                     {{#contains category.name 'Explosion Proof Cleaners'}}
                                                     {{else}}
                                                     {{#contains category.name 'Digital Scales'}}
                                                     {{else}}
@@ -808,6 +824,11 @@ category:
                                                             {{/contains}}
                                                         {{/contains}}
                                                     {{/contains}}
+                                                {{/contains}}
+                                                {{/contains}}
+                                                                                                {{/contains}}
+
+
                 {{else}}
                     <p class="category-no-products">{{lang 'categories.no_products'}}</p>
                 {{/if}}
