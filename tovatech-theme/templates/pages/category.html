@@ -738,6 +738,7 @@ category:
 
 
                                                     {{!-- Fallback when no category-specific partial matched --}}
+                                                    {{!-- This giant block of code is ugly, stencil doesn't allow for much else --}}
                                                 {{#contains category.name 'Beaker Kits'}}
                                                     {{else}}
                                                 {{#contains category.name 'Elmasolvex'}}
