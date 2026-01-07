@@ -106,6 +106,11 @@ async function updateProduct(id, patch) {
   return apiRequest("PUT", `/v3/catalog/products/${id}`, patch);
 }
 
+async function createProduct(productData) {
+  const resp = await apiRequest("POST", `/v3/catalog/products`, productData);
+  return resp && resp.data ? resp.data : resp;
+}
+
 async function updateCategory(id, patch) {
   return apiRequest("PUT", `/v3/catalog/categories/${id}`, patch);
 }
@@ -243,6 +248,7 @@ module.exports = {
   getProductBySku,
   getCategoryById,
   updateProduct,
+  createProduct,
   updateCategory,
   getAllCategories,
   getChannel,
