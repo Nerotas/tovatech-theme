@@ -1,0 +1,28 @@
+{{!-- Product options wrapper --}}
+<div class="product-options">
+  {{#each product.options}}
+    {{#if (eq type 'radio')}}
+      {{> components/products/options/set-radio option=this}}
+    {{else if (eq type 'rectangle')}}
+      {{> components/products/options/set-rectangle option=this}}
+    {{else if (eq type 'swatch')}}
+      {{> components/products/options/swatch option=this}}
+    {{else if (eq type 'select')}}
+      {{> components/products/options/set-select option=this}}
+    {{else if (eq type 'text')}}
+      {{> components/products/options/input-text option=this}}
+    {{else if (eq type 'number')}}
+      {{> components/products/options/input-numbers option=this}}
+    {{else if (eq type 'file')}}
+      {{> components/products/options/input-file option=this}}
+    {{else if (eq type 'date')}}
+      {{> components/products/options/date option=this}}
+    {{else if (eq type 'checkbox')}}
+      {{> components/products/options/input-checkbox option=this}}
+    {{else if (eq type 'product_list')}}
+      {{> components/products/options/product-list option=this}}
+    {{else}}
+      <div class="product-option-unknown">Unknown option type: {{type}}</div>
+    {{/if}}
+  {{/each}}
+</div>

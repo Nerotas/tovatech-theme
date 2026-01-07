@@ -13,6 +13,9 @@ product:
 
 {{#partial "page"}}
     {{!-- Route ultrasonic cleaners through a dedicated handler to minimize branching here --}}
+        {{#contains product.category 'Explosion Proof Cleaners/Beaker Kits'}}
+        {{> pages/products/product-beaker-kits}}
+    {{else}}
     {{#contains product.category 'Ultrasonic Cleaners'}}
         {{> pages/products/ultrasonic-cleaner-handler}}
                     {{else}}
@@ -22,6 +25,7 @@ product:
             {{else}}
                 {{> pages/products/default-product}}
     {{/contains}}
+{{/contains}}
 {{/contains}}
 
 {{/partial}}

@@ -629,7 +629,7 @@ category:
 
       {{/if}}
 
-
+{{!-- Productless pages --}}
                 {{#contains category.name 'Digital Scales'}}
               {{> components/category/digital-scales}}
           {{/contains}}
@@ -639,6 +639,9 @@ category:
                           {{#contains category.name 'Optical'}}
               {{> components/category/optical}}
           {{/contains}}
+                                {{#contains category.name 'SOL XP'}}
+                {{> components/category/explosion-proof/sol-xp}}
+            {{/contains}}
                 {{#if category.products}}
                                     {{> components/category/product-listing settings=../settings}}
 {{!-- <div>{{category.name }}</div> --}}
@@ -726,9 +729,7 @@ category:
             {{#contains category.name 'Explosion Proof Cleaners'}}
                 {{> components/category/explosion-proof}}
             {{/contains}}
-                      {{#contains category.name 'SOL XP'}}
-                {{> components/category/explosion-proof/sol-xp}}
-            {{/contains}}
+
             {{#contains category.name 'Elmasolvex'}}
                 {{> components/category/explosion-proof/elmasolvex}}
             {{/contains}}
