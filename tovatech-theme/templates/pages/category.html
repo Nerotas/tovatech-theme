@@ -640,7 +640,7 @@ category:
               {{> components/category/optical}}
           {{/contains}}
                                 {{#contains category.name 'SOL XP'}}
-                {{> components/category/explosion-proof/sol-xp}}
+                {{> components/category/flammable-solvents/sol-xp}}
             {{/contains}}
                 {{#if category.products}}
                                     {{> components/category/product-listing settings=../settings}}
@@ -726,15 +726,15 @@ category:
             {{#contains category.name 'Sonifiers'}}
                     {{> components/category/accessories/sonifiers}}
           {{/contains}}
-            {{#contains category.name 'Explosion Proof Cleaners'}}
-                {{> components/category/explosion-proof}}
+            {{#contains category.name 'Flammable Solvent Cleaning'}}
+                {{> components/category/flammable-solvents}}
             {{/contains}}
 
             {{#contains category.name 'Elmasolvex'}}
-                {{> components/category/explosion-proof/elmasolvex}}
+                {{> components/category/flammable-solvents/elmasolvex}}
             {{/contains}}
             {{#contains category.name 'Beaker Kits'}}
-                {{> components/category/explosion-proof/beaker-kit}}
+                {{> components/category/flammable-solvents/beaker-kit}}
             {{/contains}}
             {{#contains category.name 'Elmasonic Sieve Cleaners'}}
                 {{> components/category/elmasonic-sieve-cleaning}}
@@ -752,7 +752,7 @@ category:
                                                     {{else}}
                                                 {{#contains category.name 'SOL XP'}}
                                                     {{else}}
-                                                     {{#contains category.name 'Explosion Proof Cleaners'}}
+                                                     {{#contains category.name 'Flammable Solvent Cleaning'}}
                                                     {{else}}
                                                     {{#contains category.name 'Digital Scales'}}
                                                     {{else}}

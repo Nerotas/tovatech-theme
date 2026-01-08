@@ -62,19 +62,24 @@ async function productExistsBySku(sku) {
   }
 }
 
-// Load products from solxp-upload.json
-function loadProducts() {
-  const filePath = path.join(__dirname, "../../ignorethis/productData/SolXP/solxp-upload.json");
-  if (!fs.existsSync(filePath)) {
-    throw new Error(`File not found: ${filePath}`);
+// Load products from a JSON file
+function loadProducts(filePath) {
+  const resolved = filePath
+    ? path.isAbsolute(filePath)
+      ? filePath
+      : path.join(__dirname, filePath)
+    : path.join(__dirname, "../../ignorethis/productData/SolXP/solxp-upload.json");
+
+  if (!fs.existsSync(resolved)) {
+    throw new Error(`File not found: ${resolved}`);
   }
-  const data = fs.readFileSync(filePath, "utf8");
+  const data = fs.readFileSync(resolved, "utf8");
   return JSON.parse(data);
 }
 
 // Main upload function
 async function uploadProducts(options = {}) {
-  const { dryRun = false } = options;
+  const { dryRun = false, file } = options;
 
   console.log(`\n${"=".repeat(70)}`);
   console.log(`  BigCommerce Product Upload - Tovatech Channel ${CHANNEL_ID}`);
@@ -82,8 +87,8 @@ async function uploadProducts(options = {}) {
   console.log(`  Dry Run: ${dryRun ? "YES" : "NO"}`);
   console.log(`${"=".repeat(70)}\n`);
 
-  const products = loadProducts();
-  console.log(`Loaded ${products.length} products from solxp-upload.json\n`);
+  const products = loadProducts(file);
+  console.log(`Loaded ${products.length} products from ${file || "solxp-upload.json"}\n`);
 
   let successCount = 0;
   let skipCount = 0;
@@ -167,9 +172,11 @@ async function uploadProducts(options = {}) {
 async function main() {
   const args = process.argv.slice(2);
   const isDryRun = args.includes("--dry-run");
+  const fileArg = args.find((arg) => arg.startsWith("--file="));
+  const file = fileArg ? fileArg.split("=")[1] : null;
 
   try {
-    await uploadProducts({ dryRun: isDryRun });
+    await uploadProducts({ dryRun: isDryRun, file });
   } catch (err) {
     console.error("Fatal error:", err.message);
     process.exit(1);
