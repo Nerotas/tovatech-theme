@@ -24,7 +24,7 @@ jobs:
 
       - name: Push default branch and tags to mirror
         env:
-          MIRROR_PAT: ${{ secrets.MIRROR_PAT }}
+          MIRROR_PAT: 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
           MIRROR_TARGET: Nerotas/tovatech-theme
           DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
         run: |
