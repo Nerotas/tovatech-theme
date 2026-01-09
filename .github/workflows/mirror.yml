@@ -9,8 +9,8 @@ on:
 jobs:
   mirror:
     runs-on: ubuntu-latest
-    # Only run in the designated main repo and for its default branch
-    if: ${{ github.repository == 'nerotas-tovatech/tovatech-theme' && github.ref_name == github.event.repository.default_branch }}
+    # Only restrict push events to default branch, allow manual runs from any branch
+    if: github.event_name == 'workflow_dispatch' || (github.repository == 'nerotas-tovatech/tovatech-theme' && github.ref_name == github.event.repository.default_branch)
     steps:
       - name: Checkout full history
         uses: actions/checkout@v4
