@@ -4,8 +4,7 @@ on:
   push:
     branches:
       - '**'
-  # Optional manual trigger (uncomment if desired)
-  # workflow_dispatch:
+  workflow_dispatch:
 
 jobs:
   mirror:
