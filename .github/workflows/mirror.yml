@@ -24,16 +24,16 @@ jobs:
 
       - name: Push default branch and tags to mirror
         env:
-          MIRROR_PAT: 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
-          MIRROR_TARGET: Nerotas/tovatech-theme
+          MIRROR_PAT: ${{ secrets.MIRROR_PAT }}
+          MIRROR_TARGET: ${{ secrets.MIRROR_TARGET_REPO }}
           DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
         run: |
           set -e
-          echo "UNMASKED DEBUG: MIRROR_PAT is set: [${#MIRROR_PAT} chars]"
-          echo "UNMASKED DEBUG: MIRROR_TARGET (repo): $MIRROR_TARGET"
+          echo "UNMASKED DEBUG: MIRROR_PAT is: $MIRROR_PAT"
+          echo "UNMASKED DEBUG: MIRROR_TARGET is: $MIRROR_TARGET"
           echo "UNMASKED DEBUG: DEFAULT_BRANCH is: $DEFAULT_BRANCH"
           REMOTE_URL="https://x-access-token:${MIRROR_PAT}@github.com/${MIRROR_TARGET}.git"
-          echo "UNMASKED DEBUG: Remote URL: https://github.com/${MIRROR_TARGET}.git"
+          echo "UNMASKED DEBUG: Remote URL: $REMOTE_URL"
           if [ -z "$MIRROR_PAT" ]; then
             echo "MIRROR_PAT secret is not set. Please add it in the source repo settings." >&2
             exit 1
