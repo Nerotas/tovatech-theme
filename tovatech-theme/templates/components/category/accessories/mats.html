@@ -1,4 +1,141 @@
-<div class="acc-subpage">
-  <h1>Mats</h1>
-  <p>Placeholder content for ultrasonic tank mats and cushions.</p>
+<style>
+  .acc-shell {max-width: 1200px; margin: 0 auto; padding: 0 1.5rem 3rem; color: #1f2933;}
+  .acc-hero {background: linear-gradient(135deg, #1a365d 0%, #2c5282 100%); color: #fff; padding: 3rem 1.5rem; text-align: center; border-radius: 10px; margin: 0 0 2rem;}
+  .acc-hero h1 {margin: 0 0 0.5rem; font-size: 2.4rem; line-height: 1.1;}
+  .acc-hero p {margin: 0; font-size: 1.05rem; opacity: 0.95;}
+  .acc-section {margin: 0 0 2.5rem;}
+  .acc-section h2 {font-size: 1.8rem; margin: 0 0 1rem; color: #1a365d; text-align: center;}
+  .acc-lead {font-size: 1.05rem; line-height: 1.65; text-align: center; margin: 0 auto 1.25rem; max-width: 900px;}
+  .acc-grid {display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem;}
+  .acc-card {background: #f8f9fb; border: 1px solid #e3e8ef; border-radius: 8px; padding: 1.25rem; box-shadow: 0 4px 10px rgba(0,0,0,0.04);}
+  .acc-card h3 {margin: 0 0 0.5rem; font-size: 1.1rem; color: #1a365d;}
+  .acc-card p {margin: 0 0 0.75rem; line-height: 1.55;}
+  .acc-card ul {margin: 0; padding-left: 1.1rem; color: #425466; line-height: 1.55; font-size: 0.95rem;}
+  .acc-band {background: #f1f5f9; border-radius: 10px; padding: 1.75rem; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); align-items: start;}
+  .acc-band h3 {margin: 0 0 0.35rem; color: #1a365d;}
+  .acc-faq {margin-top: 2rem;}
+  .acc-faq h3 {margin: 0 0 0.4rem; font-size: 1.05rem; color: #1a365d;}
+  .acc-faq p {margin: 0 0 0.75rem; color: #425466; line-height: 1.55;}
+  @media (max-width: 640px) {
+    .acc-hero h1 {font-size: 2rem;}
+    .acc-card {padding: 1rem;}
+  }
+</style>
+
+<div class="acc-shell">
+  <div class="acc-hero">
+    <h1>Tank Mats & Cushions</h1>
+    <p>Protect your stainless tank, steady parts, and reduce noise with purpose-built tank mats.</p>
+  </div>
+
+  <div class="acc-section">
+    <h2>Benefits of tank mats</h2>
+    <p class="acc-lead">Mats create a forgiving surface that protects both parts and tank walls while improving stability during cavitation.</p>
+    <div class="acc-grid">
+      <div class="acc-card">
+        <h3>Protect the tank</h3>
+        <p>Prevents hard parts from striking stainless walls and floor.</p>
+        <ul>
+          <li>Extends tank life and keeps cavitation uniform.</li>
+        </ul>
+      </div>
+      <div class="acc-card">
+        <h3>Stabilize parts</h3>
+        <p>Reduces vibration and movement for delicate items.</p>
+        <ul>
+          <li>Helpful for optics, electronics, and small assemblies.</li>
+        </ul>
+      </div>
+      <div class="acc-card">
+        <h3>Lower noise</h3>
+        <p>Damps rattles and perceived noise, especially on benchtop units.</p>
+        <ul>
+          <li>Combine with lids or housings for quieter operation.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="acc-section">
+    <h2>How to choose</h2>
+    <div class="acc-band">
+      <div>
+        <h3>Size to your tank</h3>
+        <p>Order mats that match your tank footprint (30/40/60, 100/120, 180, 300) for full coverage without bunching.</p>
+      </div>
+      <div>
+        <h3>Match your parts</h3>
+        <p>Pick thicker mats for heavy parts; thinner mats for lightweight or high-precision items.</p>
+      </div>
+      <div>
+        <h3>Pair with baskets</h3>
+        <p>Use mats under baskets to cushion loads; avoid direct part contact with the tank floor.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="acc-section acc-faq" id="mats-faq">
+    <h2>Tank mat FAQs</h2>
+    <div class="acc-grid">
+      <div class="acc-card">
+        <h3>Do mats reduce cavitation?</h3>
+        <p>No—when sized correctly they protect the tank while maintaining effective energy transfer.</p>
+      </div>
+      <div class="acc-card">
+        <h3>Can I place parts directly on the mat?</h3>
+        <p>Yes for many items, but baskets are recommended for organization and consistent exposure.</p>
+      </div>
+      <div class="acc-card">
+        <h3>Which mat size fits my tank?</h3>
+        <p>Choose mats by tank family (30/40/60, 100/120, 180, 300). Ask us if you are unsure.</p>
+      </div>
+      <div class="acc-card">
+        <h3>Will mats help with noise?</h3>
+        <p>They damp rattles and can reduce perceived noise. Pair with a lid or housing for maximum effect.</p>
+      </div>
+    </div>
+  </div>
+
+  {{> components/category/cta-section bgColor="#2c5282" heading="Need the right mat?" description="Tell us your tank model and parts—we will spec the correct mat thickness and size." ctaText="Get Expert Advice" ctaLink="/contact-us/"}}
 </div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Do tank mats reduce cavitation performance?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Properly sized mats protect the tank floor while still allowing effective ultrasonic energy transfer."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can parts sit directly on the mat?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Many parts can, but baskets are recommended to keep items organized and evenly exposed."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I choose the right mat size?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Select mats by tank family—30/40/60, 100/120, 180, 300—so they fit flat without bunching."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Will mats lower ultrasonic cleaner noise?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "They help damp rattles and can reduce perceived noise; combine with a lid or housing for greater reduction."
+      }
+    }
+  ]
+}
+</script>
