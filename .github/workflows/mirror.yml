@@ -26,6 +26,7 @@ jobs:
       - name: Push default branch and tags to mirror
         env:
           MIRROR_PAT: ${{ secrets.MIRROR_PAT }}
+          MIRROR_TARGET: ${{ secrets.MIRROR_TARGET_REPO }}
           DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
         run: |
           set -e
@@ -33,7 +34,9 @@ jobs:
             echo "MIRROR_PAT secret is not set. Please add it in the source repo settings." >&2
             exit 1
           fi
-          # Mirror target is the secondary repo (old main)
-          git remote add mirror https://x-access-token:${MIRROR_PAT}@github.com/Nerotas/tovatech-theme.git
-          # Push only the default branch; include related annotated tags
+          if [ -z "$MIRROR_TARGET" ]; then
+            echo "MIRROR_TARGET_REPO secret is not set. Please add it in the source repo settings (e.g., org-or-user/repo-name)." >&2
+            exit 1
+          fi
+          git remote add mirror https://x-access-token:${MIRROR_PAT}@github.com/${MIRROR_TARGET}.git
           git push mirror "$DEFAULT_BRANCH" --follow-tags
