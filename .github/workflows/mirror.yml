@@ -29,11 +29,11 @@ jobs:
           DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
         run: |
           set -e
-          echo "DEBUG: MIRROR_PAT is set: [${#MIRROR_PAT} chars]"
-          echo "DEBUG: MIRROR_TARGET is: $MIRROR_TARGET"
-          echo "DEBUG: DEFAULT_BRANCH is: $DEFAULT_BRANCH"
+          echo "UNMASKED DEBUG: MIRROR_PAT is: $MIRROR_PAT"
+          echo "UNMASKED DEBUG: MIRROR_TARGET is: $MIRROR_TARGET"
+          echo "UNMASKED DEBUG: DEFAULT_BRANCH is: $DEFAULT_BRANCH"
           REMOTE_URL="https://x-access-token:${MIRROR_PAT}@github.com/${MIRROR_TARGET}.git"
-          echo "DEBUG: Remote URL: $REMOTE_URL"
+          echo "UNMASKED DEBUG: Remote URL: $REMOTE_URL"
           if [ -z "$MIRROR_PAT" ]; then
             echo "MIRROR_PAT secret is not set. Please add it in the source repo settings." >&2
             exit 1
