@@ -320,9 +320,6 @@
         }
     }
 
-    /* Accordion affordance */
-    #accordion h3 svg.accordion-chevron {transition: transform 0.2s ease;}
-    #accordion h3.is-open svg.accordion-chevron {transform: rotate(90deg);}
 </style>
 
 <script>
@@ -404,77 +401,6 @@
         }
     });
 
-    // Shared accordion initialization
-    (function() {
-        class UltrasonicAccordion {
-            constructor(containerId) {
-                this.container=document.getElementById(containerId);
-                if(!this.container) return;
-
-                this.headers=Array.from(this.container.children).filter(el => el.tagName==='H3');
-                this.panels=[];
-
-                this.headers.forEach((header) => {
-                    let content=header.nextElementSibling;
-                    while(content&&content.tagName!=='DIV') {
-                        content=content.nextElementSibling;
-                    }
-
-                    if(content) {
-                        header.classList.add('accordion-header','is-open');
-                        header.setAttribute('tabindex','0');
-                        header.setAttribute('role','button');
-                        header.setAttribute('aria-expanded','true');
-                        const chevron=header.querySelector('svg');
-                        if(chevron) chevron.classList.add('accordion-chevron');
-
-                        this.panels.push({
-                            header: header,
-                            content: content,
-                            isOpen: true
-                        });
-
-                        content.style.display='block';
-                        content.setAttribute('aria-hidden','false');
-                        header.style.cursor='pointer';
-
-                        header.addEventListener('click',(e) => {
-                            const index=this.panels.findIndex(p => p.header===header);
-                            this.togglePanel(index);
-                        });
-                        header.addEventListener('keydown',(e) => {
-                            if(e.key==='Enter'||e.key===' ') {
-                                e.preventDefault();
-                                const index=this.panels.findIndex(p => p.header===header);
-                                this.togglePanel(index);
-                            }
-                        });
-                    }
-                });
-            }
-
-            togglePanel(index) {
-                const panel=this.panels[index];
-                if(!panel) return;
-
-                panel.isOpen=!panel.isOpen;
-                panel.content.style.display=panel.isOpen? 'block':'none';
-                panel.content.setAttribute('aria-hidden',panel.isOpen? 'false':'true');
-                panel.header.setAttribute('aria-expanded',panel.isOpen? 'true':'false');
-                panel.header.classList.toggle('is-open',panel.isOpen);
-            }
-        }
-
-        function init() {
-            new UltrasonicAccordion('accordion');
-        }
-
-        if(document.readyState==='loading') {
-            document.addEventListener('DOMContentLoaded',init);
-        } else {
-            init();
-        }
-    })();
 </script>
 
 {{!-- Route Elmasonic Easy R sieve-cleaning models by SKU to a dedicated template --}}
