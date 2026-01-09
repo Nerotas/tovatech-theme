@@ -1,0 +1,14 @@
+/* Shared accordion affordance and product accordion styles */
+
+/* Chevron rotate affordance for accordion headers */
+#accordion h3 svg.accordion-chevron { transition: transform 0.2s ease; }
+#accordion h3.is-open svg.accordion-chevron { transform: rotate(90deg); }
+
+/* Product accordion (AMP-compatible class names included) */
+.productAccordion-title, .accordion-header { font-weight: 600; cursor: pointer; }
+.productAccordion-content, .accordion-content { display: block; }
+.productAccordion-wrapper .productAccordion-content { padding: 0.5rem 0; }
+
+/* Accessibility helpers */
+.accordion-header[aria-expanded="false"] + .accordion-panel { display: none; }
+.accordion-header[aria-expanded="true"] + .accordion-panel { display: block; }
