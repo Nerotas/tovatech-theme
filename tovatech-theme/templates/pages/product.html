@@ -17,6 +17,9 @@ product:
         {{> pages/products/accessories/product-acid-tubs}}
     {{else}}
 
+                                    {{#contains product.category 'Ultrasonic Cleaners/Accessories/Mute Boxes'}}
+                                        {{> pages/products/accessories/product-mute-boxes}}
+                                    {{else}}
             {{#contains product.category 'Ultrasonic Cleaners/Accessories/Lids'}}
                 {{> pages/products/accessories/product-covers}}
             {{else}}
@@ -55,6 +58,7 @@ product:
                                                 {{/contains}}
                                             {{/contains}}
                                     {{/contains}}
+                                                {{/contains}}
 
                     {{/contains}}
             {{/contains}}

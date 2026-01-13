@@ -649,8 +649,7 @@ category:
           {{#contains category.name 'Ultrasonic Cleaners'}}
               {{> components/category/ultrasonic-cleaners}}
           {{/contains}}
-
-                    {{#contains category.name 'Benchtop'}}
+            {{#contains category.name 'Benchtop'}}
               {{> components/category/ultrasonic-cleaners/benchtop}}
           {{/contains}}
                               {{#contains category.name 'Industrial'}}
@@ -658,6 +657,9 @@ category:
           {{/contains}}
           {{#contains category.name 'Elmasonic P'}}
               {{> components/category/elmasonic-pline}}
+          {{/contains}}
+            {{#contains category.name 'Mute Boxes'}}
+              {{> components/category/accessories/mute-boxes}}
           {{/contains}}
           {{#contains category.name 'Elmasonic E Plus'}}
               {{> components/category/elmasonic-e-plus}}
@@ -680,12 +682,8 @@ category:
           {{!-- Custom landing pages for equipment categories --}}
           {{#contains category.name 'Accessories'}}
               {{> components/category/accessories}}
-
           {{/contains}}
-                    {{#contains category.name 'Mute Boxes'}}
-              {{> components/category/accessories/mute-boxes}}
 
-          {{/contains}}
           {{#contains category.name 'Sonifiers'}}
               {{> components/category/sonifiers}}
           {{/contains}}
@@ -718,9 +716,6 @@ category:
         {{#contains category.name 'Other'}}
                 {{> components/category/accessories/others}}
           {{/contains}}
-          {{#contains category.name 'Mute Boxes'}}
-                  {{> components/category/accessories/mute-boxes}}
-          {{/contains}}
           {{#contains category.name 'Beakers and Supports'}}
                   {{> components/category/accessories/beakers-and-supports}}
             {{/contains}}
@@ -750,8 +745,12 @@ category:
 
                                                     {{!-- Fallback when no category-specific partial matched --}}
                                                     {{!-- This giant block of code is ugly, stencil doesn't allow for much else --}}
-                                                {{#contains category.name 'Elmasonic Sieve Cleaners'}}
+
+                    {{#contains category.name 'Mute Boxes'}}
+              {{> components/category/accessories/mute-boxes}}
                                                     {{else}}
+
+                                                {{#contains category.name 'Elmasonic Sieve Cleaners'}}
 
                                                 {{#contains category.name 'Beaker Kits'}}
                                                     {{else}}
@@ -843,6 +842,7 @@ category:
                                                 {{/contains}}
                                                 {{/contains}}
                                                 {{/contains}}
+          {{/contains}}
 
 
                 {{else}}
