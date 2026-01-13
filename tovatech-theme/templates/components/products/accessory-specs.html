@@ -1,0 +1,34 @@
+<tr><th>Part Number</th><td>{{product.sku}}</td></tr>
+{{#if product.brand}}
+  <tr><td>Brand</td><td>{{product.brand.name}}</td></tr>
+{{/if}}
+{{#each product.custom_fields}}
+  {{#if name '===' 'line'}}
+    <tr><td>Product Line</td><td>{{value}}</td></tr>
+  {{/if}}
+{{/each}}
+{{#each product.custom_fields}}
+  {{#if name '===' 'model'}}
+    <tr><td>Compatible Models</td><td>{{value}}</td></tr>
+  {{/if}}
+{{/each}}
+{{#each product.custom_fields}}
+  {{#if name '===' 'material'}}
+    <tr><td>Material</td><td>{{value}}</td></tr>
+  {{/if}}
+{{/each}}
+{{#each product.custom_fields}}
+  {{#if name '===' 'dimension_length'}}
+    <tr><td>Length</td><td>{{value}}</td></tr>
+  {{/if}}
+{{/each}}
+{{#each product.custom_fields}}
+  {{#if name '===' 'dimension_width'}}
+    <tr><td>Width</td><td>{{value}}</td></tr>
+  {{/if}}
+{{/each}}
+{{#each product.custom_fields}}
+  {{#if name '===' 'dimension_height'}}
+    <tr><td>Height</td><td>{{value}}</td></tr>
+  {{/if}}
+{{/each}}

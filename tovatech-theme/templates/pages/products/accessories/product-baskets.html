@@ -497,36 +497,7 @@
       <div class="table-container">
         <table>
           <tbody>
-            <tr><th>Part Number</th><td>{{product.sku}}</td></tr>
-            {{#contains product.sku '207 054 0000'}}
-              <tr><td>Material</td><td>Stainless Steel</td></tr>
-              <tr><td>Diameter</td><td>59 mm</td></tr>
-              <tr><td>Height</td><td>60 mm</td></tr>
-              <tr><td>Mesh Opening</td><td>0.8 mm</td></tr>
-            {{/contains}}
-            {{#contains product.sku '100 7545'}}
-              <tr><td>Material</td><td>Stainless Steel</td></tr>
-              <tr><td>Diameter</td><td>78 mm</td></tr>
-              <tr><td>Height</td><td>60 mm</td></tr>
-              <tr><td>Mesh Opening</td><td>0.8 mm</td></tr>
-            {{/contains}}
-            {{#contains product.sku '110 7675'}}
-              <tr><td>Product Line</td><td>Elmasonic Select</td></tr>
-              <tr><td>Compatible Models</td><td>500</td></tr>
-              <tr><td>Material</td><td>Stainless Steel</td></tr>
-            {{/contains}}
-            {{#contains product.sku '100 4247'}}
-              <tr><td>Product Line</td><td>Elmasonic E Plus/Select/P</td></tr>
-              <tr><td>Compatible Models</td><td>P70H</td></tr>
-              <tr><td>Material</td><td>Stainless Steel</td></tr>
-            {{/contains}}
-            {{#contains product.sku '103 1243'}}
-              <tr><td>Product Line</td><td>Elmasonic Select</td></tr>
-              <tr><td>Compatible Models</td><td>150</td></tr>
-              <tr><td>Material</td><td>Stainless Steel</td></tr>
-              <tr><td>Internal Dimensions</td><td>17.9 x 9.8 x 2.2 in</td></tr>
-              <tr><td>Maximum Load</td><td>10 kg</td></tr>
-            {{/contains}}
+            {{> components/products/accessory-specs}}
           </tbody>
         </table>
       </div>

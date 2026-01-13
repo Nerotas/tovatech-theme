@@ -499,12 +499,7 @@
       <div class="table-container">
         <table>
           <tbody>
-            <tr><th>Part Number</th><td>{{product.sku}}</td></tr>
-            {{#contains product.sku '200 000 0168'}}
-              <tr><td>Material</td><td>Silicone</td></tr>
-              <tr><td>Compatible Models</td><td>S180, S300</td></tr>
-              <tr><td>Dimensions</td><td>9.25 x 9.5 in</td></tr>
-            {{/contains}}
+            {{> components/products/accessory-specs}}
           </tbody>
         </table>
       </div>

@@ -4,7 +4,7 @@ const {
   createProduct,
   getProductBySku,
   apiRequest,
-} = require("./bc-service");
+} = require("../bc-service");
 
 const CHANNEL_ID = 1785306;
 

@@ -682,6 +682,10 @@ category:
               {{> components/category/accessories}}
 
           {{/contains}}
+                    {{#contains category.name 'Mute Boxes'}}
+              {{> components/category/accessories/mute-boxes}}
+
+          {{/contains}}
           {{#contains category.name 'Sonifiers'}}
               {{> components/category/sonifiers}}
           {{/contains}}
@@ -713,6 +717,9 @@ category:
 
         {{#contains category.name 'Other'}}
                 {{> components/category/accessories/others}}
+          {{/contains}}
+          {{#contains category.name 'Mute Boxes'}}
+                  {{> components/category/accessories/mute-boxes}}
           {{/contains}}
           {{#contains category.name 'Beakers and Supports'}}
                   {{> components/category/accessories/beakers-and-supports}}
