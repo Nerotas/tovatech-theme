@@ -12,44 +12,55 @@ product:
 {{inject 'productId' product.id}}
 
 {{#partial "page"}}
-    {{!-- Route ultrasonic cleaners through a dedicated handler to minimize branching here --}}
-    {{!-- Elmasolvex VA unit uses a dedicated page; accessories remain default. --}}
-    {{#if product.id '===' 444}}
-        {{> pages/products/product-elmasolvex}}
+    {{!-- Category-first product routing --}}
+    {{#contains product.category 'Accessories/Solid Pans and Tubs'}}
+        {{> pages/products/product-acid-tubs}}
     {{else}}
-        {{#contains product.category 'Ultrasonic Cleaners/Accessories/Solid Pans and Tubs'}}
-            {{> pages/products/product-acid-tubs}}
 
+            {{#contains product.category 'Ultrasonic Cleaners/Accessories/Lids'}}
+                {{> pages/products/product-covers}}
             {{else}}
-                {{#contains product.category 'Ultrasonic Cleaners/Accessories/Lids'}}
-                    {{> pages/products/product-covers}}
-                {{else}}
-                        {{#contains product.category 'Ultrasonic Cleaners/Accessories/Mats'}}
-                            {{> pages/products/product-mats}}
-                        {{else}}
 
-                                {{#contains product.category 'Ultrasonic Cleaners/Accessories/Drying Units'}}
-                                    {{> pages/products/product-drying-units}}
-                                {{else}}
+                    {{#contains product.category 'Ultrasonic Cleaners/Accessories/Mats'}}
+                        {{> pages/products/product-mats}}
+                    {{else}}
 
-                                        {{#contains product.category 'Flammable Solvent Cleaning/Beaker Kits'}}
-                                            {{> pages/products/product-beaker-kits}}
-                                        {{else}}
-                                            {{#contains product.category 'Ultrasonic Cleaners'}}
-                                                {{> pages/products/ultrasonic-cleaner-handler}}
-                                            {{else}}
-                                                {{#contains product.category 'Ultrasonic Cleaners/Chemicals'}}
-                                                    {{> pages/products/product-cleaning-solutions}}
-                                                {{else}}
-                                                    {{> pages/products/default-product}}
+                            {{#contains product.category 'Ultrasonic Cleaners/Accessories/Drying Units'}}
+                                {{> pages/products/product-drying-units}}
+                            {{else}}
+
+                                    {{#contains product.category 'Ultrasonic Cleaners/Accessories/Stainless Steel Baskets'}}
+                                        {{> pages/products/product-baskets}}
+                                    {{else}}
+
+                                                {{#contains product.category 'Ultrasonic Cleaners/Accessories/Beakers and Supports'}}
+                                                    {{> pages/products/product-beakers}}
+
+                                                    {{else}}
+                                                        {{#contains product.category 'Flammable Solvent Cleaning/Beaker Kits'}}
+                                                            {{> pages/products/product-beaker-kits}}
+                                                        {{else}}
+                                                            {{#contains product.category 'Ultrasonic Cleaners/Chemicals'}}
+                                                                {{> pages/products/product-cleaning-solutions}}
+                                                            {{else}}
+                                                                {{#contains product.category 'Ultrasonic Cleaners'}}
+                                                                    {{> pages/products/ultrasonic-cleaner-handler}}
+                                                                {{else}}
+                                                                    {{#if product.id '===' 444}}
+                                                                        {{> pages/products/product-elmasolvex}}
+                                                                    {{else}}
+                                                                        {{> pages/products/default-product}}
+                                                                    {{/if}}
+                                                                {{/contains}}
+                                                            {{/contains}}
                                                 {{/contains}}
-                                        {{/contains}}
+                                            {{/contains}}
                                     {{/contains}}
-                                {{/contains}}
-                            {{/contains}}
-                        {{/contains}}
+
                     {{/contains}}
-    {{/if}}
+            {{/contains}}
+        {{/contains}}
+    {{/contains}}
 
 
 {{/partial}}

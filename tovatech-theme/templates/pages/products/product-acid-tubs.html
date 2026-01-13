@@ -409,7 +409,6 @@
 
 
 <div>
-  <div class="acid-tubs-banner" role="status">Acid Tubs Template Loaded</div>
   {{> components/products/product-view settings=../settings schema=true}}
 
   <nav class="tab-navigation" role="navigation" aria-label="Product sections">
@@ -544,28 +543,7 @@
         </table>
       </div>
     </div>
-
-    {{assignVar 'hasDocs' '0'}}
-    {{#each product.custom_fields}}
-      {{#if name '===' 'manual_url'}}
-        {{#contains value 'http'}}
-          {{assignVar 'hasDocs' '1'}}
-        {{/contains}}
-      {{/if}}
-      {{#if name '===' 'brochure_url'}}
-        {{#contains value 'http'}}
-          {{assignVar 'hasDocs' '1'}}
-        {{/contains}}
-      {{/if}}
-      {{#if name '===' 'spec_sheet_url'}}
-        {{#contains value 'http'}}
-          {{assignVar 'hasDocs' '1'}}
-        {{/contains}}
-      {{/if}}
-    {{/each}}
-    {{#if (getVar 'hasDocs' '===' '1')}}
-      {{> components/products/downloads-resources}}
-    {{/if}}
+    {{> components/products/downloads-resources}}
 
     <h3 id="category-links">
       <svg
