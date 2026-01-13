@@ -537,51 +537,7 @@
     </div>
 
     <!-- Section 4: Downloads & Resources -->
-    <h3 id="downloads">
-      <svg aria-hidden="true" style="width: 20px; height: 20px; vertical-align: middle; margin-right: 8px;">
-        <use xlink:href="#icon-chevron-right"></use>
-      </svg>
-      Downloads &amp; Resources
-    </h3>
-    <div>
-      <div class="info-box-container">
-                  {{#each product.custom_fields}}
-            {{#if name '===' 'sds_url'}}
-        <div class="info-box">
-          <span aria-hidden="true">📄</span>
-          <h3>Safety Data Sheet</h3>
-          <p>Safety, handling, and disposal guidance.</p>
-
-              <a href="{{value}}" target="_blank" class="fl-button" rel="noopener"><p class="fl-button-text">Download SDS</p></a>
-
-        </div>
-                    {{/if}}
-          {{/each}}
-                    {{#each product.custom_fields}}
-            {{#if name '===' 'brochure_url'}}
-        <div class="info-box">
-          <span class="material-icons" aria-hidden="true">description</span>
-          <h3>Product Brochure</h3>
-          <p>Overview, applications, and usage tips.</p>
-
-              <a href="{{value}}" target="_blank" class="fl-button" rel="noopener"><p class="fl-button-text">Download Brochure</p></a>
-
-        </div>
-                    {{/if}}
-          {{/each}}
-                    {{#each product.custom_fields}}
-            {{#if name '===' 'spec_sheet_url'}}
-        <div class="info-box">
-          <span aria-hidden="true">🧾</span>
-          <h3>Spec Sheet</h3>
-          <p>Technical details and recommended parameters.</p>
-
-              <a href="{{value}}" target="_blank" class="fl-button" rel="noopener"><p class="fl-button-text">Download Spec Sheet</p></a>
-
-        </div>
-      </div>
-                    {{/if}}
-          {{/each}}
+    {{> components/products/downloads-resources}}
     </div>
   </div>
 

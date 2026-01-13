@@ -17,22 +17,40 @@ product:
     {{#if product.id '===' 444}}
         {{> pages/products/product-elmasolvex}}
     {{else}}
-        {{#contains product.category 'Flammable Solvent Cleaning/Beaker Kits'}}
-            {{> pages/products/product-beaker-kits}}
-        {{else}}
-            {{#contains product.category 'Ultrasonic Cleaners'}}
-                {{> pages/products/ultrasonic-cleaner-handler}}
+        {{#contains product.category 'Ultrasonic Cleaners/Accessories/Solid Pans and Tubs'}}
+            {{> pages/products/product-acid-tubs}}
+
             {{else}}
-                {{#contains product.category 'Ultrasonic Cleaners/Chemicals'}}
-                    {{> pages/products/product-cleaning-solutions}}
+                {{#contains product.category 'Ultrasonic Cleaners/Accessories/Lids'}}
+                    {{> pages/products/product-covers}}
                 {{else}}
-                    {{> pages/products/default-product}}
-                {{/contains}}
-            {{/contains}}
-        {{/contains}}
+                        {{#contains product.category 'Ultrasonic Cleaners/Accessories/Mats'}}
+                            {{> pages/products/product-mats}}
+                        {{else}}
+
+                                {{#contains product.category 'Ultrasonic Cleaners/Accessories/Drying Units'}}
+                                    {{> pages/products/product-drying-units}}
+                                {{else}}
+
+                                        {{#contains product.category 'Flammable Solvent Cleaning/Beaker Kits'}}
+                                            {{> pages/products/product-beaker-kits}}
+                                        {{else}}
+                                            {{#contains product.category 'Ultrasonic Cleaners'}}
+                                                {{> pages/products/ultrasonic-cleaner-handler}}
+                                            {{else}}
+                                                {{#contains product.category 'Ultrasonic Cleaners/Chemicals'}}
+                                                    {{> pages/products/product-cleaning-solutions}}
+                                                {{else}}
+                                                    {{> pages/products/default-product}}
+                                                {{/contains}}
+                                        {{/contains}}
+                                    {{/contains}}
+                                {{/contains}}
+                            {{/contains}}
+                        {{/contains}}
+                    {{/contains}}
     {{/if}}
 
 
 {{/partial}}
 {{> layout/product}}
-

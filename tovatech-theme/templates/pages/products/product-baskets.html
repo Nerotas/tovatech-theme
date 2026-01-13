@@ -1,0 +1,187 @@
+{{> components/common/breadcrumbs breadcrumbs=breadcrumbs}}
+{{#each product.shipping_messages}}
+  {{> components/common/alert/alert-info message}}
+{{/each}}
+
+<div>
+  {{> components/products/product-view settings=../settings schema=true}}
+
+  <nav class="tab-navigation" role="navigation" aria-label="Product sections">
+    <ul>
+      <li><a href="#tab-related">Related Products</a></li>
+      <li><a href="#product-line-description">Product Line Description</a></li>
+      <li><a href="#product-description">Product Description</a></li>
+      <li><a href="#model-specifications">Model Specifications</a></li>
+      <li><a href="#downloads">Downloads</a></li>
+      <li><a href="#category-links">Category and Brand Links</a></li>
+    </ul>
+  </nav>
+
+  <div class="related-product-section" id="tab-related">{{> components/products/tabs}}</div>
+
+  <div id="accordion" data-accessory-line="true">
+    <h3 id="product-line-description">
+      <svg
+        aria-hidden="true"
+        style="
+          width: 20px;
+          height: 20px;
+          vertical-align: middle;
+          margin-right: 8px;
+        "
+      >
+        <use xlink:href="#icon-chevron-right"></use>
+      </svg>
+      Product Line Description
+    </h3>
+    <div>
+      <div class="info-box-container">
+        <div class="info-box">
+          <span class="material-icons" aria-hidden="true">grid_on</span>
+          <h3>Optimized Circulation</h3>
+          <p>Open mesh designs allow uniform ultrasonic energy and solution flow.</p>
+        </div>
+        <div class="info-box">
+          <span class="material-icons" aria-hidden="true">build</span>
+          <h3>Stainless Steel</h3>
+          <p>Durable baskets built for repeated use in lab and industrial workflows.</p>
+        </div>
+        <div class="info-box">
+          <span class="material-icons" aria-hidden="true">extension</span>
+          <h3>Model Fit</h3>
+          <p>Sizes matched to common Elmasonic and Crest cleaner baskets.</p>
+        </div>
+      </div>
+    </div>
+
+    <h3 id="product-description">
+      <svg
+        aria-hidden="true"
+        style="
+          width: 20px;
+          height: 20px;
+          vertical-align: middle;
+          margin-right: 8px;
+        "
+      >
+        <use xlink:href="#icon-chevron-right"></use>
+      </svg>
+      Product Description
+    </h3>
+    <div>
+      {{#if product.description}}
+        {{{product.description}}}
+      {{else}}
+        <p>See the product details above for the full description and specifications.</p>
+      {{/if}}
+    </div>
+
+    <h3 id="model-specifications">
+      <svg
+        aria-hidden="true"
+        style="
+          width: 20px;
+          height: 20px;
+          vertical-align: middle;
+          margin-right: 8px;
+        "
+      >
+        <use xlink:href="#icon-chevron-right"></use>
+      </svg>
+      {{product.title}} Specifications
+    </h3>
+    <div>
+      <div class="table-container">
+        <table>
+          <tbody>
+            <tr><th>Part Number</th><td>{{product.sku}}</td></tr>
+            {{#contains product.sku '207 054 0000'}}
+              <tr><td>Material</td><td>Stainless Steel</td></tr>
+              <tr><td>Diameter</td><td>59 mm</td></tr>
+              <tr><td>Height</td><td>60 mm</td></tr>
+              <tr><td>Mesh Opening</td><td>0.8 mm</td></tr>
+            {{/contains}}
+            {{#contains product.sku '100 7545'}}
+              <tr><td>Material</td><td>Stainless Steel</td></tr>
+              <tr><td>Diameter</td><td>78 mm</td></tr>
+              <tr><td>Height</td><td>60 mm</td></tr>
+              <tr><td>Mesh Opening</td><td>0.8 mm</td></tr>
+            {{/contains}}
+            {{#contains product.sku '110 7675'}}
+              <tr><td>Product Line</td><td>Elmasonic Select</td></tr>
+              <tr><td>Compatible Models</td><td>500</td></tr>
+              <tr><td>Material</td><td>Stainless Steel</td></tr>
+            {{/contains}}
+            {{#contains product.sku '100 4247'}}
+              <tr><td>Product Line</td><td>Elmasonic E Plus/Select/P</td></tr>
+              <tr><td>Compatible Models</td><td>P70H</td></tr>
+              <tr><td>Material</td><td>Stainless Steel</td></tr>
+            {{/contains}}
+            {{#contains product.sku '103 1243'}}
+              <tr><td>Product Line</td><td>Elmasonic Select</td></tr>
+              <tr><td>Compatible Models</td><td>150</td></tr>
+              <tr><td>Material</td><td>Stainless Steel</td></tr>
+              <tr><td>Internal Dimensions</td><td>17.9 x 9.8 x 2.2 in</td></tr>
+              <tr><td>Maximum Load</td><td>10 kg</td></tr>
+            {{/contains}}
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    {{assignVar 'hasDocs' '0'}}
+    {{#each product.custom_fields}}
+      {{#if name '===' 'manual_url'}}
+        {{#contains value 'http'}}
+          {{assignVar 'hasDocs' '1'}}
+        {{/contains}}
+      {{/if}}
+      {{#if name '===' 'brochure_url'}}
+        {{#contains value 'http'}}
+          {{assignVar 'hasDocs' '1'}}
+        {{/contains}}
+      {{/if}}
+      {{#if name '===' 'spec_sheet_url'}}
+        {{#contains value 'http'}}
+          {{assignVar 'hasDocs' '1'}}
+        {{/contains}}
+      {{/if}}
+    {{/each}}
+    {{#if (getVar 'hasDocs' '===' '1')}}
+      {{> components/products/downloads-resources}}
+    {{/if}}
+
+    <h3 id="category-links">
+      <svg
+        aria-hidden="true"
+        style="
+          width: 20px;
+          height: 20px;
+          vertical-align: middle;
+          margin-right: 8px;
+        "
+      >
+        <use xlink:href="#icon-chevron-right"></use>
+      </svg>
+      Category and Brand Links
+    </h3>
+    <div>
+      <ul>
+        {{#each breadcrumbs}}
+          {{#unless @first}}
+            {{#unless @last}}
+              <li><a href="{{url}}">{{name}}</a></li>
+            {{/unless}}
+          {{/unless}}
+        {{/each}}
+        {{#if product.brand}}
+          <li><a href="{{product.brand.url}}">More from {{product.brand.name}}</a></li>
+        {{/if}}
+      </ul>
+    </div>
+  </div>
+
+  {{{region name="product_below_content"}}}
+
+  {{> components/products/schema}}
+</div>
