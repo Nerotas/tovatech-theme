@@ -14,28 +14,27 @@ product:
 {{#partial "page"}}
     {{!-- Category-first product routing --}}
     {{#contains product.category 'Ultrasonic Cleaners/Accessories/Solid Pans and Tubs'}}
-        {{> pages/products/product-acid-tubs}}
+        {{> pages/products/accessories/product-acid-tubs}}
     {{else}}
 
             {{#contains product.category 'Ultrasonic Cleaners/Accessories/Lids'}}
-                {{> pages/products/product-covers}}
+                {{> pages/products/accessories/product-covers}}
             {{else}}
 
                     {{#contains product.category 'Ultrasonic Cleaners/Accessories/Mats'}}
-                        {{> pages/products/product-mats}}
+                        {{> pages/products/accessories/product-mats}}
                     {{else}}
 
                             {{#contains product.category 'Ultrasonic Cleaners/Accessories/Drying Units'}}
-                                {{> pages/products/product-drying-units}}
+                                {{> pages/products/accessories/product-drying-units}}
                             {{else}}
 
                                     {{#contains product.category 'Ultrasonic Cleaners/Accessories/Stainless Steel Baskets'}}
-                                        {{> pages/products/product-baskets}}
+                                        {{> pages/products/accessories/product-baskets}}
                                     {{else}}
 
                                                 {{#contains product.category 'Ultrasonic Cleaners/Accessories/Beakers and Supports'}}
-                                                    {{> pages/products/product-beakers}}
-
+                                                    {{> pages/products/accessories/product-beakers}}
                                                     {{else}}
                                                         {{#contains product.category 'Flammable Solvent Cleaning/Beaker Kits'}}
                                                             {{> pages/products/product-beaker-kits}}
