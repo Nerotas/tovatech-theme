@@ -1,20 +1,152 @@
-<div class="acc-subpage">
-  <h1>Baskets, Pins, and Positioning</h1>
-  <p>Set parts precisely and keep them off tank walls for even cavitation and better results. Mix modular baskets with pins and dividers to handle odd shapes, small parts, and dense loads.</p>
+<style>
+  .acc-shell {max-width: 1200px; margin: 0 auto; padding: 0 1.5rem 3rem; color: #1f2933;}
+  .acc-hero {background: linear-gradient(135deg, #1a365d 0%, #2c5282 100%); color: #fff; padding: 3rem 1.5rem; border-radius: 10px; margin: 0 0 2rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.5rem; align-items: center; text-align: left;}
+  .acc-hero h1 {margin: 0 0 0.5rem; font-size: 2.4rem; line-height: 1.1; color: #fff}
+  .acc-hero p {margin: 0; font-size: 1.05rem; opacity: 0.95;}
+  .acc-hero-text {max-width: 640px;}
+  .acc-hero-img {width: 100%; max-width: 320px; justify-self: center; border-radius: 10px; background: #fff; padding: 0.35rem; box-shadow: 0 8px 18px rgba(0,0,0,0.2);}
+  .acc-section {margin: 0 0 2.5rem;}
+  .acc-section h2 {font-size: 1.8rem; margin: 0 0 1rem; color: #1a365d; text-align: center;}
+  .acc-lead {font-size: 1.05rem; line-height: 1.65; text-align: center; margin: 0 auto 1.25rem; max-width: 900px;}
+  .acc-grid {display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem;}
+  .acc-card {background: #f8f9fb; border: 1px solid #e3e8ef; border-radius: 8px; padding: 1.25rem; box-shadow: 0 4px 10px rgba(0,0,0,0.04);}
+  .acc-card h3 {margin: 0 0 0.5rem; font-size: 1.1rem; color: #1a365d;}
+  .acc-card p {margin: 0 0 0.75rem; line-height: 1.55;}
+  .acc-card ul {margin: 0; padding-left: 1.1rem; color: #425466; line-height: 1.55; font-size: 0.95rem;}
+  .acc-band {background: #f1f5f9; border-radius: 10px; padding: 1.75rem; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); align-items: start;}
+  .acc-band h3 {margin: 0 0 0.35rem; color: #1a365d;}
+  .acc-faq {margin-top: 2rem;}
+  .acc-faq h3 {margin: 0 0 0.4rem; font-size: 1.05rem; color: #1a365d;}
+  .acc-faq p {margin: 0 0 0.75rem; color: #425466; line-height: 1.55;}
+  @media (max-width: 640px) {
+    .acc-hero {text-align: center;}
+    .acc-hero h1 {font-size: 2rem;}
+    .acc-hero-img {max-width: 240px;}
+    .acc-card {padding: 1rem;}
+  }
+</style>
 
-  <h2>Recommended setups</h2>
-  <ul>
-    <li><strong>Modular baskets with pins/dividers:</strong> Arrange parts individually; avoid contact and shadowing.</li>
-    <li><strong>Fine mesh baskets:</strong> Capture very small parts; nest inside beakers if needed.</li>
-    <li><strong>Solid side / mesh bottom baskets:</strong> General purpose loading and glassware support.</li>
-  </ul>
+<div class="acc-shell">
+  {{!-- <div class="acc-hero">
+    <div class="acc-hero-text">
+      <h1>Baskets, Pins, and Positioning</h1>
+      <p>Set parts precisely and keep them off tank walls for even cavitation and repeatable results.</p>
+    </div>
+    <img class="acc-hero-img" src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/elma-baskets-v2.jpeg" alt="Ultrasonic cleaning baskets">
+  </div> --}}
 
-  <h2>Quick links</h2>
-  <ul>
-    <li><a href="/search.php?search_query=modular+basket">Shop modular baskets</a></li>
-    <li><a href="/search.php?search_query=pin+holder">Pins and holders</a></li>
-    <li><a href="/search.php?search_query=fine+mesh+basket">Fine mesh baskets</a></li>
-  </ul>
+  <div class="acc-section">
+    <h2>Choose your basket type</h2>
+    <p class="acc-lead">Match basket style to part size, weight, and exposure needs. Modular baskets pair with pins and dividers for precise placement.</p>
+    <div class="acc-grid">
+      <div class="acc-card">
+        <h3>Modular baskets + pins</h3>
+        <p>Best for complex parts, mixed loads, and delicate items that need separation.</p>
+        <ul>
+          <li>Adjustable pin layout prevents contact and shadowing.</li>
+          <li><a href="/search.php?search_query=modular+basket">Shop modular baskets</a></li>
+          <li><a href="/search.php?search_query=pin+holder">Pins and holders</a></li>
+        </ul>
+      </div>
+      <div class="acc-card">
+        <h3>Fine mesh baskets</h3>
+        <p>Capture very small parts and prevent loss during handling.</p>
+        <ul>
+          <li>Ideal for jewelry, fasteners, and micro components.</li>
+          <li><a href="/search.php?search_query=fine+mesh+basket">Fine mesh baskets</a></li>
+        </ul>
+      </div>
+      <div class="acc-card">
+        <h3>Solid side / mesh bottom</h3>
+        <p>General-purpose loading with strong support for heavier parts.</p>
+        <ul>
+          <li>Good airflow and drainage without small-part loss.</li>
+          <li>Works well with clamps and beaker supports.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
 
-  {{> components/category/cta-section bgColor="#2c5282" color="#ffffff" heading="Need help sizing a basket?" description="Tell us your tank model and parts. We'll recommend the right basket and pin layout." ctaText="Talk with an expert" ctaLink="/contact-us/"}}
+  <div class="acc-section">
+    <h2>Positioning best practices</h2>
+    <div class="acc-band">
+      <div>
+        <h3>Keep parts separated</h3>
+        <p>Use pins and dividers so parts do not touch each other or the tank walls.</p>
+      </div>
+      <div>
+        <h3>Balance the load</h3>
+        <p>Even distribution improves cavitation reach and reduces cycle variance.</p>
+      </div>
+      <div>
+        <h3>Match the tank size</h3>
+        <p>Select baskets sized to your tank family for consistent clearance and fluid flow.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="acc-section acc-faq" id="baskets-faq">
+    <h2>Basket & positioning FAQs</h2>
+    <div class="acc-grid">
+      <div class="acc-card">
+        <h3>Which basket style should I choose?</h3>
+        <p>Use modular baskets with pins for complex loads, fine mesh for tiny parts, and solid side/mesh bottom for general-purpose work.</p>
+      </div>
+      <div class="acc-card">
+        <h3>Do pins reduce cavitation?</h3>
+        <p>No—properly spaced pins improve exposure by keeping parts separated and off the tank walls.</p>
+      </div>
+      <div class="acc-card">
+        <h3>Can I stack baskets?</h3>
+        <p>Yes, but keep clearance between layers and avoid blocking flow paths to maintain uniform cleaning.</p>
+      </div>
+      <div class="acc-card">
+        <h3>How do I match basket size to my tank?</h3>
+        <p>Choose a basket built for your tank family (30/40/60, 100/120, 180, 300). We can confirm fit if needed.</p>
+      </div>
+    </div>
+  </div>
+
+  {{> components/category/cta-section bgColor="#2c5282" heading="Need help sizing a basket?" description="Tell us your tank model and parts. We'll recommend the right basket and pin layout." ctaText="Talk with an expert" ctaLink="/contact-us/"}}
 </div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Which basket style should I choose?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Use modular baskets with pins for complex loads, fine mesh for tiny parts, and solid side/mesh bottom for general-purpose work."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do pins reduce cavitation?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Proper spacing keeps parts separated and improves cavitation exposure."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I stack baskets?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, but keep clearance between layers and avoid blocking flow paths to maintain uniform cleaning."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I match basket size to my tank?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Choose a basket built for your tank family (30/40/60, 100/120, 180, 300). We can confirm fit if needed."
+      }
+    }
+  ]
+}
+</script>
