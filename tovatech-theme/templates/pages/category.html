@@ -673,6 +673,15 @@ category:
           {{#contains category.name 'Elmasonic Xtra'}}
               {{> components/category/elmasonic-xtra}}
           {{/contains}}
+          {{#if category.name '===' 'Kits'}}
+              {{> components/category/ultrasonic-cleaners/kits}}
+          {{/if}}
+          {{#if category.name '===' 'Gun Cleaning Kits'}}
+              {{> components/category/ultrasonic-cleaners/gun-cleaning-kits}}
+          {{/if}}
+          {{#if category.name '===' 'Liposomal Vitamin C'}}
+              {{> components/category/ultrasonic-cleaners/liposomal-kits}}
+          {{/if}}
         {{#contains category.name 'Shiraclean'}}
               {{> components/category/shiraclean}}
           {{/contains}}
@@ -746,67 +755,76 @@ category:
                                                 {{#contains category.name 'Mute Boxes'}}
                                                     {{> components/category/accessories/mute-boxes}}
                                                 {{else}}
-                                                    {{#contains category.name 'Elmasonic Sieve Cleaners'}}
+                                                    {{#contains category.name 'Gun Cleaning Kits'}}
                                                     {{else}}
-                                                        {{#contains category.name 'Beaker Kits'}}
+                                                        {{#contains category.name 'Liposomal Vitamin C'}}
                                                         {{else}}
-                                                            {{#contains category.name 'Elmasolvex'}}
+                                                            {{#contains category.name 'Kits'}}
                                                             {{else}}
-                                                                {{#contains category.name 'SOL XP'}}
+                                                                {{#contains category.name 'Elmasonic Sieve Cleaners'}}
                                                                 {{else}}
-                                                                    {{#contains category.name 'Flammable Solvent Cleaning'}}
+                                                                    {{#contains category.name 'Beaker Kits'}}
                                                                     {{else}}
-                                                                        {{#contains category.name 'Digital Scales'}}
+                                                                        {{#contains category.name 'Elmasolvex'}}
                                                                         {{else}}
-                                                                            {{#contains category.name 'HPLC Flow Meters'}}
+                                                                            {{#contains category.name 'SOL XP'}}
                                                                             {{else}}
-                                                                                {{#contains category.name 'Optical'}}
+                                                                                {{#contains category.name 'Flammable Solvent Cleaning'}}
                                                                                 {{else}}
-                                                                                    {{#contains category.name 'Ultrasonic Cleaners'}}
+                                                                                    {{#contains category.name 'Digital Scales'}}
                                                                                     {{else}}
-                                                                                        {{#contains category.name 'Benchtop'}}
+                                                                                        {{#contains category.name 'HPLC Flow Meters'}}
                                                                                         {{else}}
-                                                                                            {{#contains category.name 'Industrial'}}
+                                                                                            {{#contains category.name 'Optical'}}
                                                                                             {{else}}
-                                                                                                {{#contains category.name 'Elmasonic P'}}
+                                                                                                {{#contains category.name 'Ultrasonic Cleaners'}}
                                                                                                 {{else}}
-                                                                                                    {{#contains category.name 'Elmasonic E Plus'}}
+                                                                                                    {{#contains category.name 'Benchtop'}}
                                                                                                     {{else}}
-                                                                                                        {{#contains category.name 'Elmasonic Select'}}
+                                                                                                        {{#contains category.name 'Industrial'}}
                                                                                                         {{else}}
-                                                                                                            {{#contains category.name 'Elmasonic xtra TT'}}
+                                                                                                            {{#contains category.name 'Elmasonic P'}}
                                                                                                             {{else}}
-                                                                                                                {{#contains category.name 'Elmasonic xtra ST'}}
+                                                                                                                {{#contains category.name 'Elmasonic E Plus'}}
                                                                                                                 {{else}}
-                                                                                                                    {{#contains category.name 'Elmasonic Xtra'}}
+                                                                                                                    {{#contains category.name 'Elmasonic Select'}}
                                                                                                                     {{else}}
-                                                                                                                        {{#contains category.name 'Shiraclean'}}
+                                                                                                                        {{#contains category.name 'Elmasonic xtra TT'}}
                                                                                                                         {{else}}
-                                                                                                                            {{#contains category.name 'Accessories'}}
+                                                                                                                            {{#contains category.name 'Elmasonic xtra ST'}}
                                                                                                                             {{else}}
-                                                                                                                                {{#contains category.name 'Baskets'}}
+                                                                                                                                {{#contains category.name 'Elmasonic Xtra'}}
                                                                                                                                 {{else}}
-                                                                                                                                    {{#contains category.name 'Solid Pans and Tubs'}}
+                                                                                                                                    {{#contains category.name 'Shiraclean'}}
                                                                                                                                     {{else}}
-                                                                                                                                        {{#contains category.name 'Lids'}}
+                                                                                                                                        {{#contains category.name 'Accessories'}}
                                                                                                                                         {{else}}
-                                                                                                                                            {{#contains category.name 'Other'}}
+                                                                                                                                            {{#contains category.name 'Baskets'}}
                                                                                                                                             {{else}}
-                                                                                                                                                {{#contains category.name 'Beakers and Supports'}}
+                                                                                                                                                {{#contains category.name 'Solid Pans and Tubs'}}
                                                                                                                                                 {{else}}
-                                                                                                                                                    {{#contains category.name 'Mats'}}
+                                                                                                                                                    {{#contains category.name 'Lids'}}
                                                                                                                                                     {{else}}
-                                                                                                                                                        {{#contains category.name 'Drying Units'}}
+                                                                                                                                                        {{#contains category.name 'Other'}}
                                                                                                                                                         {{else}}
-                                                                                                                                                            {{#contains category.name 'Sonifiers'}}
+                                                                                                                                                            {{#contains category.name 'Beakers and Supports'}}
                                                                                                                                                             {{else}}
-                                                                                                                                                                {{#contains category.name 'Steam Jet Dryers'}}
+                                                                                                                                                                {{#contains category.name 'Mats'}}
                                                                                                                                                                 {{else}}
-                                                                                                                                                                    {{#contains category.name 'Moisture Analyzers'}}
+                                                                                                                                                                    {{#contains category.name 'Drying Units'}}
                                                                                                                                                                     {{else}}
-                                                                                                                                                                        {{#contains category.name 'Chemicals'}}
+                                                                                                                                                                        {{#contains category.name 'Sonifiers'}}
                                                                                                                                                                         {{else}}
-                                                                                                                                                                            {{> pages/products/default-product}}
+                                                                                                                                                                            {{#contains category.name 'Steam Jet Dryers'}}
+                                                                                                                                                                            {{else}}
+                                                                                                                                                                                {{#contains category.name 'Moisture Analyzers'}}
+                                                                                                                                                                                {{else}}
+                                                                                                                                                                                    {{#contains category.name 'Chemicals'}}
+                                                                                                                                                                                    {{else}}
+                                                                                                                                                                                        {{> pages/products/default-product}}
+                                                                                                                                                                                    {{/contains}}
+                                                                                                                                                                                {{/contains}}
+                                                                                                                                                                            {{/contains}}
                                                                                                                                                                         {{/contains}}
                                                                                                                                                                     {{/contains}}
                                                                                                                                                                 {{/contains}}
