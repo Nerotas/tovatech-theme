@@ -9,7 +9,7 @@
 
 const fs = require('fs');
 const path = require('path');
-const { getProductBySku, updateProduct } = require('./bc-service');
+const { getProductBySku, updateProduct } = require('../bc-service');
 
 function readJson(filePath) {
   const abs = path.resolve(filePath);

@@ -1,4 +1,126 @@
-<div class="acc-subpage">
-  <h1>Other Accessories</h1>
-  <p>Placeholder content for miscellaneous accessories.</p>
+<style>
+  .acc-shell {max-width: 1200px; margin: 0 auto; padding: 0 1.5rem 3rem; color: #1f2933;}
+  .acc-hero {background: linear-gradient(135deg, #1a365d 0%, #2c5282 100%); color: #fff; padding: 3rem 1.5rem; text-align: center; border-radius: 10px; margin: 0 0 2rem;}
+  .acc-hero h1 {margin: 0 0 0.5rem; font-size: 2.4rem; line-height: 1.1;}
+  .acc-hero p {margin: 0; font-size: 1.05rem; opacity: 0.95;}
+  .acc-section {margin: 0 0 2.5rem;}
+  .acc-section h2 {font-size: 1.8rem; margin: 0 0 1rem; color: #1a365d; text-align: center;}
+  .acc-lead {font-size: 1.05rem; line-height: 1.65; text-align: center; margin: 0 auto 1.25rem; max-width: 900px;}
+  .acc-grid {display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem;}
+  .acc-card {background: #f8f9fb; border: 1px solid #e3e8ef; border-radius: 8px; padding: 1.25rem; box-shadow: 0 4px 10px rgba(0,0,0,0.04);}
+  .acc-card h3 {margin: 0 0 0.5rem; font-size: 1.1rem; color: #1a365d;}
+  .acc-card p {margin: 0 0 0.75rem; line-height: 1.55;}
+  .acc-card ul {margin: 0; padding-left: 1.1rem; color: #425466; line-height: 1.55; font-size: 0.95rem;}
+  .acc-band {background: #f1f5f9; border-radius: 10px; padding: 1.75rem; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); align-items: start;}
+  .acc-band h3 {margin: 0 0 0.35rem; color: #1a365d;}
+  .acc-faq {margin-top: 2rem;}
+  .acc-faq h3 {margin: 0 0 0.4rem; font-size: 1.05rem; color: #1a365d;}
+  .acc-faq p {margin: 0 0 0.75rem; color: #425466; line-height: 1.55;}
+  @media (max-width: 640px) {
+    .acc-hero h1 {font-size: 2rem;}
+    .acc-card {padding: 1rem;}
+  }
+</style>
+
+<div class="acc-shell">
+  <div class="acc-hero">
+    <h1>Other Accessories</h1>
+    <p>Keep your ultrasonic workflow stable and temperature controlled with clamps and cooling coils.</p>
+  </div>
+
+  <div class="acc-section">
+    <h2>Core accessories</h2>
+    <p class="acc-lead">These items show up most often in lab and production workflows. Use the links below to jump to the exact SKU from our export.</p>
+    <div class="acc-grid">
+      <div class="acc-card">
+        <h3>Flask clamps</h3>
+        <p>Secure Erlenmeyer flasks to prevent glass movement and keep vessels off tank walls.</p>
+        <ul>
+          <li><a href="/search.php?search_query=100+7553">50 mL Flask Clamp (100 7553)</a></li>
+          <li><a href="/search.php?search_query=100+7555">250 mL Flask Clamp (100 7555)</a></li>
+          <li><a href="/search.php?search_query=100+7557">500 mL Flask Clamp (100 7557)</a></li>
+          <li><a href="/search.php?search_query=100+7558">1000 mL Flask Clamp (100 7558)</a></li>
+        </ul>
+      </div>
+      <div class="acc-card">
+        <h3>Cooling coils</h3>
+        <p>Maintain bath temperature during long or high-energy cycles.</p>
+        <ul>
+          <li><a href="/search.php?search_query=103+8735">Cooling Coil for 30/40/70/150 tanks (103 8735)</a></li>
+          <li><a href="/search.php?search_query=103+7515">Cooling Coil for 60/80/100/120/180/300 tanks (103 7515)</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="acc-section">
+    <h2>How to choose</h2>
+    <div class="acc-band">
+      <div>
+        <h3>Match the tank footprint</h3>
+        <p>Cooling coils are sized to specific tank families. Confirm your tank size before ordering.</p>
+      </div>
+      <div>
+        <h3>Control heat</h3>
+        <p>Add coils when bath temperature climbs during long cycles or heavy loads.</p>
+      </div>
+      <div>
+        <h3>Protect glassware</h3>
+        <p>Flask clamps keep glass centered and stable so cavitation stays even and vessels do not contact the tank.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="acc-section acc-faq" id="other-accessories-faq">
+    <h2>Other accessories FAQs</h2>
+    <div class="acc-grid">
+      <div class="acc-card">
+        <h3>Do I need a cooling coil?</h3>
+        <p>Use a coil when cycles are long, loads are heavy, or you need to keep the bath below a target temperature.</p>
+      </div>
+      <div class="acc-card">
+        <h3>How do I pick a flask clamp size?</h3>
+        <p>Match the clamp to your flask volume (50, 250, 500, or 1000 mL) and mount it to a mesh basket.</p>
+      </div>
+      <div class="acc-card">
+        <h3>Which cooling coil fits my tank?</h3>
+        <p>Choose the coil matched to your tank family: 30/40/70/150 or 60/80/100/120/180/300.</p>
+      </div>
+    </div>
+  </div>
+
+  {{> components/category/cta-section bgColor="#2c5282" heading="Not sure what you need?" description="Tell us your tank size, temperature targets, and glassware. We will recommend the right accessories." ctaText="Talk to an expert" ctaLink="/contact-us/"}}
 </div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "When should I add a cooling coil?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Add a coil when bath temperature rises during long cycles or heavy loads and you need tighter temperature control."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I choose a flask clamp size?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Match the clamp to the flask volume—50, 250, 500, or 1000 mL—and mount it to a mesh basket."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which cooling coil fits my tank?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Match the coil to your tank family: 30/40/70/150 or 60/80/100/120/180/300."
+      }
+    }
+  ]
+}
+</script>

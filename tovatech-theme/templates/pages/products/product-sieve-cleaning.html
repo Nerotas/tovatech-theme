@@ -219,52 +219,7 @@
       </div>
     </div>
 <!-- Section 4: Downloads & Resources -->
-    <h3 id="downloads">
-      <svg aria-hidden="true" style="width: 20px; height: 20px; vertical-align: middle; margin-right: 8px;">
-        <use xlink:href="#icon-chevron-right"></use>
-      </svg>
-      Downloads & Resources
-    </h3>
-    <div>
-      {{#each product.custom_fields}}
-      {{#if name '===' 'manual_url'}}
-      <div class="info-box-container">
-        <div class="info-box">
-          <span class="material-icons" aria-hidden="true">menu_book</span>
-          <h3>User Manual</h3>
-          <p>Complete operating instructions, maintenance guidelines, and troubleshooting information.</p>
-
-          <a href="{{value}}" target="_blank" rel="noopener">Download Manual</a>
-
-        </div>
-        {{/if}}
-        {{/each}}
-        {{#each product.custom_fields}}
-        {{#if name '===' 'brochure_url'}}
-        <div class="info-box">
-          <span class="material-icons" aria-hidden="true">description</span>
-          <h3>Product Brochure</h3>
-          <p>Detailed product overview with features, benefits, and application examples.</p>
-
-          <a href="{{value}}" target="_blank" rel="noopener">Download Brochure</a>
-
-        </div>
-        {{/if}}
-        {{/each}}
-        {{#each product.custom_fields}}
-        {{#if name '===' 'spec_sheet_url'}}
-        <div class="info-box">
-          <span class="material-icons" aria-hidden="true">bar_chart</span>
-          <h3>Spec Sheet</h3>
-          <p>Technical specifications, dimensions, electrical requirements, and performance data.</p>
-
-          <a href="{{value}}" target="_blank" rel="noopener">Download Spec Sheet</a>
-
-        </div>
-        {{/if}}
-        {{/each}}
-      </div>
-    </div>
+    {{> components/products/downloads-resources}}
 
 </div>
 

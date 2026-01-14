@@ -12,27 +12,59 @@ product:
 {{inject 'productId' product.id}}
 
 {{#partial "page"}}
-    {{!-- Route ultrasonic cleaners through a dedicated handler to minimize branching here --}}
-    {{!-- Elmasolvex VA unit uses a dedicated page; accessories remain default. --}}
-    {{#if product.id '===' 444}}
-        {{> pages/products/product-elmasolvex}}
+    {{!-- Category-first product routing --}}
+    {{#contains product.category 'Ultrasonic Cleaners/Accessories/Solid Pans and Tubs'}}
+        {{> pages/products/accessories/product-acid-tubs}}
     {{else}}
-        {{#contains product.category 'Flammable Solvent Cleaning/Beaker Kits'}}
-            {{> pages/products/product-beaker-kits}}
-        {{else}}
-            {{#contains product.category 'Ultrasonic Cleaners'}}
-                {{> pages/products/ultrasonic-cleaner-handler}}
+
+                                    {{#contains product.category 'Ultrasonic Cleaners/Accessories/Mute Boxes'}}
+                                        {{> pages/products/accessories/product-mute-boxes}}
+                                    {{else}}
+            {{#contains product.category 'Ultrasonic Cleaners/Accessories/Lids'}}
+                {{> pages/products/accessories/product-covers}}
             {{else}}
-                {{#contains product.category 'Ultrasonic Cleaners/Chemicals'}}
-                    {{> pages/products/product-cleaning-solutions}}
-                {{else}}
-                    {{> pages/products/default-product}}
-                {{/contains}}
+
+                    {{#contains product.category 'Ultrasonic Cleaners/Accessories/Mats'}}
+                        {{> pages/products/accessories/product-mats}}
+                    {{else}}
+
+                            {{#contains product.category 'Ultrasonic Cleaners/Accessories/Drying Units'}}
+                                {{> pages/products/accessories/product-drying-units}}
+                            {{else}}
+
+                                    {{#contains product.category 'Ultrasonic Cleaners/Accessories/Stainless Steel Baskets'}}
+                                        {{> pages/products/accessories/product-baskets}}
+                                    {{else}}
+
+                                                {{#contains product.category 'Ultrasonic Cleaners/Accessories/Beakers and Supports'}}
+                                                    {{> pages/products/accessories/product-beakers}}
+                                                    {{else}}
+                                                        {{#contains product.category 'Flammable Solvent Cleaning/Beaker Kits'}}
+                                                            {{> pages/products/product-beaker-kits}}
+                                                        {{else}}
+                                                            {{#contains product.category 'Ultrasonic Cleaners/Chemicals'}}
+                                                                {{> pages/products/product-cleaning-solutions}}
+                                                            {{else}}
+                                                                {{#contains product.category 'Ultrasonic Cleaners'}}
+                                                                    {{> pages/products/ultrasonic-cleaner-handler}}
+                                                                {{else}}
+                                                                    {{#if product.id '===' 444}}
+                                                                        {{> pages/products/product-elmasolvex}}
+                                                                    {{else}}
+                                                                        {{> pages/products/default-product}}
+                                                                    {{/if}}
+                                                                {{/contains}}
+                                                            {{/contains}}
+                                                {{/contains}}
+                                            {{/contains}}
+                                    {{/contains}}
+                                                {{/contains}}
+
+                    {{/contains}}
             {{/contains}}
         {{/contains}}
-    {{/if}}
+    {{/contains}}
 
 
 {{/partial}}
 {{> layout/product}}
-

@@ -1,6 +1,6 @@
 // Bulk update script for category content updates (real update)
 const updates = require('../exports/category-content-updates-2026-01-06.json');
-const { updateCategory, getCategoryById } = require('./bc-service');
+const { updateCategory, getCategoryById } = require('../bc-service');
 
 (async () => {
   for (const u of updates) {

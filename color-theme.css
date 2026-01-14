@@ -1,0 +1,22 @@
+:root {
+  /* Tovatech logo palette (derived from Transparent Logo.png) */
+  --tovatech-blue-900: #042C6F;
+  --tovatech-blue-800: #134E7A;
+  --tovatech-blue-700: #426394;
+  --tovatech-teal-500: #4DC39E;
+  --tovatech-blue-200: #A0BDCA;
+  --tovatech-gray-100: #EDF0F5;
+  --tovatech-white: #FFFFFF;
+}
+
+/* Optional semantic aliases */
+:root {
+  --color-brand-primary: var(--tovatech-blue-900);
+  --color-brand-secondary: var(--tovatech-teal-500);
+  --color-brand-accent: var(--tovatech-blue-700);
+  --color-surface: var(--tovatech-white);
+  --color-surface-muted: var(--tovatech-gray-100);
+  --color-border: var(--tovatech-blue-200);
+  --color-text-strong: var(--tovatech-blue-900);
+  --color-text: var(--tovatech-blue-800);
+}

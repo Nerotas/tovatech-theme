@@ -210,131 +210,10 @@ product.shipping_messages}} {{> components/common/alert/alert-info message}}
       </div>
     </div>
 
-    <!-- Section 3: Elmasonic P Models Comparison -->
-    <h3 id="elmasonic-p-models">
-      <svg
-        aria-hidden="true"
-        style="
-          width: 20px;
-          height: 20px;
-          vertical-align: middle;
-          margin-right: 8px;
-        "
-      >
-        <use xlink:href="#icon-chevron-right"></use>
-      </svg>
-      Elmasonic P Models
-    </h3>
-    <div>
-      <div class="table-container">
-        <table>
-          <thead>
-            <tr>
-              <th scope="col">Model</th>
-              <th scope="col">Tank Volume (Gallons)</th>
-              <th scope="col">Internal Dimensions (L x W x H in.)</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td><a href="/elma-digital-ultrasonic-cleaner-p30h/">P30H</a></td>
-              <td>0.75</td>
-              <td>9.4 x 5.4 x 3.9</td>
-            </tr>
-            <tr>
-              <td>
-                <a href="/elma-digital-ultrasonic-cleaner-p30se/">P30SE</a>
-              </td>
-              <td>0.75</td>
-              <td>9.4 x 5.4 x 3.9</td>
-            </tr>
-            <tr>
-              <td><a href="/elma-ultrasonic-cleaner-p60h/">P60H</a></td>
-              <td>1.5</td>
-              <td>11.8 x 5.9 x 5.9</td>
-            </tr>
-            <tr>
-              <td><a href="/elma-digital-ultrasonic-cleaner-p70h/">P70H</a></td>
-              <td>1.75</td>
-              <td>19.9 x 5.4 x 3.9</td>
-            </tr>
-            <tr>
-              <td><a href="/elma-ultrasonic-cleaner-p120h/">P120H</a></td>
-              <td>3.5</td>
-              <td>11.8 x 9.4 x 7.9</td>
-            </tr>
-            <tr>
-              <td><a href="/elma-ultrasonic-cleaner-p180h/">P180H</a></td>
-              <td>5.0</td>
-              <td>12.9 x 11.8 x 7.9</td>
-            </tr>
-            <tr>
-              <td><a href="/elma-ultrasonic-cleaner-p300h/">P300H</a></td>
-              <td>7.5</td>
-              <td>19.9 x 11.8 x 7.9</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
+    {{> components/products/ultrasonic-lineup line="p-line"}}
 
     <!-- Section 4: Downloads & Resources -->
-    <h3 id="downloads">
-      <svg
-        aria-hidden="true"
-        style="
-          width: 20px;
-          height: 20px;
-          vertical-align: middle;
-          margin-right: 8px;
-        "
-      >
-        <use xlink:href="#icon-chevron-right"></use>
-      </svg>
-      Downloads & Resources
-    </h3>
-    <div>
-      <div class="info-box-container">
-        <div class="info-box">
-          <span class="material-icons" aria-hidden="true">menu_book</span>
-          <h3>User Manual</h3>
-          <p>
-            Complete operating instructions, maintenance guidelines, and
-            troubleshooting information.
-          </p>
-            {{#each product.custom_fields}}
-              {{#if name '===' 'manual_url'}}
-                <a href="{{value}}" target="_blank" rel="noopener">Download Manual</a>
-              {{/if}}
-            {{/each}}
-        </div>
-        <div class="info-box">
-          <span class="material-icons" aria-hidden="true">description</span>
-          <h3>Product Brochure</h3>
-          <p>
-            Detailed product overview with features, benefits, and application
-            examples.
-          </p>
-            {{#each product.custom_fields}}
-              {{#if name '===' 'brochure_url'}}
-                <a href="{{value}}" target="_blank" rel="noopener">Download Brochure</a>
-              {{/if}}
-            {{/each}}
-        </div>
-        <div class="info-box">
-          <span class="material-icons" aria-hidden="true">bar_chart</span>
-          <h3>Spec Sheet</h3>
-          <p>
-            Technical specifications, dimensions, electrical requirements, and
-            performance data.
-          </p>
-            {{#each product.custom_fields}}
-              {{#if name '===' 'spec_sheet_url'}}
-                <a href="{{value}}" target="_blank" rel="noopener">Download Spec Sheet</a>
-              {{/if}}
-            {{/each}}
-        </div>
-      </div>
+    {{> components/products/downloads-resources}}
     </div>
   </div>
 
@@ -342,4 +221,3 @@ product.shipping_messages}} {{> components/common/alert/alert-info message}}
 
       {{> components/products/schema}}
 </div>
-

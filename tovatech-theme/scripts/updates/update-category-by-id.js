@@ -5,7 +5,7 @@ const {
   getCategoryTreeIdForChannel,
   getCategoryTreeCategories,
   collectCategoryIdsFromTreeNodes,
-} = require("./bc-service");
+} = require("../bc-service");
 
 // Load .env early so BC_CHANNEL_ID is available before we branch logic.
 try {
