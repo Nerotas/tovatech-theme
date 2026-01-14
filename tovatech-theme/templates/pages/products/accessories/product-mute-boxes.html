@@ -408,7 +408,7 @@
 
 
 <div>
-  {{> components/products/product-view settings=../settings schema=true}}
+  {{> components/products/product-views/mute-boxes-product-view settings=../settings schema=true}}
 
   <nav class="tab-navigation" role="navigation" aria-label="Product sections">
     <ul>
@@ -417,7 +417,6 @@
       <li><a href="#product-description">Product Description</a></li>
       <li><a href="#model-specifications">Model Specifications</a></li>
       <li><a href="#downloads">Downloads</a></li>
-      <li><a href="#category-links">Category and Brand Links</a></li>
     </ul>
   </nav>
 
@@ -503,7 +502,6 @@
               <tr><td>Model</td><td>Mutebox ML</td></tr>
               <tr><td>Fits Unit Sizes</td><td>10, 20, 30, 40, 60, 100, 120, 180</td></tr>
               <tr><td>Noise Reduction (max)</td><td>Up to 85%</td></tr>
-              <tr><td>External Dimensions (closed)</td><td>21.5 x 20.9 x 20.7 in (545 x 530 x 525 mm)</td></tr>
               <tr><td>External Dimensions (open)</td><td>21.9 x 38.4 x 40.0 in (555 x 975 x 1015 mm)</td></tr>
               <tr><td>Internal Dimensions</td><td>16.9 x 15.0 x 17.5 in (430 x 380 x 445 mm)</td></tr>
               <tr><td>Weight</td><td>41.7 lb (18.9 kg)</td></tr>
@@ -514,7 +512,6 @@
               <tr><td>Model</td><td>Mutebox XL</td></tr>
               <tr><td>Fits Unit Sizes</td><td>70, 80, 150, 200, 300</td></tr>
               <tr><td>Noise Reduction (max)</td><td>Up to 85%</td></tr>
-              <tr><td>External Dimensions (closed)</td><td>33.9 x 23.8 x 20.7 in (860 x 605 x 525 mm)</td></tr>
               <tr><td>External Dimensions (open)</td><td>33.9 x 38.4 x 42.7 in (860 x 975 x 1085 mm)</td></tr>
               <tr><td>Internal Dimensions</td><td>28.0 x 17.7 x 17.5 in (710 x 450 x 445 mm)</td></tr>
               <tr><td>Weight</td><td>57.8 lb (26.2 kg)</td></tr>
@@ -528,34 +525,7 @@
     </div>
     {{> components/products/downloads-resources}}
 
-    <h3 id="category-links">
-      <svg
-        aria-hidden="true"
-        style="
-          width: 20px;
-          height: 20px;
-          vertical-align: middle;
-          margin-right: 8px;
-        "
-      >
-        <use xlink:href="#icon-chevron-right"></use>
-      </svg>
-      Category and Brand Links
-    </h3>
-    <div>
-      <ul>
-        {{#each breadcrumbs}}
-          {{#unless @first}}
-            {{#unless @last}}
-              <li><a href="{{url}}">{{name}}</a></li>
-            {{/unless}}
-          {{/unless}}
-        {{/each}}
-        {{#if product.brand}}
-          <li><a href="{{product.brand.url}}">More from {{product.brand.name}}</a></li>
-        {{/if}}
-      </ul>
-    </div>
+
   </div>
 
   {{{region name="product_below_content"}}}

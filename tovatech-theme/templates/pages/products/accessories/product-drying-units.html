@@ -417,7 +417,6 @@
       <li><a href="#product-description">Product Description</a></li>
       <li><a href="#model-specifications">Model Specifications</a></li>
       <li><a href="#downloads">Downloads</a></li>
-      <li><a href="#category-links">Category and Brand Links</a></li>
     </ul>
   </nav>
 
@@ -507,34 +506,7 @@
     </div>
     {{> components/products/downloads-resources}}
 
-    <h3 id="category-links">
-      <svg
-        aria-hidden="true"
-        style="
-          width: 20px;
-          height: 20px;
-          vertical-align: middle;
-          margin-right: 8px;
-        "
-      >
-        <use xlink:href="#icon-chevron-right"></use>
-      </svg>
-      Category and Brand Links
-    </h3>
-    <div>
-      <ul>
-        {{#each breadcrumbs}}
-          {{#unless @first}}
-            {{#unless @last}}
-              <li><a href="{{url}}">{{name}}</a></li>
-            {{/unless}}
-          {{/unless}}
-        {{/each}}
-        {{#if product.brand}}
-          <li><a href="{{product.brand.url}}">More from {{product.brand.name}}</a></li>
-        {{/if}}
-      </ul>
-    </div>
+
   </div>
 
   {{{region name="product_below_content"}}}
