@@ -1,0 +1,159 @@
+<style>
+  .kit-shell {max-width: 1200px; margin: 0 auto; padding: 0 1.5rem 3rem; color: #1f2933;}
+  .kit-hero {background: linear-gradient(135deg, #123d6a 0%, #0f6cbf 100%); color: #fff; padding: 2.75rem 1.75rem; border-radius: 12px; margin: 0 0 2.5rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.5rem; align-items: center; box-shadow: 0 8px 24px rgba(0,0,0,0.12);}
+  .kit-hero h1 {margin: 0 0 0.5rem; font-size: 2.4rem; line-height: 1.1;}
+  .kit-hero p {margin: 0 0 1rem; font-size: 1.05rem; opacity: 0.95;}
+  .kit-hero img {width: 100%; max-width: 320px; justify-self: center; border-radius: 10px; background: #fff; padding: 0.4rem; box-shadow: 0 8px 18px rgba(0,0,0,0.2);}
+  .kit-cta-row {display: flex; gap: 0.75rem; flex-wrap: wrap;}
+  .kit-btn {display: inline-flex; align-items: center; justify-content: center; padding: 0.75rem 1.1rem; border-radius: 999px; text-decoration: none; font-weight: 700; border: 1px solid rgba(255,255,255,0.6); background: #fff; color: #0b4d7a;}
+  .kit-btn.secondary {background: transparent; color: #fff;}
+  .kit-section {margin: 0 0 2.5rem;}
+  .kit-section h2 {text-align: center; font-size: 1.9rem; margin: 0 0 0.75rem; color: #123d6a;}
+  .kit-lead {text-align: center; max-width: 900px; margin: 0 auto 1.5rem; line-height: 1.65; color: #31465a;}
+  .kit-grid {display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem;}
+  .kit-card {background: #f8f9fb; border: 1px solid #e3e8ef; border-radius: 10px; padding: 1.2rem; box-shadow: 0 6px 14px rgba(0,0,0,0.05); display: flex; flex-direction: column; gap: 0.6rem;}
+  .kit-card img {width: 100%; height: 170px; object-fit: contain; background: #fff; border-radius: 8px; border: 1px solid #e3e8ef; padding: 0.5rem;}
+  .kit-card h3 {margin: 0; font-size: 1.15rem; color: #1a365d;}
+  .kit-card p {margin: 0; color: #425466; line-height: 1.55;}
+  .kit-card ul {margin: 0; padding-left: 1.1rem; color: #425466; line-height: 1.5; font-size: 0.95rem;}
+  .kit-link {margin-top: auto; font-weight: 700; color: #0b4d7a; text-decoration: none;}
+  .kit-type {background: #eef5ff; border: 1px solid #d7e4ff; border-radius: 10px; padding: 1.25rem; display: grid; gap: 0.75rem;}
+  .kit-type img {width: 100%; max-width: 220px; justify-self: center; border-radius: 8px; background: #fff; padding: 0.4rem; border: 1px solid #e3e8ef;}
+  .kit-type h3 {margin: 0; color: #123d6a;}
+  .kit-type a {font-weight: 700; color: #0b4d7a; text-decoration: none;}
+  .kit-resources {list-style: none; padding: 0; margin: 0; display: grid; gap: 0.75rem; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));}
+  .kit-resources li {border: 1px solid #e3e8ef; border-radius: 10px; padding: 0.9rem 1rem; background: #f8f9fb;}
+  .kit-resources a {text-decoration: none; color: #123d6a; font-weight: 600;}
+  @media (max-width: 640px) {
+    .kit-hero {padding: 2.25rem 1.25rem; text-align: center;}
+    .kit-hero h1 {font-size: 2rem;}
+    .kit-cta-row {justify-content: center;}
+    .kit-card img {height: 150px;}
+  }
+</style>
+
+<div class="kit-shell">
+  {{!-- <div class="kit-hero">
+    <div>
+      <h1>Ultrasonic Cleaning Kits</h1>
+      <p>Purpose-built bundles for firearm maintenance and DIY liposomal mixing. Pick the kit type that matches your workflow and batch size.</p>
+      <div class="kit-cta-row">
+        <a class="kit-btn" href="/ultrasonic-cleaners/kits/gun-cleaning-kits/">Gun Cleaning Kits</a>
+        <a class="kit-btn secondary" href="/ultrasonic-cleaners/kits/liposomal-vitamin-c/">Liposomal Kits</a>
+      </div>
+    </div>
+    <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/products/418/images/1018/LiposomalEP10Kit-v2__60667.1752245488.1280.1280__44308.1752248034.386.513.jpg?c=1" alt="Ultrasonic kit bundle">
+  </div> --}}
+
+  <section class="kit-section">
+    <h2>Choose your kit type</h2>
+    <p class="kit-lead">Each kit includes a matched ultrasonic cleaner plus accessories so you can get results right away.</p>
+    <div class="kit-grid">
+      <div class="kit-type">
+        <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/products/393/images/872/lr-gun-cleaning-kit__91683.1741545892.386.513.png?c=1" alt="Gun cleaning kit">
+        <h3>Gun cleaning kits</h3>
+        <p>Deep-clean handguns and rifles with a complete cleaning and lubricating workflow.</p>
+        <a href="/ultrasonic-cleaners/kits/gun-cleaning-kits/">Shop gun cleaning kits</a>
+      </div>
+      <div class="kit-type">
+        <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/products/417/images/1016/LiposomalEP30Kit-v2__67279.1752245125.1280.1280__48975.1754121895.386.513.jpg?c=1" alt="Liposomal vitamin C kit">
+        <h3>Liposomal vitamin C kits</h3>
+        <p>DIY liposomal vitamin C mixing in beakers with repeatable batch sizes.</p>
+        <a href="/ultrasonic-cleaners/kits/liposomal-vitamin-c/">Shop liposomal kits</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="kit-section">
+    <h2>Featured gun cleaning kits</h2>
+    <div class="kit-grid">
+      <div class="kit-card">
+        <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/products/393/images/872/lr-gun-cleaning-kit__91683.1741545892.386.513.png?c=1" alt="L&R HCS 200 gun cleaning kit">
+        <h3>L&R HCS 200 Benchtop Kit</h3>
+        <p>Compact benchtop system for handgun maintenance.</p>
+        <ul>
+          <li>SKU: HCS-200</li>
+          <li>Complete cleaning and lubricating workflow</li>
+        </ul>
+        <a class="kit-link" href="/benchtop-ultrasonic-gun-cleaning-kit-l-r-hcs-200/">View kit</a>
+      </div>
+      <div class="kit-card">
+        <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/products/401/images/926/LG3606_Ultrasonic_Gun_Cleaner_cropped-2__39209.1733029566.386.513.jpg?c=1" alt="LG 3606 rifle cleaner">
+        <h3>LG 3606 Rifle Cleaner Kit</h3>
+        <p>Long-gun system designed for rifle-length parts.</p>
+        <ul>
+          <li>SKU: 50-26-617-D</li>
+          <li>Firearm cleaning and lubricating package</li>
+        </ul>
+        <a class="kit-link" href="/rifle-cleaner-lg-3606-ultrasonic-firearm-cleaning-and-lubricating-system/">View kit</a>
+      </div>
+      <div class="kit-card">
+        <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/products/397/images/885/sharpertek-gun-cleaner-single__22322.1733005613.386.513.jpg?c=1" alt="Sharpertek handgun cleaning kit">
+        <h3>Sharpertek Handgun Kit</h3>
+        <p>Handgun-focused ultrasonic kit for bench or armory use.</p>
+        <ul>
+          <li>SKU: 6L GUN SET</li>
+          <li>Single handgun cleaning system</li>
+        </ul>
+        <a class="kit-link" href="/sharpertek-handgun-gun-cleaning-system/">View kit</a>
+      </div>
+      <div class="kit-card">
+        <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/products/398/images/889/sharpertek-gun-cleaner-double__40387.1724265721.386.513.jpg?c=1" alt="Sharpertek professional gun cleaning kit">
+        <h3>Sharpertek Professional Kit</h3>
+        <p>Higher-throughput system for multi-weapon workflows.</p>
+        <ul>
+          <li>SKU: 6L DBL GUN SET</li>
+          <li>Professional cleaning and lubricating setup</li>
+        </ul>
+        <a class="kit-link" href="/sharpertek-professional-ultrasonic-gun-cleaning-system/">View kit</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="kit-section">
+    <h2>Featured liposomal kits</h2>
+    <div class="kit-grid">
+      <div class="kit-card">
+        <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/products/418/images/1018/LiposomalEP10Kit-v2__60667.1752245488.1280.1280__44308.1752248034.386.513.jpg?c=1" alt="Liposomal EP10 kit">
+        <h3>Liposomal EP10 Kit</h3>
+        <p>Two 600 mL beakers for smaller DIY batches.</p>
+        <ul>
+          <li>SKU: FSEP10-L</li>
+          <li>Makes up to 32 oz</li>
+        </ul>
+        <a class="kit-link" href="/fs-ep10-kit-2-x-600-ml-beakers-liposomal-vitamin-c/">View kit</a>
+      </div>
+      <div class="kit-card">
+        <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/products/417/images/1016/LiposomalEP30Kit-v2__67279.1752245125.1280.1280__48975.1754121895.386.513.jpg?c=1" alt="Liposomal EP30 kit">
+        <h3>Liposomal EP30 Kit</h3>
+        <p>Two 1000 mL beakers for larger batches.</p>
+        <ul>
+          <li>SKU: FSEP30-L</li>
+          <li>Makes up to 54 oz</li>
+        </ul>
+        <a class="kit-link" href="/fs-ep30-kit-2-x-1000-ml-beakers-liposomal-vitamin-c">View kit</a>
+      </div>
+      <div class="kit-card">
+        <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/products/419/images/1021/LiposomalP30SEKit-v2__91852__17068.1752246193.1280.1280__72799.1761817628.386.513.jpg?c=1" alt="Liposomal P30SE kit">
+        <h3>Liposomal P30SE Kit</h3>
+        <p>High power kit for efficient encapsulation.</p>
+        <ul>
+          <li>SKU: FSP30SE-L</li>
+          <li>Makes up to 54 oz</li>
+        </ul>
+        <a class="kit-link" href="/fs-p30se-kit-hi-power-2-x-1000-ml-beakers-liposomal-vitamin-c/">View kit</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="kit-section">
+    <h2>Resources</h2>
+    <ul class="kit-resources">
+      <li><a href="https://tovatech.com/blog/25925/ultrasonic-cleaner-blogs/maintain-firearms-ultrasonic-cleaner">Gun cleaning with ultrasonic kits</a></li>
+      <li><a href="https://tovatech.com/blog/19915/ultrasonic-cleaner-blogs/ultrasonic-cleaners-for-diy-liposomal-vitamin-c">DIY liposomal vitamin C guide</a></li>
+      <li><a href="/contact-us/">Talk to an ultrasonic specialist</a></li>
+    </ul>
+  </section>
+
+  {{> components/category/cta-section bgColor="#0f6cbf" heading="Need help choosing a kit?" description="Tell us your application and batch size. We will point you to the right kit and accessories." ctaText="Contact us" ctaLink="/contact-us/"}}
+</div>
