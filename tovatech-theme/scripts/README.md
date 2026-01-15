@@ -32,6 +32,68 @@ node scripts/bc-service.js patch-product 428 '{"price": 5999}'
 node scripts/bc-service.js patch-category 127 '{"page_title": "New Title"}'
 ```
 
+### check-pages-seo.js
+
+Check BigCommerce pages for missing SEO fields (page title, meta title, meta description).
+
+```bash
+node scripts/check-pages-seo.js
+node scripts/check-pages-seo.js --out ./exports/pages-missing-seo.json
+node scripts/check-pages-seo.js --include-hidden
+node scripts/check-pages-seo.js --require-page-title
+node scripts/check-pages-seo.js --types page,raw
+node scripts/check-pages-seo.js --include-non-page
+node scripts/check-pages-seo.js --source v3
+node scripts/check-pages-seo.js --source v2
+node scripts/check-pages-seo.js --channel 1785306
+node scripts/check-pages-seo.js --all --include-body
+node scripts/check-pages-seo.js --fail-on-missing
+```
+
+### generate-pages-seo.js
+
+Generate suggested `meta_title` and `meta_description` for pages missing SEO fields.
+
+```bash
+node scripts/generate-pages-seo.js
+node scripts/generate-pages-seo.js --in ./exports/page_seo.json --out ./exports/page_seo.upsert.json
+node scripts/generate-pages-seo.js --channel 1785306
+node scripts/generate-pages-seo.js --include-hidden
+```
+
+### upsert-pages-seo.js
+
+Apply generated SEO fields to v3 content pages.
+
+```bash
+node scripts/upsert-pages-seo.js --dry-run
+node scripts/upsert-pages-seo.js --in ./exports/page_seo.upsert.json
+```
+
+### pages-cli.js
+
+Basic CRUD for BigCommerce pages via API (v2 pages endpoint).
+
+```bash
+node scripts/pages-cli.js list
+node scripts/pages-cli.js get 123
+node scripts/pages-cli.js create ./exports/page-create.json
+node scripts/pages-cli.js update 123 ./exports/page-update.json
+node scripts/pages-cli.js delete 123
+```
+
+### content-pages-cli.js
+
+CRUD for BigCommerce v3 content pages (Page Builder pages).
+
+```bash
+node scripts/content-pages-cli.js list
+node scripts/content-pages-cli.js get 34
+node scripts/content-pages-cli.js create ./exports/content-page-create.json
+node scripts/content-pages-cli.js update 34 ./exports/content-page-update.json
+node scripts/content-pages-cli.js delete 34
+```
+
 ## Security
 
 - `.env` is gitignored and contains secrets - never commit it

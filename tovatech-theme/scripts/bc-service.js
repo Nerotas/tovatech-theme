@@ -189,6 +189,71 @@ async function getAllCategories(limit = 250) {
   return items;
 }
 
+// Fetch all pages with pagination (v2 Content Pages)
+async function getAllPages(limit = 250) {
+  let page = 1;
+  const items = [];
+  while (true) {
+    const resp = await apiRequest("GET", `/v2/pages?page=${page}&limit=${limit}`);
+    if (!Array.isArray(resp) || resp.length === 0) break;
+    items.push(...resp);
+    if (resp.length < limit) break;
+    page += 1;
+  }
+  return items;
+}
+
+// Fetch all content pages (v3) with pagination
+async function getAllContentPages(limit = 250) {
+  let page = 1;
+  const items = [];
+  while (true) {
+    const resp = await apiRequest("GET", `/v3/content/pages?limit=${limit}&page=${page}`);
+    const chunk = resp && resp.data ? resp.data : [];
+    if (!chunk.length) break;
+    items.push(...chunk);
+    const totalPages = resp && resp.meta && resp.meta.pagination ? resp.meta.pagination.total_pages : null;
+    if (!totalPages || page >= totalPages) break;
+    page += 1;
+  }
+  return items;
+}
+
+async function getContentPageById(id) {
+  const resp = await apiRequest("GET", `/v3/content/pages/${id}`);
+  return resp && resp.data ? resp.data : resp;
+}
+
+async function createContentPage(pageData) {
+  const resp = await apiRequest("POST", `/v3/content/pages`, pageData);
+  return resp && resp.data ? resp.data : resp;
+}
+
+async function updateContentPage(id, patch) {
+  const resp = await apiRequest("PUT", `/v3/content/pages/${id}`, patch);
+  return resp && resp.data ? resp.data : resp;
+}
+
+async function deleteContentPage(id) {
+  return apiRequest("DELETE", `/v3/content/pages/${id}`);
+}
+
+async function getPageById(id) {
+  return apiRequest("GET", `/v2/pages/${id}`);
+}
+
+async function createPage(pageData) {
+  return apiRequest("POST", `/v2/pages`, pageData);
+}
+
+async function updatePage(id, patch) {
+  return apiRequest("PUT", `/v2/pages/${id}`, patch);
+}
+
+async function deletePage(id) {
+  return apiRequest("DELETE", `/v2/pages/${id}`);
+}
+
 // Example CLI usage (node scripts/bc-service.js get-sku TVT-025G)
 async function main() {
   const [, , cmd, arg1] = process.argv;
@@ -255,4 +320,14 @@ module.exports = {
   getCategoryTreeIdForChannel,
   getCategoryTreeCategories,
   collectCategoryIdsFromTreeNodes,
+  getAllPages,
+  getPageById,
+  createPage,
+  updatePage,
+  deletePage,
+  getAllContentPages,
+  getContentPageById,
+  createContentPage,
+  updateContentPage,
+  deleteContentPage,
 };
