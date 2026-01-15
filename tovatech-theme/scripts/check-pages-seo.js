@@ -2,7 +2,7 @@
 
 const fs = require("fs");
 const path = require("path");
-const { getAllPages } = require("./bc-service");
+const { getAllPages, getAllContentPages } = require("./bc-service");
 
 function parseArgs() {
   const args = process.argv.slice(2);
@@ -12,6 +12,10 @@ function parseArgs() {
     includeBody: false,
     missingOnly: true,
     failOnMissing: false,
+    requirePageTitle: false,
+    types: ["page"],
+    source: "v3",
+    channelId: null,
   };
 
   for (let i = 0; i < args.length; i += 1) {
@@ -27,6 +31,32 @@ function parseArgs() {
       opts.missingOnly = false;
     } else if (a === "--fail-on-missing") {
       opts.failOnMissing = true;
+    } else if (a === "--require-page-title") {
+      opts.requirePageTitle = true;
+    } else if (a === "--include-non-page") {
+      opts.types = null;
+    } else if (a === "--source") {
+      const raw = args[i + 1];
+      if (raw === "v2" || raw === "v3") {
+        opts.source = raw;
+      }
+      i += 1;
+    } else if (a === "--types") {
+      const raw = args[i + 1];
+      if (raw) {
+        opts.types = raw
+          .split(",")
+          .map((t) => t.trim())
+          .filter(Boolean);
+      }
+      i += 1;
+    } else if (a === "--channel") {
+      const raw = args[i + 1];
+      const idNum = Number(raw);
+      if (Number.isFinite(idNum)) {
+        opts.channelId = idNum;
+      }
+      i += 1;
     }
   }
 
@@ -39,9 +69,15 @@ function normalizeText(v) {
 
 async function main() {
   const opts = parseArgs();
-  const pages = await getAllPages();
+  const pages = opts.source === "v2" ? await getAllPages() : await getAllContentPages();
 
-  const filtered = opts.includeHidden ? pages : pages.filter((p) => p && p.is_visible !== false);
+  const withVisibility = opts.includeHidden ? pages : pages.filter((p) => p && p.is_visible !== false);
+  const withType = opts.types
+    ? withVisibility.filter((p) => p && opts.types.includes(String(p.type || "")))
+    : withVisibility;
+  const filtered = Number.isFinite(opts.channelId)
+    ? withType.filter((p) => Number(p.channel_id) === opts.channelId)
+    : withType;
 
   const results = filtered.map((p) => {
     const metaTitle = normalizeText(p.meta_title);
@@ -50,13 +86,17 @@ async function main() {
     const metaKeywords = normalizeText(p.meta_keywords);
 
     const missing = [];
-    if (!pageTitle) missing.push("page_title");
+    if (opts.requirePageTitle && Object.prototype.hasOwnProperty.call(p, "page_title") && !pageTitle) {
+      missing.push("page_title");
+    }
     if (!metaTitle) missing.push("meta_title");
     if (!metaDescription) missing.push("meta_description");
 
     const base = {
       id: p.id,
+      channel_id: p.channel_id,
       name: p.name,
+      type: p.type,
       url: p.url,
       is_visible: p.is_visible,
       page_title: pageTitle,
