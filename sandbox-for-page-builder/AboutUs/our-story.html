@@ -1,0 +1,346 @@
+<style>
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap");
+.about-page {
+  --ink: #1b2833;
+  --muted: #5a6874;
+  --accent: #c55a2a;
+  --accent-dark: #9d4020;
+  --accent-soft: #f3e7db;
+  --bg: #f6f1e9;
+  --card: #ffffff;
+  --line: #e2d7c6;
+  font-family: "Space Grotesk", "Trebuchet MS", sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+  padding: 24px;
+  border-radius: 24px;
+  box-shadow: 0 10px 30px rgba(27, 40, 51, 0.08);
+}
+.about-page a {
+  color: var(--accent-dark);
+  text-decoration: none;
+}
+.about-page a:hover {
+  text-decoration: underline;
+}
+.about-page h1,
+.about-page h2,
+.about-page h3 {
+  font-family: "Source Serif 4", "Times New Roman", serif;
+  margin-top: 0;
+}
+.about-hero {
+  display: grid;
+  gap: 24px;
+  padding: 28px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #f7efe6 0%, #f2f6f9 45%, #efe8dd 100%);
+  border: 1px solid var(--line);
+}
+@media (min-width: 900px) {
+  .about-hero {
+    grid-template-columns: 1.1fr 0.9fr;
+    align-items: center;
+  }
+}
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  font-size: 0.72rem;
+  color: var(--muted);
+  margin: 0 0 10px;
+}
+.lead {
+  font-size: 1.05rem;
+  color: var(--muted);
+  margin: 0 0 18px;
+}
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 18px;
+  border-radius: 999px;
+  border: 1px solid var(--accent-dark);
+  font-weight: 600;
+  text-decoration: none;
+}
+.btn.primary {
+  background: var(--accent-dark);
+  color: #fff;
+}
+.btn.ghost {
+  background: transparent;
+  color: var(--accent-dark);
+}
+.hero-media {
+  border-radius: 18px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: var(--card);
+  box-shadow: 0 10px 18px rgba(27, 40, 51, 0.08);
+}
+.hero-media img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.about-story {
+  display: grid;
+  gap: 20px;
+  margin: 28px 0 18px;
+}
+@media (min-width: 900px) {
+  .about-story {
+    grid-template-columns: 1.2fr 0.8fr;
+  }
+}
+.story-side {
+  display: grid;
+  gap: 16px;
+}
+.story-media {
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: var(--card);
+}
+.story-media img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.founders-grid {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+}
+.founder-card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 12px;
+  text-align: center;
+}
+.founder-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  display: block;
+  margin-bottom: 8px;
+}
+.founder-card h4 {
+  font-family: "Source Serif 4", "Times New Roman", serif;
+  margin: 6px 0 2px;
+  font-size: 1rem;
+}
+.founder-card p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 18px;
+}
+.card ul {
+  margin: 0;
+  padding-left: 18px;
+  color: var(--muted);
+}
+.section-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 1.4rem;
+  margin: 24px 0 12px;
+}
+.section-title::before {
+  content: "";
+  width: 36px;
+  height: 2px;
+  background: var(--accent);
+}
+.products-grid,
+.support-grid {
+  display: grid;
+  gap: 16px;
+}
+@media (min-width: 860px) {
+  .products-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .support-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+.chip-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  border: 1px solid var(--line);
+  font-weight: 600;
+}
+.about-cta {
+  margin-top: 26px;
+  background: #1b2833;
+  color: #f7f2ea;
+  border-radius: 18px;
+  padding: 20px;
+}
+.about-cta h3 {
+  color: #f7f2ea;
+}
+.about-cta p {
+  margin: 8px 0 16px;
+  color: #f0e6dc;
+}
+.about-cta .btn {
+  border-color: #f4c7a0;
+  color: #1b2833;
+  background: #f4c7a0;
+}
+</style>
+
+<div class="about-page">
+  <section class="about-hero">
+    <div>
+      <p class="eyebrow">About Tovatech</p>
+      <h1>Ultrasonic Cleaner and Lab Equipment Specialists</h1>
+      <p class="lead">Founded in 2005 by two Ph.D. chemists, Tovatech delivers ultrasonic cleaning and lab equipment backed by real application expertise.</p>
+      <div class="hero-actions">
+        <a class="btn primary" href="/contact-us/">Talk with an Expert</a>
+        <a class="btn ghost" href="/ultrasonic-cleaners/">Browse Ultrasonic Cleaners</a>
+      </div>
+    </div>
+    <div class="hero-media">
+      <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/tovatech_hero_v1.jpeg" alt="Tovatech ultrasonic cleaning and lab equipment">
+    </div>
+  </section>
+
+  <section class="about-story">
+    <div class="card">
+      <h2>Our Story</h2>
+      <p>Tovatech was established by two Ph.D. chemists, Dr. Rachel Kohn and Dr. Robert Sandor, in July 2005 as a distributor of laboratory instruments. Our mission was to serve the scientific community with our technical expertise, ensuring that each customer was offered the product that best solved their specific problem.</p>
+      <p>Tovatech initially targeted the needs of the chemical and pharmaceutical research communities. Our early products were innovative chromatography and spectrometry systems and accessories. Over time we have shifted our focus to equipment that addresses a much broader market.</p>
+    </div>
+    <div class="story-side">
+      <div class="story-media">
+        <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/hero_lab_applications_ultrasonic.jpg" alt="Laboratory ultrasonic cleaning applications">
+      </div>
+      <div class="card">
+        <h3>Quick Facts</h3>
+        <ul>
+          <li>Founded in 2005 by two Ph.D. chemists</li>
+          <li>Focused on ultrasonic cleaners, balances, moisture analyzers, scientific refrigeration, and digital flow meters</li>
+          <li>Plano, TX warehouse with most orders shipping in 1-3 business days</li>
+          <li>Manufacturer warranties typically 2-3 years parts and labor</li>
+          <li>Returns accepted for products that can be sold as new</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Our Founders</h3>
+        <div class="founders-grid">
+          <div class="founder-card">
+            <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/dr-rachel-kohn-tovatech-300x225-square.jpeg" alt="Dr. Rachel Kohn, co-founder of Tovatech">
+            <h4>Dr. Rachel Kohn</h4>
+            <p>Co-Founder, Ph.D. Chemist</p>
+          </div>
+          <div class="founder-card">
+            <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/dr-robert-sandor-tovatech.jpeg" alt="Dr. Robert Sandor, co-founder of Tovatech">
+            <h4>Dr. Robert Sandor</h4>
+            <p>Co-Founder, Ph.D. Chemist</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <h2 class="section-title">Products We Carry</h2>
+  <div class="products-grid">
+    <div class="card">
+      <h3>Ultrasonic Cleaners</h3>
+      <p>Benchtop and industrial systems for precision cleaning and process control.</p>
+    </div>
+    <div class="card">
+      <h3>Precision Balances</h3>
+      <p>Analytical, lab, and industrial balances with reliable accuracy.</p>
+    </div>
+    <div class="card">
+      <h3>Moisture Analyzers</h3>
+      <p>Rapid moisture measurement for production and QA workflows.</p>
+    </div>
+    <div class="card">
+      <h3>Scientific Refrigeration</h3>
+      <p>Lab refrigerators and freezers for controlled storage environments.</p>
+    </div>
+    <div class="card">
+      <h3>Digital Flow Meters</h3>
+      <p>Liquid flow measurement systems for precise process monitoring.</p>
+    </div>
+  </div>
+
+  <h2 class="section-title">Industries Served</h2>
+  <p>Research, manufacturing, and maintenance teams across:</p>
+  <div class="chip-row">
+    <span class="chip">Academia and government</span>
+    <span class="chip">Life sciences and medical</span>
+    <span class="chip">Dental and veterinary</span>
+    <span class="chip">Medical device and pharma</span>
+    <span class="chip">Petrochemical and energy</span>
+    <span class="chip">Contract engineering</span>
+    <span class="chip">Geological engineering</span>
+    <span class="chip">Automotive and aviation</span>
+    <span class="chip">Environmental and analytical labs</span>
+    <span class="chip">Food, beverage, flavor, fragrance</span>
+    <span class="chip">Electronics</span>
+    <span class="chip">Chemicals and plastics</span>
+  </div>
+
+  <h2 class="section-title">Sales and Product Support</h2>
+  <div class="support-grid">
+    <div class="card">
+      <h3>Application Guidance</h3>
+      <p>Our team is readily available during business hours. We help before and after purchase, and it is easy to reach an expert by email, chat, or phone.</p>
+    </div>
+    <div class="card">
+      <h3>Brands We Represent</h3>
+      <p>We work with top manufacturers across every product line, including:</p>
+      <p>
+        <a href="https://tovatech.com/ultrasonic-cleaners/about-elma-ultrasonic">Elma Ultrasonic Cleaners</a>,
+        <a href="https://tovatech.com/lab-refrigerators">Corepoint Scientific Refrigerators</a>,
+        <a href="https://tovatech.com/digital-scales">Kern Scales</a>,
+        <a href="https://tovatech.com/microscopes-refractometers">Optical Equipment</a>,
+        <a href="https://tovatech.com/moisture-analyzers">Torbal Moisture Analyzers</a>.
+      </p>
+    </div>
+    <div class="card">
+      <h3>Resources</h3>
+      <p>Browse our blog section for <a href="https://tovatech.com/blog/28122/ultrasonic-cleaner-blogs/solvent-ultrasonic-cleaning-helps-porvair-filtration-meet-customer-specs">case studies</a> and <a href="https://tovatech.com/blog/1287/ultrasonic-cleaner-blogs/boost-efficiency-with-auto-ultrasonic-cleaner">customer testimonials</a>.</p>
+    </div>
+    <div class="card">
+      <h3>Shipping, Warranties, Returns</h3>
+      <p>Most products ship from our Plano, TX warehouse within 1-3 business days. All products carry the manufacturer full warranty, typically 2-3 years parts and labor. We accept returns of all products that can be sold as new.</p>
+    </div>
+  </div>
+
+  <div class="about-cta">
+    <h3>Talk with a product specialist</h3>
+    <p>Tell us about your application and we will help match the right equipment, accessories, and process recommendations.</p>
+    <a class="btn" href="/contact-us/">Contact Us</a>
+  </div>
+</div>

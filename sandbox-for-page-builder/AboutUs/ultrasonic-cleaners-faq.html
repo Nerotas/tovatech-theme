@@ -1,0 +1,724 @@
+<div class="tova-faq-page">
+  <style>
+    @import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap");
+    .tova-faq-page {
+      --ink: #1b2833;
+      --muted: #5a6874;
+      --accent: #c55a2a;
+      --accent-dark: #9d4020;
+      --bg: #f6f1e9;
+      --card: #ffffff;
+      --line: #e2d7c6;
+      font-family: "Space Grotesk", "Trebuchet MS", sans-serif;
+      color: var(--ink);
+      background: var(--bg);
+      padding: 24px;
+      border-radius: 24px;
+      box-shadow: 0 10px 30px rgba(27, 40, 51, 0.08);
+    }
+    .tova-faq-page a {
+      color: var(--accent-dark);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+    .tova-faq-page a:hover {
+      color: var(--accent);
+    }
+    .tova-faq-hero {
+      display: grid;
+      gap: 20px;
+      padding: 28px;
+      border-radius: 20px;
+      background: linear-gradient(135deg, #f7efe6 0%, #f2f6f9 45%, #efe8dd 100%);
+      border: 1px solid var(--line);
+    }
+    @media (min-width: 900px) {
+      .tova-faq-hero {
+        grid-template-columns: 1.3fr 0.7fr;
+        align-items: center;
+      }
+    }
+    .tova-faq-eyebrow {
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      font-size: 0.72rem;
+      color: var(--muted);
+      margin: 0 0 8px;
+    }
+    .tova-faq-hero h1 {
+      font-family: "Source Serif 4", "Times New Roman", serif;
+      font-size: 2rem;
+      margin: 0 0 12px;
+    }
+    .tova-faq-lead {
+      font-size: 1.05rem;
+      color: var(--muted);
+      margin: 0 0 12px;
+    }
+    .tova-faq-note {
+      color: var(--muted);
+      margin: 0;
+    }
+    .tova-faq-card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 18px;
+      box-shadow: 0 10px 18px rgba(27, 40, 51, 0.08);
+    }
+    .tova-faq-card h3 {
+      font-family: "Source Serif 4", "Times New Roman", serif;
+      margin-top: 0;
+    }
+    .tova-faq-topics {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 16px;
+    }
+    .tova-faq-topic {
+      display: inline-flex;
+      align-items: center;
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: #f3e7db;
+      border: 1px solid var(--line);
+      font-weight: 600;
+      text-decoration: none;
+      color: var(--ink);
+    }
+    .tova-faq-topic:hover {
+      border-color: var(--accent);
+      color: var(--accent-dark);
+    }
+    .tova-faq-section {
+      margin-top: 26px;
+      scroll-margin-top: 110px;
+    }
+    .tova-faq-section h2 {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-family: "Source Serif 4", "Times New Roman", serif;
+      font-size: 1.5rem;
+      margin: 0 0 14px;
+    }
+    .tova-faq-section h2::before {
+      content: "";
+      width: 36px;
+      height: 2px;
+      background: var(--accent);
+    }
+    .tova-faq-list {
+      display: grid;
+      gap: 12px;
+    }
+    .tova-faq-item {
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+      padding: 4px 16px;
+      box-shadow: 0 10px 18px rgba(27, 40, 51, 0.06);
+    }
+    .tova-faq-item summary {
+      cursor: pointer;
+      list-style: none;
+      font-weight: 600;
+      padding: 12px 0;
+      position: relative;
+    }
+    .tova-faq-item summary::-webkit-details-marker {
+      display: none;
+    }
+    .tova-faq-item summary::marker {
+      content: "";
+    }
+    .tova-faq-item summary::after {
+      content: "+";
+      position: absolute;
+      right: 0;
+      top: 12px;
+      font-weight: 700;
+      color: var(--accent-dark);
+    }
+    .tova-faq-item[open] summary::after {
+      content: "-";
+    }
+    .tova-faq-answer {
+      padding: 0 0 16px;
+      color: var(--muted);
+    }
+    .tova-faq-answer h3 {
+      font-size: 1rem;
+      margin: 16px 0 8px;
+      color: var(--ink);
+    }
+    .tova-faq-answer p {
+      margin: 0 0 12px;
+    }
+    .tova-faq-answer ul,
+    .tova-faq-answer ol {
+      padding-left: 20px;
+      margin: 0 0 12px;
+    }
+    .tova-faq-answer img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+    .tova-faq-figure {
+      margin: 12px 0;
+      text-align: center;
+    }
+    .tova-faq-figure figcaption {
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin-top: 6px;
+    }
+    .tova-faq-video {
+      position: relative;
+      padding-top: 56.25%;
+      margin: 12px 0;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      background: #000;
+    }
+    .tova-faq-video iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+    }
+  </style>
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How does an ultrasonic cleaner work and what is cavitation?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "<p>An ultrasonic cleaner has three main components: liquid-filled tank, transducers bonded to the tank bottom, and a generator that sends electrical energy to the transducers. Electrical energy causes the transducers to vibrate, and this in turn causes the tank bottom to vibrate up and down. When the tank bottom goes up, the liquid in contact with the bottom surface is compressed, and when the tank bottom goes down, the liquid in contact with the bottom surface expands. Compressed liquid has positive pressure; expanded liquid has negative pressure. Waves of positive and negative pressure continuously travel upwards through the liquid away from the vibrating surface. When these waves occur at high frequency and intensity, the stress on the liquid causes it to crack and form small voids. The voids, or bubbles, are filled with either vacuum or vapor from the surrounding liquid. The formation of these bubbles is called cavitation.</p>\n          <p>As the sound waves travel through the liquid an area of negative pressure is replaced with an area of positive pressure or compression. The cavitation bubbles oscillate and grow with each passing wave until they become unstable. The pressure surrounding the bubbles causes them to violently collapse or \"implode\". The energy released by this collapse is focused on a very small area. The pressure and temperature in the region of the implosion are extraordinarily high, but last only an instant. The imploding bubble shoots out a jet on a microscopic scale.</p>\n          <p>These images capture a microscopic cavitation bubble as it implodes and shoots out a jet.</p>\n          <figure class=\"tova-faq-figure\">\n            <img src=\"https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/Photomicrograph-of-an-imploding-cavitation-bubble.jpg\" alt=\"Photomicrograph of an imploding cavitation bubble\" width=\"300\" height=\"70\">\n            <figcaption>Photomicrograph of an imploding cavitation bubble</figcaption>\n          </figure>\n          <p>The extremely high energy released by millions of cavitation bubble implosions is what accomplishes ultrasonic cleaning of nearby solid surfaces.</p>"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What size tank do I need?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "<p>Two points to keep in mind. Tank size and basket size. Basket dimensions are smaller than tank dimensions. Determine the dimensions of the largest parts you will be cleaning and select equipment with a <em>basket size</em> that accommodates those parts. For example, the 4.7 gallon <a href=\"/elmasonic-select-180-ultrasonic-cleaner/\" target=\"_blank\" rel=\"noopener\">Elmasonic Select 180</a> has tank dimensions 12.9 x 11.8 x 7.9 inches deep with basket dimensions 11 x 9.8 x 4.5 inches deep. Caution: separate, do NOT stack parts in the basket for optimal cleaning results.</p>"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I choose the optimum ultrasonic cleaner frequency?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "<p>Here are some suggested frequencies.</p>\n          <ul>\n            <li>25 kHz for the removal of coarse and tenacious adhesive contaminants and for pre-cleaning of robust surfaces such as stainless steel and cast iron</li>\n            <li>35-45 kHz is the standard frequency range for most cleaning jobs and for cleaning tasks in the laboratory and sanitary sector</li>\n            <li>80-130 kHz is used for the finest cleaning jobs and for the cleaning of highly sensitive surfaces such as micro electronics, precision optics, and polished aluminum</li>\n          </ul>\n          <p>For more details please check our post on <a href=\"https://tovatech.com/ultrasonic-cleaners/how-do-ultrasonic-cleaners-work\" target=\"_blank\" rel=\"noopener\">how ultrasonic cleaners work</a>.</p>"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is sweep?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "<p>Ultrasound at a fixed frequency creates fields of high and relatively low ultrasonic intensity, which can yield uneven cleaning results. Sweep is the term used to describe a continuous slight modulation of the ultrasonic frequency. This produces a more uniform distribution of the cavitation process and delivers better performance in the cleaning bath.</p>"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is pulse?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "<p>The pulse mode provides brief spikes in power to remove stubborn contaminants or for mixing and sample prep.</p>"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is degassing?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "<p>A freshly filled ultrasonic tank contains air, as exemplified by bubbles observed when placing an item in water. If not removed through degassing, the dissolved gas will diffuse into the cavitation bubbles, which dampens the intensity of their implosion and reduces cleaning effectiveness.</p>\n          <p>To ensure optimal cleaning, the tank should be filled with cleaning solution, heated to the final operating temperature, and run in degas mode before starting the cleaning process.</p>\n          <p>In degas mode, the ultrasonic cleaner alternates between on and off cycles. During the \"on\" cycle gas bubbles form and coalesce; during the \"off\" cycle the bubbles rise to the surface and burst. Degassing usually takes about 10 minutes.</p>\n          <p>If the ultrasonic cleaning unit lacks a degas mode, it can still be degassed by operating the ultrasonic power for about 15-20 minutes. An experienced user will discern a change in the sound produced by the unit when the liquid has been fully degassed.</p>\n          <p>If the solution has been degassed, but allowed to cool to ambient temperature overnight, it should be degassed briefly (e.g., 2-5 minutes) before the next cleaning session.</p>\n          <div class=\"tova-faq-video\">\n            <iframe title=\"Degassing ultrasonic tank video\" src=\"https://www.youtube.com/embed/Wifs4zDvZVE?si=EeIeV4qHWnmNg4-U\" allowfullscreen></iframe>\n          </div>"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is Eco Mode?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "<p>The Eco Mode, a feature of the <a href=\"https://tovatech.com/ultrasonic-cleaners/elmasonic-select-ultrasonic-cleaner\" target=\"_blank\" rel=\"noopener\">Elmasonic Select series</a>, is selected for gentle cleaning and a quieter operation, achieving a lower intensity cleaning cycle with sweep frequency.</p>"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is Dynamic Mode?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "<p>The dynamic mode optimizes cleaning results by automatically combining the sweep mode for uniform cleaning with the pulse mode that removes stubborn contaminants. It is a feature found in the <a href=\"https://tovatech.com/ultrasonic-cleaners/elmasonic-select-ultrasonic-cleaner\" target=\"_blank\" rel=\"noopener\">Elmasonic Select</a>, <a href=\"https://tovatech.com/ultrasonic-cleaners/elma-xtra-tt\" target=\"_blank\" rel=\"noopener\">Elmasonic xtra TT</a>, and <a href=\"https://tovatech.com/ultrasonic-cleaners/xtra-st-ulrasonic-cleaners\" target=\"_blank\" rel=\"noopener\">Elmasonic xtra ST</a> ultrasonic cleaners.</p>"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is oscillation?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "<p>Oscillation, also called agitation, is precisely controlling the up-and-down movement (+/- 2 cm) of cleaning baskets to maximize the efficacy of the cavitation process. Precision is critical because if movement is more severe it will in effect reduce or even eliminate the cavitation action. Oscillation is offered as a Move option on the <a href=\"https://tovatech.com/ultrasonic-cleaners/xtra-st-ulrasonic-cleaners\" target=\"_blank\" rel=\"noopener\">Elmasonic xtra ST</a> industrial ultrasonic cleaners.</p>"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What liquids can I put in the tank?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "<p>At the very minimum water and a few drops of dishwashing liquid. Best cleaning results are obtained when using an ultrasonic cleaning solution formulated for the cleaning tasks at hand. These are offered as biodegradable concentrates with instructions on dilution and cleaning temperatures. Do not fill the tank with flammable solvent unless the unit is designated as explosion proof. For more details see our post on <a href=\"https://tovatech.com/blog/25879/ultrasonic-cleaner/selecting-ultrasonic-cleaning-solutions\" target=\"_blank\" rel=\"noopener\">cleaning solution selection tips</a>.</p>"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I know what ultrasonic cleaning solution to use?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "<p>Most ultrasonic cleaning solutions marketed today are biodegradable, are shipped as concentrates and are formulated as: acidic, neutral, or alkaline.</p>\n          <ul>\n            <li>Acidic solutions are used to remove rust and mineral deposits from ferrous metals, but not for light alloys susceptible to corrosion.</li>\n            <li>A mildly alkaline ultrasonic cleaning solution is suitable for removing oil, grease, dust, soot and other organic compounds on glass, plastic, ceramic, rubber, iron and non-ferrous metals. Mildly alkaline detergents containing enzymes are used to remove blood and tissue from medical instruments.</li>\n            <li>An ammonia-containing alkaline solution cleans laboratory appliances, work pieces and jewelry made of glass, ceramic and precious metals. It also brightens jewelry and non-ferrous metals.</li>\n            <li>Strongly alkaline (caustic) solutions are used to strip burned on plastic residues from metal injection molds.</li>\n            <li>Very delicate materials made of plastic, glass, metals and rubber call for a neutral solution to remove impurities such as dust, grease, pigments and other organic compounds.</li>\n            <li>Nonflammable semi aqueous organic microemulsions are used to strip paint, coatings, adhesives, grease, and shellac from metal surfaces. These formulations may be either acidic or neutral and are not classed as biodegradable.</li>\n            <li>Nitric, sulfuric, formic, or hydrofluoric acid should only be used when an acid-resistant <a href=\"/acid-resistant-tub-for-100-120-tank-sizes/\" target=\"_blank\" rel=\"noopener\">plastic tub</a> is placed in the tank to protect the stainless steel. These solutions are not biodegradable and must be disposed of properly.</li>\n          </ul>\n          <p>Our post on <a href=\"https://tovatech.com/blog/25879/ultrasonic-cleaner/selecting-ultrasonic-cleaning-solutions\">ultrasonic cleaner solution selection tips</a> provides added detail.</p>"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can cold cleaning solutions be used in an ultrasonic tank?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "<p>Yes but care must be taken to avoid condensation that can damage transducers.</p>"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is it necessary to use DI water for cleaning with ultrasound?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "<p>Before you set up the cleaning process it's important to define \"clean\". DI water is used when a spot-free surface is required after cleaning. In most cases it is adequate to clean with a cleaning agent dissolved in tap water and rinse with DI water to remove residues. (Also, see answer below about water containing chlorides.)</p>"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I put flammable media in an ultrasonic bath?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "<p>There are two reasons that manufacturers of ultrasonic cleaners do not allow use of flammable solvents in the tank.</p>\n          <p>Although a new ultrasonic tank is in perfect condition, over a period of years the tank will become worn from cavitation erosion. In the long run, the tank can develop a pinhole in the bottom surface. If this occurs, the solvent could drip directly on the transducers and high-power generator. Such an event is an explosion hazard. This potential risk can be mitigated by placing the solvent in a secondary container which in turn is submerged in a water-filled tank.</p>\n          <p>Treating a solvent-filled tank with ultrasound will produce flammable vapor. Contact of the vapor cloud with a spark from the generator could result in fire or explosion. This risk is not mitigated by using a secondary container as described above unless the container is relatively small, covered, and used in a well-ventilated area.</p>\n          <p>Explosion proof ultrasonic cleaners eliminate these risks. An explosion proof ultrasonic cleaner cannot ignite the solvent or solvent vapor. However, explosion proof ultrasonic cleaners are not closed systems and will release flammable solvent vapor into the air during operation. They must be used either in a fume hood or in an area suitably equipped for hazardous vapor. Check our post on <a href=\"https://tovatech.com/blog/26061/ultrasonic-cleaner/ultrasonic-cleaners-flammable-solvents\">cleaning with flammable solvents</a> for more information.</p>"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What temperature should I use for cleaning?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "<p>Keep in mind that ultrasonic cavitation increases bath temperature. Heated solutions are best for highly contaminated greasy parts. Suggested cleaning solution temperatures are recommended by manufacturers. For example, the recommended cleaning temperature range for widely used degreaser <a href=\"/elma-tec-clean-a4-degreaser-02-5l/\" target=\"_blank\" rel=\"noopener\">Elma tec clean A4</a> is 50-80 deg C (122-176 deg F). For removal of blood and biological tissue from used medical instruments, the bath temperature should be under 40 deg C to prevent blood hardening; no heating should be used at all.</p>"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long should I clean my parts?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "<p>Cleaning cycle time depends on the number of parts being cleaned, the extent of contamination, and how you define \"clean.\" Cleaning baskets allow you to safely remove parts from the bath for inspection but be aware they will be hot. With experience you'll be able to set cleaning cycle length on the ultrasonic cleaner timer. Limit wear and tear by cleaning for the shortest time that does the job.</p>"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need to use a basket?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "<p>The short answer is yes. Baskets are designed to suspend parts at the proper level above the bottom of the tank and also prevent damage to the tank. Large parts cleaned in industrial-sized tanks can be suspended in the cleaning solution. Check our <a href=\"https://tovatech.com/learning-center/ultrasonic-cleaner\" target=\"_blank\" rel=\"noopener\">ultrasonic cleaner video</a> for more information.</p>"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need any type of protective equipment when using my ultrasonic cleaner?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "<p>While \"ultrasonic\" is generally defined as sound above the hearing range, ultrasonic cleaners do make noise due to the vibration of the equipment. Low-frequency (25-45 kHz) cycles are noisier than higher frequency cycles. For long-term exposure options are available: hearing protectors, <a href=\"/accessories/lids/?page=1\" target=\"_blank\" rel=\"noopener\">lids</a> (that also reduce cleaning solution evaporation) and placing the unit in a <a href=\"/mutebox-ml/\" target=\"_blank\" rel=\"noopener\">noise protection box</a>. Some models have an option of <a href=\"/accessories/lids/?page=2\" target=\"_blank\" rel=\"noopener\">a hinged insulated lid</a> to further reduce noise.</p>"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What factors affect ultrasonic cleaning effectiveness?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "<p>In addition to the correct ultrasonic frequency, cleaning solution chemistry, temperature, cleaning cycles (sweep, pulse, degassing, time...) and bath maintenance we suggest this: remove gross contaminants first, disassemble complex components, separate parts in the basket, inspect and reposition if necessary. The user manual provides information on effective operation, and running a performance validation will indicate your unit is operating properly or needs attention.</p>"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need to cover the tank during ultrasonic operation?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "<p>You don't need to but covers perform important functions. They reduce cleaning solution evaporation and they reduce noise. <a href=\"/cover-elmasonic-30-40\" target=\"_blank\" rel=\"noopener\">Covers on some models</a> can be inverted after the cleaning cycle, serving as trays allowing solution to drain back into the tank.</p>"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is it safe to put my hand in the ultrasonic bath during operation?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "<p>Absolutely no! Chances are the solution will be hot, but more importantly cavitation will pass through your skin and act on your blood stream.</p>"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How can I check if my ultrasonic tank is working properly?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "<p>It's a good idea to run a performance check on your ultrasonic cleaner from time to time. This is especially important if you are cleaning medical instruments and must meet CDC standards. But optimum performance is also important in any cleaning operation to help assure thoroughness and improve throughput.</p>\n          <h3>Inspection of the ultrasonic power with a wattmeter</h3>\n          <p>It's advisable to periodically determine the electrical power consumption of your device. The amount of electrical power input provides indirect evidence that the ultrasonic device is operational. The breakdown of transducer elements often leads to a significant decline of electrical power input, so a decline would reliably indicate a malfunction of the device.</p>\n          <p>However, the converse conclusion, that the device is functioning properly if the electrical power input is in the correct range, is not valid. Monitoring the input power should be used to detect major defects of the device. The primary advantage of this test is the end user can easily conduct this procedure with a simple wattmeter at low cost.</p>\n          <p>Here's how to proceed:</p>\n          <ol>\n            <li>Connect a standard wattmeter between the ultrasonic cleaner and the electrical outlet.</li>\n            <li>Fill the ultrasonic tank about 2/3 full with water and add some cleaning solution.</li>\n            <li>Switch on the ultrasound (do not turn on the heater!).</li>\n            <li>Compare the measured value on the wattmeter to the value indicated in the operating instructions. The deviation should not exceed +/- 15%.</li>\n            <li>Keep a record of measured values.</li>\n          </ol>\n          <p>Even if there is a deviation of power exceeding the given tolerance of +/- 15% the ultrasonic unit might still operate with sufficient power for the cleaning job at hand. In this case the cleaning results must be inspected more thoroughly.</p>\n          <h3>Inspection of the ultrasonic power with the aluminum foil test</h3>\n          <p>In addition to checking the power consumption, we recommend checking the power output with the aluminum foil test. This test is also quite simple for an end user to perform, but the results are not as easy to interpret. Carry out the test with a new unit and repeat it regularly under the same conditions to compare the results.</p>\n          <p>Follow this procedure:</p>\n          <ol>\n            <li>Place a support such as a wire or strip of masking tape lengthwise across the top of the tank. This will be used to support the foil.</li>\n            <li>Fill an ultrasonic tank with water to the fill line or at least 2/3 full. Add cleaning solution.</li>\n            <li>Degas the bath by running the unit for at least 10 minutes.</li>\n            <li>Cut a piece of standard household aluminum foil (not heavy duty foil) to fit inside the tank vertically. Fold the foil over the support (or adhere it to the tape) such that it does not touch the bottom or sides of the tank.</li>\n            <li>If the tank is large, this test should be performed with several pieces of foil to evaluate several areas (e.g. one in the center and two on the sides).</li>\n            <li>Switch on the ultrasound (to maximum power if adjustable) and operate the unit for 1 minute.</li>\n            <li>There should be visible dimpling or pinprick-like marks on the foil. If the foil remains smooth and shiny, the ultrasonic unit is not functioning properly.</li>\n            <li>Dry the foil and store it in a transparent sleeve for comparison with foil tests performed at later dates. Mark the sleeve with the model and serial number of the unit tested.</li>\n          </ol>\n          <p>The aluminum foil test described above is the easiest and most popular method for testing an ultrasonic cleaner. This method, along with other alternatives, is described in our post on <a href=\"https://tovatech.com/blog/2296/ultrasonic-cleaner/validate-performance-of-an-ultrasonic-cleaner\">ultrasonic cleaner performance validation</a>.</p>"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can chlorides contained in tap water, in cleaning media or in deposits on items being cleaned damage the ultrasonic tank?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "<p>Yes under certain conditions. The potential for damage is increased when using cleaning media with pH values in the acid range. If tap water contains chlorides, we recommend using cleaning chemicals in the alkaline range. If the cleaning job requires an acid cleaner use distilled water instead of tap water.</p>"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How often should I change the cleaning solution?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "<p>The lifetime of the solution depends primarily on how much soil is being removed from parts. Soils removed during ultrasonic cleaning cycles either rise to the surface or are suspended in the solution. Hard contaminants settle to the tank bottom and unless removed will cause damage. Solution replacement is signaled when cleaning efficiency drops off. Drain the tank and dispose of spent solution according to local regulations, and take the time to clean the tank following user manual instructions. Check the section \"where contaminants go\" in our post on <a href=\"https://tovatech.com/ultrasonic-cleaners/how-do-ultrasonic-cleaners-work\" target=\"_blank\" rel=\"noopener\">how ultrasonic cleaners work</a>.</p>"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How should I maintain my ultrasonic cleaner?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "<p>Detailed maintenance instructions are provided in the user manual. For day-to-day operation be certain that your tank is properly filled with cleaning solution - designated by the fill line when parts are in the basket. Avoid overfilling and under filling. Continually skim off floating contaminants and set them aside. Replace cleaning solutions when efficiency drops off and dispose, along with skimmed off contaminants, following local regulations. Clean the tank to remove settled contaminants but do not scour.</p>"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is it OK to run the heater for a prolonged period without turning on the ultrasonic power?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "<p>Not recommended because the heaters will cause discoloration on tank walls. When the ultrasonic power is operating the solution circulates in the tank to carry heat away.</p>"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is cavitation erosion and why is it important?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "<p>Cavitation erosion is the primary process of wear and tear on an ultrasonic tank. The intense energy from collapsing cavitation bubbles repeatedly impacts the tank floor. This effect is typically most noticeable where the transducers are bonded to the tank. The constant bombardment from cavitation can lead to discoloration, pitting, thinning and eventually cracking of the tank floor.</p>\n          <p><img class=\"size-full wp-image-29201 aligncenter\" src=\"https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/cavitation-erosion.png\" alt=\"Cavitation erosion\" width=\"266\" height=\"176\"></p>\n          <p>This image shows heavy cavitation erosion around the transducer system.</p>\n          <p>Although high quality ultrasonic cleaners are manufactured with special cavitation resistant stainless steel, long-term erosion cannot be completely eliminated.</p>\n          <p>Cavitation erosion may be accelerated by the following unfavorable factors:</p>\n          <ul>\n            <li>Abrasive particles removed during cleaning are allowed to remain on the tank floor. As the bottom of the tank vibrates during operation these particles can have the effect of tiny drills which can damage the floor of the ultrasonic tank.</li>\n            <li>Use of low pH acidic cleaning agents in the presence of halides such as chlorides or bromides. These chemicals create aggressive acids which may damage the stainless steel.</li>\n            <li>Use of concentrated alkaline solutions at elevated temperatures (&gt; 60 deg C) may damage stainless steel.</li>\n            <li>Placing items to be cleaned or cleaning containers directly on the tank floor.</li>\n            <li>Level of cleaning liquid is too low.</li>\n          </ul>\n          <p>Tank lifetime is maximized by:</p>\n          <ul>\n            <li>Keeping the tank bottom free of solid particles</li>\n            <li>Using cleaning solutions that will not damage stainless steel</li>\n            <li>Using appropriate accessories to keep soiled parts off the bottom of the tank</li>\n            <li>Maintaining the liquid level in the tank at least 2/3 full</li>\n            <li>Routinely utilizing the shortest run time and lowest ultrasonic power level that will accomplish the task at hand.</li>\n          </ul>"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How can I avoid or remove discoloration in an ultrasonic tank?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "<p>Discoloration, also called furring, can result when highly calciferous water contacts hot surfaces and usually occurs around the heating elements. It can be prevented by using ultrasound to circulate the bath during the heating cycle to minimize hot spots. Furring can be removed fairly easily and gently with standard citric or phosphoric decalcifiers. Never use an abrasive cleaner on tank surfaces. We cover this in our post on <a href=\"https://tovatech.com/blog/21983/ultrasonic-cleaner/ultrasonic-cleaner-tank-discoloration\" target=\"_blank\" rel=\"noopener\">tank discoloration</a>.</p>"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I replace transducers on my cleaning tank?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "<p>Because this is a complex operation, we recommend that repairing or replacing transducers be done by a qualified technician in a service center.</p>"
+      }
+    }
+  ]
+}
+  </script>
+
+  <section class="tova-faq-hero">
+    <div>
+      <p class="tova-faq-eyebrow">Ultrasonic Cleaning</p>
+      <h1>Ultrasonic Cleaning FAQs</h1>
+      <p class="tova-faq-lead">We've collected a list of ultrasonic cleaning FAQs and provided answers below. Our goal is to cover the fundamental questions about ultrasonic cleaning.</p>
+      <p class="tova-faq-note">Still have questions? Call or chat with us for an unbiased answer.</p>
+      <div class="tova-faq-topics">
+        <a class="tova-faq-topic" href="#faq-selecting">Selecting</a>
+        <a class="tova-faq-topic" href="#faq-using">Using</a>
+        <a class="tova-faq-topic" href="#faq-maintaining">Maintaining</a>
+      </div>
+    </div>
+    <div class="tova-faq-card">
+      <h3>Need help choosing a system?</h3>
+      <p>Share your part size, soils, and throughput. We'll recommend the right tank size, frequency, accessories, and cleaning chemistry.</p>
+      <p><a href="/contact-us/">Contact our applications team</a></p>
+    </div>
+  </section>
+
+  <section id="faq-selecting" class="tova-faq-section">
+    <h2>Questions About Selecting</h2>
+    <div class="tova-faq-list">
+      <details class="tova-faq-item">
+        <summary>How does an ultrasonic cleaner work and what is cavitation?</summary>
+        <div class="tova-faq-answer">
+          <p>An ultrasonic cleaner has three main components: liquid-filled tank, transducers bonded to the tank bottom, and a generator that sends electrical energy to the transducers. Electrical energy causes the transducers to vibrate, and this in turn causes the tank bottom to vibrate up and down. When the tank bottom goes up, the liquid in contact with the bottom surface is compressed, and when the tank bottom goes down, the liquid in contact with the bottom surface expands. Compressed liquid has positive pressure; expanded liquid has negative pressure. Waves of positive and negative pressure continuously travel upwards through the liquid away from the vibrating surface. When these waves occur at high frequency and intensity, the stress on the liquid causes it to crack and form small voids. The voids, or bubbles, are filled with either vacuum or vapor from the surrounding liquid. The formation of these bubbles is called cavitation.</p>
+          <p>As the sound waves travel through the liquid an area of negative pressure is replaced with an area of positive pressure or compression. The cavitation bubbles oscillate and grow with each passing wave until they become unstable. The pressure surrounding the bubbles causes them to violently collapse or "implode". The energy released by this collapse is focused on a very small area. The pressure and temperature in the region of the implosion are extraordinarily high, but last only an instant. The imploding bubble shoots out a jet on a microscopic scale.</p>
+          <p>These images capture a microscopic cavitation bubble as it implodes and shoots out a jet.</p>
+          <figure class="tova-faq-figure">
+            <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/Photomicrograph-of-an-imploding-cavitation-bubble.jpg" alt="Photomicrograph of an imploding cavitation bubble" width="300" height="70">
+            <figcaption>Photomicrograph of an imploding cavitation bubble</figcaption>
+          </figure>
+          <p>The extremely high energy released by millions of cavitation bubble implosions is what accomplishes ultrasonic cleaning of nearby solid surfaces.</p>
+        </div>
+      </details>
+      <details class="tova-faq-item">
+        <summary>What size tank do I need?</summary>
+        <div class="tova-faq-answer">
+          <p>Two points to keep in mind. Tank size and basket size. Basket dimensions are smaller than tank dimensions. Determine the dimensions of the largest parts you will be cleaning and select equipment with a <em>basket size</em> that accommodates those parts. For example, the 4.7 gallon <a href="/elmasonic-select-180-ultrasonic-cleaner/" target="_blank" rel="noopener">Elmasonic Select 180</a> has tank dimensions 12.9 x 11.8 x 7.9 inches deep with basket dimensions 11 x 9.8 x 4.5 inches deep. Caution: separate, do NOT stack parts in the basket for optimal cleaning results.</p>
+        </div>
+      </details>
+      <details class="tova-faq-item">
+        <summary>How do I choose the optimum ultrasonic cleaner frequency?</summary>
+        <div class="tova-faq-answer">
+          <p>Here are some suggested frequencies.</p>
+          <ul>
+            <li>25 kHz for the removal of coarse and tenacious adhesive contaminants and for pre-cleaning of robust surfaces such as stainless steel and cast iron</li>
+            <li>35-45 kHz is the standard frequency range for most cleaning jobs and for cleaning tasks in the laboratory and sanitary sector</li>
+            <li>80-130 kHz is used for the finest cleaning jobs and for the cleaning of highly sensitive surfaces such as micro electronics, precision optics, and polished aluminum</li>
+          </ul>
+          <p>For more details please check our post on <a href="https://tovatech.com/ultrasonic-cleaners/how-do-ultrasonic-cleaners-work" target="_blank" rel="noopener">how ultrasonic cleaners work</a>.</p>
+        </div>
+      </details>
+      <details class="tova-faq-item">
+        <summary>What is sweep?</summary>
+        <div class="tova-faq-answer">
+          <p>Ultrasound at a fixed frequency creates fields of high and relatively low ultrasonic intensity, which can yield uneven cleaning results. Sweep is the term used to describe a continuous slight modulation of the ultrasonic frequency. This produces a more uniform distribution of the cavitation process and delivers better performance in the cleaning bath.</p>
+        </div>
+      </details>
+      <details class="tova-faq-item">
+        <summary>What is pulse?</summary>
+        <div class="tova-faq-answer">
+          <p>The pulse mode provides brief spikes in power to remove stubborn contaminants or for mixing and sample prep.</p>
+        </div>
+      </details>
+      <details class="tova-faq-item">
+        <summary>What is degassing?</summary>
+        <div class="tova-faq-answer">
+          <p>A freshly filled ultrasonic tank contains air, as exemplified by bubbles observed when placing an item in water. If not removed through degassing, the dissolved gas will diffuse into the cavitation bubbles, which dampens the intensity of their implosion and reduces cleaning effectiveness.</p>
+          <p>To ensure optimal cleaning, the tank should be filled with cleaning solution, heated to the final operating temperature, and run in degas mode before starting the cleaning process.</p>
+          <p>In degas mode, the ultrasonic cleaner alternates between on and off cycles. During the "on" cycle gas bubbles form and coalesce; during the "off" cycle the bubbles rise to the surface and burst. Degassing usually takes about 10 minutes.</p>
+          <p>If the ultrasonic cleaning unit lacks a degas mode, it can still be degassed by operating the ultrasonic power for about 15-20 minutes. An experienced user will discern a change in the sound produced by the unit when the liquid has been fully degassed.</p>
+          <p>If the solution has been degassed, but allowed to cool to ambient temperature overnight, it should be degassed briefly (e.g., 2-5 minutes) before the next cleaning session.</p>
+          <div class="tova-faq-video">
+            <iframe title="Degassing ultrasonic tank video" src="https://www.youtube.com/embed/Wifs4zDvZVE?si=EeIeV4qHWnmNg4-U" allowfullscreen></iframe>
+          </div>
+        </div>
+      </details>
+      <details class="tova-faq-item">
+        <summary>What is Eco Mode?</summary>
+        <div class="tova-faq-answer">
+          <p>The Eco Mode, a feature of the <a href="https://tovatech.com/ultrasonic-cleaners/elmasonic-select-ultrasonic-cleaner" target="_blank" rel="noopener">Elmasonic Select series</a>, is selected for gentle cleaning and a quieter operation, achieving a lower intensity cleaning cycle with sweep frequency.</p>
+        </div>
+      </details>
+      <details class="tova-faq-item">
+        <summary>What is Dynamic Mode?</summary>
+        <div class="tova-faq-answer">
+          <p>The dynamic mode optimizes cleaning results by automatically combining the sweep mode for uniform cleaning with the pulse mode that removes stubborn contaminants. It is a feature found in the <a href="https://tovatech.com/ultrasonic-cleaners/elmasonic-select-ultrasonic-cleaner" target="_blank" rel="noopener">Elmasonic Select</a>, <a href="https://tovatech.com/ultrasonic-cleaners/elma-xtra-tt" target="_blank" rel="noopener">Elmasonic xtra TT</a>, and <a href="https://tovatech.com/ultrasonic-cleaners/xtra-st-ulrasonic-cleaners" target="_blank" rel="noopener">Elmasonic xtra ST</a> ultrasonic cleaners.</p>
+        </div>
+      </details>
+      <details class="tova-faq-item">
+        <summary>What is oscillation?</summary>
+        <div class="tova-faq-answer">
+          <p>Oscillation, also called agitation, is precisely controlling the up-and-down movement (+/- 2 cm) of cleaning baskets to maximize the efficacy of the cavitation process. Precision is critical because if movement is more severe it will in effect reduce or even eliminate the cavitation action. Oscillation is offered as a Move option on the <a href="https://tovatech.com/ultrasonic-cleaners/xtra-st-ulrasonic-cleaners" target="_blank" rel="noopener">Elmasonic xtra ST</a> industrial ultrasonic cleaners.</p>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <section id="faq-using" class="tova-faq-section">
+    <h2>Questions About Using</h2>
+    <div class="tova-faq-list">
+      <details class="tova-faq-item">
+        <summary>What liquids can I put in the tank?</summary>
+        <div class="tova-faq-answer">
+          <p>At the very minimum water and a few drops of dishwashing liquid. Best cleaning results are obtained when using an ultrasonic cleaning solution formulated for the cleaning tasks at hand. These are offered as biodegradable concentrates with instructions on dilution and cleaning temperatures. Do not fill the tank with flammable solvent unless the unit is designated as explosion proof. For more details see our post on <a href="https://tovatech.com/blog/25879/ultrasonic-cleaner/selecting-ultrasonic-cleaning-solutions" target="_blank" rel="noopener">cleaning solution selection tips</a>.</p>
+        </div>
+      </details>
+      <details class="tova-faq-item">
+        <summary>How do I know what ultrasonic cleaning solution to use?</summary>
+        <div class="tova-faq-answer">
+          <p>Most ultrasonic cleaning solutions marketed today are biodegradable, are shipped as concentrates and are formulated as: acidic, neutral, or alkaline.</p>
+          <ul>
+            <li>Acidic solutions are used to remove rust and mineral deposits from ferrous metals, but not for light alloys susceptible to corrosion.</li>
+            <li>A mildly alkaline ultrasonic cleaning solution is suitable for removing oil, grease, dust, soot and other organic compounds on glass, plastic, ceramic, rubber, iron and non-ferrous metals. Mildly alkaline detergents containing enzymes are used to remove blood and tissue from medical instruments.</li>
+            <li>An ammonia-containing alkaline solution cleans laboratory appliances, work pieces and jewelry made of glass, ceramic and precious metals. It also brightens jewelry and non-ferrous metals.</li>
+            <li>Strongly alkaline (caustic) solutions are used to strip burned on plastic residues from metal injection molds.</li>
+            <li>Very delicate materials made of plastic, glass, metals and rubber call for a neutral solution to remove impurities such as dust, grease, pigments and other organic compounds.</li>
+            <li>Nonflammable semi aqueous organic microemulsions are used to strip paint, coatings, adhesives, grease, and shellac from metal surfaces. These formulations may be either acidic or neutral and are not classed as biodegradable.</li>
+            <li>Nitric, sulfuric, formic, or hydrofluoric acid should only be used when an acid-resistant <a href="/acid-resistant-tub-for-100-120-tank-sizes/" target="_blank" rel="noopener">plastic tub</a> is placed in the tank to protect the stainless steel. These solutions are not biodegradable and must be disposed of properly.</li>
+          </ul>
+          <p>Our post on <a href="https://tovatech.com/blog/25879/ultrasonic-cleaner/selecting-ultrasonic-cleaning-solutions">ultrasonic cleaner solution selection tips</a> provides added detail.</p>
+        </div>
+      </details>
+      <details class="tova-faq-item">
+        <summary>Can cold cleaning solutions be used in an ultrasonic tank?</summary>
+        <div class="tova-faq-answer">
+          <p>Yes but care must be taken to avoid condensation that can damage transducers.</p>
+        </div>
+      </details>
+      <details class="tova-faq-item">
+        <summary>Is it necessary to use DI water for cleaning with ultrasound?</summary>
+        <div class="tova-faq-answer">
+          <p>Before you set up the cleaning process it's important to define "clean". DI water is used when a spot-free surface is required after cleaning. In most cases it is adequate to clean with a cleaning agent dissolved in tap water and rinse with DI water to remove residues. (Also, see answer below about water containing chlorides.)</p>
+        </div>
+      </details>
+      <details class="tova-faq-item">
+        <summary>Can I put flammable media in an ultrasonic bath?</summary>
+        <div class="tova-faq-answer">
+          <p>There are two reasons that manufacturers of ultrasonic cleaners do not allow use of flammable solvents in the tank.</p>
+          <p>Although a new ultrasonic tank is in perfect condition, over a period of years the tank will become worn from cavitation erosion. In the long run, the tank can develop a pinhole in the bottom surface. If this occurs, the solvent could drip directly on the transducers and high-power generator. Such an event is an explosion hazard. This potential risk can be mitigated by placing the solvent in a secondary container which in turn is submerged in a water-filled tank.</p>
+          <p>Treating a solvent-filled tank with ultrasound will produce flammable vapor. Contact of the vapor cloud with a spark from the generator could result in fire or explosion. This risk is not mitigated by using a secondary container as described above unless the container is relatively small, covered, and used in a well-ventilated area.</p>
+          <p>Explosion proof ultrasonic cleaners eliminate these risks. An explosion proof ultrasonic cleaner cannot ignite the solvent or solvent vapor. However, explosion proof ultrasonic cleaners are not closed systems and will release flammable solvent vapor into the air during operation. They must be used either in a fume hood or in an area suitably equipped for hazardous vapor. Check our post on <a href="https://tovatech.com/blog/26061/ultrasonic-cleaner/ultrasonic-cleaners-flammable-solvents">cleaning with flammable solvents</a> for more information.</p>
+        </div>
+      </details>
+      <details class="tova-faq-item">
+        <summary>What temperature should I use for cleaning?</summary>
+        <div class="tova-faq-answer">
+          <p>Keep in mind that ultrasonic cavitation increases bath temperature. Heated solutions are best for highly contaminated greasy parts. Suggested cleaning solution temperatures are recommended by manufacturers. For example, the recommended cleaning temperature range for widely used degreaser <a href="/elma-tec-clean-a4-degreaser-02-5l/" target="_blank" rel="noopener">Elma tec clean A4</a> is 50-80 deg C (122-176 deg F). For removal of blood and biological tissue from used medical instruments, the bath temperature should be under 40 deg C to prevent blood hardening; no heating should be used at all.</p>
+        </div>
+      </details>
+      <details class="tova-faq-item">
+        <summary>How long should I clean my parts?</summary>
+        <div class="tova-faq-answer">
+          <p>Cleaning cycle time depends on the number of parts being cleaned, the extent of contamination, and how you define "clean." Cleaning baskets allow you to safely remove parts from the bath for inspection but be aware they will be hot. With experience you'll be able to set cleaning cycle length on the ultrasonic cleaner timer. Limit wear and tear by cleaning for the shortest time that does the job.</p>
+        </div>
+      </details>
+      <details class="tova-faq-item">
+        <summary>Do I need to use a basket?</summary>
+        <div class="tova-faq-answer">
+          <p>The short answer is yes. Baskets are designed to suspend parts at the proper level above the bottom of the tank and also prevent damage to the tank. Large parts cleaned in industrial-sized tanks can be suspended in the cleaning solution. Check our <a href="https://tovatech.com/learning-center/ultrasonic-cleaner" target="_blank" rel="noopener">ultrasonic cleaner video</a> for more information.</p>
+        </div>
+      </details>
+      <details class="tova-faq-item">
+        <summary>Do I need any type of protective equipment when using my ultrasonic cleaner?</summary>
+        <div class="tova-faq-answer">
+          <p>While "ultrasonic" is generally defined as sound above the hearing range, ultrasonic cleaners do make noise due to the vibration of the equipment. Low-frequency (25-45 kHz) cycles are noisier than higher frequency cycles. For long-term exposure options are available: hearing protectors, <a href="/accessories/lids/?page=1" target="_blank" rel="noopener">lids</a> (that also reduce cleaning solution evaporation) and placing the unit in a <a href="/mutebox-ml/" target="_blank" rel="noopener">noise protection box</a>. Some models have an option of <a href="/accessories/lids/?page=2" target="_blank" rel="noopener">a hinged insulated lid</a> to further reduce noise.</p>
+        </div>
+      </details>
+      <details class="tova-faq-item">
+        <summary>What factors affect ultrasonic cleaning effectiveness?</summary>
+        <div class="tova-faq-answer">
+          <p>In addition to the correct ultrasonic frequency, cleaning solution chemistry, temperature, cleaning cycles (sweep, pulse, degassing, time...) and bath maintenance we suggest this: remove gross contaminants first, disassemble complex components, separate parts in the basket, inspect and reposition if necessary. The user manual provides information on effective operation, and running a performance validation will indicate your unit is operating properly or needs attention.</p>
+        </div>
+      </details>
+      <details class="tova-faq-item">
+        <summary>Do I need to cover the tank during ultrasonic operation?</summary>
+        <div class="tova-faq-answer">
+          <p>You don't need to but covers perform important functions. They reduce cleaning solution evaporation and they reduce noise. <a href="/cover-elmasonic-30-40" target="_blank" rel="noopener">Covers on some models</a> can be inverted after the cleaning cycle, serving as trays allowing solution to drain back into the tank.</p>
+        </div>
+      </details>
+      <details class="tova-faq-item">
+        <summary>Is it safe to put my hand in the ultrasonic bath during operation?</summary>
+        <div class="tova-faq-answer">
+          <p>Absolutely no! Chances are the solution will be hot, but more importantly cavitation will pass through your skin and act on your blood stream.</p>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <section id="faq-maintaining" class="tova-faq-section">
+    <h2>Questions About Maintaining</h2>
+    <div class="tova-faq-list">
+      <details class="tova-faq-item">
+        <summary>How can I check if my ultrasonic tank is working properly?</summary>
+        <div class="tova-faq-answer">
+          <p>It's a good idea to run a performance check on your ultrasonic cleaner from time to time. This is especially important if you are cleaning medical instruments and must meet CDC standards. But optimum performance is also important in any cleaning operation to help assure thoroughness and improve throughput.</p>
+          <h3>Inspection of the ultrasonic power with a wattmeter</h3>
+          <p>It's advisable to periodically determine the electrical power consumption of your device. The amount of electrical power input provides indirect evidence that the ultrasonic device is operational. The breakdown of transducer elements often leads to a significant decline of electrical power input, so a decline would reliably indicate a malfunction of the device.</p>
+          <p>However, the converse conclusion, that the device is functioning properly if the electrical power input is in the correct range, is not valid. Monitoring the input power should be used to detect major defects of the device. The primary advantage of this test is the end user can easily conduct this procedure with a simple wattmeter at low cost.</p>
+          <p>Here's how to proceed:</p>
+          <ol>
+            <li>Connect a standard wattmeter between the ultrasonic cleaner and the electrical outlet.</li>
+            <li>Fill the ultrasonic tank about 2/3 full with water and add some cleaning solution.</li>
+            <li>Switch on the ultrasound (do not turn on the heater!).</li>
+            <li>Compare the measured value on the wattmeter to the value indicated in the operating instructions. The deviation should not exceed +/- 15%.</li>
+            <li>Keep a record of measured values.</li>
+          </ol>
+          <p>Even if there is a deviation of power exceeding the given tolerance of +/- 15% the ultrasonic unit might still operate with sufficient power for the cleaning job at hand. In this case the cleaning results must be inspected more thoroughly.</p>
+          <h3>Inspection of the ultrasonic power with the aluminum foil test</h3>
+          <p>In addition to checking the power consumption, we recommend checking the power output with the aluminum foil test. This test is also quite simple for an end user to perform, but the results are not as easy to interpret. Carry out the test with a new unit and repeat it regularly under the same conditions to compare the results.</p>
+          <p>Follow this procedure:</p>
+          <ol>
+            <li>Place a support such as a wire or strip of masking tape lengthwise across the top of the tank. This will be used to support the foil.</li>
+            <li>Fill an ultrasonic tank with water to the fill line or at least 2/3 full. Add cleaning solution.</li>
+            <li>Degas the bath by running the unit for at least 10 minutes.</li>
+            <li>Cut a piece of standard household aluminum foil (not heavy duty foil) to fit inside the tank vertically. Fold the foil over the support (or adhere it to the tape) such that it does not touch the bottom or sides of the tank.</li>
+            <li>If the tank is large, this test should be performed with several pieces of foil to evaluate several areas (e.g. one in the center and two on the sides).</li>
+            <li>Switch on the ultrasound (to maximum power if adjustable) and operate the unit for 1 minute.</li>
+            <li>There should be visible dimpling or pinprick-like marks on the foil. If the foil remains smooth and shiny, the ultrasonic unit is not functioning properly.</li>
+            <li>Dry the foil and store it in a transparent sleeve for comparison with foil tests performed at later dates. Mark the sleeve with the model and serial number of the unit tested.</li>
+          </ol>
+          <p>The aluminum foil test described above is the easiest and most popular method for testing an ultrasonic cleaner. This method, along with other alternatives, is described in our post on <a href="https://tovatech.com/blog/2296/ultrasonic-cleaner/validate-performance-of-an-ultrasonic-cleaner">ultrasonic cleaner performance validation</a>.</p>
+        </div>
+      </details>
+      <details class="tova-faq-item">
+        <summary>Can chlorides contained in tap water, in cleaning media or in deposits on items being cleaned damage the ultrasonic tank?</summary>
+        <div class="tova-faq-answer">
+          <p>Yes under certain conditions. The potential for damage is increased when using cleaning media with pH values in the acid range. If tap water contains chlorides, we recommend using cleaning chemicals in the alkaline range. If the cleaning job requires an acid cleaner use distilled water instead of tap water.</p>
+        </div>
+      </details>
+      <details class="tova-faq-item">
+        <summary>How often should I change the cleaning solution?</summary>
+        <div class="tova-faq-answer">
+          <p>The lifetime of the solution depends primarily on how much soil is being removed from parts. Soils removed during ultrasonic cleaning cycles either rise to the surface or are suspended in the solution. Hard contaminants settle to the tank bottom and unless removed will cause damage. Solution replacement is signaled when cleaning efficiency drops off. Drain the tank and dispose of spent solution according to local regulations, and take the time to clean the tank following user manual instructions. Check the section "where contaminants go" in our post on <a href="https://tovatech.com/ultrasonic-cleaners/how-do-ultrasonic-cleaners-work" target="_blank" rel="noopener">how ultrasonic cleaners work</a>.</p>
+        </div>
+      </details>
+      <details class="tova-faq-item">
+        <summary>How should I maintain my ultrasonic cleaner?</summary>
+        <div class="tova-faq-answer">
+          <p>Detailed maintenance instructions are provided in the user manual. For day-to-day operation be certain that your tank is properly filled with cleaning solution - designated by the fill line when parts are in the basket. Avoid overfilling and under filling. Continually skim off floating contaminants and set them aside. Replace cleaning solutions when efficiency drops off and dispose, along with skimmed off contaminants, following local regulations. Clean the tank to remove settled contaminants but do not scour.</p>
+        </div>
+      </details>
+      <details class="tova-faq-item">
+        <summary>Is it OK to run the heater for a prolonged period without turning on the ultrasonic power?</summary>
+        <div class="tova-faq-answer">
+          <p>Not recommended because the heaters will cause discoloration on tank walls. When the ultrasonic power is operating the solution circulates in the tank to carry heat away.</p>
+        </div>
+      </details>
+      <details class="tova-faq-item">
+        <summary>What is cavitation erosion and why is it important?</summary>
+        <div class="tova-faq-answer">
+          <p>Cavitation erosion is the primary process of wear and tear on an ultrasonic tank. The intense energy from collapsing cavitation bubbles repeatedly impacts the tank floor. This effect is typically most noticeable where the transducers are bonded to the tank. The constant bombardment from cavitation can lead to discoloration, pitting, thinning and eventually cracking of the tank floor.</p>
+          <p><img class="size-full wp-image-29201 aligncenter" src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/cavitation-erosion.png" alt="Cavitation erosion" width="266" height="176"></p>
+          <p>This image shows heavy cavitation erosion around the transducer system.</p>
+          <p>Although high quality ultrasonic cleaners are manufactured with special cavitation resistant stainless steel, long-term erosion cannot be completely eliminated.</p>
+          <p>Cavitation erosion may be accelerated by the following unfavorable factors:</p>
+          <ul>
+            <li>Abrasive particles removed during cleaning are allowed to remain on the tank floor. As the bottom of the tank vibrates during operation these particles can have the effect of tiny drills which can damage the floor of the ultrasonic tank.</li>
+            <li>Use of low pH acidic cleaning agents in the presence of halides such as chlorides or bromides. These chemicals create aggressive acids which may damage the stainless steel.</li>
+            <li>Use of concentrated alkaline solutions at elevated temperatures (&gt; 60 deg C) may damage stainless steel.</li>
+            <li>Placing items to be cleaned or cleaning containers directly on the tank floor.</li>
+            <li>Level of cleaning liquid is too low.</li>
+          </ul>
+          <p>Tank lifetime is maximized by:</p>
+          <ul>
+            <li>Keeping the tank bottom free of solid particles</li>
+            <li>Using cleaning solutions that will not damage stainless steel</li>
+            <li>Using appropriate accessories to keep soiled parts off the bottom of the tank</li>
+            <li>Maintaining the liquid level in the tank at least 2/3 full</li>
+            <li>Routinely utilizing the shortest run time and lowest ultrasonic power level that will accomplish the task at hand.</li>
+          </ul>
+        </div>
+      </details>
+      <details class="tova-faq-item">
+        <summary>How can I avoid or remove discoloration in an ultrasonic tank?</summary>
+        <div class="tova-faq-answer">
+          <p>Discoloration, also called furring, can result when highly calciferous water contacts hot surfaces and usually occurs around the heating elements. It can be prevented by using ultrasound to circulate the bath during the heating cycle to minimize hot spots. Furring can be removed fairly easily and gently with standard citric or phosphoric decalcifiers. Never use an abrasive cleaner on tank surfaces. We cover this in our post on <a href="https://tovatech.com/blog/21983/ultrasonic-cleaner/ultrasonic-cleaner-tank-discoloration" target="_blank" rel="noopener">tank discoloration</a>.</p>
+        </div>
+      </details>
+      <details class="tova-faq-item">
+        <summary>Can I replace transducers on my cleaning tank?</summary>
+        <div class="tova-faq-answer">
+          <p>Because this is a complex operation, we recommend that repairing or replacing transducers be done by a qualified technician in a service center.</p>
+        </div>
+      </details>
+    </div>
+  </section>
+</div>
