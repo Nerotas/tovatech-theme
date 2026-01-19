@@ -2518,11 +2518,22 @@ table.cart {
 
 .page.blog .blog-thumbnail {
   margin: 0;
+  width: 100%;
+  max-width: 390px;
+  aspect-ratio: 39 / 25;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
 }
 
 .page.blog .blog-thumbnail img {
-  margin-bottom: 0;
-  margin-top: 0;
+  margin: 0;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 100%;
+  display: block;
 }
 
 .page.blog .blog-title a {
@@ -2651,6 +2662,115 @@ table.cart {
 
 .blog-post-container .blog .tags a:hover {
   color: stencilColor("color-primary");
+}
+
+.blog-post-container {
+  max-width: 900px;
+  padding: 0 20px;
+}
+
+.blog-post-container .blog-post-figure {
+  margin: 0 0 24px;
+}
+
+.blog-post-container .blog-thumbnail img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0;
+}
+
+.blog-post-container .blog-header,
+.blog-post-container .blog-post-body,
+.blog-post-container .blog-title,
+.blog-post-container .blog-date,
+.blog-post-container .blog-author {
+  text-align: left;
+}
+
+.blog-post-container .blog-title {
+  font-size: 32px;
+  line-height: 1.2;
+  margin-bottom: 6px;
+}
+
+@media (max-width: 700px) {
+  .blog-post-container .blog-title {
+    font-size: 26px;
+  }
+}
+
+.blog-post-container .blog-date,
+.blog-post-container .blog-author {
+  font-size: 14px;
+  margin-bottom: 1.25rem;
+}
+
+.blog-post-container .blog-post {
+  font-size: 16px;
+  line-height: 1.75;
+}
+
+.blog-post-container .blog-post p {
+  margin: 0 0 1.1rem;
+}
+
+.blog-post-container .blog-post strong,
+.blog-post-container .blog-post b {
+  color: stencilColor("color-primary");
+}
+
+.blog-post-container .blog-post h2,
+.blog-post-container .blog-post .wp-block-heading {
+  font-size: 1.5rem;
+  margin: 2rem 0 0.75rem;
+}
+
+.blog-post-container .blog-post h3 {
+  font-size: 1.25rem;
+  margin: 1.75rem 0 0.6rem;
+}
+
+.blog-post-container .blog-post h4 {
+  font-size: 1.1rem;
+  margin: 1.5rem 0 0.5rem;
+}
+
+.blog-post-container .blog-post ul,
+.blog-post-container .blog-post ol {
+  margin: 0 0 1.25rem;
+  padding-left: 1.4rem;
+}
+
+.blog-post-container .blog-post li {
+  margin-bottom: 0.6rem;
+}
+
+.blog-post-container .blog-post hr {
+  border: 0;
+  border-top: 1px solid stencilColor("color-textSecondary");
+  margin: 2rem 0;
+  opacity: 0.35;
+}
+
+.blog-post-container .blog-post figure,
+.blog-post-container .blog-post .wp-block-image {
+  margin: 1.6rem 0;
+  text-align: center;
+}
+
+.blog-post-container .blog-post figure img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+}
+
+.blog-post-container .blog-post figcaption,
+.blog-post-container .blog-post .wp-element-caption {
+  margin-top: 0.5rem;
+  font-size: 0.85rem;
+  color: stencilColor("color-textSecondary");
 }
 
 li.socialLinks-item.socialLinks-item--google_plusone {

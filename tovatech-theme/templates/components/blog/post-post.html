@@ -1,9 +1,9 @@
-<article class="blog">
+<article class="blog" aria-labelledby="blog-title-{{post.id}}" aria-describedby="blog-meta-{{post.id}}">
   <header class="blog-header">
       <h2 class="blog-title">
-          <a href="{{post.url}}" data-maxlength="24">{{post.title}}</a>
+          <a href="{{post.url}}" id="blog-title-{{post.id}}">{{post.title}}</a>
       </h2>
-      <p class="blog-date" data-maxlength="55">{{#if post.author}}{{lang 'blog.posted_by' name=post.author}} on {{/if}}{{post.date_published}}</p>
+      <p class="blog-date" id="blog-meta-{{post.id}}" data-maxlength="55">{{#if post.author}}{{lang 'blog.posted_by' name=post.author}} on {{/if}}{{post.date_published}}</p>
   </header>
     <div class="blog-post-figure">
         {{#if post.thumbnail}}
@@ -13,6 +13,7 @@
                     image=post.thumbnail
                     fallback_size=theme_settings.blog_size_post
                     lazyload=theme_settings.lazyload_mode
+                    alt=(default post.thumbnail.alt post.title)
                 }}
             </a>
         </figure>
@@ -26,7 +27,7 @@
             {{else}}
                 {{{post.summary}}}
                 {{#if post.show_read_more}}
-                    &hellip; <a class="read-more" href="{{url}}">read more</a>
+                    &hellip; <a class="read-more" href="{{url}}">read more<span class="u-hiddenVisually"> about {{post.title}}</span></a>
                 {{/if}}
             {{/if}}
         </div>
@@ -34,10 +35,10 @@
 
         {{#if show_tags}}
             {{#if post.tags}}
-                <ul class="tags">
+                <ul class="tags" aria-label="Tags">
                     {{#each post.tags}}
                     <li class="tag">
-                        <a href="{{url}}">#{{name}}</a>
+                        <a href="{{url}}" aria-label="Tag: {{name}}">#{{name}}</a>
                     </li>
                     {{/each}}
                 </ul>

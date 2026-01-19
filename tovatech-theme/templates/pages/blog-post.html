@@ -2,7 +2,11 @@
 
 <div class="blog-post-container">
   {{> components/common/breadcrumbs breadcrumbs=breadcrumbs}}
-  {{> components/blog/post-post post=blog.post show_tags=true}}
+  {{#any blog.post.tags name="tovatech"}}
+    {{> components/blog/post-post post=blog.post show_tags=true}}
+  {{else}}
+    <p class="blog-post-body">This blog post is not available in this channel.</p>
+  {{/any}}
 </div>
 
 {{/partial}}
