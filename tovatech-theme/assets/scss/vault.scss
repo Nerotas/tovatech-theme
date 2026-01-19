@@ -2587,6 +2587,53 @@ table.cart {
   color: stencilColor("color-primary");
 }
 
+.blog-cta {
+  margin: 2.5rem 0 1rem;
+  padding: 1.5rem 2rem;
+  border-radius: 12px;
+  background: #1b2833;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+
+.blog-cta__content {
+  max-width: 620px;
+}
+
+.blog-cta h2 {
+  margin: 0 0 0.5rem;
+  color: #ffffff;
+  font-size: 1.5rem;
+}
+
+.blog-cta p {
+  margin: 0;
+  color: #f0e6dc;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.blog-cta__button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.75rem 1.5rem;
+  border-radius: 999px;
+  background: #f4c7a0;
+  color: #1b2833;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.blog-cta__button:hover {
+  background: #f6d3b2;
+  color: #1b2833;
+}
+
 // BLOG POST
 .blog-post-container {
   max-width: 790px;
@@ -2713,6 +2760,22 @@ table.cart {
 
 .blog-post-container .blog-post p {
   margin: 0 0 1.1rem;
+}
+
+.blog-post-container .blog-cta {
+  margin-top: 2.5rem;
+}
+
+@media (max-width: 800px) {
+  .blog-cta {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .blog-cta__button {
+    width: 100%;
+    text-align: center;
+  }
 }
 
 .blog-post-container .blog-post strong,
