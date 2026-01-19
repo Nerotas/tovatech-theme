@@ -86,30 +86,47 @@
   }
   .tova-lc-grid {
     display: grid;
-    gap: 16px;
+    gap: 1rem;
     margin: 24px 0;
-    align-items: stretch;
   }
   @media (min-width: 860px) {
     .tova-lc-grid {
-      grid-template-columns: repeat(2, 1fr);
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
     }
   }
   .tova-lc-card {
     display: flex;
     flex-direction: column;
-    gap: 10px;
     height: 100%;
     background: var(--card);
     border: 1px solid var(--line);
-    border-radius: 16px;
-    padding: 20px;
-    box-shadow: 0 10px 18px rgba(27, 40, 51, 0.08);
-    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+    border-radius: 8px;
+    overflow: hidden;
+    text-decoration: none;
+    color: inherit;
+    transition: border-color 0.2s ease;
+  }
+  .tova-lc-card-media {
+    background: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.5rem;
+  }
+  .tova-lc-card-media img {
+    width: auto;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    object-fit: contain;
+  }
+  .tova-lc-card-body {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    padding: 1rem;
   }
   .tova-lc-card:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 16px 24px rgba(27, 40, 51, 0.12);
     border-color: var(--accent);
   }
   .tova-lc-card h2 {
@@ -120,29 +137,6 @@
   .tova-lc-card p {
     color: var(--muted);
     margin: 0;
-  }
-  .tova-lc-card-top {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 12px;
-    flex-wrap: wrap;
-    row-gap: 6px;
-  }
-  .tova-lc-pill {
-    display: inline-flex;
-    align-items: center;
-    padding: 6px 12px;
-    border-radius: 999px;
-    background: #f3f7f4;
-    border: 1px solid var(--line);
-    font-weight: 600;
-    font-size: 0.85rem;
-  }
-  .tova-lc-link {
-    font-weight: 600;
-    text-decoration: underline;
-    text-underline-offset: 2px;
   }
   .tova-lc-cta {
     margin-top: 28px;
@@ -204,44 +198,48 @@
 
   <section class="tova-lc-grid" aria-label="Learning center sections">
     <a class="tova-lc-card" href="/learning-center/how-do-ultrasonic-cleaners-work/">
-      <div class="tova-lc-card-top">
-        <span class="tova-lc-pill">Guide</span>
-        <span class="tova-lc-link">Open guide</span>
+      <div class="tova-lc-card-media">
+        <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/Solution-maintenance-is-a-wise-step-for-high-volume-ultrasonic-cleaners1.jpg" alt="How ultrasonic cleaning works diagram">
       </div>
-      <h2>How Ultrasonic Cleaners Work</h2>
-      <p>Start with the fundamentals of cavitation, frequency selection, and why baskets and accessories matter.</p>
+      <div class="tova-lc-card-body">
+        <h2>How Ultrasonic Cleaners Work</h2>
+        <p>Start with the fundamentals of cavitation, frequency selection, and why baskets and accessories matter.</p>
+      </div>
     </a>
 
     <a class="tova-lc-card" href="/learning-center/ultrasonic-cleaners-faq/">
-      <div class="tova-lc-card-top">
-        <span class="tova-lc-pill">FAQ</span>
-        <span class="tova-lc-link">Read FAQs</span>
+      <div class="tova-lc-card-media">
+        <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/Elmasonic_Select_60_controlpanel.jpg" alt="Cavitation erosion on an ultrasonic tank">
       </div>
-      <h2>Ultrasonic Cleaners FAQ</h2>
-      <p>Fast answers to common questions about sizing, solution choice, maintenance, and safety.</p>
+      <div class="tova-lc-card-body">
+        <h2>Ultrasonic Cleaners FAQ</h2>
+        <p>Fast answers to common questions about sizing, solution choice, maintenance, and safety.</p>
+      </div>
     </a>
 
-    <a class="tova-lc-card" href="/learning-center/ultrasonic-cleaner-copy/">
-      <div class="tova-lc-card-top">
-        <span class="tova-lc-pill">Glossary</span>
-        <span class="tova-lc-link">Browse terms</span>
+    <a class="tova-lc-card" href="/learning-center/glossary/">
+      <div class="tova-lc-card-media">
+        <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/group-of-accessories.jpeg" alt="Ultrasonic cleaning cavitation illustration">
       </div>
-      <h2>Glossary</h2>
-      <p>Definitions for terms like cavitation, sweep, degas, and transducers so your team speaks the same language.</p>
+      <div class="tova-lc-card-body">
+        <h2>Glossary</h2>
+        <p>Definitions for terms like cavitation, sweep, degas, and transducers so your team speaks the same language.</p>
+      </div>
     </a>
 
-    <a class="tova-lc-card" href="/learning-center/ultrasonic-cleaner/">
-      <div class="tova-lc-card-top">
-        <span class="tova-lc-pill">Videos</span>
-        <span class="tova-lc-link">Watch videos</span>
+    <a class="tova-lc-card" href="/learning-center/video-tutorials">
+      <div class="tova-lc-card-media">
+        <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/img_elma_in_use.jpg" alt="Ultrasonic cleaning system in use">
       </div>
-      <h2>Video Tutorials</h2>
-      <p>Short, practical lessons on cleaning methods, setup, and troubleshooting for your workflow.</p>
+      <div class="tova-lc-card-body">
+        <h2>Video Tutorials</h2>
+        <p>Short, practical lessons on cleaning methods, setup, and troubleshooting for your workflow.</p>
+      </div>
     </a>
   </section>
 
   <section class="tova-lc-cta">
-    <h2>Have questions about ultrasonic cleaning?</h2>
+    <h2 style="color:#fff">Have questions about ultrasonic cleaning?</h2>
     <p>Tell us about your parts, soils, and throughput, and we will recommend the right equipment, accessories, and resources.</p>
     <a class="tova-lc-button" href="/contact-us/">Contact us</a>
   </section>
