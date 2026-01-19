@@ -1,0 +1,177 @@
+<style>
+  @import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap");
+  .tova-lc-glossary-page {
+    --ink: #1b2833;
+    --muted: #5a6874;
+    --accent: #c55a2a;
+    --accent-dark: #9d4020;
+    --bg: #e6f3ec;
+    --card: #ffffff;
+    --line: #cbe5d7;
+    font-family: "Space Grotesk", "Trebuchet MS", sans-serif;
+    color: var(--ink);
+    background: var(--bg);
+    padding: 28px;
+    border-radius: 24px;
+    box-shadow: 0 10px 30px rgba(27, 40, 51, 0.08);
+  }
+  .tova-lc-glossary-page a {
+    color: var(--accent-dark);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+  .tova-lc-glossary-page a:hover {
+    color: var(--accent);
+  }
+  .tova-lc-hero {
+    display: grid;
+    gap: 20px;
+    padding: 28px;
+    border-radius: 20px;
+    background: linear-gradient(135deg, #eef7f1 0%, #f4fbf7 55%, #e9f2ec 100%);
+    border: 1px solid var(--line);
+  }
+  .tova-lc-eyebrow {
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+    font-size: 0.72rem;
+    color: var(--muted);
+    margin: 0 0 8px;
+  }
+  .tova-lc-hero h1 {
+    font-family: "Source Serif 4", "Times New Roman", serif;
+    font-size: 2.05rem;
+    margin: 0 0 12px;
+  }
+  .tova-lc-lead {
+    font-size: 1.05rem;
+    color: var(--muted);
+    margin: 0;
+    line-height: 1.7;
+  }
+  .tova-lc-glossary-list {
+    display: grid;
+    gap: 16px;
+    margin: 24px 0 0;
+  }
+  @media (min-width: 900px) {
+    .tova-lc-glossary-list {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+  .tova-lc-glossary-item {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 18px;
+    box-shadow: 0 10px 18px rgba(27, 40, 51, 0.08);
+  }
+  .tova-lc-glossary-item h2 {
+    font-family: "Source Serif 4", "Times New Roman", serif;
+    font-size: 1.2rem;
+    margin: 0 0 8px;
+  }
+  .tova-lc-glossary-item p {
+    margin: 0;
+    color: var(--muted);
+    line-height: 1.65;
+  }
+  .tova-lc-cta {
+    margin-top: 28px;
+    background: #1b2833;
+    color: #f7f2ea;
+    border-radius: 18px;
+    padding: 22px;
+  }
+  .tova-lc-cta h2 {
+    font-family: "Source Serif 4", "Times New Roman", serif;
+    margin: 0 0 8px;
+    color: #ffffff;
+  }
+  .tova-lc-cta p {
+    margin: 0 0 14px;
+    color: #f0e6dc;
+  }
+  .tova-lc-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 16px;
+    border-radius: 999px;
+    background: #f4c7a0;
+    color: #1b2833;
+    font-weight: 600;
+    text-decoration: none;
+  }
+  @media (max-width: 720px) {
+    .tova-lc-glossary-page {
+      padding: 18px;
+    }
+    .tova-lc-hero {
+      padding: 20px;
+    }
+  }
+</style>
+
+<div class="tova-lc-glossary-page">
+  <section class="tova-lc-hero">
+    <div>
+      <p class="tova-lc-eyebrow">Learning Center</p>
+      <h1>Ultrasonic Cleaning Glossary Terms</h1>
+      <p class="tova-lc-lead">Understanding the terminology used in ultrasonic cleaning is essential for maximizing the efficiency and effectiveness of your cleaning processes. This glossary provides definitions for key terms related to ultrasonic technology, cleaning solutions, equipment components, and common applications. Whether you're a seasoned professional or new to the field, this resource will help you navigate the language of ultrasonic cleaning and make informed decisions about your cleaning needs.</p>
+    </div>
+  </section>
+
+  <div class="tova-lc-glossary-list">
+    <div class="tova-lc-glossary-item">
+      <h2>Cavitation</h2>
+      <p>Formation of tiny bubbles in a liquid as a result of high-frequency sound waves.</p>
+    </div>
+    <div class="tova-lc-glossary-item">
+      <h2>Degas mode</h2>
+      <p>On/off cycling of ultrasonic power to rapidly remove dissolved gas from a freshly filled bath. If not removed, dissolved gas will inhibit ultrasonic cleaning.</p>
+    </div>
+    <div class="tova-lc-glossary-item">
+      <h2>Dynamic mode</h2>
+      <p>Alternates between Sweep mode and Pulse mode providing the benefits of both modes: uniform high-intensity cleaning.</p>
+    </div>
+    <div class="tova-lc-glossary-item">
+      <h2>Eco mode</h2>
+      <p>Low-intensity Sweep mode for gentle cleaning of delicate objects. Operating in this mode extends the tank lifetime.</p>
+    </div>
+    <div class="tova-lc-glossary-item">
+      <h2>Foil test</h2>
+      <p>A simple qualitative method using aluminum foil to test performance of an ultrasonic cleaner. The foil is suspended in the tank, the ultrasonic power is activated for a short period, and the foil is examined for a ‘pin prick’ pattern.</p>
+    </div>
+    <div class="tova-lc-glossary-item">
+      <h2>Pulse mode</h2>
+      <p>Modulates ultrasonic power to produce intermittent sharp spikes. Operating in this mode increases cleaning and mixing intensity.</p>
+    </div>
+    <div class="tova-lc-glossary-item">
+      <h2>Sweep mode</h2>
+      <p>Continuous small variation of the ultrasonic frequency above and below a central frequency. Sweep enhances the cleaning uniformity within a tank.</p>
+    </div>
+    <div class="tova-lc-glossary-item">
+      <h2>Transducer</h2>
+      <p>A device that converts electrical energy into mechanical energy in the form of sound waves. Electrical energy from a generator causes the transducer to vibrate.</p>
+    </div>
+    <div class="tova-lc-glossary-item">
+      <h2>Ultrasonic frequency</h2>
+      <p>Sound waves in an ultrasonic tank are produced by the rapid vibration of transducers bonded to the tank. The number of vibrations per second is the ultrasonic frequency. Ultrasonic frequency determines the cavitation bubble size. Higher frequency produces smaller bubbles. The amount of energy released by the collapsing bubble is directly related to the bubble size. Smaller bubbles release less energy.</p>
+    </div>
+    <div class="tova-lc-glossary-item">
+      <h2>Ultrasonic power</h2>
+      <p>Ultrasonic power, normally expressed in watts, is the output power of an ultrasonic generator which delivers electrical energy to the transducers. The relationship between ultrasonic power and ultrasonic cleaning intensity is complicated; higher generator output power does not always translate to more powerful cleaning.</p>
+    </div>
+    <div class="tova-lc-glossary-item">
+      <h2>Wier and Spray Bar</h2>
+      <p>A weir is an overflow section built into an ultrasonic tank. A spray bar is a perforated tube that directs a spray of cleaning solution across the surface of the liquid towards the weir. The combination of weir and spray bar removes oil floating on the liquid surface.</p>
+    </div>
+  </div>
+
+  <section class="tova-lc-cta">
+    <h2>Have questions about ultrasonic cleaning?</h2>
+    <p>Tell us about your parts, soils, and throughput, and we will recommend the right equipment, accessories, and resources.</p>
+    <a class="tova-lc-button" href="/contact-us/">Contact us</a>
+  </section>
+</div>
