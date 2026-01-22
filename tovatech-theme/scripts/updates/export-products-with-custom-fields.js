@@ -13,6 +13,11 @@
  *   --csv: latest products-YYYY-MM-DD.csv in tovatech-theme/exports (for header order)
  *   --out: tovatech-theme/exports/products-<today>-with-custom-fields.csv
  *
+ * Output always includes:
+ *   - All default CSV columns
+ *   - All custom field columns
+ *   - image_url and image_url_thumbnail (derived from the first/thumbnail image)
+ *
  * Optional:
  *   --date YYYY-MM-DD (controls the output filename date when --out is not provided)
  */
@@ -152,7 +157,7 @@ function main() {
 
   const products = JSON.parse(fs.readFileSync(jsonPath, 'utf8'));
 
-  const excludeKeys = new Set(['custom_fields', 'images', 'variants']);
+const excludeKeys = new Set(['custom_fields', 'images', 'variants']);
   const baseKeysSet = new Set();
   const customFieldNames = new Set();
 
@@ -187,6 +192,14 @@ function main() {
       headerSet.add(key);
     }
   }
+  // Add image columns for the primary image (if not already present)
+  const imageColumns = ['image_url', 'image_url_thumbnail'];
+  for (const key of imageColumns) {
+    if (!headerSet.has(key)) {
+      headers.push(key);
+      headerSet.add(key);
+    }
+  }
 
   const lines = [];
   lines.push(headers.map(csvEscape).join(','));
@@ -201,9 +214,19 @@ function main() {
       }
     }
 
+    const primaryImage = Array.isArray(p.images) && p.images.length
+      ? (p.images.find((img) => img && img.is_thumbnail) || p.images[0])
+      : null;
+
     const row = headers.map((header) => {
       if (customFieldNames.has(header)) {
         return csvEscape(cfMap.get(header) ?? '');
+      }
+      if (header === 'image_url') {
+        return csvEscape(primaryImage ? primaryImage.url_standard || '' : '');
+      }
+      if (header === 'image_url_thumbnail') {
+        return csvEscape(primaryImage ? primaryImage.url_thumbnail || '' : '');
       }
       return csvEscape(flattenValue(header, p[header]));
     });

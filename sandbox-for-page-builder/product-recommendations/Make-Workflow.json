@@ -1,0 +1,272 @@
+{
+  "name": "Integration Webhooks",
+  "flow": [
+    {
+      "id": 2,
+      "module": "gateway:CustomWebHook",
+      "version": 1,
+      "parameters": {
+        "hook": 1793284,
+        "maxResults": 1
+      },
+      "mapper": {},
+      "metadata": {
+        "designer": {
+          "x": 0,
+          "y": 0
+        },
+        "restore": {
+          "parameters": {
+            "hook": {
+              "data": {
+                "editable": "true"
+              },
+              "label": "ai_advisor"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "hook",
+            "type": "hook:gateway-webhook",
+            "label": "Webhook",
+            "required": true
+          },
+          {
+            "name": "maxResults",
+            "type": "number",
+            "label": "Maximum number of results"
+          }
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "module": "google-sheets:filterRows",
+      "version": 2,
+      "parameters": {
+        "__IMTCONN__": 7102278
+      },
+      "mapper": {
+        "from": "drive",
+        "valueRenderOption": "FORMATTED_VALUE",
+        "dateTimeRenderOption": "FORMATTED_STRING",
+        "limit": "50",
+        "spreadsheetId": "1wYIv5iumjIyrAhvASF23FGMV43M5uNteupwNPfU9Lfs",
+        "sheetId": "Catalog",
+        "includesHeaders": true,
+        "tableFirstRow": "A1:CZ1",
+        "filter": [
+          [
+            {
+              "a": "AG",
+              "o": "text:contain:ci",
+              "b": "{{2.industry}}"
+            }
+          ],
+          [
+            {
+              "a": "AS",
+              "o": "text:contain:ci",
+              "b": "{{2.use_case}}"
+            }
+          ]
+        ],
+        "sortOrder": "asc"
+      },
+      "metadata": {
+        "designer": {
+          "x": 300,
+          "y": 0
+        },
+        "restore": {
+          "parameters": {
+            "__IMTCONN__": {
+              "label": "My Google connection (mrktovatech@gmail.com)",
+              "data": {
+                "scoped": "true",
+                "connection": "google"
+              }
+            }
+          },
+          "expect": {
+            "from": {
+              "label": "Select from My Drive"
+            },
+            "valueRenderOption": {
+              "mode": "chose",
+              "label": "Formatted value"
+            },
+            "dateTimeRenderOption": {
+              "mode": "chose",
+              "label": "Formatted string"
+            },
+            "spreadsheetId": {
+              "mode": "chose",
+              "label": "Tovatech Catalog (AI)"
+            },
+            "sheetId": {
+              "mode": "chose",
+              "label": "Catalog"
+            },
+            "includesHeaders": {
+              "mode": "chose",
+              "label": "Yes"
+            },
+            "tableFirstRow": {
+              "label": "A-CZ"
+            },
+            "orderBy": {
+              "mode": "chose"
+            },
+            "sortOrder": {
+              "mode": "chose",
+              "label": "Ascending"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": 4,
+      "module": "builtin:BasicFeeder",
+      "version": 1,
+      "parameters": {},
+      "mapper": {
+        "array": "{{`3`}}"
+      },
+      "metadata": {
+        "designer": {
+          "x": 600,
+          "y": 0
+        }
+      }
+    },
+    {
+      "id": 5,
+      "module": "util:SetVariable2",
+      "version": 1,
+      "parameters": {},
+      "mapper": {
+        "name": "score",
+        "scope": "roundtrip",
+        "value": "(\n  if(contains(lower(ai_industries); lower(2.industry)); 3; 0) +\n  if(contains(lower(ai_use_cases); lower(2.use_case)); 3; 0) +\n  if(contains(lower(ai_process_goal); lower(2.process_goal)); 2; 0) +\n  if(contains(lower(ai_constraints); lower(2.constraints)); 1; 0) +\n  ifempty(ai_priority; 0)\n)\n"
+      },
+      "metadata": {
+        "designer": {
+          "x": 900,
+          "y": 0
+        }
+      }
+    },
+    {
+      "id": 6,
+      "module": "builtin:BasicAggregator",
+      "version": 1,
+      "parameters": {
+        "feeder": 4
+      },
+      "filter": {
+        "name": "Score Threshold",
+        "conditions": [
+          [
+            {
+              "a": "{{5.score}}",
+              "o": "number:greaterorequal",
+              "b": "5"
+            }
+          ]
+        ]
+      },
+      "mapper": {
+        "sku": "{{3.`2`}}",
+        "name": "{{3.`1`}}",
+        "url": "{{3.`20`}}",
+        "image_url": "{{3.`92`}}",
+        "score": "{{5.score}}"
+      },
+      "metadata": {
+        "designer": {
+          "x": 1200,
+          "y": 0
+        }
+      }
+    },
+    {
+      "id": 7,
+      "module": "openai-gpt-3:CreateCompletion",
+      "version": 1,
+      "parameters": {
+        "__IMTCONN__": 7102958
+      },
+      "mapper": {
+        "select": "chat",
+        "temperature": "0.3",
+        "top_p": "1",
+        "n_completions": "1",
+        "model": "gpt-4o-mini",
+        "max_tokens": "2048",
+        "messages": [
+          {
+            "role": "system",
+            "content": "You are a product advisor. Write concise reasons (1–2 sentences) for each product.\nUse only the provided product data. Do not invent specs.\nReturn JSON only."
+          },
+          {
+            "role": "user",
+            "content": "User needs:\nIndustry: {{2.industry}}\nUse case: {{2.use_case}}\nGoal: {{2.process_goal}}\nConstraints: {{2.constraints}}\nNotes: {{2.notes}}\n\nProducts (array):\n{{toJSON(6.array)}}\n\nReturn JSON in this format:\n{\n  \"results\": [\n    {\n      \"sku\": \"...\",\n      \"name\": \"...\",\n      \"url\": \"...\",\n      \"image_url\": \"...\",\n      \"score\": 0,\n      \"reason\": \"...\"\n    }\n  ]\n}\n"
+          }
+        ],
+        "response_format": "json_object"
+      },
+      "metadata": {
+        "designer": {
+          "x": 1500,
+          "y": 0
+        }
+      }
+    },
+    {
+      "id": 8,
+      "module": "gateway:WebhookRespond",
+      "version": 1,
+      "parameters": {},
+      "mapper": {
+        "status": "200",
+        "body": "{{7.choices[1].message.content}}",
+        "headers": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ]
+      },
+      "metadata": {
+        "designer": {
+          "x": 1800,
+          "y": 0
+        }
+      }
+    }
+  ],
+  "metadata": {
+    "instant": true,
+    "version": 1,
+    "scenario": {
+      "roundtrips": 1,
+      "maxErrors": 3,
+      "autoCommit": true,
+      "autoCommitTriggerLast": true,
+      "sequential": false,
+      "slots": null,
+      "confidential": false,
+      "dataloss": false,
+      "dlq": false,
+      "freshVariables": false
+    },
+    "designer": {
+      "orphans": []
+    },
+    "zone": "us2.make.com",
+    "notes": []
+  }
+}
