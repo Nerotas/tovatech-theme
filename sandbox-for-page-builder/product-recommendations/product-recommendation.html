@@ -212,6 +212,27 @@
             color: rgba(30, 26, 24, 0.7);
         }
 
+        .advisor-results__status {
+            padding: 10px 12px;
+            border-radius: 12px;
+            background: var(--mist);
+            font-size: 13px;
+        }
+
+        .advisor-results__status.is-hidden {
+            display: none;
+        }
+
+        .advisor-results__status.is-loading {
+            background: #fef6ea;
+            color: var(--accent-dark);
+        }
+
+        .advisor-results__status.is-error {
+            background: #fdeeee;
+            color: #7a1b1b;
+        }
+
         .result-card {
             display: grid;
             gap: 14px;
@@ -227,6 +248,13 @@
             background: linear-gradient(130deg, #f1c6aa 0%, #f8e3d5 45%, #f1f6f4 100%);
             position: relative;
             overflow: hidden;
+        }
+
+        .result-card__visual img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
         }
 
         .result-card__visual::after {
@@ -390,6 +418,8 @@
                     <p>Demo results shown. Live results will come from Make + OpenAI.</p>
                 </div>
 
+                <div class="advisor-results__status is-hidden" id="advisorResultsStatus" role="status"></div>
+
                 <div class="advisor-results__list" id="advisorResultsList">
                     <article class="result-card">
                         <div class="result-card__visual" role="img" aria-label="Product image placeholder"></div>
@@ -426,31 +456,88 @@
     (function () {
         var form = document.getElementById("aiAdvisorForm");
         var list = document.getElementById("advisorResultsList");
+        var statusEl = document.getElementById("advisorResultsStatus");
+        var submitButton = form ? form.querySelector("button[type=\"submit\"]") : null;
+
+        var webhookUrl = "https://hook.us2.make.com/urg9ifto9yxeersfinxrhrry4u9blwac";
 
         if (!form || !list) {
             return;
         }
 
-        var sampleResults = [
-            {
-                name: "Q500 Sonicator",
-                url: "#",
-                reason: "Based on your input, this option balances power and control for small batches and sensitive samples.",
-                tags: ["Degassing", "Lab use", "Quiet"]
-            },
-            {
-                name: "Elmasonic P 300",
-                url: "#",
-                reason: "A steady, mid-size system that supports consistent cleaning and temperature stability.",
-                tags: ["Parts cleaning", "Temp control", "Compact"]
-            },
-            {
-                name: "X-Series Bench Unit",
-                url: "#",
-                reason: "Best fit when you want high throughput and a simple, repeatable process.",
-                tags: ["High throughput", "Easy setup", "Reliable"]
+        function escapeHTML(value) {
+            return String(value || "")
+                .replace(/&/g, "&amp;")
+                .replace(/</g, "&lt;")
+                .replace(/>/g, "&gt;")
+                .replace(/\"/g, "&quot;")
+                .replace(/\'/g, "&#39;");
+        }
+
+        function normalizeUrl(value) {
+            if (!value) {
+                return "#";
             }
-        ];
+            if (/^https?:\/\//i.test(value)) {
+                return value;
+            }
+            if (value.charAt(0) === "/") {
+                return window.location.origin + value;
+            }
+            return value;
+        }
+
+        function setStatus(message, variant) {
+            if (!statusEl) {
+                return;
+            }
+            statusEl.className = "advisor-results__status";
+            if (!message) {
+                statusEl.classList.add("is-hidden");
+                statusEl.textContent = "";
+                return;
+            }
+            statusEl.textContent = message;
+            if (variant) {
+                statusEl.classList.add(variant);
+            }
+        }
+
+        function trackEvent(name, data) {
+            if (window.gtag) {
+                window.gtag("event", name, data);
+            }
+            if (window.dataLayer && typeof window.dataLayer.push === "function") {
+                window.dataLayer.push(Object.assign({ event: name }, data));
+            }
+        }
+
+        function renderResults(results, payload) {
+            if (!Array.isArray(results) || results.length === 0) {
+                list.innerHTML = "<div class=\"advisor-followup\">No matches yet. Try adjusting the industry or use case.</div>";
+                return;
+            }
+
+            list.innerHTML = results.map(function (item) {
+                var name = escapeHTML(item.name);
+                var reason = escapeHTML(item.reason);
+                var url = normalizeUrl(item.url);
+                var image = item.image_url ? "<img src=\"" + escapeHTML(item.image_url) + "\" alt=\"" + name + "\" />" : "";
+
+                return (
+                    "<article class=\"result-card\">" +
+                        "<div class=\"result-card__visual\">" + image + "</div>" +
+                        "<h3 class=\"result-card__title\">" + name + "</h3>" +
+                        "<p class=\"result-card__reason\">" + reason + "</p>" +
+                        "<a class=\"result-card__cta\" href=\"" + escapeHTML(url) + "\">View product</a>" +
+                    "</article>"
+                );
+            }).join("") +
+            "<div class=\"advisor-followup\">Results based on: " +
+            "industry " + escapeHTML(payload.industry) + ", " +
+            "use case " + escapeHTML(payload.use_case) + ", " +
+            "goal " + escapeHTML(payload.process_goal) + ".</div>";
+        }
 
         form.addEventListener("submit", function (event) {
             event.preventDefault();
@@ -476,34 +563,61 @@
                     .call(form.querySelectorAll("input[name=\"constraints\"]:checked"))
                     .map(function (input) { return input.value; })
                     .join(", "),
+                advisor_notes_length: (form.notes.value || "").length,
                 advisor_page_url: window.location.href
             };
 
-            if (window.gtag) {
-                window.gtag("event", "advisor_submit", logPayload);
-            } else if (window.dataLayer && typeof window.dataLayer.push === "function") {
-                window.dataLayer.push(Object.assign({ event: "advisor_submit" }, logPayload));
+            trackEvent("advisor_submit", logPayload);
+
+            setStatus("Matching products...", "is-loading");
+            if (submitButton) {
+                submitButton.disabled = true;
+                submitButton.textContent = "Working...";
             }
+            list.setAttribute("aria-busy", "true");
 
-            list.innerHTML = sampleResults.map(function (item) {
-                var tags = (item.tags || []).map(function (tag) {
-                    return "<span class=\"result-card__tag\">" + tag + "</span>";
-                }).join("");
+            fetch(webhookUrl, {
+                method: "POST",
+                headers: {
+                    "Content-Type": "application/json"
+                },
+                body: JSON.stringify(payload)
+            })
+                .then(function (response) {
+                    if (!response.ok) {
+                        throw new Error("Request failed (" + response.status + ")");
+                    }
+                    return response.text();
+                })
+                .then(function (text) {
+                    var data;
+                    try {
+                        data = JSON.parse(text);
+                    } catch (error) {
+                        throw new Error("Webhook did not return JSON. Check Make Webhook Response.");
+                    }
 
-                return (
-                    "<article class=\"result-card\">" +
-                        "<div class=\"result-card__visual\" role=\"img\" aria-label=\"Product image placeholder\"></div>" +
-                        "<h3 class=\"result-card__title\">" + item.name + "</h3>" +
-                        "<p class=\"result-card__reason\">" + item.reason + "</p>" +
-                        "<div class=\"result-card__tags\">" + tags + "</div>" +
-                        "<a class=\"result-card__cta\" href=\"" + item.url + "\">View product</a>" +
-                    "</article>"
-                );
-            }).join("") +
-            "<div class=\"advisor-followup\">Sample response based on: " +
-            "industry " + payload.industry + ", " +
-            "use case " + payload.use_case + ", " +
-            "goal " + payload.process_goal + ".</div>";
+                    renderResults(data.results, payload);
+                    setStatus("", "");
+                    trackEvent("advisor_results", {
+                        advisor_result_count: Array.isArray(data.results) ? data.results.length : 0,
+                        advisor_page_url: window.location.href
+                    });
+                })
+                .catch(function (error) {
+                    setStatus("We could not fetch recommendations. Please try again in a moment.", "is-error");
+                    trackEvent("advisor_error", {
+                        advisor_error: (error && error.message) ? error.message : "unknown",
+                        advisor_page_url: window.location.href
+                    });
+                })
+                .finally(function () {
+                    list.removeAttribute("aria-busy");
+                    if (submitButton) {
+                        submitButton.disabled = false;
+                        submitButton.textContent = "Get recommendations";
+                    }
+                });
         });
     })();
 </script>

@@ -1,272 +1,597 @@
 {
-  "name": "Integration Webhooks",
-  "flow": [
-    {
-      "id": 2,
-      "module": "gateway:CustomWebHook",
-      "version": 1,
-      "parameters": {
-        "hook": 1793284,
-        "maxResults": 1
-      },
-      "mapper": {},
-      "metadata": {
-        "designer": {
-          "x": 0,
-          "y": 0
+    "name": "Integration Webhooks",
+    "flow": [
+        {
+            "id": 2,
+            "module": "gateway:CustomWebHook",
+            "version": 1,
+            "parameters": {
+                "hook": 1793284,
+                "maxResults": 1
+            },
+            "mapper": {},
+            "metadata": {
+                "designer": {
+                    "x": 0,
+                    "y": 0
+                },
+                "restore": {
+                    "parameters": {
+                        "hook": {
+                            "data": {
+                                "editable": "true"
+                            },
+                            "label": "ai_advisor"
+                        }
+                    }
+                },
+                "parameters": [
+                    {
+                        "name": "hook",
+                        "type": "hook:gateway-webhook",
+                        "label": "Webhook",
+                        "required": true
+                    },
+                    {
+                        "name": "maxResults",
+                        "type": "number",
+                        "label": "Maximum number of results"
+                    }
+                ]
+            }
         },
-        "restore": {
-          "parameters": {
-            "hook": {
-              "data": {
-                "editable": "true"
-              },
-              "label": "ai_advisor"
+        {
+            "id": 9,
+            "module": "util:SetVariable2",
+            "version": 1,
+            "parameters": {},
+            "mapper": {
+                "name": "industry_norm",
+                "scope": "roundtrip",
+                "value": "if(or(lower(2.industry)=\"lab\"; lower(2.industry)=\"laboratory\"); \"laboratory\"; if(or(lower(2.industry)=\"pharma\"; lower(2.industry)=\"pharmaceutical\"; lower(2.industry)=\"pharmaceuticals\"); \"pharmaceutical_and_biotech\"; if(or(lower(2.industry)=\"med_device\"; lower(2.industry)=\"medical_device\"); \"medical_device_manufacturing\"; if(or(lower(2.industry)=\"food\"; lower(2.industry)=\"food_and_beverage\"); \"tbd\"; ifempty(lower(replace(replace(2.industry; \" \"; \"_\"); \"-\"; \"_\")); \"tbd\")))))"
+            },
+            "metadata": {
+                "designer": {
+                    "x": 300,
+                    "y": 0
+                }
             }
-          }
         },
-        "parameters": [
-          {
-            "name": "hook",
-            "type": "hook:gateway-webhook",
-            "label": "Webhook",
-            "required": true
-          },
-          {
-            "name": "maxResults",
-            "type": "number",
-            "label": "Maximum number of results"
-          }
-        ]
-      }
-    },
-    {
-      "id": 3,
-      "module": "google-sheets:filterRows",
-      "version": 2,
-      "parameters": {
-        "__IMTCONN__": 7102278
-      },
-      "mapper": {
-        "from": "drive",
-        "valueRenderOption": "FORMATTED_VALUE",
-        "dateTimeRenderOption": "FORMATTED_STRING",
-        "limit": "50",
-        "spreadsheetId": "1wYIv5iumjIyrAhvASF23FGMV43M5uNteupwNPfU9Lfs",
-        "sheetId": "Catalog",
-        "includesHeaders": true,
-        "tableFirstRow": "A1:CZ1",
-        "filter": [
-          [
-            {
-              "a": "AG",
-              "o": "text:contain:ci",
-              "b": "{{2.industry}}"
+        {
+            "id": 10,
+            "module": "util:SetVariable2",
+            "version": 1,
+            "parameters": {},
+            "mapper": {
+                "name": "use_case_norm",
+                "scope": "roundtrip",
+                "value": "ifempty(lower(replace(replace(2.use_case; \" \"; \"_\"); \"-\"; \"_\")); \"tbd\")"
+            },
+            "metadata": {
+                "designer": {
+                    "x": 600,
+                    "y": 0
+                }
             }
-          ],
-          [
-            {
-              "a": "AS",
-              "o": "text:contain:ci",
-              "b": "{{2.use_case}}"
-            }
-          ]
-        ],
-        "sortOrder": "asc"
-      },
-      "metadata": {
-        "designer": {
-          "x": 300,
-          "y": 0
         },
-        "restore": {
-          "parameters": {
-            "__IMTCONN__": {
-              "label": "My Google connection (mrktovatech@gmail.com)",
-              "data": {
-                "scoped": "true",
-                "connection": "google"
-              }
+        {
+            "id": 3,
+            "module": "google-sheets:filterRows",
+            "version": 2,
+            "parameters": {
+                "__IMTCONN__": 7102278
+            },
+            "mapper": {
+                "from": "drive",
+                "valueRenderOption": "FORMATTED_VALUE",
+                "dateTimeRenderOption": "FORMATTED_STRING",
+                "limit": "250",
+                "spreadsheetId": "1wYIv5iumjIyrAhvASF23FGMV43M5uNteupwNPfU9Lfs",
+                "sheetId": "Catalog",
+                "includesHeaders": true,
+                "tableFirstRow": "A1:CZ1",
+                "sortOrder": "asc"
+            },
+            "metadata": {
+                "designer": {
+                    "x": 900,
+                    "y": 0
+                },
+                "restore": {
+                    "parameters": {
+                        "__IMTCONN__": {
+                            "label": "My Google connection (mrktovatech@gmail.com)",
+                            "data": {
+                                "scoped": "true",
+                                "connection": "google"
+                            }
+                        }
+                    },
+                    "expect": {
+                        "from": {
+                            "label": "Select from My Drive"
+                        },
+                        "valueRenderOption": {
+                            "mode": "chose",
+                            "label": "Formatted value"
+                        },
+                        "dateTimeRenderOption": {
+                            "mode": "chose",
+                            "label": "Formatted string"
+                        },
+                        "spreadsheetId": {
+                            "mode": "chose",
+                            "label": "Tovatech Catalog (AI)"
+                        },
+                        "sheetId": {
+                            "mode": "chose",
+                            "label": "Catalog"
+                        },
+                        "includesHeaders": {
+                            "mode": "chose",
+                            "label": "Yes"
+                        },
+                        "tableFirstRow": {
+                            "label": "A-CZ"
+                        },
+                        "orderBy": {
+                            "mode": "chose"
+                        },
+                        "sortOrder": {
+                            "mode": "chose",
+                            "label": "Ascending"
+                        }
+                    }
+                }
             }
-          },
-          "expect": {
-            "from": {
-              "label": "Select from My Drive"
+        },
+        {
+            "id": 4,
+            "module": "builtin:BasicFeeder",
+            "version": 1,
+            "parameters": {},
+            "mapper": {
+                "array": "{{`3`}}"
             },
-            "valueRenderOption": {
-              "mode": "chose",
-              "label": "Formatted value"
-            },
-            "dateTimeRenderOption": {
-              "mode": "chose",
-              "label": "Formatted string"
-            },
-            "spreadsheetId": {
-              "mode": "chose",
-              "label": "Tovatech Catalog (AI)"
-            },
-            "sheetId": {
-              "mode": "chose",
-              "label": "Catalog"
-            },
-            "includesHeaders": {
-              "mode": "chose",
-              "label": "Yes"
-            },
-            "tableFirstRow": {
-              "label": "A-CZ"
-            },
-            "orderBy": {
-              "mode": "chose"
-            },
-            "sortOrder": {
-              "mode": "chose",
-              "label": "Ascending"
+            "metadata": {
+                "designer": {
+                    "x": 1200,
+                    "y": 0
+                }
             }
-          }
-        }
-      }
-    },
-    {
-      "id": 4,
-      "module": "builtin:BasicFeeder",
-      "version": 1,
-      "parameters": {},
-      "mapper": {
-        "array": "{{`3`}}"
-      },
-      "metadata": {
-        "designer": {
-          "x": 600,
-          "y": 0
-        }
-      }
-    },
-    {
-      "id": 5,
-      "module": "util:SetVariable2",
-      "version": 1,
-      "parameters": {},
-      "mapper": {
-        "name": "score",
-        "scope": "roundtrip",
-        "value": "(\n  if(contains(lower(ai_industries); lower(2.industry)); 3; 0) +\n  if(contains(lower(ai_use_cases); lower(2.use_case)); 3; 0) +\n  if(contains(lower(ai_process_goal); lower(2.process_goal)); 2; 0) +\n  if(contains(lower(ai_constraints); lower(2.constraints)); 1; 0) +\n  ifempty(ai_priority; 0)\n)\n"
-      },
-      "metadata": {
-        "designer": {
-          "x": 900,
-          "y": 0
-        }
-      }
-    },
-    {
-      "id": 6,
-      "module": "builtin:BasicAggregator",
-      "version": 1,
-      "parameters": {
-        "feeder": 4
-      },
-      "filter": {
-        "name": "Score Threshold",
-        "conditions": [
-          [
-            {
-              "a": "{{5.score}}",
-              "o": "number:greaterorequal",
-              "b": "5"
+        },
+        {
+            "id": 5,
+            "module": "util:SetVariable2",
+            "version": 1,
+            "parameters": {},
+            "mapper": {
+                "name": "score",
+                "scope": "roundtrip",
+                "value": "(\n  if(contains(lower(ai_industries); lower(9.industry_norm)); 3; 0) +\n  if(contains(lower(ai_use_cases); lower(10.use_case_norm)); 3; 0) +\n  if(contains(lower(ai_process_goal); lower(2.process_goal)); 2; 0) +\n  if(contains(lower(ai_constraints); lower(2.constraints)); 1; 0)\n)\n"
+            },
+            "metadata": {
+                "designer": {
+                    "x": 1500,
+                    "y": 0
+                }
             }
-          ]
-        ]
-      },
-      "mapper": {
-        "sku": "{{3.`2`}}",
-        "name": "{{3.`1`}}",
-        "url": "{{3.`20`}}",
-        "image_url": "{{3.`92`}}",
-        "score": "{{5.score}}"
-      },
-      "metadata": {
-        "designer": {
-          "x": 1200,
-          "y": 0
+        },
+        {
+            "id": 6,
+            "module": "builtin:BasicAggregator",
+            "version": 1,
+            "parameters": {
+                "feeder": 4
+            },
+            "filter": {
+                "name": "Cleaners",
+                "conditions": [
+                    [
+                        {
+                            "a": "{{4.`39`}}",
+                            "o": "text:contain:ci",
+                            "b": "cleaner"
+                        },
+                        {
+                            "a": "{{5.score}}",
+                            "o": "number:greaterorequal",
+                            "b": "1"
+                        }
+                    ],
+                    [
+                        {
+                            "a": "{{4.`1`}}",
+                            "o": "text:contain:ci",
+                            "b": "ultrasonic"
+                        },
+                        {
+                            "a": "{{5.score}}",
+                            "o": "number:greaterorequal",
+                            "b": "1"
+                        }
+                    ],
+                    [
+                        {
+                            "a": "{{4.`1`}}",
+                            "o": "text:contain:ci",
+                            "b": "elmasonic"
+                        },
+                        {
+                            "a": "{{5.score}}",
+                            "o": "number:greaterorequal",
+                            "b": "1"
+                        }
+                    ]
+                ]
+            },
+            "mapper": {
+                "sku": "{{4.`2`}}",
+                "name": "{{4.`1`}}",
+                "url": "{{4.`20`}}",
+                "image_url": "{{4.`92`}}",
+                "ai_role": "{{4.`39`}}",
+                "ai_related_cleaner_skus": "{{4.`37`}}",
+                "ai_related_cleaner_skus_2": "{{4.`38`}}",
+                "ai_elmasonic_size": "{{4.`30`}}",
+                "ai_solution_parts": "{{4.`41`}}",
+                "ai_solution_removes": "{{4.`42`}}",
+                "ai_industries": "{{4.`32`}}",
+                "ai_use_cases": "{{4.`44`}}",
+                "score": "{{5.score}}"
+            },
+            "metadata": {
+                "designer": {
+                    "x": 1800,
+                    "y": 0
+                }
+            }
+        },
+        {
+            "id": 11,
+            "module": "builtin:BasicAggregator",
+            "version": 1,
+            "parameters": {
+                "feeder": 4
+            },
+            "filter": {
+                "name": "Baskets",
+                "conditions": [
+                    [
+                        {
+                            "a": "{{4.`39`}}",
+                            "o": "text:contain:ci",
+                            "b": "basket"
+                        },
+                        {
+                            "a": "{{5.score}}",
+                            "o": "number:greaterorequal",
+                            "b": "1"
+                        }
+                    ],
+                    [
+                        {
+                            "a": "{{4.`1`}}",
+                            "o": "text:contain:ci",
+                            "b": "basket"
+                        },
+                        {
+                            "a": "{{5.score}}",
+                            "o": "number:greaterorequal",
+                            "b": "1"
+                        }
+                    ]
+                ]
+            },
+            "mapper": {
+                "sku": "{{4.`2`}}",
+                "name": "{{4.`1`}}",
+                "url": "{{4.`20`}}",
+                "image_url": "{{4.`92`}}",
+                "ai_role": "{{4.`39`}}",
+                "ai_related_cleaner_skus": "{{4.`37`}}",
+                "ai_related_cleaner_skus_2": "{{4.`38`}}",
+                "ai_elmasonic_size": "{{4.`30`}}",
+                "ai_solution_parts": "{{4.`41`}}",
+                "ai_solution_removes": "{{4.`42`}}",
+                "ai_industries": "{{4.`32`}}",
+                "ai_use_cases": "{{4.`44`}}",
+                "score": "{{5.score}}"
+            },
+            "metadata": {
+                "designer": {
+                    "x": 2100,
+                    "y": 0
+                }
+            }
+        },
+        {
+            "id": 12,
+            "module": "builtin:BasicAggregator",
+            "version": 1,
+            "parameters": {
+                "feeder": 4
+            },
+            "filter": {
+                "name": "Solutions",
+                "conditions": [
+                    [
+                        {
+                            "a": "{{4.`39`}}",
+                            "o": "text:contain:ci",
+                            "b": "solution"
+                        },
+                        {
+                            "a": "{{5.score}}",
+                            "o": "number:greaterorequal",
+                            "b": "1"
+                        }
+                    ],
+                    [
+                        {
+                            "a": "{{4.`1`}}",
+                            "o": "text:contain:ci",
+                            "b": "solution"
+                        },
+                        {
+                            "a": "{{5.score}}",
+                            "o": "number:greaterorequal",
+                            "b": "1"
+                        }
+                    ],
+                    [
+                        {
+                            "a": "{{4.`1`}}",
+                            "o": "text:contain:ci",
+                            "b": "tec clean"
+                        },
+                        {
+                            "a": "{{5.score}}",
+                            "o": "number:greaterorequal",
+                            "b": "1"
+                        }
+                    ]
+                ]
+            },
+            "mapper": {
+                "sku": "{{4.`2`}}",
+                "name": "{{4.`1`}}",
+                "url": "{{4.`20`}}",
+                "image_url": "{{4.`92`}}",
+                "ai_role": "{{4.`39`}}",
+                "ai_related_cleaner_skus": "{{4.`37`}}",
+                "ai_related_cleaner_skus_2": "{{4.`38`}}",
+                "ai_elmasonic_size": "{{4.`30`}}",
+                "ai_solution_parts": "{{4.`41`}}",
+                "ai_solution_removes": "{{4.`42`}}",
+                "ai_industries": "{{4.`32`}}",
+                "ai_use_cases": "{{4.`44`}}",
+                "score": "{{5.score}}"
+            },
+            "metadata": {
+                "designer": {
+                    "x": 2400,
+                    "y": 0
+                }
+            }
+        },
+        {
+            "id": 13,
+            "module": "builtin:BasicAggregator",
+            "version": 1,
+            "parameters": {
+                "feeder": 4
+            },
+            "filter": {
+                "name": "Accessories",
+                "conditions": [
+                    [
+                        {
+                            "a": "{{4.`39`}}",
+                            "o": "text:contain:ci",
+                            "b": "acid_tub"
+                        },
+                        {
+                            "a": "{{5.score}}",
+                            "o": "number:greaterorequal",
+                            "b": "1"
+                        }
+                    ],
+                    [
+                        {
+                            "a": "{{4.`39`}}",
+                            "o": "text:contain:ci",
+                            "b": "noise_reduction_lid"
+                        },
+                        {
+                            "a": "{{5.score}}",
+                            "o": "number:greaterorequal",
+                            "b": "1"
+                        }
+                    ],
+                    [
+                        {
+                            "a": "{{4.`39`}}",
+                            "o": "text:contain:ci",
+                            "b": "drying_unit"
+                        },
+                        {
+                            "a": "{{5.score}}",
+                            "o": "number:greaterorequal",
+                            "b": "1"
+                        }
+                    ],
+                    [
+                        {
+                            "a": "{{4.`39`}}",
+                            "o": "text:contain:ci",
+                            "b": "mute_box"
+                        },
+                        {
+                            "a": "{{5.score}}",
+                            "o": "number:greaterorequal",
+                            "b": "1"
+                        }
+                    ],
+                    [
+                        {
+                            "a": "{{4.`1`}}",
+                            "o": "text:contain:ci",
+                            "b": "lid"
+                        },
+                        {
+                            "a": "{{5.score}}",
+                            "o": "number:greaterorequal",
+                            "b": "1"
+                        }
+                    ],
+                    [
+                        {
+                            "a": "{{4.`1`}}",
+                            "o": "text:contain:ci",
+                            "b": "mute"
+                        },
+                        {
+                            "a": "{{5.score}}",
+                            "o": "number:greaterorequal",
+                            "b": "1"
+                        }
+                    ],
+                    [
+                        {
+                            "a": "{{4.`1`}}",
+                            "o": "text:contain:ci",
+                            "b": "drying"
+                        },
+                        {
+                            "a": "{{5.score}}",
+                            "o": "number:greaterorequal",
+                            "b": "1"
+                        }
+                    ],
+                    [
+                        {
+                            "a": "{{4.`1`}}",
+                            "o": "text:contain:ci",
+                            "b": "tub"
+                        },
+                        {
+                            "a": "{{5.score}}",
+                            "o": "number:greaterorequal",
+                            "b": "1"
+                        }
+                    ],
+                    [
+                        {
+                            "a": "{{4.`1`}}",
+                            "o": "text:contain:ci",
+                            "b": "pan"
+                        },
+                        {
+                            "a": "{{5.score}}",
+                            "o": "number:greaterorequal",
+                            "b": "1"
+                        }
+                    ]
+                ]
+            },
+            "mapper": {
+                "sku": "{{4.`2`}}",
+                "name": "{{4.`1`}}",
+                "url": "{{4.`20`}}",
+                "image_url": "{{4.`92`}}",
+                "ai_role": "{{4.`39`}}",
+                "ai_related_cleaner_skus": "{{4.`37`}}",
+                "ai_related_cleaner_skus_2": "{{4.`38`}}",
+                "ai_elmasonic_size": "{{4.`30`}}",
+                "ai_solution_parts": "{{4.`41`}}",
+                "ai_solution_removes": "{{4.`42`}}",
+                "ai_industries": "{{4.`32`}}",
+                "ai_use_cases": "{{4.`44`}}",
+                "score": "{{5.score}}"
+            },
+            "metadata": {
+                "designer": {
+                    "x": 2700,
+                    "y": 0
+                }
+            }
+        },
+        {
+            "id": 7,
+            "module": "openai-gpt-3:CreateCompletion",
+            "version": 1,
+            "parameters": {
+                "__IMTCONN__": 7102958
+            },
+            "mapper": {
+                "select": "chat",
+                "temperature": 0.3,
+                "top_p": 1,
+                "n_completions": 1,
+                "model": "gpt-4o-mini",
+                "max_tokens": 2048,
+                "messages": [
+                    {
+                        "role": "system",
+                        "content": "You are a product advisor. Write concise reasons (1\u20132 sentences) for each product.\nReturn up to 4 products in this order:\n1) Ultrasonic cleaner (ai_role contains cleaner)\n2) Basket that fits (ai_role contains basket)\n3) Cleaning solution (ai_role contains solution)\n4) Applicable accessory (ai_role contains acid_tub, noise_reduction_lid, drying_unit, or mute_box)\nFirst, pick the best ultrasonic cleaner based on the user's needs. Prefer cleaners whose ai_industries contains the user's industry and ai_use_cases contains the user's use case.\nThen, select related items using ai_related_cleaner_skus and ai_related_cleaner_skus_2 that match the chosen cleaner's SKU.\nIf no related items exist for a category, pick the best match by ai_role.\nIf a category is missing, omit it. Do NOT create placeholder items.\nOnly return items that appear in the Products array. The sku, name, url, and image_url MUST be copied exactly from the Products array. Never invent URLs or SKUs. Never return empty sku or url.\nUse only the provided product data. Do not invent specs.\nReturn JSON only."
+                    },
+                    {
+                        "role": "user",
+                        "content": "User needs:\nIndustry: {{2.industry}}\nUse case: {{2.use_case}}\nGoal: {{2.process_goal}}\nConstraints: {{2.constraints}}\nNotes: {{2.notes}}\n\nCleaners (array):\n{{6.array}}\n\nBaskets (array):\n{{11.array}}\n\nSolutions (array):\n{{12.array}}\n\nAccessories (array):\n{{13.array}}\n\nReturn JSON in this format:\n{\n  \"results\": [\n    {\n      \"sku\": \"...\",\n      \"name\": \"...\",\n      \"url\": \"...\",\n      \"image_url\": \"...\",\n      \"reason\": \"...\"\n    }\n  ]\n}\n"
+                    }
+                ],
+                "response_format": "json_object"
+            },
+            "metadata": {
+                "designer": {
+                    "x": 3000,
+                    "y": 0
+                }
+            }
+        },
+        {
+            "id": 8,
+            "module": "gateway:WebhookRespond",
+            "version": 1,
+            "parameters": {},
+            "mapper": {
+                "status": "200",
+                "body": "{{7.choices[1].message.content}}",
+                "headers": [
+                    {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                    }
+                ]
+            },
+            "metadata": {
+                "designer": {
+                    "x": 3300,
+                    "y": 0
+                }
+            }
         }
-      }
-    },
-    {
-      "id": 7,
-      "module": "openai-gpt-3:CreateCompletion",
-      "version": 1,
-      "parameters": {
-        "__IMTCONN__": 7102958
-      },
-      "mapper": {
-        "select": "chat",
-        "temperature": "0.3",
-        "top_p": "1",
-        "n_completions": "1",
-        "model": "gpt-4o-mini",
-        "max_tokens": "2048",
-        "messages": [
-          {
-            "role": "system",
-            "content": "You are a product advisor. Write concise reasons (1–2 sentences) for each product.\nUse only the provided product data. Do not invent specs.\nReturn JSON only."
-          },
-          {
-            "role": "user",
-            "content": "User needs:\nIndustry: {{2.industry}}\nUse case: {{2.use_case}}\nGoal: {{2.process_goal}}\nConstraints: {{2.constraints}}\nNotes: {{2.notes}}\n\nProducts (array):\n{{toJSON(6.array)}}\n\nReturn JSON in this format:\n{\n  \"results\": [\n    {\n      \"sku\": \"...\",\n      \"name\": \"...\",\n      \"url\": \"...\",\n      \"image_url\": \"...\",\n      \"score\": 0,\n      \"reason\": \"...\"\n    }\n  ]\n}\n"
-          }
-        ],
-        "response_format": "json_object"
-      },
-      "metadata": {
+    ],
+    "metadata": {
+        "instant": true,
+        "version": 1,
+        "scenario": {
+            "roundtrips": 1,
+            "maxErrors": 3,
+            "autoCommit": true,
+            "autoCommitTriggerLast": true,
+            "sequential": false,
+            "slots": null,
+            "confidential": false,
+            "dataloss": false,
+            "dlq": false,
+            "freshVariables": false
+        },
         "designer": {
-          "x": 1500,
-          "y": 0
-        }
-      }
-    },
-    {
-      "id": 8,
-      "module": "gateway:WebhookRespond",
-      "version": 1,
-      "parameters": {},
-      "mapper": {
-        "status": "200",
-        "body": "{{7.choices[1].message.content}}",
-        "headers": [
-          {
-            "key": "Content-Type",
-            "value": "application/json"
-          }
-        ]
-      },
-      "metadata": {
-        "designer": {
-          "x": 1800,
-          "y": 0
-        }
-      }
+            "orphans": []
+        },
+        "zone": "us2.make.com",
+        "notes": []
     }
-  ],
-  "metadata": {
-    "instant": true,
-    "version": 1,
-    "scenario": {
-      "roundtrips": 1,
-      "maxErrors": 3,
-      "autoCommit": true,
-      "autoCommitTriggerLast": true,
-      "sequential": false,
-      "slots": null,
-      "confidential": false,
-      "dataloss": false,
-      "dlq": false,
-      "freshVariables": false
-    },
-    "designer": {
-      "orphans": []
-    },
-    "zone": "us2.make.com",
-    "notes": []
-  }
 }
