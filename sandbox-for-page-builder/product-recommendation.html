@@ -1,0 +1,509 @@
+<section class="ai-advisor" aria-labelledby="ai-advisor-title">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Manrope:wght@400;500;600&display=swap');
+
+        .ai-advisor {
+            --ink: #1e1a18;
+            --paper: #f6f1e8;
+            --accent: #c45a2b;
+            --accent-dark: #8c3b1e;
+            --accent-soft: #f3d9c9;
+            --sea: #1f6f6b;
+            --mist: #e7ece9;
+            --line: rgba(30, 26, 24, 0.12);
+            --shadow: 0 14px 40px rgba(30, 26, 24, 0.12);
+            position: relative;
+            overflow: hidden;
+            padding: 56px 20px 64px;
+            background: radial-gradient(1200px 400px at 10% -10%, #fff7ec 0%, transparent 60%),
+                radial-gradient(900px 380px at 110% 0%, #e9f5f2 0%, transparent 60%),
+                var(--paper);
+            color: var(--ink);
+            font-family: "Manrope", "Helvetica Neue", Helvetica, sans-serif;
+        }
+
+        .ai-advisor * {
+            box-sizing: border-box;
+        }
+
+        .ai-advisor::before,
+        .ai-advisor::after {
+            content: "";
+            position: absolute;
+            border-radius: 999px;
+            opacity: 0.35;
+            filter: blur(2px);
+            pointer-events: none;
+        }
+
+        .ai-advisor::before {
+            width: 220px;
+            height: 220px;
+            background: linear-gradient(120deg, #ffd9bf, #ffe8d6);
+            top: 40px;
+            left: -80px;
+        }
+
+        .ai-advisor::after {
+            width: 280px;
+            height: 280px;
+            background: linear-gradient(120deg, #d2f3ee, #cfe8e5);
+            bottom: -120px;
+            right: -120px;
+        }
+
+        .ai-advisor__wrap {
+            max-width: 1100px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+
+        .ai-advisor__hero {
+            display: grid;
+            gap: 16px;
+            margin-bottom: 32px;
+        }
+
+        .ai-advisor__eyebrow {
+            text-transform: uppercase;
+            letter-spacing: 0.2em;
+            font-size: 12px;
+            font-weight: 600;
+            color: var(--sea);
+        }
+
+        .ai-advisor__title {
+            font-family: "Fraunces", Georgia, serif;
+            font-weight: 700;
+            font-size: clamp(28px, 3vw, 40px);
+            margin: 0;
+        }
+
+        .ai-advisor__subhead {
+            font-size: 16px;
+            line-height: 1.6;
+            max-width: 720px;
+            margin: 0;
+        }
+
+        .ai-advisor__chips {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .ai-advisor__chip {
+            padding: 6px 12px;
+            border-radius: 999px;
+            background: var(--mist);
+            font-size: 12px;
+            font-weight: 600;
+        }
+
+        .ai-advisor__grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+            gap: 28px;
+            align-items: start;
+        }
+
+        .advisor-form,
+        .advisor-results {
+            background: #fff;
+            border-radius: 18px;
+            padding: 24px;
+            box-shadow: var(--shadow);
+            border: 1px solid rgba(0, 0, 0, 0.06);
+            animation: rise 700ms ease;
+        }
+
+        .advisor-form {
+            display: grid;
+            gap: 16px;
+        }
+
+        .advisor-form__row {
+            display: grid;
+            gap: 10px;
+        }
+
+        .advisor-form label {
+            font-size: 13px;
+            font-weight: 600;
+        }
+
+        .advisor-form input,
+        .advisor-form select,
+        .advisor-form textarea {
+            width: 100%;
+            border-radius: 12px;
+            border: 1px solid var(--line);
+            padding: 10px 12px;
+            font-size: 14px;
+            font-family: inherit;
+            background: #fff;
+        }
+
+        .advisor-form textarea {
+            min-height: 90px;
+            resize: vertical;
+        }
+
+        .advisor-form__checks {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+            gap: 10px;
+        }
+
+        .advisor-form__checks label {
+            display: flex;
+            gap: 8px;
+            align-items: center;
+            font-weight: 500;
+            font-size: 13px;
+            background: var(--mist);
+            padding: 8px 10px;
+            border-radius: 10px;
+        }
+
+        .advisor-form__cta {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            align-items: center;
+        }
+
+        .advisor-form__button {
+            background: var(--accent);
+            color: #fff;
+            border: none;
+            border-radius: 999px;
+            padding: 12px 20px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: transform 150ms ease, box-shadow 150ms ease;
+        }
+
+        .advisor-form__button:hover {
+            transform: translateY(-1px);
+            box-shadow: 0 8px 18px rgba(196, 90, 43, 0.2);
+        }
+
+        .advisor-form__note {
+            font-size: 12px;
+            color: rgba(30, 26, 24, 0.7);
+        }
+
+        .advisor-results {
+            display: grid;
+            gap: 16px;
+            animation-delay: 120ms;
+        }
+
+        .advisor-results__header h2 {
+            margin: 0;
+            font-size: 18px;
+        }
+
+        .advisor-results__header p {
+            margin: 4px 0 0;
+            font-size: 13px;
+            color: rgba(30, 26, 24, 0.7);
+        }
+
+        .result-card {
+            display: grid;
+            gap: 14px;
+            border-radius: 16px;
+            padding: 16px;
+            border: 1px solid var(--line);
+            background: linear-gradient(140deg, #ffffff 0%, #fbf6ef 100%);
+        }
+
+        .result-card__visual {
+            height: 140px;
+            border-radius: 14px;
+            background: linear-gradient(130deg, #f1c6aa 0%, #f8e3d5 45%, #f1f6f4 100%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .result-card__visual::after {
+            content: "";
+            position: absolute;
+            inset: 18px;
+            border-radius: 10px;
+            border: 1px dashed rgba(30, 26, 24, 0.2);
+        }
+
+        .result-card__title {
+            margin: 0;
+            font-size: 16px;
+            font-weight: 700;
+        }
+
+        .result-card__reason {
+            margin: 0;
+            font-size: 13px;
+            color: rgba(30, 26, 24, 0.85);
+            line-height: 1.5;
+        }
+
+        .result-card__tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .result-card__tag {
+            font-size: 11px;
+            font-weight: 600;
+            padding: 4px 8px;
+            border-radius: 999px;
+            background: var(--accent-soft);
+            color: var(--accent-dark);
+        }
+
+        .result-card__cta {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            color: var(--accent-dark);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 13px;
+        }
+
+        .advisor-followup {
+            border-radius: 14px;
+            padding: 14px 16px;
+            background: var(--mist);
+            font-size: 13px;
+        }
+
+        @keyframes rise {
+            from {
+                opacity: 0;
+                transform: translateY(12px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @media (max-width: 980px) {
+            .ai-advisor__grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .advisor-form,
+            .advisor-results {
+                animation: none;
+            }
+
+            .advisor-form__button {
+                transition: none;
+            }
+        }
+    </style>
+
+    <div class="ai-advisor__wrap">
+        <div class="ai-advisor__hero">
+            <span class="ai-advisor__eyebrow">Product advisor</span>
+            <h1 class="ai-advisor__title" id="ai-advisor-title">Tell us your application, get a fast recommendation.</h1>
+            <p class="ai-advisor__subhead">Share a few details and we will match products from our catalog that fit your process, material, and constraints. This mock-up shows how results will look on the final page.</p>
+            <div class="ai-advisor__chips">
+                <span class="ai-advisor__chip">Industry fit</span>
+                <span class="ai-advisor__chip">Process goal</span>
+                <span class="ai-advisor__chip">Constraints</span>
+            </div>
+        </div>
+
+        <div class="ai-advisor__grid">
+            <form class="advisor-form" id="aiAdvisorForm">
+                <div class="advisor-form__row">
+                    <label for="advisor-industry">Industry</label>
+                    <select id="advisor-industry" name="industry">
+                        <option value="">Select an industry</option>
+                        <option value="pharma">Pharma</option>
+                        <option value="aerospace">Aerospace</option>
+                        <option value="lab">Lab and research</option>
+                        <option value="food">Food and beverage</option>
+                    </select>
+                </div>
+
+                <div class="advisor-form__row">
+                    <label for="advisor-use-case">Primary use case</label>
+                    <select id="advisor-use-case" name="use_case">
+                        <option value="">Select a use case</option>
+                        <option value="degassing">Degassing</option>
+                        <option value="parts_cleaning">Parts cleaning</option>
+                        <option value="dispersion">Dispersion</option>
+                        <option value="sample_prep">Sample prep</option>
+                    </select>
+                </div>
+
+                <div class="advisor-form__row">
+                    <label for="advisor-goal">Process goal</label>
+                    <select id="advisor-goal" name="process_goal">
+                        <option value="">Select a goal</option>
+                        <option value="clean">Clean</option>
+                        <option value="mix">Mix or emulsify</option>
+                        <option value="remove_gas">Remove dissolved gas</option>
+                        <option value="reduce_time">Reduce cycle time</option>
+                    </select>
+                </div>
+
+                <div class="advisor-form__row">
+                    <label for="advisor-material">Material type</label>
+                    <input id="advisor-material" name="material" placeholder="Stainless, glass, polymers" />
+                </div>
+
+                <div class="advisor-form__row">
+                    <label>Constraints</label>
+                    <div class="advisor-form__checks">
+                        <label><input type="checkbox" name="constraints" value="quiet" />Low noise</label>
+                        <label><input type="checkbox" name="constraints" value="compact" />Small footprint</label>
+                        <label><input type="checkbox" name="constraints" value="temp_control" />Temp control</label>
+                        <label><input type="checkbox" name="constraints" value="high_throughput" />High throughput</label>
+                    </div>
+                </div>
+
+                <div class="advisor-form__row">
+                    <label for="advisor-notes">Anything else we should know?</label>
+                    <textarea id="advisor-notes" name="notes" placeholder="Example: 2 L batches, sensitive samples, want low heat."></textarea>
+                </div>
+
+                <div class="advisor-form__cta">
+                    <button class="advisor-form__button" type="submit">Get recommendations</button>
+                    <span class="advisor-form__note">No signup required. Uses your inputs to match our catalog.</span>
+                </div>
+            </form>
+
+            <aside class="advisor-results" aria-live="polite">
+                <div class="advisor-results__header">
+                    <h2>Recommended for you</h2>
+                    <p>Demo results shown. Live results will come from Make + OpenAI.</p>
+                </div>
+
+                <div class="advisor-results__list" id="advisorResultsList">
+                    <article class="result-card">
+                        <div class="result-card__visual" role="img" aria-label="Product image placeholder"></div>
+                        <h3 class="result-card__title">Q500 Sonicator</h3>
+                        <p class="result-card__reason">High power output and reliable control make it ideal for small batch degassing with sensitive samples.</p>
+                        <div class="result-card__tags">
+                            <span class="result-card__tag">Degassing</span>
+                            <span class="result-card__tag">Lab use</span>
+                            <span class="result-card__tag">Quiet</span>
+                        </div>
+                        <a class="result-card__cta" href="#">View product</a>
+                    </article>
+
+                    <article class="result-card">
+                        <div class="result-card__visual" role="img" aria-label="Product image placeholder"></div>
+                        <h3 class="result-card__title">Elmasonic P 300</h3>
+                        <p class="result-card__reason">Balanced tank size and temperature control support consistent cleaning for glass and stainless parts.</p>
+                        <div class="result-card__tags">
+                            <span class="result-card__tag">Parts cleaning</span>
+                            <span class="result-card__tag">Temp control</span>
+                            <span class="result-card__tag">Compact</span>
+                        </div>
+                        <a class="result-card__cta" href="#">View product</a>
+                    </article>
+                </div>
+
+                <div class="advisor-followup">Want sharper results? Tell us your batch volume and budget range.</div>
+            </aside>
+        </div>
+    </div>
+</section>
+
+<script>
+    (function () {
+        var form = document.getElementById("aiAdvisorForm");
+        var list = document.getElementById("advisorResultsList");
+
+        if (!form || !list) {
+            return;
+        }
+
+        var sampleResults = [
+            {
+                name: "Q500 Sonicator",
+                url: "#",
+                reason: "Based on your input, this option balances power and control for small batches and sensitive samples.",
+                tags: ["Degassing", "Lab use", "Quiet"]
+            },
+            {
+                name: "Elmasonic P 300",
+                url: "#",
+                reason: "A steady, mid-size system that supports consistent cleaning and temperature stability.",
+                tags: ["Parts cleaning", "Temp control", "Compact"]
+            },
+            {
+                name: "X-Series Bench Unit",
+                url: "#",
+                reason: "Best fit when you want high throughput and a simple, repeatable process.",
+                tags: ["High throughput", "Easy setup", "Reliable"]
+            }
+        ];
+
+        form.addEventListener("submit", function (event) {
+            event.preventDefault();
+
+            var payload = {
+                industry: form.industry.value || "not specified",
+                use_case: form.use_case.value || "not specified",
+                process_goal: form.process_goal.value || "not specified",
+                material: form.material.value || "not specified",
+                constraints: Array.prototype.slice
+                    .call(form.querySelectorAll("input[name=\"constraints\"]:checked"))
+                    .map(function (input) { return input.value; })
+                    .join(", ") || "not specified",
+                notes: form.notes.value || "not specified"
+            };
+
+            var logPayload = {
+                advisor_industry: form.industry.value || "",
+                advisor_use_case: form.use_case.value || "",
+                advisor_goal: form.process_goal.value || "",
+                advisor_material: form.material.value || "",
+                advisor_constraints: Array.prototype.slice
+                    .call(form.querySelectorAll("input[name=\"constraints\"]:checked"))
+                    .map(function (input) { return input.value; })
+                    .join(", "),
+                advisor_page_url: window.location.href
+            };
+
+            if (window.gtag) {
+                window.gtag("event", "advisor_submit", logPayload);
+            } else if (window.dataLayer && typeof window.dataLayer.push === "function") {
+                window.dataLayer.push(Object.assign({ event: "advisor_submit" }, logPayload));
+            }
+
+            list.innerHTML = sampleResults.map(function (item) {
+                var tags = (item.tags || []).map(function (tag) {
+                    return "<span class=\"result-card__tag\">" + tag + "</span>";
+                }).join("");
+
+                return (
+                    "<article class=\"result-card\">" +
+                        "<div class=\"result-card__visual\" role=\"img\" aria-label=\"Product image placeholder\"></div>" +
+                        "<h3 class=\"result-card__title\">" + item.name + "</h3>" +
+                        "<p class=\"result-card__reason\">" + item.reason + "</p>" +
+                        "<div class=\"result-card__tags\">" + tags + "</div>" +
+                        "<a class=\"result-card__cta\" href=\"" + item.url + "\">View product</a>" +
+                    "</article>"
+                );
+            }).join("") +
+            "<div class=\"advisor-followup\">Sample response based on: " +
+            "industry " + payload.industry + ", " +
+            "use case " + payload.use_case + ", " +
+            "goal " + payload.process_goal + ".</div>";
+        });
+    })();
+</script>
