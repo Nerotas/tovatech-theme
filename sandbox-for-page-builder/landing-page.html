@@ -1,0 +1,928 @@
+<style>
+    @import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap");
+
+    .tova-landing-greenpurple {
+        --ink: #1f2630;
+        --muted: #586370;
+        --green: #2f8a4d;
+        --green-dark: #1f6a39;
+        --purple: #5b2a86;
+        --purple-dark: #43205f;
+        --lime: #d8f2de;
+        --lavender: #f2e9fb;
+        --card: #ffffff;
+        --line: #d7d9e0;
+        font-family: "Space Grotesk", "Trebuchet MS", sans-serif;
+        color: var(--ink);
+        background:
+            radial-gradient(circle at 12% 12%, rgba(47, 138, 77, 0.12), transparent 48%),
+            radial-gradient(circle at 88% 18%, rgba(91, 42, 134, 0.14), transparent 42%),
+            linear-gradient(120deg, #f4fbf6 0%, #f6f0fb 55%, #f7fafc 100%);
+        padding: 28px;
+        border-radius: 24px;
+        box-shadow: 0 12px 30px rgba(31, 38, 48, 0.12);
+    }
+
+    .tova-landing-greenpurple * {
+        box-sizing: border-box;
+    }
+
+    .tova-proof-card,
+    .tova-panel,
+    .tova-feature,
+    .tova-step,
+    .tova-faq,
+    .tova-hero-badge,
+    .tova-surface,
+    .tova-category-card,
+    .tova-industry-card,
+    .tova-resource-card {
+        color: var(--ink);
+    }
+
+    .tova-landing-greenpurple h1,
+    .tova-landing-greenpurple h2,
+    .tova-landing-greenpurple h3 {
+        font-family: "Source Serif 4", "Times New Roman", serif;
+        margin: 0 0 12px;
+    }
+
+    .tova-landing-greenpurple p {
+        margin: 0;
+    }
+
+    .tova-landing-greenpurple a {
+        color: inherit;
+        text-decoration: none;
+    }
+
+    .tova-hero {
+        display: grid;
+        gap: 24px;
+        padding: 28px;
+        border-radius: 20px;
+        background: linear-gradient(135deg, #f7fdf9 0%, #f3eefb 60%, #f8f8ff 100%);
+        border: 1px solid var(--line);
+    }
+
+    @media (min-width: 960px) {
+        .tova-hero {
+            grid-template-columns: 1.15fr 0.85fr;
+            align-items: center;
+        }
+    }
+
+    .tova-eyebrow {
+        text-transform: uppercase;
+        letter-spacing: 0.18em;
+        font-size: 0.72rem;
+        color: var(--muted);
+        margin-bottom: 8px;
+    }
+
+    .tova-lead {
+        font-size: 1.05rem;
+        color: var(--muted);
+        margin-bottom: 18px;
+    }
+
+    .tova-hero-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-bottom: 16px;
+    }
+
+    .tova-button {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        padding: 12px 18px;
+        border-radius: 999px;
+        border: 1px solid var(--green-dark);
+        background: linear-gradient(120deg, var(--green) 0%, var(--purple) 100%);
+        color: #ffffff;
+        font-weight: 600;
+    }
+
+    .tova-button--ghost {
+        background: #ffffff;
+        color: var(--purple-dark);
+        border: 1px solid rgba(91, 42, 134, 0.3);
+    }
+
+    .tova-pill-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .tova-pill {
+        display: inline-flex;
+        align-items: center;
+        padding: 8px 14px;
+        border-radius: 999px;
+        background: #ffffff;
+        border: 1px solid var(--line);
+        color: var(--ink);
+        font-weight: 600;
+    }
+
+    .tova-hero-media {
+        position: relative;
+        border-radius: 18px;
+        overflow: hidden;
+        border: 1px solid var(--line);
+        background: #eef6f1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 240px;
+    }
+
+    .tova-hero-media img {
+        width: 100%;
+        height: auto;
+        object-fit: contain;
+        display: block;
+    }
+
+    .tova-hero-badge {
+        position: absolute;
+        bottom: 16px;
+        left: 16px;
+        right: 16px;
+        background: rgba(255, 255, 255, 0.92);
+        border-radius: 14px;
+        padding: 14px 16px;
+        border: 1px solid var(--line);
+        box-shadow: 0 12px 20px rgba(31, 38, 48, 0.12);
+        color: var(--ink);
+    }
+
+    .tova-hero-badge strong {
+        display: block;
+        font-size: 1.05rem;
+        color: var(--purple-dark);
+        margin-bottom: 4px;
+    }
+
+    .tova-hero-badge span {
+        color: var(--muted);
+        font-size: 0.95rem;
+    }
+
+    .tova-proof {
+        display: grid;
+        gap: 16px;
+        margin: 24px 0;
+    }
+
+    @media (min-width: 860px) {
+        .tova-proof {
+            grid-template-columns: repeat(3, 1fr);
+        }
+    }
+
+    .tova-proof-card {
+        padding: 18px;
+        border-radius: 16px;
+        background: var(--card);
+        border: 1px solid var(--line);
+        box-shadow: 0 10px 18px rgba(31, 38, 48, 0.08);
+    }
+
+    .tova-proof-card h3 {
+        margin-bottom: 8px;
+    }
+
+    .tova-proof-card p {
+        color: var(--muted);
+    }
+
+    .tova-split {
+        display: grid;
+        gap: 18px;
+        margin-bottom: 24px;
+    }
+
+    @media (min-width: 920px) {
+        .tova-split {
+            grid-template-columns: 1.1fr 0.9fr;
+            align-items: start;
+        }
+    }
+
+    .tova-panel {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 18px;
+        padding: 22px;
+    }
+
+    .tova-panel--accent {
+        background: linear-gradient(135deg, rgba(47, 138, 77, 0.12), rgba(91, 42, 134, 0.14));
+        border: 1px solid rgba(91, 42, 134, 0.24);
+    }
+
+    .tova-list {
+        list-style: none;
+        padding: 0;
+        margin: 12px 0 0;
+        display: grid;
+        gap: 10px;
+    }
+
+    .tova-list li {
+        display: grid;
+        grid-template-columns: 18px 1fr;
+        gap: 10px;
+        color: var(--muted);
+    }
+
+    .tova-list li span {
+        height: 18px;
+        width: 18px;
+        border-radius: 50%;
+        background: linear-gradient(120deg, var(--green), var(--purple));
+        margin-top: 2px;
+    }
+
+    .tova-feature-grid {
+        display: grid;
+        gap: 16px;
+        margin-bottom: 24px;
+    }
+
+    @media (min-width: 860px) {
+        .tova-feature-grid {
+            grid-template-columns: repeat(3, 1fr);
+        }
+    }
+
+    .tova-feature {
+        padding: 18px;
+        border-radius: 16px;
+        background: var(--card);
+        border: 1px solid var(--line);
+    }
+
+    .tova-feature h3 {
+        margin-bottom: 6px;
+    }
+
+    .tova-feature p {
+        color: var(--muted);
+    }
+
+    .tova-surface {
+        margin: 26px 0;
+        padding: 24px;
+        border-radius: 20px;
+        background: #ffffff;
+        border: 1px solid var(--line);
+        box-shadow: 0 10px 18px rgba(31, 38, 48, 0.08);
+    }
+
+    .tova-section-head {
+        display: grid;
+        gap: 8px;
+        margin-bottom: 18px;
+    }
+
+    .tova-section-lead {
+        color: var(--muted);
+        font-size: 1rem;
+    }
+
+    .tova-category-grid {
+        display: grid;
+        gap: 16px;
+    }
+
+    @media (min-width: 900px) {
+        .tova-category-grid {
+            grid-template-columns: repeat(3, 1fr);
+        }
+    }
+
+  .tova-category-card {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 18px;
+    border-radius: 16px;
+    border: 1px solid var(--line);
+    background: #f7f8fb;
+    transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+  }
+  .tova-category-media {
+    aspect-ratio: 4 / 3;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid var(--line);
+    background: #eef2f6;
+  }
+  .tova-category-media img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+    .tova-category-card:hover {
+        transform: translateY(-2px);
+        border-color: rgba(91, 42, 134, 0.4);
+        box-shadow: 0 12px 20px rgba(31, 38, 48, 0.12);
+    }
+
+    .tova-category-card p {
+        color: var(--muted);
+    }
+
+    .tova-card-tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .tova-card-tag {
+        display: inline-flex;
+        align-items: center;
+        padding: 6px 10px;
+        border-radius: 999px;
+        background: var(--lavender);
+        color: var(--purple-dark);
+        font-size: 0.78rem;
+        font-weight: 600;
+    }
+
+    .tova-card-tag--green {
+        background: var(--lime);
+        color: var(--green-dark);
+    }
+
+    .tova-card-link {
+        margin-top: auto;
+        font-weight: 600;
+        color: var(--purple-dark);
+    }
+
+    .tova-card-link--green {
+        color: var(--green-dark);
+    }
+
+    .tova-industry-grid {
+        display: grid;
+        gap: 16px;
+    }
+
+    @media (min-width: 860px) {
+        .tova-industry-grid {
+            grid-template-columns: repeat(3, 1fr);
+        }
+    }
+
+    .tova-industry-card {
+        display: flex;
+        flex-direction: column;
+        background: #f7f8fb;
+        border: 1px solid var(--line);
+        border-radius: 16px;
+        overflow: hidden;
+        transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .tova-industry-card:hover {
+        transform: translateY(-2px);
+        border-color: rgba(47, 138, 77, 0.4);
+        box-shadow: 0 12px 20px rgba(31, 38, 48, 0.12);
+    }
+
+    .tova-industry-media {
+        aspect-ratio: 4 / 3;
+        overflow: hidden;
+        background: #eef6f1;
+    }
+
+    .tova-industry-media img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+    }
+
+    .tova-industry-body {
+        display: grid;
+        gap: 8px;
+        padding: 16px;
+    }
+
+    .tova-industry-body p {
+        color: var(--muted);
+    }
+
+    .tova-industry-link {
+        font-weight: 600;
+        color: var(--green-dark);
+    }
+
+    .tova-industry-actions {
+        margin-top: 16px;
+    }
+
+    .tova-resource-grid {
+        display: grid;
+        gap: 16px;
+    }
+
+    @media (min-width: 900px) {
+        .tova-resource-grid {
+            grid-template-columns: repeat(2, 1fr);
+        }
+    }
+
+    .tova-resource-card {
+        display: grid;
+        gap: 12px;
+        padding: 20px;
+        border-radius: 18px;
+        border: 1px solid var(--line);
+        background: #ffffff;
+    }
+
+    .tova-resource-card--green {
+        background: #f2faf5;
+        border-color: #cfe5d6;
+    }
+
+    .tova-resource-card--purple {
+        background: #f6f1fc;
+        border-color: #d9cfe9;
+    }
+
+    .tova-resource-card p {
+        color: var(--muted);
+    }
+
+    .tova-resource-tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .tova-resource-tag {
+        display: inline-flex;
+        align-items: center;
+        padding: 6px 10px;
+        border-radius: 999px;
+        background: #ffffff;
+        border: 1px solid var(--line);
+        font-size: 0.78rem;
+        font-weight: 600;
+    }
+
+    .tova-resource-link {
+        font-weight: 600;
+        color: var(--purple-dark);
+    }
+
+    .tova-steps {
+        display: grid;
+        gap: 14px;
+    }
+
+    @media (min-width: 900px) {
+        .tova-steps {
+            grid-template-columns: repeat(3, 1fr);
+        }
+    }
+
+    .tova-step {
+        padding: 16px;
+        border-radius: 16px;
+        border: 1px solid var(--line);
+        background: #ffffff;
+    }
+
+    .tova-step-index {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 36px;
+        height: 36px;
+        border-radius: 12px;
+        background: var(--lavender);
+        color: var(--purple-dark);
+        font-weight: 700;
+        margin-bottom: 10px;
+    }
+
+    .tova-step p {
+        color: var(--muted);
+    }
+
+    .tova-cta {
+        margin-top: 26px;
+        padding: 24px;
+        border-radius: 20px;
+        background: linear-gradient(120deg, #1f6a39 0%, #5b2a86 100%);
+        color: #ffffff;
+        display: grid;
+        gap: 14px;
+    }
+
+    @media (min-width: 920px) {
+        .tova-cta {
+            grid-template-columns: 1.2fr 0.8fr;
+            align-items: center;
+        }
+    }
+
+    .tova-cta p {
+        color: #e9e2f4;
+    }
+
+    .tova-cta-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .tova-button--light {
+        background: #ffffff;
+        color: var(--green-dark);
+        border: 1px solid rgba(255, 255, 255, 0.6);
+    }
+
+    .tova-faq {
+        margin-top: 26px;
+        padding: 20px;
+        border-radius: 18px;
+        background: #ffffff;
+        border: 1px solid var(--line);
+    }
+
+    .tova-faq details {
+        padding: 12px 0;
+        border-bottom: 1px solid var(--line);
+    }
+
+    .tova-faq details:last-of-type {
+        border-bottom: none;
+    }
+
+    .tova-faq summary {
+        cursor: pointer;
+        font-weight: 600;
+    }
+
+    .tova-faq p {
+        color: var(--muted);
+        margin-top: 8px;
+    }
+
+    @media (max-width: 720px) {
+        .tova-landing-greenpurple {
+            padding: 18px;
+        }
+
+        .tova-hero {
+            padding: 20px;
+        }
+    }
+</style>
+
+<div class="tova-landing-greenpurple">
+    <!-- Hero -->
+    <section class="tova-hero">
+        <div>
+            <p class="tova-eyebrow">Precision Cleaning</p>
+            <h1>Build a cleaning system that matches your parts, soils, and throughput</h1>
+            <p class="tova-lead">From benchtop units to production tanks, our applications team helps you choose the
+                right ultrasonic frequency, tank size, baskets, and chemistry.</p>
+            <div class="tova-hero-actions">
+                <a class="tova-button" style="color:#fff" href="/contact-us/">Talk to an applications specialist</a>
+                <a class="tova-button tova-button--ghost" href="/ultrasonic-cleaners/">Shop ultrasonic cleaners</a>
+            </div>
+            <div class="tova-pill-row">
+                <span class="tova-pill">Same-day guidance</span>
+                <span class="tova-pill">Product and process fit</span>
+            </div>
+        </div>
+        <div class="tova-hero-media">
+            <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/img_elma_in_use.jpg"
+                alt="Ultrasonic cleaning system in use">
+            <div class="tova-hero-badge">
+                <strong>Free applications consult</strong>
+                <span>Share your part size, materials, and cleaning goals. We will map a safe, repeatable
+                    process.</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Proof points -->
+    <section class="tova-proof" aria-label="Why teams choose Tovatech">
+        <div class="tova-proof-card">
+            <h3>Process-first guidance</h3>
+            <p>We recommend cleaning solutions, baskets, and rinse steps to meet your cleanliness requirements.</p>
+        </div>
+        <div class="tova-proof-card">
+            <h3>Right-size equipment</h3>
+            <p>Match tank volume and frequency to your part geometry, soil type, and production goals.</p>
+        </div>
+        <div class="tova-proof-card">
+            <h3>Long-term support</h3>
+            <p>Get help with accessories, replacement parts, and workflow optimization after install.</p>
+        </div>
+    </section>
+
+    <!-- Featured categories -->
+    <section class="tova-surface" aria-label="Featured categories">
+        <div class="tova-section-head">
+            <p class="tova-eyebrow">Featured Categories</p>
+            <h2>Shop equipment, accessories, and supplies</h2>
+            <p class="tova-section-lead">Build a complete cleaning workflow with Elmasonic systems, accessories, and
+                chemistry.</p>
+        </div>
+        <div class="tova-category-grid">
+      <a class="tova-category-card" href="/ultrasonic-cleaners/">
+        <div class="tova-category-media">
+          <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/elma-xtra-header-2.jpg" alt="Ultrasonic cleaning systems">
+        </div>
+        <div class="tova-card-tags">
+          <span class="tova-card-tag">Benchtop to industrial</span>
+          <span class="tova-card-tag tova-card-tag--green">Laboratory Grade</span>
+        </div>
+        <h3>Ultrasonic Cleaners</h3>
+                <p>Explore Elmasonic E+, P, Select, and Xtra lines alongside industrial options.</p>
+                <span class="tova-card-link">Shop ultrasonic cleaners &rarr;</span>
+            </a>
+      <a class="tova-category-card" href="/ultrasonic-cleaners/accessories/">
+        <div class="tova-category-media">
+          <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/group-of-accessories.jpeg" alt="Ultrasonic cleaning accessories and baskets">
+        </div>
+        <div class="tova-card-tags">
+          <span class="tova-card-tag tova-card-tag--green">Baskets and lids</span>
+          <span class="tova-card-tag">Rinse and dry</span>
+        </div>
+        <h3>Ultrasonic Cleaner Accessories</h3>
+                <p>Complete your setup with baskets, lids, beakers, dryers, and process tools.</p>
+                <span class="tova-card-link">Browse accessories &rarr;</span>
+            </a>
+      <a class="tova-category-card" href="/ultrasonic-cleaners/chemicals/">
+        <div class="tova-category-media">
+          <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/Solution-maintenance-is-a-wise-step-for-high-volume-ultrasonic-cleaners1.jpg" alt="Cleaning solution preparation for ultrasonic tanks">
+        </div>
+        <div class="tova-card-tags">
+          <span class="tova-card-tag tova-card-tag--green">Solutions chart</span>
+          <span class="tova-card-tag">Soil matched</span>
+        </div>
+        <h3>Ultrasonic Cleaner Chemicals</h3>
+                <p>Use the cleaning solutions chart to match chemistry to soils and materials.</p>
+                <span class="tova-card-link tova-card-link--green" style="color:#fff">View the solutions chart
+                    &rarr;</span>
+            </a>
+      <a class="tova-category-card" href="/flammable-solvent-cleaning/">
+        <div class="tova-category-media">
+          <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/sol_xp_small.jpg" alt="Industrial parts cleaned with ultrasonic equipment">
+        </div>
+        <div class="tova-card-tags">
+          <span class="tova-card-tag tova-card-tag--green">Explosion proof</span>
+          <span class="tova-card-tag">SOL XP</span>
+        </div>
+        <h3>Flammable Solvent / Explosion Proof</h3>
+                <p>Explosion-proof ultrasonic systems for classified areas and solvent-based cleaning.</p>
+                <span class="tova-card-link">Explore explosion proof options &rarr;</span>
+            </a>
+      <a class="tova-category-card" href="/digital-scales/">
+        <div class="tova-category-media">
+          <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/The-PLT-precision-balance-with-draft-shield.jpg" alt="Precision digital scale control panel">
+        </div>
+        <div class="tova-card-tags">
+          <span class="tova-card-tag tova-card-tag--green">Precision weighing</span>
+          <span class="tova-card-tag">Bench and floor</span>
+        </div>
+        <h3>Digital Scales</h3>
+                <p>Precision balances and industrial scales for lab, production, and QA workflows.</p>
+                <span class="tova-card-link">Shop digital scales &rarr;</span>
+            </a>
+      <a class="tova-category-card" href="/moisture-analyzers/">
+        <div class="tova-category-media">
+          <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/ms70_moisture_analyzer.jpg" alt="Laboratory sample preparation workspace">
+        </div>
+        <div class="tova-card-tags">
+          <span class="tova-card-tag tova-card-tag--green">Fast moisture data</span>
+          <span class="tova-card-tag">Production ready</span>
+        </div>
+        <h3>Moisture Analyzers</h3>
+                <p>Rapid moisture measurement for plastics, food, paper, and lab samples.</p>
+                <span class="tova-card-link">View moisture analyzers &rarr;</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- Industries -->
+    <section class="tova-surface" aria-label="Industries we serve">
+        <div class="tova-section-head">
+            <p class="tova-eyebrow">Industries</p>
+            <h2>Solutions matched to your industry</h2>
+            <p class="tova-section-lead">Find cleaners, accessories, and processes tailored to your parts, soils, and
+                compliance needs.</p>
+        </div>
+        <div class="tova-industry-grid">
+            <a class="tova-industry-card" href="/additive-manufacturing/">
+                <div class="tova-industry-media">
+                    <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/3d-printed-engine-prototype.jpg"
+                        alt="3D printed engine prototype">
+                </div>
+                <div class="tova-industry-body">
+                    <h3>Additive Manufacturing</h3>
+                    <p>Resin removal and post-process cleanup.</p>
+                    <span class="tova-industry-link">View industry &rarr;</span>
+                </div>
+            </a>
+            <a class="tova-industry-card" href="/aerospace/">
+                <div class="tova-industry-media">
+                    <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/Cavitation-action-quickly-cleans-aircraft-engine-parts.jpg"
+                        alt="Aircraft engine parts after ultrasonic cleaning">
+                </div>
+                <div class="tova-industry-body">
+                    <h3>Aerospace</h3>
+                    <p>Precision parts and tight-tolerance cleaning.</p>
+                    <span class="tova-industry-link">View industry &rarr;</span>
+                </div>
+            </a>
+            <a class="tova-industry-card" href="/electronics-industry/">
+                <div class="tova-industry-media">
+                    <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/img_pcb_ultraosonic_cleaning.jpeg"
+                        alt="Printed circuit boards during ultrasonic cleaning">
+                </div>
+                <div class="tova-industry-body">
+                    <h3>Electronics</h3>
+                    <p>Flux removal and delicate assemblies.</p>
+                    <span class="tova-industry-link">View industry &rarr;</span>
+                </div>
+            </a>
+            <a class="tova-industry-card" href="/laboratory-industry/">
+                <div class="tova-industry-media">
+                    <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/sample-preparation-laboratory.jpg"
+                        alt="Laboratory sample preparation workspace">
+                </div>
+                <div class="tova-industry-body">
+                    <h3>Laboratory</h3>
+                    <p>Sample prep, precision glassware, degassing.</p>
+                    <span class="tova-industry-link">View industry &rarr;</span>
+                </div>
+            </a>
+            <a class="tova-industry-card" href="/medical-device-manufacturing-industry/">
+                <div class="tova-industry-media">
+                    <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/surgical-instrument-array.jpg"
+                        alt="Surgical instruments arranged for cleaning">
+                </div>
+                <div class="tova-industry-body">
+                    <h3>Medical Device Manufacturing</h3>
+                    <p>Instruments, implants, validation-ready workflows.</p>
+                    <span class="tova-industry-link">View industry &rarr;</span>
+                </div>
+            </a>
+            <a class="tova-industry-card" href="/semiconductor-and-cleanroom/">
+                <div class="tova-industry-media">
+                    <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/Cleanroom-Lithography-in-Solid-State-Physics.jpg"
+                        alt="Cleanroom lithography workspace">
+                </div>
+                <div class="tova-industry-body">
+                    <h3>Semiconductor and Cleanroom</h3>
+                    <p>Contamination control and ultra-clean parts.</p>
+                    <span class="tova-industry-link">View industry &rarr;</span>
+                </div>
+            </a>
+        </div>
+        <div class="tova-industry-actions">
+            <a class="tova-button" style="color:#fff" href="/industries/">View all industries</a>
+        </div>
+    </section>
+
+    <!-- Split panel -->
+    <section class="tova-split" aria-label="Project overview">
+        <div class="tova-panel">
+            <h2>Tell us what you are cleaning</h2>
+            <p class="tova-lead">We will turn your inputs into a clear recommendation, including tank size, frequency,
+                and solution.</p>
+            <ul class="tova-list">
+                <li><span></span>Part material, size, and geometry</li>
+                <li><span></span>Soils to remove (oil, flux, carbon)</li>
+                <li><span></span>Throughput goals and batch size</li>
+                <li><span></span>Cleanliness standards or specs</li>
+            </ul>
+        </div>
+        <div class="tova-panel tova-panel--accent">
+            <h2>Starter bundles ready to ship</h2>
+            <p class="tova-lead">Need a quick solution? Pick a ready-to-go bundle and we will fine tune the chemistry.
+            </p>
+            <div class="tova-hero-actions">
+                <a class="tova-button" style="color:#fff" href="/ultrasonic-cleaners/">Browse bundles</a>
+                <a class="tova-button tova-button--ghost" href="/contact-us/">Request a quick quote</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Feature tiles -->
+    <section class="tova-feature-grid" aria-label="Key benefits">
+        <div class="tova-feature">
+            <h3>Fast cleaning cycles</h3>
+            <p>Reduce manual scrubbing with controlled cavitation and matched chemistry.</p>
+        </div>
+        <div class="tova-feature">
+            <h3>Safer for delicate parts</h3>
+            <p>Gentle on tight-tolerance surfaces, coatings, and assemblies.</p>
+        </div>
+        <div class="tova-feature">
+            <h3>Consistent results</h3>
+            <p>Repeatable processes that scale from lab to production floor.</p>
+        </div>
+    </section>
+
+    <!-- Learning center and blog -->
+    <section class="tova-surface" aria-label="Learning center and blog">
+        <div class="tova-section-head">
+            <p class="tova-eyebrow">Learn</p>
+            <h2>Resources for beginners and experts</h2>
+            <p class="tova-section-lead">Start with foundational guides or dive into advanced tips, workflows, and case
+                studies.</p>
+        </div>
+        <div class="tova-resource-grid">
+            <a class="tova-resource-card tova-resource-card--green" href="/learning-center/">
+                <div class="tova-resource-tags">
+                    <span class="tova-resource-tag">Beginner friendly</span>
+                    <span class="tova-resource-tag">How-to guides</span>
+                </div>
+                <h3>Learning Center</h3>
+                <p>Guides, FAQs, glossary terms, and video walkthroughs for mastering ultrasonic cleaning.</p>
+                <span class="tova-resource-link">Explore the Learning Center &rarr;</span>
+            </a>
+            <a class="tova-resource-card tova-resource-card--purple" href="/blog/">
+                <div class="tova-resource-tags">
+                    <span class="tova-resource-tag">Expert tips</span>
+                    <span class="tova-resource-tag">Industry insights</span>
+                </div>
+                <h3>Blog</h3>
+                <p>Deep dives on chemistry, accessories, solvent safety, and workflow optimization.</p>
+                <span class="tova-resource-link">Read the latest posts &rarr;</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- Steps -->
+    <section class="tova-panel">
+        <h2>How the process works</h2>
+        <div class="tova-steps">
+            <div class="tova-step">
+                <div class="tova-step-index">01</div>
+                <h3>Define the challenge</h3>
+                <p>Share part sizes, soil types, and any surface limits.</p>
+            </div>
+            <div class="tova-step">
+                <div class="tova-step-index">02</div>
+                <h3>Review recommendations</h3>
+                <p>We match equipment, baskets, and solutions to your workflow.</p>
+            </div>
+            <div class="tova-step">
+                <div class="tova-step-index">03</div>
+                <h3>Launch with confidence</h3>
+                <p>Get support on setup, training, and optimization over time.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="tova-cta" aria-label="Call to action">
+        <div>
+            <h2 style="color:#fff">Ready to plan your cleaning system?</h2>
+            <p>Talk with our team to confirm tank size, frequency, chemistry, and accessories before you buy.</p>
+        </div>
+        <div class="tova-cta-actions">
+            <a class="tova-button tova-button--light" href="/contact-us/" style="color:#000000">Get recommendations</a>
+            <a class="tova-button tova-button--ghost" href="/ultrasonic-cleaners/" style="color:#000000"">Explore
+                systems</a>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class=" tova-faq" aria-label="Frequently asked questions">
+                <h2>Common questions</h2>
+                <details>
+                    <summary>What information should I bring to the consult?</summary>
+                    <p>Bring part dimensions, materials, soil type, and your throughput targets. Photos help too.</p>
+                </details>
+                <details>
+                    <summary>Can you help with cleaning chemistry?</summary>
+                    <p>Yes. We can recommend detergents, rinses, and maintenance steps that match your soils.</p>
+                </details>
+                <details>
+                    <summary>Do you offer short lead time options?</summary>
+                    <p>We can suggest ready-to-ship configurations and accessories for faster delivery.</p>
+                </details>
+    </section>
+</div>
