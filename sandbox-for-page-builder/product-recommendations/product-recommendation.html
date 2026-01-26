@@ -343,7 +343,7 @@
         <div class="ai-advisor__hero">
             <span class="ai-advisor__eyebrow">Product advisor</span>
             <h1 class="ai-advisor__title" id="ai-advisor-title">Tell us your application, get a fast recommendation.</h1>
-            <p class="ai-advisor__subhead">Share a few details and we will match products from our catalog that fit your process, material, and constraints. This mock-up shows how results will look on the final page.</p>
+            <p class="ai-advisor__subhead">Share a few details and we will match products from our catalog that fit your process, material, and constraints.</p>
             <div class="ai-advisor__chips">
                 <span class="ai-advisor__chip">Industry fit</span>
                 <span class="ai-advisor__chip">Process goal</span>
@@ -415,36 +415,12 @@
             <aside class="advisor-results" aria-live="polite">
                 <div class="advisor-results__header">
                     <h2>Recommended for you</h2>
-                    <p>Demo results shown. Live results will come from Make + OpenAI.</p>
+                    <p>Recommendations appear here after you submit the form.</p>
                 </div>
 
                 <div class="advisor-results__status is-hidden" id="advisorResultsStatus" role="status"></div>
 
-                <div class="advisor-results__list" id="advisorResultsList">
-                    <article class="result-card">
-                        <div class="result-card__visual" role="img" aria-label="Product image placeholder"></div>
-                        <h3 class="result-card__title">Q500 Sonicator</h3>
-                        <p class="result-card__reason">High power output and reliable control make it ideal for small batch degassing with sensitive samples.</p>
-                        <div class="result-card__tags">
-                            <span class="result-card__tag">Degassing</span>
-                            <span class="result-card__tag">Lab use</span>
-                            <span class="result-card__tag">Quiet</span>
-                        </div>
-                        <a class="result-card__cta" href="#">View product</a>
-                    </article>
-
-                    <article class="result-card">
-                        <div class="result-card__visual" role="img" aria-label="Product image placeholder"></div>
-                        <h3 class="result-card__title">Elmasonic P 300</h3>
-                        <p class="result-card__reason">Balanced tank size and temperature control support consistent cleaning for glass and stainless parts.</p>
-                        <div class="result-card__tags">
-                            <span class="result-card__tag">Parts cleaning</span>
-                            <span class="result-card__tag">Temp control</span>
-                            <span class="result-card__tag">Compact</span>
-                        </div>
-                        <a class="result-card__cta" href="#">View product</a>
-                    </article>
-                </div>
+                <div class="advisor-results__list" id="advisorResultsList"></div>
 
                 <div class="advisor-followup">Want sharper results? Tell us your batch volume and budget range.</div>
             </aside>
@@ -520,15 +496,17 @@
 
             list.innerHTML = results.map(function (item) {
                 var name = escapeHTML(item.name);
-                var reason = escapeHTML(item.reason);
+                var reasonText = item.reason || item.ai_solution_parts || item.ai_solution_removes || item.ai_use_cases || "";
+                var reason = escapeHTML(reasonText);
                 var url = normalizeUrl(item.url);
                 var image = item.image_url ? "<img src=\"" + escapeHTML(item.image_url) + "\" alt=\"" + name + "\" />" : "";
+                var reasonMarkup = reason ? ("<p class=\"result-card__reason\">" + reason + "</p>") : "";
 
                 return (
                     "<article class=\"result-card\">" +
                         "<div class=\"result-card__visual\">" + image + "</div>" +
                         "<h3 class=\"result-card__title\">" + name + "</h3>" +
-                        "<p class=\"result-card__reason\">" + reason + "</p>" +
+                        reasonMarkup +
                         "<a class=\"result-card__cta\" href=\"" + escapeHTML(url) + "\">View product</a>" +
                     "</article>"
                 );
@@ -597,10 +575,11 @@
                         throw new Error("Webhook did not return JSON. Check Make Webhook Response.");
                     }
 
-                    renderResults(data.results, payload);
+                    var results = Array.isArray(data) ? data : (data && Array.isArray(data.results) ? data.results : []);
+                    renderResults(results, payload);
                     setStatus("", "");
                     trackEvent("advisor_results", {
-                        advisor_result_count: Array.isArray(data.results) ? data.results.length : 0,
+                        advisor_result_count: Array.isArray(results) ? results.length : 0,
                         advisor_page_url: window.location.href
                     });
                 })
