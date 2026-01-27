@@ -1,186 +1,217 @@
 <style>
-@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap");
-.industry-page {
-  --ink: #1b2833;
-  --muted: #5a6874;
-  --accent: #c55a2a;
-  --accent-dark: #9d4020;
-  --bg: #f6f1e9;
-  --card: #ffffff;
-  --line: #e2d7c6;
-  font-family: "Space Grotesk", "Trebuchet MS", sans-serif;
-  color: var(--ink);
-  background: var(--bg);
-  padding: 24px;
-  border-radius: 24px;
-  box-shadow: 0 10px 30px rgba(27, 40, 51, 0.08);
-}
-.industry-page a {
-  color: var(--accent-dark);
-  text-decoration: none;
-}
-.industry-page a:hover {
-  text-decoration: underline;
-}
-.industry-hero {
-  padding: 28px;
-  border-radius: 20px;
-  background: linear-gradient(135deg, #f7efe6 0%, #f2f6f9 45%, #efe8dd 100%);
-  border: 1px solid var(--line);
-  display: grid;
-  gap: 20px;
-}
-@media (min-width: 900px) {
-  .industry-hero {
-    grid-template-columns: 2fr 1fr;
-    align-items: center;
-  }
-}
-.industry-hero .eyebrow {
-  text-transform: uppercase;
-  letter-spacing: 0.18em;
-  font-size: 0.72rem;
-  color: var(--muted);
-  margin: 0 0 8px;
-}
-.industry-hero h1 {
-  font-family: "Source Serif 4", "Times New Roman", serif;
-  font-size: 2rem;
-  margin: 0 0 10px;
-}
-.industry-hero .lead {
-  font-size: 1.05rem;
-  color: var(--muted);
-  margin: 0;
-}
+  @import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap");
 
-.hero-aside {
-  display: grid;
-  gap: 14px;
-}
-.hero-media {
-  border-radius: 16px;
-  overflow: hidden;
-  border: 1px solid var(--line);
-  background: var(--card);
-  box-shadow: 0 10px 18px rgba(27, 40, 51, 0.08);
-}
-.hero-media img {
-  width: 100%;
-  height: auto;
-  display: block;
-}
-.hero-card {
-  background: var(--card);
-  border: 1px solid var(--line);
-  border-radius: 16px;
-  padding: 18px;
-  box-shadow: 0 10px 18px rgba(27, 40, 51, 0.08);
-}
-.hero-card h3 {
-  margin-top: 0;
-  font-family: "Source Serif 4", "Times New Roman", serif;
-}
-.hero-card ul {
-  padding-left: 18px;
-  margin: 0;
-  color: var(--muted);
-}
-.industry-grid {
-  display: grid;
-  gap: 16px;
-  margin: 24px 0;
-}
-@media (min-width: 860px) {
-  .industry-grid {
-    grid-template-columns: repeat(3, 1fr);
+  .industry-page {
+    --ink: #1b2833;
+    --muted: #5a6874;
+    --accent: #c55a2a;
+    --accent-dark: #9d4020;
+    --bg: #f6f1e9;
+    --card: #ffffff;
+    --line: #e2d7c6;
+    font-family: "Space Grotesk", "Trebuchet MS", sans-serif;
+    color: var(--ink);
+    background: var(--bg);
+    padding: 24px;
+    border-radius: 24px;
+    box-shadow: 0 10px 30px rgba(27, 40, 51, 0.08);
   }
-}
-.card {
-  background: var(--card);
-  border: 1px solid var(--line);
-  border-radius: 16px;
-  padding: 18px;
-}
-.card h3 {
-  margin-top: 0;
-  font-family: "Source Serif 4", "Times New Roman", serif;
-}
-.card ul {
-  margin: 0;
-  padding-left: 18px;
-  color: var(--muted);
-}
-.section-title {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  font-family: "Source Serif 4", "Times New Roman", serif;
-  font-size: 1.4rem;
-  margin: 26px 0 12px;
-}
-.section-title::before {
-  content: "";
-  width: 36px;
-  height: 2px;
-  background: var(--accent);
-}
-.table-wrap {
-  overflow-x: auto;
-  border-radius: 16px;
-  border: 1px solid var(--line);
-  background: var(--card);
-}
-.industry-table {
-  width: 100%;
-  border-collapse: collapse;
-  min-width: 520px;
-}
-.industry-table th,
-.industry-table td {
-  text-align: left;
-  padding: 12px 14px;
-  border-bottom: 1px solid var(--line);
-  vertical-align: top;
-}
-.industry-table th {
-  background: #f1e8dc;
-  font-weight: 600;
-}
-.industry-table tr:last-child td {
-  border-bottom: none;
-}
-.chip-row {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-}
-.chip {
-  display: inline-flex;
-  align-items: center;
-  padding: 8px 14px;
-  border-radius: 999px;
-  background: #f3e7db;
-  border: 1px solid var(--line);
-  font-weight: 600;
-}
-.industry-cta {
-  margin-top: 26px;
-  background: #1b2833;
-  color: #f7f2ea;
-  border-radius: 18px;
-  padding: 20px;
-}
-.industry-cta h3 {
-  color: #f7f2ea;
-}
-.industry-cta a {
-  color: #f4c7a0;
-}
-.industry-cta p {
-  margin: 8px 0 0;
-  color: #f0e6dc;
-}
+
+  .industry-page a {
+    color: var(--accent-dark);
+    text-decoration: none;
+  }
+
+  .industry-page a:hover {
+    text-decoration: underline;
+  }
+
+  .industry-hero {
+    padding: 28px;
+    border-radius: 20px;
+    background: linear-gradient(135deg, #f7efe6 0%, #f2f6f9 45%, #efe8dd 100%);
+    border: 1px solid var(--line);
+    display: grid;
+    gap: 20px;
+  }
+
+  @media (min-width: 900px) {
+    .industry-hero {
+      grid-template-columns: 2fr 1fr;
+      align-items: center;
+    }
+  }
+
+  .industry-hero .eyebrow {
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+    font-size: 0.72rem;
+    color: var(--muted);
+    margin: 0 0 8px;
+  }
+
+  .industry-hero h1 {
+    font-family: "Source Serif 4", "Times New Roman", serif;
+    font-size: 2rem;
+    margin: 0 0 10px;
+  }
+
+  .industry-hero .lead {
+    font-size: 1.05rem;
+    color: var(--muted);
+    margin: 0;
+  }
+
+  .hero-aside {
+    display: grid;
+    gap: 14px;
+  }
+
+  .hero-media {
+    border-radius: 16px;
+    overflow: hidden;
+    border: 1px solid var(--line);
+    background: var(--card);
+    box-shadow: 0 10px 18px rgba(27, 40, 51, 0.08);
+  }
+
+  .hero-media img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  .hero-card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 18px;
+    box-shadow: 0 10px 18px rgba(27, 40, 51, 0.08);
+  }
+
+  .hero-card h3 {
+    margin-top: 0;
+    font-family: "Source Serif 4", "Times New Roman", serif;
+  }
+
+  .hero-card ul {
+    padding-left: 18px;
+    margin: 0;
+    color: var(--muted);
+  }
+
+  .industry-grid {
+    display: grid;
+    gap: 16px;
+    margin: 24px 0;
+  }
+
+  @media (min-width: 860px) {
+    .industry-grid {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+
+  .card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 18px;
+  }
+
+  .card h3 {
+    margin-top: 0;
+    font-family: "Source Serif 4", "Times New Roman", serif;
+  }
+
+  .card ul {
+    margin: 0;
+    padding-left: 18px;
+    color: var(--muted);
+  }
+
+  .section-title {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-family: "Source Serif 4", "Times New Roman", serif;
+    font-size: 1.4rem;
+    margin: 26px 0 12px;
+  }
+
+  .section-title::before {
+    content: "";
+    width: 36px;
+    height: 2px;
+    background: var(--accent);
+  }
+
+  .table-wrap {
+    overflow-x: auto;
+    border-radius: 16px;
+    border: 1px solid var(--line);
+    background: var(--card);
+  }
+
+  .industry-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 520px;
+  }
+
+  .industry-table th,
+  .industry-table td {
+    text-align: left;
+    padding: 12px 14px;
+    border-bottom: 1px solid var(--line);
+    vertical-align: top;
+  }
+
+  .industry-table th {
+    background: #f1e8dc;
+    font-weight: 600;
+  }
+
+  .industry-table tr:last-child td {
+    border-bottom: none;
+  }
+
+  .chip-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .chip {
+    display: inline-flex;
+    align-items: center;
+    padding: 8px 14px;
+    border-radius: 999px;
+    background: #f3e7db;
+    border: 1px solid var(--line);
+    font-weight: 600;
+  }
+
+  .industry-cta {
+    margin-top: 26px;
+    background: #1b2833;
+    color: #f7f2ea;
+    border-radius: 18px;
+    padding: 20px;
+  }
+
+  .industry-cta h3 {
+    color: #f7f2ea;
+  }
+
+  .industry-cta a {
+    color: #f4c7a0;
+  }
+
+  .industry-cta p {
+    margin: 8px 0 0;
+    color: #f0e6dc;
+  }
 </style>
 
 <div class="industry-page">
@@ -188,21 +219,25 @@
     <div class="hero-copy">
       <p class="eyebrow">Professional Armory and Gunsmithing</p>
       <h1>Ultrasonic Cleaning for Firearms Maintenance</h1>
-      <p class="lead">Professional-grade cleaning for armorers, agencies, and gunsmiths to remove carbon and fouling from critical components.</p>
+      <p class="lead">Professional-grade cleaning for armorers, agencies, gunsmiths, gun clubs, and individual gun
+        owners to remove carbon and fouling from critical components.</p>
     </div>
     <div class="hero-aside">
       <div class="hero-media">
-        <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/ultrasonic-cleaning-of-gun-parts.jpg" alt="Firearm parts ready for cleaning">
+        <img
+          src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/ultrasonic-cleaning-of-gun-parts.jpg"
+          alt="Firearm parts ready for cleaning">
       </div>
       <div class="hero-card">
-      <h3>Best Fit Programs</h3>
-      <ul>
-        <li>Armory and agency maintenance</li>
-        <li>Gunsmithing and rebuild shops</li>
-        <li>Training facilities and ranges</li>
-        <li>High-volume maintenance cycles</li>
-      </ul>
-    </div>
+        <h3>Best Fit Programs</h3>
+        <ul>
+          <li>Armory and agency maintenance</li>
+          <li>Gunsmithing and rebuild shops</li>
+          <li>Training facilities and ranges</li>
+          <li>Gun clubs and shooting ranges</li>
+          <li>Individual gun owners</li>
+        </ul>
+      </div>
     </div>
   </section>
 
@@ -231,15 +266,18 @@
         <li>Fast turnaround times</li>
         <li>Safe handling for finishes</li>
         <li>Repeatable cleaning cycles</li>
-        <li>Noise and splash control</li>
+        <li>Post-cleaning lubrication</li>
       </ul>
     </div>
   </section>
 
   <h2 class="section-title">Why Ultrasonic Cleaning for Professional Armory and Gunsmithing</h2>
   <div class="card">
-    <p>Armories and gunsmithing shops need consistent cleaning results across high-volume maintenance cycles. Ultrasonic cavitation lifts carbon, fouling, and residue from small parts and tight interfaces, reducing manual scrubbing time and improving repeatability.</p>
-    <p>A controlled ultrasonic process also helps protect finishes by avoiding overly aggressive mechanical methods, while keeping turnaround times predictable for training, agency, and service schedules.</p>
+    <p>Armories and gunsmithing shops need consistent cleaning results across high-volume maintenance cycles. Ultrasonic
+      cavitation lifts carbon, fouling, and residue from small parts and tight interfaces, reducing manual scrubbing
+      time and improving repeatability.</p>
+    <p>A controlled ultrasonic process also helps protect finishes by avoiding overly aggressive mechanical methods,
+      while keeping turnaround times predictable for training, agency, and service schedules.</p>
     <ul>
       <li>Speeds cleaning for batches of small parts and assemblies</li>
       <li>Improves repeatability cycle-to-cycle across multiple units</li>
@@ -250,30 +288,60 @@
   <h2 class="section-title">Ideal Setup (Tiered)</h2>
   <section class="industry-grid">
     <div class="card">
-      <h3>Tier 1: Finish-Sensitive Bench Work</h3>
+      <h3>Tier 1: Individual Gun Owners and Small Shops</h3>
       <ul>
-        <li><strong>System:</strong> <a href="/ultrasonic-cleaners/benchtop/elmasonic-p/">Elmasonic P</a> for precise intensity control (lids included)</li>
-        <li><strong>Accessories:</strong> <a href="/ultrasonic-cleaners/accessories/stainless-steel-baskets/">baskets</a> + <a href="/ultrasonic-cleaners/accessories/mats/">mat</a></li>
-        <li><strong>Cleaning solution:</strong> <a href="/ultrasonic-cleaners/chemicals/">Ultrasonic cleaning solutions</a> (see chemistry table)</li>
-        <li><strong>Best for:</strong> small parts, detailed components, and finish care</li>
+        <li><strong>System:</strong> <a href="/ultrasonic-cleaners/benchtop/elmasonic-e-plus/">Elmasonic E Plus</a> or
+          gun cleaning kits for reliable cleaning</li>
+        <li><strong>Accessories:</strong> <a
+            href="/ultrasonic-cleaners/accessories/stainless-steel-baskets/">baskets</a> + solid pans (for lubrication
+          step)</li>
+        <li><strong>Cleaning solution:</strong> <a
+            href="/gunclean-l6-firearm-ultrasonic-cleaner-concentrate-1gal/">GunClean L6</a> (<a
+            href="/gunclean-l6-firearm-ultrasonic-cleaner-concentrate-1gal/">1Gal</a>) – dilute to 10% for carbon, oil,
+          and fouling</li>
+        <li><strong>Lubricating solution:</strong> <a
+            href="/gunlube-l5-ultrasonic-firearm-lubricating-solution-1gal/">GunLube L5</a> (<a
+            href="/gunlube-l5-ultrasonic-firearm-lubricating-solution-1gal/">1Gal</a>) – use full strength for
+          post-cleaning lubrication</li>
+        <li><strong>Best for:</strong> individual owners, small shops, and gun club members</li>
       </ul>
     </div>
     <div class="card">
-      <h3>Tier 2: Daily Maintenance Programs</h3>
+      <h3>Tier 2: Gun Clubs and Daily Maintenance</h3>
       <ul>
-        <li><strong>System:</strong> <a href="/ultrasonic-cleaners/benchtop/elmasonic-select/">Elmasonic Select</a> for programmable cycles and heat (lids included)</li>
-        <li><strong>Accessories:</strong> <a href="/ultrasonic-cleaners/accessories/stainless-steel-baskets/">baskets</a> sized to the tank + <a href="/ultrasonic-cleaners/accessories/solid-pans-and-tubs/">solid pans</a></li>
-        <li><strong>Cleaning solution:</strong> <a href="/ultrasonic-cleaners/chemicals/">Ultrasonic cleaning solutions</a> (see chemistry table)</li>
-        <li><strong>Best for:</strong> repeatable cleaning routines and predictable throughput</li>
+        <li><strong>System:</strong> <a href="/ultrasonic-cleaners/benchtop/elmasonic-e-plus/">Elmasonic E Plus</a> for
+          reliable daily use (lids included)</li>
+        <li><strong>Accessories:</strong> <a
+            href="/ultrasonic-cleaners/accessories/stainless-steel-baskets/">baskets</a> sized to the tank + solid pans
+          (for lubrication)</li>
+        <li><strong>Cleaning solution:</strong> <a
+            href="/gunclean-l6-firearm-ultrasonic-cleaner-concentrate-1gal/">GunClean L6</a> (<a
+            href="/gunclean-l6-firearm-ultrasonic-cleaner-concentrate-1gal/">1Gal</a>) – dilute to 10% for carbon, oil,
+          and fouling</li>
+        <li><strong>Lubricating solution:</strong> <a
+            href="/gunlube-l5-ultrasonic-firearm-lubricating-solution-1gal/">GunLube L5</a> (<a
+            href="/gunlube-l5-ultrasonic-firearm-lubricating-solution-1gal/">1Gal</a>) – use full strength for
+          post-cleaning lubrication</li>
+        <li><strong>Best for:</strong> gun clubs, ranges, and predictable maintenance routines</li>
       </ul>
     </div>
     <div class="card">
-      <h3>Tier 3: Higher Volume / Extended Duty</h3>
+      <h3>Tier 3: Armory and Agency High Volume</h3>
       <ul>
-        <li><strong>System:</strong> <a href="/ultrasonic-cleaners/benchtop/elmasonic-xtra/">Elmasonic xtra</a> for heavy daily use (lids included)</li>
-        <li><strong>Accessories:</strong> <a href="/ultrasonic-cleaners/accessories/stainless-steel-baskets/">baskets</a> sized to the tank + <a href="/ultrasonic-cleaners/accessories/drying-units/">drying</a></li>
-        <li><strong>Cleaning solution:</strong> <a href="/ultrasonic-cleaners/chemicals/">Ultrasonic cleaning solutions</a> (see chemistry table)</li>
-        <li><strong>Best for:</strong> higher volume programs and extended run time</li>
+        <li><strong>System:</strong> <a href="/ultrasonic-cleaners/benchtop/elmasonic-xtra/">Elmasonic xtra</a> for
+          heavy daily use (lids included)</li>
+        <li><strong>Accessories:</strong> <a
+            href="/ultrasonic-cleaners/accessories/stainless-steel-baskets/">baskets</a> sized to the tank + <a
+            href="/ultrasonic-cleaners/accessories/drying-units/">drying</a></li>
+        <li><strong>Cleaning solution:</strong> <a
+            href="/gunclean-l6-firearm-ultrasonic-cleaner-concentrate-1gal/">GunClean L6</a> (<a
+            href="/gunclean-l6-firearm-ultrasonic-cleaner-concentrate-1gal/">1Gal</a>) – dilute to 10% for carbon, oil,
+          and fouling</li>
+        <li><strong>Lubricating solution:</strong> <a
+            href="/gunlube-l5-ultrasonic-firearm-lubricating-solution-1gal/">GunLube L5</a> (<a
+            href="/gunlube-l5-ultrasonic-firearm-lubricating-solution-1gal/">1Gal</a>) – use full strength for
+          post-cleaning lubrication</li>
+        <li><strong>Best for:</strong> armories, agencies, and high volume programs</li>
       </ul>
     </div>
   </section>
@@ -292,25 +360,24 @@
       </thead>
       <tbody>
         <tr>
-          <td><a href="/ultrasonic-cleaners/benchtop/elmasonic-select/">Elmasonic Select</a></td>
+          <td><a href="/ultrasonic-cleaners/benchtop/elmasonic-e-plus/">Elmasonic E Plus</a></td>
           <td><a href="/ultrasonic-cleaners/accessories/stainless-steel-baskets/">Stainless Steel Baskets</a></td>
-          <td><a href="/ultrasonic-cleaners/chemicals/">Cleaning Solutions</a></td>
-          <td>Daily maintenance programs</td>
-          <td>Digital controls with heat for consistent results.</td>
-        </tr>
-        <tr>
-          <td><a href="/ultrasonic-cleaners/benchtop/elmasonic-p/">Elmasonic P</a></td>
-          <td><a href="/ultrasonic-cleaners/accessories/stainless-steel-baskets/">Stainless Steel Baskets</a></td>
-          <td><a href="/ultrasonic-cleaners/chemicals/">Cleaning Solutions</a></td>
-          <td>Delicate parts and finishes</td>
-          <td>Dual frequency for precision cleaning control.</td>
+          <td><a href="/gunclean-l6-firearm-ultrasonic-cleaner-concentrate-1gal/">GunClean L6</a> (10%)</td>
+          <td>Gun clubs, individual owners, small shops</td>
+          <td>Reliable entry-level cleaning with consistent results.</td>
         </tr>
         <tr>
           <td><a href="/ultrasonic-cleaners/benchtop/elmasonic-xtra/">Elmasonic xtra</a></td>
           <td><a href="/ultrasonic-cleaners/accessories/stainless-steel-baskets/">Stainless Steel Baskets</a></td>
-          <td><a href="/ultrasonic-cleaners/chemicals/">Cleaning Solutions</a></td>
-          <td>Higher volume or extended duty</td>
+          <td><a href="/gunclean-l6-firearm-ultrasonic-cleaner-concentrate-1gal/">GunClean L6</a> (10%)</td>
+          <td>Armories and agencies</td>
           <td>Reinforced tabletop units for heavy daily use.</td>
+        </tr>
+        <tr>
+          <td colspan="5" style="background: #f8f4ee; padding: 12px 14px;"><strong>Post-Cleaning Lubrication:</strong>
+            Use <a href="/gunlube-l5-ultrasonic-firearm-lubricating-solution-1gal/">GunLube L5</a> (full strength) in a
+            separate tank
+            with solid pan for lubricating firearms after cleaning.</td>
         </tr>
       </tbody>
     </table>
@@ -319,13 +386,13 @@
   <h2 class="section-title">Recommended Accessories</h2>
   <div class="chip-row">
     <a class="chip" href="/ultrasonic-cleaners/accessories/stainless-steel-baskets/">Stainless Steel Baskets</a>
-    <a class="chip" href="/ultrasonic-cleaners/accessories/mats/">Mats</a>
-    <a class="chip" href="/ultrasonic-cleaners/accessories/solid-pans-and-tubs/">Solid Pans and Tubs</a>
+    <a class="chip" href="/ultrasonic-cleaners/accessories/solid-pans-and-tubs/">Solid Pans (for lubrication)</a>
     <a class="chip" href="/ultrasonic-cleaners/accessories/drying-units/">Drying Units</a>
   </div>
 
   <div class="industry-cta">
     <h3>Need a setup for your armory?</h3>
-    <p>Tell us your part sizes and throughput. We will recommend the right tank size, chemistry, and accessories. <a href="/contact-us/">Contact our team</a>.</p>
+    <p>Tell us your part sizes and throughput. We will recommend the right tank size, chemistry, and accessories. <a
+        href="/contact-us/">Contact our team</a>.</p>
   </div>
 </div>
