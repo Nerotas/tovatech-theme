@@ -15,7 +15,8 @@
                 <td>
                     <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/elma-banner.jpg?t=1769545419"
                         alt="Elma Ultrasonic Baths - Powerful Cleaning"
-                        style="max-width: 100%; height: auto; margin-bottom: 15px;">
+                        width="600" height="auto" border="0"
+                        style="display: block; max-width: 100%; height: auto; margin-bottom: 15px;">
                 </td>
             </tr>
 
@@ -23,7 +24,7 @@
             <tr>
                 <td style="background-color: #ffffff; padding: 40px;">
                     <p style="color: #333333; font-size: 16px; line-height: 1.6; margin: 0 0 20px;">
-                        Hi {{name}},
+                        Hi {{{Recipient.FirstName}}},
                     </p>
 
                     <p style="color: #333333; font-size: 16px; line-height: 1.6; margin: 0 0 20px;">
@@ -43,14 +44,21 @@
                         experts.
                     </p>
 
-                    <!-- CTA Button -->
-                    <table role="presentation" cellspacing="0" cellpadding="0" style="margin: 30px 0;">
+                    <!-- CTA Button - Bulletproof for Outlook -->
+                    <table role="presentation" cellspacing="0" cellpadding="0" border="0" style="margin: 30px 0;">
                         <tbody>
                             <tr>
-                                <td style="background-color: #4CAF50; border-radius: 6px;">
+                                <td align="center" bgcolor="#4CAF50" style="background-color: #4CAF50; border-radius: 6px; mso-padding-alt: 14px 30px;">
+                                    <!--[if mso]>
+                                    <v:roundrect xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w="urn:schemas-microsoft-com:office:word" href="https://www.tovatech.com/contact?utm_source=salesforce&utm_medium=email&utm_campaign=tradeshow_followup&utm_content=cta_button" style="height:48px;v-text-anchor:middle;width:150px;" arcsize="13%" strokecolor="#4CAF50" fillcolor="#4CAF50">
+                                    <w:anchorlock/>
+                                    <center style="color:#ffffff;font-family:'Segoe UI',Arial,sans-serif;font-size:16px;font-weight:600;">Let's Talk</center>
+                                    </v:roundrect>
+                                    <![endif]-->
+                                    <!--[if !mso]><!-->
                                     <a href="https://www.tovatech.com/contact?utm_source=salesforce&amp;utm_medium=email&amp;utm_campaign=tradeshow_followup&amp;utm_content=cta_button"
-                                        style="display: inline-block; padding: 14px 30px; color: #ffffff; text-decoration: none; font-weight: 600; font-size: 16px;">Let's
-                                        Talk</a>
+                                        style="display: inline-block; padding: 14px 30px; color: #ffffff; text-decoration: none; font-weight: 600; font-size: 16px; background-color: #4CAF50; border-radius: 6px;">Let's Talk</a>
+                                    <!--<![endif]-->
                                 </td>
                             </tr>
                         </tbody>
@@ -98,10 +106,10 @@
                 <td style="background-color: #4CAF50; height: 6px;"></td>
             </tr>
             <tr>
-                <td
-                    style="background: linear-gradient(135deg, #1a2a40 0%, #2c4259 100%); padding: 25px 40px; text-align: center;">
+                <td bgcolor="#1a2a40"
+                    style="background-color: #1a2a40; background: linear-gradient(135deg, #1a2a40 0%, #2c4259 100%); padding: 25px 40px; text-align: center;">
                     <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/transparent-logo-white-text.png?t=1769547180"
-                        alt="Tovatech Logo" style="width:300px; height: auto; margin-bottom: 1rem;">
+                        alt="Tovatech Logo" width="300" border="0" style="display: block; width: 300px; max-width: 100%; height: auto; margin: 0 auto 16px auto;">
                     <p style="color: #a0b0c0; font-size: 12px; margin: 0;">
                         <a href="https://www.tovatech.com" style="color: #a0b0c0;">www.tovatech.com</a>
                     </p>
