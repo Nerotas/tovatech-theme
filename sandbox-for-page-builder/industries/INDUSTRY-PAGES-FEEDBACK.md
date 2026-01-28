@@ -114,6 +114,12 @@
 - [ ] Offer non-Elma units and kits designed specifically for guns _(need product links)_
 - [x] Units with solid pans are good for lubrication (but NOT Elma tubs)
 
+Gun cleaning kits:
+/benchtop-ultrasonic-gun-cleaning-kit-l-r-hcs-200/
+/sharpertek-handgun-gun-cleaning-system/
+/sharpertek-professional-ultrasonic-gun-cleaning-system/
+/rifle-cleaner-lg-3606-ultrasonic-firearm-cleaning-and-lubricating-system/
+
 **Solutions to Highlight:**
 
 - [x] Gun cleaning solution (GunClean L6)
