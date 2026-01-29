@@ -4,6 +4,8 @@
 **Status:** ✅ Updates Applied - January 26, 2026
 **Purpose:** Document feedback for industry landing pages to be addressed in future updates
 
+> **📝 AI Instructions:** When adding notes to this document, always include the date and time (e.g., "01/29/26 3:45 PM").
+
 ---
 
 ## Overall Fixes (Apply Across All Pages)
@@ -18,6 +20,19 @@
 > **📋 Resource Available:** A complete cleaning solution reference table exists in
 > `tovatech-theme/templates/components/category/cleaner-solutions.html`
 > This table maps products → parts → contaminants → dilution ratios.
+
+---
+
+## Updates Log
+
+### 01/29/26 ~3:30 PM
+1. Remove Tiered setup and only keep the tables. It is too repetitive.
+2. Remove Basket and Cleaning Solution from tables. Instead, add to recommended products. Add note to bottom of table that baskets are sold separately.
+3. Update Lines used in industries based on new line info md. `sandbox-for-page-builder/Ultrasonic-Cleaner-Lines.md`
+4. Added Firearms note: Factory bluing is okay to clean, but not DIY bluing
+5. Updated Laboratory degassing note: Gas inhibits cavitation
+6. Added Laboratory task: Remove "for cleaning only" from solution descriptions
+7. Added Precision Machining tasks: Clean parts themselves, update common parts, remove rust inhibitors
 
 ---
 
@@ -111,8 +126,9 @@
 
 ### ✅ Electronics & PCB
 
-- **Status:** ✅ Reviewed - No changes needed
+- **Status:** ✅ Reviewed - Minor update needed
 - [x] Apply overall fixes - Reviewed: correct solution (A1), appropriate products (P, Select, xtra), relevant accessories (beakers, mats, baskets, drying)
+- [ ] **NEW:** For higher throughput workflows, replace Elmasonic xtra with Shiraclean
 
 ---
 
@@ -147,6 +163,10 @@ Gun cleaning kits:
 - [x] "Noise and splash control" - removed, replaced with "Post-cleaning lubrication"
 - [x] Review for other generated content that lacks meaning
 
+**Additional Notes:**
+- Factory bluing is okay to clean, but not DIY bluing
+- Only kit we have sold successfully is L&R HCS 200 (lots of US competition)
+
 ---
 
 ### ✅ Industrial & MRO
@@ -173,7 +193,7 @@ Gun cleaning kits:
 3. **Degassing** - Removing dissolved/entrained gas from samples or solvents ✅
    - Can be standalone OR a prerequisite step before cleaning/sample prep
 
-> **⚠️ Important:** Before the unit can begin to clean or mix, the liquid must first be degassed. Degassing is a prerequisite step.
+> **⚠️ Important:** Gas inhibits cavitation. Before the unit can begin to clean or mix, the liquid must first be degassed.
 
 **Product Positioning:**
 | Application | Entry Level | Advanced |
@@ -187,6 +207,14 @@ Gun cleaning kits:
 - [x] "Common parts" and "soils removed" → restructured into application-specific sections
 - [x] Remove or clarify "fast dry" reference - removed
 - [x] Review for other generated content that lacks meaning
+- [ ] Remove "for cleaning only" from cleaning solution descriptions (obvious, need not be stated)
+
+**Wording Refinements (verify applied):**
+- [ ] Application 2 (Sample Prep): Remove "NOT cleaning" statement - start with "Uses ultrasonic energy for:"
+- [ ] Application 3 (Degassing): Update to: "Removes dissolved or entrained gas from samples, solvents, or cleaning solutions."
+  - Samples may require degassing before analysis (e.g., carbonated liquids)
+  - HPLC solvents must be degassed before use
+  - Cleaning solution must be degassed before cleaning can proceed
 
 **Products to Add:**
 
@@ -242,13 +270,19 @@ Gun cleaning kits:
 
 ---
 
-### ✅ Pharmaceutical & Biotech
+### 🔧 Pharmaceutical & Biotech
 
-- **Status:** ✅ Updated
+- **Status:** 🟡 Needs Review
 - [x] Apply overall fixes
 - [x] Removed mats from Tier 2 accessories (not needed for pharma)
 - [x] Removed solid pans from recommended accessories
 - [x] Added beakers to Tier 2 and recommended accessories
+
+**New Issues Identified:**
+- [ ] **Validation Documentation:** "We do not have validation ready documentation" - remove or clarify this claim
+- [ ] **CIP Concerns:** Clean In Place (CIP) typically doesn't use ultrasonic tanks - consider removing CIP references unless we have supporting documentation
+- [ ] **Production Equipment:** For production, recommend Elmasonic xtra ST line (higher capacity than benchtop)
+- [ ] **Content Review:** "I want to rethink some of the text on this page" - general content needs review for clarity
 
 ---
 
@@ -287,6 +321,11 @@ Gun cleaning kits:
 - [x] Removed solid pans from Tier 2 accessories (not needed for machining)
 - [x] Removed mats from Tier 2 and recommended accessories
 
+**Content Updates Needed:**
+- [ ] Clarify: Clean the parts themselves (not just tooling)
+- [ ] Update "common parts" section
+- [ ] Remove "Rust inhibitors" reference
+
 ---
 
 ### ✅ Optics & Photonics
@@ -317,7 +356,9 @@ Gun cleaning kits:
 
 | Priority | Pages |
 | -------- | ----- |
-| ✅ Completed | Laboratory, Automotive, Firearms, Industrial MRO, Plastics, Optics, Aerospace, Medical Device (split), **Electronics, Pharma, Precision Machining** |
+| ✅ Completed | Automotive, Firearms, Industrial MRO, Plastics, Aerospace, Medical Device (split), Precision Machining |
+| 🟡 Minor Updates | **Electronics** (add Shiraclean for high throughput), **Laboratory** (wording refinements) |
+| 🟡 Needs Review | **Pharma** (validation claims, CIP references, content review) |
 | 🔴 Remove | **Additive Mfg** (manual removal) |
 | 🔴 Images | Medical Device, Optics, Semiconductor |
 
@@ -371,4 +412,4 @@ All industry pages have been reviewed and updated. Remaining manual tasks:
 
 ---
 
-_Last updated: January 28, 2026_
+_Last updated: January 29, 2026_
