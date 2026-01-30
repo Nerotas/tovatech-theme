@@ -1,6 +1,400 @@
+<style>
+  /* Shared Ultrasonic Cleaner Product Line Styles */
+
+  /* Button Styles */
+  .fl-button {
+    display: block;
+    padding: 8px 16px;
+    text-decoration: none;
+    color: #ffffff !important;
+    background-color: #663399;
+    border-radius: 4px;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    font-size: 12px !important;
+    font-weight: 600;
+    line-height: 1.3;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.3s;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+    min-height: 36px;
+    min-width: 100px;
+    width: auto;
+    margin: 10px auto 0;
+    border: none;
+  }
+
+  /* Add inline style for important text on .fl-button */
+  .fl-button[style] {
+    font-size: 12px !important;
+  }
+
+  .fl-button p {
+    color: #ffffff !important;
+    margin: 0;
+    text-align: center;
+  }
+
+  .fl-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    background-color: #52297a;
+    color: #ffffff !important;
+    text-decoration: none;
+  }
+
+  .fl-button:hover p {
+    color: #ffffff !important;
+  }
+
+  .fl-button:focus-visible {
+    outline: 3px solid #ffb300;
+    outline-offset: 2px;
+  }
+
+  /* Product Line Button Group Styles */
+  h3+.pline-button-group {
+    display: inline-flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: baseline;
+    margin: 0 0 10px 12px;
+    vertical-align: baseline;
+  }
+
+  .pline-button-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 15px 0;
+  }
+
+  .pline-button-group a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px 16px;
+    text-decoration: none;
+    color: #ffffff;
+    background-color: #023373;
+    border-radius: 16px;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    line-height: 1.4;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.3s ease;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    min-height: 44px;
+    min-width: 44px;
+    border: 2px solid transparent;
+  }
+
+  .pline-button-group a:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+    background-color: #0D5F4A;
+    color: #ffffff;
+  }
+
+  .pline-button-group a.active,
+  .pline-button-group a[aria-current="page"] {
+    background-color: #0A4D3C;
+    border-color: #0D5F4A;
+    font-weight: bold;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  }
+
+  .pline-button-group a:focus-visible {
+    outline: 3px solid #ffb300;
+    outline-offset: 2px;
+  }
+
+  /* Table styling */
+  .desc_table {
+    margin: 20px 0;
+  }
+
+  .desc_table ul {
+    list-style-type: disc;
+    padding-left: 20px;
+    line-height: 1.8;
+    margin: 15px 0;
+  }
+
+  .desc_table ul li {
+    margin-bottom: 8px;
+    color: #333;
+  }
+
+  /* Hide product option elements */
+  [data-product-option-change] {
+    display: none !important;
+  }
+
+  .line-item-details.custom-fields {
+    display: none !important;
+  }
+
+  [data-product-option-change][aria-hidden="true"],
+  .line-item-details.custom-fields[aria-hidden="true"] {
+    pointer-events: none;
+    user-select: none;
+  }
+
+  /* Info Box Grid */
+  .info-box-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+    justify-content: center;
+    margin: 20px 0;
+  }
+
+  .info-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 1.5rem;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+  }
+
+  .info-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.15);
+  }
+
+  .info-box span {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    color: #023373;
+  }
+
+  .info-box h3 {
+    font-size: 1.75rem;
+    margin: 0.5rem 0;
+    color: #333;
+  }
+
+  .info-box p {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #555;
+    margin-bottom: 1rem;
+  }
+
+  .info-box img {
+    max-width: 150px;
+    height: auto;
+    margin-bottom: 1rem;
+  }
+
+  /* Table Styles */
+  .table-container {
+    margin: 20px 0;
+    overflow-x: auto;
+  }
+
+  .table-container table {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: Arial, sans-serif;
+    background-color: #fff;
+  }
+
+  .table-container caption {
+    font-weight: bold;
+    font-size: 1.1em;
+    margin-bottom: 10px;
+    text-align: left;
+    color: #333;
+  }
+
+  .table-container th,
+  .table-container td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+  }
+
+  .table-container th {
+    background-color: #023373;
+    color: #ffffff;
+    font-weight: bold;
+  }
+
+  .table-container th a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  .table-container th a:hover,
+  .table-container th a:focus {
+    color: inherit;
+    text-decoration: underline;
+  }
+
+  .table-container tr:nth-child(even) {
+    background-color: #f9f9f9;
+  }
+
+  .table-container tr:hover {
+    background-color: #f1f1f1;
+  }
+
+  /* Tab Navigation */
+  .tab-navigation {
+    margin: 20px 0;
+    border-bottom: 2px solid #e0e0e0;
+    background-color: transparent;
+  }
+
+  .tab-navigation ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .tab-navigation li {
+    margin: 0;
+  }
+
+  .tab-navigation a {
+    display: inline-block;
+    text-decoration: none;
+    color: #023373;
+    font-weight: 500;
+    padding: 10px 15px;
+    border-radius: 4px 4px 0 0;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    border: 1px solid transparent;
+  }
+
+  .tab-navigation a:hover {
+    background-color: #f0f0f0;
+    color: #0D5F4A;
+  }
+
+  .tab-navigation a[aria-current="true"],
+  .tab-navigation a.active {
+    background-color: #023373;
+    color: #ffffff;
+    font-weight: bold;
+    border-bottom: 2px solid #0D5F4A;
+  }
+
+  .tab-navigation a:focus-visible {
+    outline: 3px solid #ffb300;
+    outline-offset: 2px;
+  }
+
+  @media (min-width: 768px) {
+    .info-box span {
+      font-size: 3rem;
+    }
+
+    .info-box h3 {
+      font-size: 2rem;
+    }
+
+    .info-box p {
+      font-size: 1.125rem;
+    }
+  }
+
+  @media (max-width: 768px) {
+    .pline-button-group {
+      justify-content: center;
+    }
+
+    h3+.pline-button-group {
+      margin-left: 0;
+      display: flex;
+    }
+
+    .tab-navigation ul {
+      flex-direction: column;
+      align-items: stretch;
+    }
+
+    .tab-navigation a {
+      text-align: center;
+      border-radius: 4px;
+    }
+  }
+
+</style>
 <div class="brand-hero">
   <div class="brand-hero-text">
-    <p>Elmasonic is Elma Ultrasonic's line of precision ultrasonic cleaning systems and accessories, known for reliable cavitation performance and long service life. We are proud to partner with Elma to support lab, medical, and industrial cleaning workflows.</p>
+    <p>Elmasonic is Elma Ultrasonic's line of precision ultrasonic cleaning systems and accessories, known for reliable <a href="/learning-center/glossary#cavitation">cavitation</a> performance and long service life. We are proud to partner with Elma to support lab, medical, and industrial cleaning workflows.</p>
   </div>
   <img class="brand-hero-logo" src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/logo-elma.jpg?t=1681502813" alt="Elmasonic logo">
 </div>
+
+<hr>
+
+<h2>Elma Model Feature Comparison</h2>
+<div class="table-container">
+<table>
+  <thead>
+    <tr>
+      <th>Model</th>
+      <th><a href="/learning-center/glossary#sweep-mode">Sweep (Clean)</a></th>
+      <th><a href="/learning-center/glossary#degas-mode">Degas</a></th>
+      <th><a href="/learning-center/glossary#normal-mix">Normal (Mix)</a></th>
+      <th><a href="/learning-center/glossary#pulse-mode">Pulse (Clean/Mix)</a></th>
+      <th><a href="/learning-center/glossary#dynamic-mode">Dynamic (Clean/Mix)</a></th>
+      <th><a href="/learning-center/glossary#eco-mode">Eco (Low Power Sweep)</a></th>
+      <th>Power Adjust</th>
+      <th><a href="/learning-center/glossary#ultrasonic-frequency">Frequency (kHz)</a></th>
+      <th>Timer (min)</th>
+      <th>Safety Shut-off (hrs)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td><strong>E+</strong></td><td>Yes</td><td></td><td>Yes</td><td></td><td>Yes</td><td>Yes</td><td></td><td>37</td><td>1–30</td><td>6*</td></tr>
+    <tr><td><strong>Easy 50R</strong></td><td>Yes</td><td>Yes</td><td></td><td></td><td></td><td></td><td></td><td>37</td><td>1–30</td><td>12</td></tr>
+    <tr><td><strong>P</strong></td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td></td><td>Yes</td><td>37/80 (auto)</td><td>1–60</td><td>12</td></tr>
+    <tr><td><strong>Select</strong></td><td>Yes</td><td>Yes</td><td></td><td>Yes</td><td>Yes</td><td>Yes</td><td></td><td>37</td><td>1–360 (6 hrs)</td><td>see below</td></tr>
+    <tr><td><strong>Xtra</strong></td><td></td><td></td><td>Yes</td><td></td><td></td><td></td><td></td><td>37</td><td>1–30</td><td>6*</td></tr>
+    <tr><td><strong>Xtra ST</strong></td><td>Yes</td><td></td><td>Yes</td><td>Yes</td><td></td><td></td><td></td><td>25/45</td><td>1–30</td><td>12</td></tr>
+  </tbody>
+ </table>
+</div>
+<ul>
+  <li>All models can be set from 30–80°C (except S50R and unheated S and EP units) in 5°C increments.</li>
+  <li>All models have drains except: Select 30H, Select 40H, P30SE, S10H, S15H, EP10H, EP20H, EP30H, EP40H, S50R.</li>
+  <li>All heated models have safety shut off at 90°C.</li>
+  <li><em>*E+ and Xtra:</em> When set to continuous, will run up to 6 hours. Shuts off automatically after 8 hours of no activity.</li>
+  <li><em>Select:</em> No continuous run setting. Shuts off automatically after 8 hours of no activity.</li>
+</ul>
+
+<h3>Certifications</h3>
+<div class="table-container">
+<table>
+  <thead>
+    <tr>
+      <th>Model</th>
+      <th>UL</th>
+      <th>CSA</th>
+      <th>CE</th>
+      <th>Other Certification</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td><strong>E+</strong></td><td></td><td></td><td>&#10003;</td><td>cTUVus (UL/CSA equivalent)</td></tr>
+    <tr><td><strong>S50R</strong></td><td>&#10003;</td><td>&#10003;</td><td>&#10003;</td><td></td></tr>
+    <tr><td><strong>P</strong></td><td>&#10003;</td><td>&#10003;</td><td>&#10003;</td><td></td></tr>
+    <tr><td><strong>Select</strong></td><td></td><td></td><td>&#10003;</td><td>cETLus (UL/CSA equivalent)</td></tr>
+    <tr><td><strong>ST</strong></td><td>&#10003;</td><td>&#10003;</td><td>&#10003;</td><td></td></tr>
+    <tr><td><strong>Flex, x-tra Pro</strong></td><td>&#10003;</td><td>&#10003;</td><td>&#10003;</td><td></td></tr>
+  </tbody>
+ </table>
+</div>
+<p>Elma has ISO9001 and ISO13485 certification.</p>

@@ -1,23 +1,54 @@
-<div class="tova-motion-graphic" data-widget-id="735876b8-3dd2-4db7-960c-c58f70142304"
-    data-placement-id="ab6cc5ef-fd21-4ad2-8b45-b8e380b9361a" data-placement-status="ACTIVE">
-    <style>
-        .tova-motion-graphic {
-            margin: 0;
-        }
+<div class="tova-motion-graphic"
+     data-widget-id="735876b8-3dd2-4db7-960c-c58f70142304"
+     data-placement-id="ab6cc5ef-fd21-4ad2-8b45-b8e380b9361a"
+     data-placement-status="ACTIVE">
 
-        .tova-motion-graphic picture,
-        .tova-motion-graphic img {
-            display: block;
-            width: 100%;
-            height: auto;
-        }
-    </style>
+  <style>
+.tova-motion-graphic { aspect-ratio: 1400 / 600; } /* match hero */
+.tova-motion-graphic video { width: 100%; height: 100%; display: block; object-fit: cover; }
 
-    <picture>
-        <source media="(max-width: 700px)"
-            srcset="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/tovatech-intro-600-x-200-px-white2.gif">
-        <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/tovatech-intro-1400-x-600-px-white2.gif?t=1760109244"
-            srcset="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/tovatech-intro-1400-x-600-px-white2.gif?t=1760109244 1x, https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/tovatech-intro-2100-x900 2x"
-            alt="Click to learn about ultrasonic cleaning technology">
-    </picture>
+  </style>
+
+  <video
+    class="tova-motion-video"
+    autoplay
+    muted
+    loop
+    playsinline
+    preload="none"
+    poster="https://cdn11.bigcommerce.com/s-ladgb845w3/content/video/tovatech-intro-poster.webp"
+    aria-label="Click to learn about ultrasonic cleaning technology">
+    <!-- single source is fine; the browser will fetch when it decides to (we’ll trigger below) -->
+  </video>
+
+  <script>
+    (function () {
+      const video = document.currentScript.previousElementSibling; // the <video> above
+      const mp4 = "https://cdn11.bigcommerce.com/s-ladgb845w3/content/video/tovatech_intro.mp4";
+
+      // Load the video AFTER initial page load (reduces LCP impact)
+      function attachAndPlay() {
+        if (!video || video.dataset.loaded) return;
+        video.dataset.loaded = "1";
+
+        const src = document.createElement("source");
+        src.src = mp4;
+        src.type = "video/mp4";
+        video.appendChild(src);
+
+        video.load();
+        const p = video.play();
+        if (p && typeof p.catch === "function") p.catch(() => {});
+      }
+
+      // Start after load + idle (gentle), but don’t wait forever
+      window.addEventListener("load", () => {
+        if ("requestIdleCallback" in window) {
+          requestIdleCallback(attachAndPlay, { timeout: 2000 });
+        } else {
+          setTimeout(attachAndPlay, 1500);
+        }
+      });
+    })();
+  </script>
 </div>

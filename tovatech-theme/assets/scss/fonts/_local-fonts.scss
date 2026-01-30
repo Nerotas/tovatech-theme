@@ -1,0 +1,55 @@
+// Local self-hosted fonts - eliminates render-blocking WebFont.js
+// Karla, Roboto, Source Sans Pro
+
+@mixin local-fonts {
+  // Karla
+  @font-face {
+    font-family: "Karla";
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url("../fonts/karla-regular.woff2") format("woff2");
+  }
+
+  @font-face {
+    font-family: "Karla";
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+    src: url("../fonts/karla-bold.woff2") format("woff2");
+  }
+
+  // Roboto
+  @font-face {
+    font-family: "Roboto";
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url("../fonts/roboto-regular.woff2") format("woff2");
+  }
+
+  @font-face {
+    font-family: "Roboto";
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+    src: url("../fonts/roboto-bold.woff2") format("woff2");
+  }
+
+  // Source Sans Pro
+  @font-face {
+    font-family: "Source Sans Pro";
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url("../fonts/sourcesanspro-regular.woff2") format("woff2");
+  }
+
+  @font-face {
+    font-family: "Source Sans Pro";
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+    src: url("../fonts/sourcesanspro-bold.woff2") format("woff2");
+  }
+}

@@ -2,7 +2,7 @@
 
 | Model     | Sweep (Clean) | Degas | Normal (Mix) | Pulse (Clean/Mix) | Dynamic (Clean/Mix) | Eco (Low Power Sweep) | Power Adjust | Frequency (kHz)      | Timer (min)   | Safety Shut-off (hrs) |
 |-----------|:-------------:|:-----:|:------------:|:-----------------:|:-------------------:|:---------------------:|:------------:|:--------------------:|:-------------:|:---------------------:|
-| **E+**    | Yes           |       | Yes          |                   | Yes                 | Yes                   |              | 37                   | 1–30          | 6*                   |
+| **E Plus**    | Yes           |       | Yes          |                   | Yes                 | Yes                   |              | 37                   | 1–30          | 6*                   |
 | **Easy 50R** | Yes        | Yes   |              |                   |                     |                       |              | 37                   | 1–30          | 12                   |
 | **P**     | Yes           | Yes   | Yes          | Yes               | Yes                 |                       | Yes          | 37/80 (auto)         | 1–60          | 12                   |
 | **Select**| Yes           | Yes   |              | Yes               | Yes                 | Yes                   |              | 37                   | 1–360 (6 hrs) | **see below          |
@@ -10,10 +10,10 @@
 | **Xtra ST** | Yes         |       | Yes          | Yes               |                     |                       |              | 25/45                | 1–30          | 12                   |
 
 *Notes:*
-- All models can be set from 30–80°C (except S50R and unheated S and EP units) in 5°C increments.
-- All models have drains except: Select 30H, Select 40H, P30SE, S10H, S15H, EP10H, EP20H, EP30H, EP40H, S50R.
+- All models can be set from 30–80°C (except E PLus units) in 5°C increments.
+- All models have drains except: Select 30H, Select 40H, P30SE, EP10H, EP20H, EP30H, EP40H.
 - All heated models have safety shut off at 90°C.
-- *E+ and Xtra: When set to continuous, will run up to 6 hours. Shuts off automatically after 8 hours of no activity.
+- *E Plus and Xtra: When set to continuous, will run up to 6 hours. Shuts off automatically after 8 hours of no activity.
 - **Select: No continuous run setting. Shuts off automatically after 8 hours of no activity.
 
 ---
@@ -33,7 +33,7 @@
 : Entry-level line. Two modes: dynamic (advanced, with sweep & pulse) for effective cleaning and paste removal, and eco mode for quieter, power-saving, and less intense cleaning.
 
 **Xtra Line**
-: Should be written as `xtra`, not `Xtra`. Molded tank, heavy duty, designed for extended operation. Features dynamic and eco modes. Side-mounted drain.
+: Should be written as `xtra`, not `Xtra`? Molded tank, heavy duty, designed for extended operation. Features dynamic and eco modes. Side-mounted drain.
 
 **Xtra ST Line**
 : [Need info]
@@ -51,7 +51,6 @@
 | Model      | UL | CSA | CE | Other Certification         |
 |------------|:--:|:---:|:--:|----------------------------|
 | **E+**     |    |     | ✔  | cTUVus (UL/CSA equivalent) |
-| **S50R**   | ✔  | ✔   | ✔  |                            |
 | **P**      | ✔  | ✔   | ✔  |                            |
 | **Select** |    |     | ✔  | cETLus (UL/CSA equivalent) |
 | **ST**     | ✔  | ✔   | ✔  |                            |

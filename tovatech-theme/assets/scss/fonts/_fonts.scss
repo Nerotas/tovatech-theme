@@ -1,7 +1,11 @@
 @import "clear-sans";
+@import "local-fonts";
 
 $fonts: $fontFamily-sans $fontFamily-serif $fontFamily-mono $fontFamily-headings $fontFamily-hero;
 
 @if contains($fonts, "'Clear Sans', sans-serif") {
   @include clear-sans;
 }
+
+// Always include local fonts (Karla, Roboto, Source Sans Pro)
+@include local-fonts;
