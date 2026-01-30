@@ -1,4 +1,89 @@
 <style>
+/* Hero Banner */
+.uc-hero-banner {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 2rem;
+	background: linear-gradient(135deg, #0b4d7a 0%, #1a365d 100%);
+	padding: 3rem 2.5rem;
+	border-radius: 16px;
+	margin: 1.5rem 0 2.5rem;
+	min-height: 320px;
+	box-shadow: 0 8px 32px rgba(11, 77, 122, 0.25);
+}
+.uc-hero-content {
+	flex: 1;
+	max-width: 560px;
+}
+.uc-hero-banner h1 {
+	color: #fff;
+	font-size: 2.4rem;
+	margin: 0 0 1rem;
+	line-height: 1.2;
+}
+.uc-hero-banner p {
+	color: rgba(255, 255, 255, 0.92);
+	font-size: 1.1rem;
+	line-height: 1.6;
+	margin: 0 0 1.5rem;
+}
+.uc-hero-cta {
+	display: flex;
+	gap: 0.75rem;
+	flex-wrap: wrap;
+}
+.uc-hero-btn {
+	display: inline-block;
+	background: #fff;
+	color: #0b4d7a;
+	font-weight: 600;
+	padding: 0.85rem 1.5rem;
+	border-radius: 999px;
+	text-decoration: none;
+	font-size: 0.95rem;
+	transition: background 0.2s, transform 0.2s, box-shadow 0.2s;
+	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+.uc-hero-btn:hover {
+	background: #f0f7ff;
+	transform: translateY(-2px);
+	box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+}
+.uc-hero-btn.secondary {
+	background: transparent;
+	color: #fff;
+	border: 2px solid rgba(255, 255, 255, 0.7);
+}
+.uc-hero-btn.secondary:hover {
+	background: rgba(255, 255, 255, 0.1);
+	border-color: #fff;
+}
+.uc-hero-image {
+	flex-shrink: 0;
+}
+.uc-hero-image img {
+	max-width: 380px;
+	height: auto;
+	border-radius: 12px;
+	box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+}
+@media (max-width: 900px) {
+	.uc-hero-banner {
+		flex-direction: column;
+		text-align: center;
+		padding: 2rem 1.5rem;
+	}
+	.uc-hero-content { max-width: 100%; }
+	.uc-hero-cta { justify-content: center; }
+	.uc-hero-image img { max-width: 100%; }
+}
+@media (max-width: 480px) {
+	.uc-hero-banner h1 { font-size: 1.8rem; }
+	.uc-hero-banner p { font-size: 1rem; }
+	.uc-hero-btn { width: 100%; text-align: center; }
+}
+
 .uc-hero { margin: 2rem 0; text-align: center; }
 .uc-hero h2 { margin-bottom: 0.5rem; }
 .uc-hero ul { list-style: disc; margin: 1rem auto; padding-left: 1.5rem; max-width: 720px; text-align: left; }
@@ -211,35 +296,35 @@
 			</div>
 		</a>
 		<a class="uc-card" href="/aerospace/">
-			<img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/Cavitation-action-quickly-cleans-aircraft-engine-parts.jpg" alt="Aircraft engine parts after ultrasonic cleaning" loading="lazy">
+			<img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/aerospace-parts-clean-bench-.jpg" alt="Aerospace parts on clean bench" loading="lazy">
 			<div class="uc-card-body">
 				<h4>Aerospace</h4>
 				<p>Precision parts and tight-tolerance cleaning.</p>
 			</div>
 		</a>
 		<a class="uc-card" href="/automotive-industry/">
-			<img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/DPF-EGR-cooler-maintenance.jpg" alt="DPF and EGR cooler components" loading="lazy">
+			<img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/automotive-clean-carburetor.png" alt="Clean automotive carburetor" loading="lazy">
 			<div class="uc-card-body">
 				<h4>Automotive</h4>
 				<p>Injectors, valves, DPF/EGR components.</p>
 			</div>
 		</a>
 		<a class="uc-card" href="/electronics-industry/">
-			<img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/img_pcb_ultraosonic_cleaning.jpeg" alt="Printed circuit boards during ultrasonic cleaning" loading="lazy">
+			<img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/pcb-cleanroom-02.jpg" alt="PCB in cleanroom environment" loading="lazy">
 			<div class="uc-card-body">
 				<h4>Electronics</h4>
 				<p>Flux removal and delicate assemblies.</p>
 			</div>
 		</a>
 		<a class="uc-card" href="/firearms-industry/">
-			<img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/ultrasonic-cleaning-of-gun-parts.jpg" alt="Firearm parts ready for cleaning" loading="lazy">
+			<img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/gun-parts-cleaning.png" alt="Firearm parts ready for cleaning" loading="lazy">
 			<div class="uc-card-body">
 				<h4>Firearms</h4>
 				<p>Firearm maintenance and parts prep.</p>
 			</div>
 		</a>
 		<a class="uc-card" href="/industrial-mro/">
-			<img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/An-industrial-ultrasonic-cleaner.jpg" alt="Industrial ultrasonic cleaning system" loading="lazy">
+			<img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/industrial-mro-temp.png" alt="Industrial ultrasonic cleaning system" loading="lazy">
 			<div class="uc-card-body">
 				<h4>Industrial &amp; MRO</h4>
 				<p>Process prep, part rework, surface prep.</p>
@@ -253,7 +338,7 @@
 			</div>
 		</a>
 		<a class="uc-card" href="/medical-device-manufacturing-industry/">
-			<img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/surgical-instrument-array.jpg" alt="Surgical instruments arranged for cleaning" loading="lazy">
+			<img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/medical-equip-manufactoring.png" alt="Medical device production" loading="lazy">
 			<div class="uc-card-body">
 				<h4>Medical Device Manufacturing</h4>
 				<p>Instruments, implants, validation-ready workflows.</p>
@@ -267,28 +352,28 @@
 			</div>
 		</a>
 		<a class="uc-card" href="/plastics-injection-molding-industry/">
-			<img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/Injection-Molds-require-careful-cleaning.jpg" alt="Injection mold tooling components" loading="lazy">
+			<img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/injection-molds-require-careful-cleaning.jpg" alt="Injection mold tooling components" loading="lazy">
 			<div class="uc-card-body">
 				<h4>Plastics Injection Molding</h4>
 				<p>Molds, tooling, and surface preparation.</p>
 			</div>
 		</a>
 		<a class="uc-card" href="/precision-machining-and-tooling/">
-			<img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/After-machining-it-is-time-for-cleaning.jpg" alt="Machined metal parts before cleaning" loading="lazy">
+			<img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/create-an-image-of-a-metal-worker-using-a-ultrasonic-cleaning-machine-in-a-shop.jpg" alt="Metal worker using ultrasonic cleaning machine" loading="lazy">
 			<div class="uc-card-body">
 				<h4>Precision Machining and Tooling</h4>
 				<p>CNC parts, molds, dies, fixtures.</p>
 			</div>
 		</a>
 		<a class="uc-card" href="/optics-industry/">
-			<img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/hair-based-Eco-friendly-Eyewear.jpg" alt="Precision eyewear frames" loading="lazy">
+			<img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/optics-hero.png" alt="Optics and photonics cleaning" loading="lazy">
 			<div class="uc-card-body">
 				<h4>Optics</h4>
 				<p>Lens assemblies, coatings, scratch-free cleaning.</p>
 			</div>
 		</a>
 		<a class="uc-card" href="/semiconductor-and-cleanroom/">
-			<img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/Cleanroom-Lithography-in-Solid-State-Physics.jpg" alt="Cleanroom lithography workspace" loading="lazy">
+			<img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/semiconductor-cleanroom.png" alt="Semiconductor cleanroom environment" loading="lazy">
 			<div class="uc-card-body">
 				<h4>Semiconductor and Cleanroom</h4>
 				<p>Contamination control and ultra-clean parts.</p>
