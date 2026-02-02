@@ -79,6 +79,13 @@
   }
 }
 
+.card-tank-size {
+  color: #023373;
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: spacing("quarter");
+}
+
 .card-figcaption-button {
   border: $card-figcaption-button-border;
   display: $card-figcaption-button-display;
