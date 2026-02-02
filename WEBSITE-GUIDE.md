@@ -1,0 +1,569 @@
+# iUltrasonic Website Guide & Feedback
+
+**Created:** February 2, 2026
+**Last Updated:** February 2, 2026 4:30 PM
+**Source Document:** [Google Doc](https://docs.google.com/document/d/1Wz-zRnW_DN7dgSi0_ESgI89x-bB5GLuuIHk6WrsLwjo/edit?tab=t.0#heading=h.s7kng8uo742w)
+
+> **📝 Instructions:** When adding notes to this document, always include the date and time (e.g., "02/02/26 4:30 PM").
+
+---
+
+## Table of Contents
+
+1. [Industry Pages](#industry-pages)
+2. [Categories](#categories)
+3. [Sub-Categories](#sub-categories)
+4. [Learning Center](#learning-center)
+5. [Landing Page](#landing-page)
+6. [About Us](#about-us)
+7. [Product Pages](#product-pages)
+8. [Cleaning Solutions Reference](#cleaning-solutions-reference)
+9. [Product Reference Quick Guide](#product-reference-quick-guide)
+
+---
+
+# Industry Pages
+
+## Overall Fixes (Apply Across All Pages)
+
+| Issue                         | Description                                            | Action Required                                         |
+| ----------------------------- | ------------------------------------------------------ | ------------------------------------------------------- |
+| Manufacturing vs. Maintenance | Pages conflate manufacturing and maintenance use cases | Separate content sections or clarify context for each   |
+| Cleaner Suggestions           | Product recommendations need review                    | ✅ DONE - Updated with specific products per industry   |
+| Cleaning Solvents             | Missing ideal cleaning solvent per industry            | ✅ DONE - Added industry-specific solvent links         |
+| Tiering Structure             | Current tiering may be confusing                       | Consider removing tiering; separate Mfg vs. Maintenance |
+
+> **📋 Resource Available:** A complete cleaning solution reference table exists in
+> `tovatech-theme/templates/components/category/cleaner-solutions.html`
+> This table maps products → parts → contaminants → dilution ratios.
+
+---
+
+## Industry Pages Updates Log
+
+### 01/29/26 ~3:30 PM
+1. Remove Tiered setup and only keep the tables. It is too repetitive.
+2. Remove Basket and Cleaning Solution from tables. Instead, add to recommended products. Add note to bottom of table that baskets are sold separately.
+3. Update Lines used in industries based on new line info md. `sandbox-for-page-builder/Ultrasonic-Cleaner-Lines.md`
+4. Added Firearms note: Factory bluing is okay to clean, but not DIY bluing
+5. Updated Laboratory degassing note: Gas inhibits cavitation
+6. Added Laboratory task: Remove "for cleaning only" from solution descriptions
+7. Added Precision Machining tasks: Clean parts themselves, update common parts, remove rust inhibitors
+
+---
+
+## Page-by-Page Feedback
+
+### ❌ Additive Manufacturing
+
+- **Status:** 🔴 PAGE TO BE REMOVED (manually)
+
+> **Decision:** No customer calls for this application. Page will be removed manually.
+
+**Technical Complexity:**
+- Most resin-based parts require flammable solvents (IPA) for cleaning
+- IPA cannot go directly in an ultrasonic cleaner - requires secondary container (plastic bag or beaker kit)
+- This only works for very small parts
+- Larger parts require TPM (high flash point solvent) in acid-resistant tub inserted in P300H
+- We used to offer this kit but stopped due to zero sales
+
+**Current Issues:**
+- [ ] Page shows tec clean A4 as cleaning solution - this only removes loose powder, NOT support materials
+- [ ] xtra ST units shown are not applicable unless customer has special non-flammable solution (Tovatech doesn't offer)
+
+**Options:**
+1. Remove page entirely (recommended if no demand)
+2. Keep with heavy disclaimers about solvent requirements
+3. Reframe for powder-based additive manufacturing only
+
+---
+
+### ✅ Aerospace & Defense
+
+- **Status:** ✅ Updated
+- [x] Add cost-saving benefit: "Ultrasonic cleaning substantially reduces manual labor, saving cost"
+- [x] Note: MRO (maintenance) content is already included
+
+---
+
+### ✅ Automotive & Powertrain
+
+- **Status:** ✅ Updated
+
+**Maintenance Applications - Add specific parts:**
+
+- [x] Carburetors
+- [x] Fuel injectors
+- [x] Cylinder heads
+
+**Product Recommendations:**
+
+- [x] E Plus → for small parts, small shops
+- [x] Shiraclean → for removal of oil from large parts
+
+**Accessories to Remove:**
+
+- [x] Solid pans
+- [x] Mats
+
+**Accessories to Add:**
+
+- [x] Dryers
+
+**Content Fix:**
+
+- [x] Remove mentions of "heat" as differentiator for specific Elma models (all Elma lines have heat)
+
+---
+
+### ✅ Electronics & PCB
+
+- **Status:** ✅ Reviewed - Minor update needed
+- [x] Apply overall fixes - Reviewed: correct solution (A1), appropriate products (P, Select, xtra), relevant accessories (beakers, mats, baskets, drying)
+- [ ] **NEW:** For higher throughput workflows, replace Elmasonic xtra with Shiraclean
+
+---
+
+### ✅ Armory & Gunsmithing (Firearms)
+
+- **Status:** ✅ Updated
+
+**Target Audience:**
+
+- [x] Add suitability for gun clubs and individual gun owners
+
+**Products:**
+
+- [x] Suggest cleaning kits
+- [x] Offer E Plus units
+- [x] Offer non-Elma units and kits designed specifically for guns
+- [x] Units with solid pans are good for lubrication (but NOT Elma tubs)
+
+Gun cleaning kits:
+- /benchtop-ultrasonic-gun-cleaning-kit-l-r-hcs-200/
+- /sharpertek-handgun-gun-cleaning-system/
+- /sharpertek-professional-ultrasonic-gun-cleaning-system/
+- /rifle-cleaner-lg-3606-ultrasonic-firearm-cleaning-and-lubricating-system/
+
+**Solutions to Highlight:**
+
+- [x] Gun cleaning solution (GunClean L6)
+- [x] Gun lubricating solution (GunLube L5)
+
+**Content to Remove/Fix:**
+
+- [x] "Noise and splash control" - removed, replaced with "Post-cleaning lubrication"
+- [x] Review for other generated content that lacks meaning
+
+**Additional Notes:**
+- Factory bluing is okay to clean, but not DIY bluing
+- Only kit we have sold successfully is L&R HCS 200 (lots of US competition)
+
+---
+
+### ✅ Industrial & MRO
+
+- **Status:** ✅ Updated
+
+**Product Changes:**
+
+- [x] Add/mention Shiraclean prominently (image shown but not mentioned)
+- [x] Position Shiraclean as best choice for parts with heavy grease and oil
+- [x] Replace P line recommendations with E Plus
+
+---
+
+### ✅ Laboratory & Research
+
+- **Status:** ✅ Major restructure complete
+
+**Application Separation (3 distinct uses):**
+
+1. **Cleaning** - Uses cleaning solution ✅
+2. **Sample Preparation** - NOT cleaning, no cleaning solution ✅
+   - Mixing, dispersing, dissolving, deagglomerating, emulsifying, homogenizing samples
+3. **Degassing** - Removing dissolved/entrained gas from samples or solvents ✅
+   - Can be standalone OR a prerequisite step before cleaning/sample prep
+
+> **⚠️ Important:** Gas inhibits cavitation. Before the unit can begin to clean or mix, the liquid must first be degassed.
+
+**Product Positioning:**
+| Application | Entry Level | Advanced |
+|-------------|-------------|----------|
+| All three | E Plus | Select, P line |
+
+**Content Fixes:**
+
+- [x] Separate sample prep content from cleaning content
+- [x] Fix "Process Priorities" - replaced with 3 application cards
+- [x] "Common parts" and "soils removed" → restructured into application-specific sections
+- [x] Remove or clarify "fast dry" reference - removed
+- [x] Review for other generated content that lacks meaning
+- [ ] Remove "for cleaning only" from cleaning solution descriptions (obvious, need not be stated)
+
+**Wording Refinements (verify applied):**
+- [ ] Application 2 (Sample Prep): Remove "NOT cleaning" statement - start with "Uses ultrasonic energy for:"
+- [ ] Application 3 (Degassing): Update to: "Removes dissolved or entrained gas from samples, solvents, or cleaning solutions."
+  - Samples may require degassing before analysis (e.g., carbonated liquids)
+  - HPLC solvents must be degassed before use
+  - Cleaning solution must be degassed before cleaning can proceed
+
+**Products to Add:**
+
+- [x] Easy 50R sieve cleaner - designed for laboratories
+  - Performs: cleaning, sample prep, degassing
+  - Especially designed for food laboratories
+
+**Accessories:**
+
+- [x] Mention Elma's broad range of accessories for different sample types
+
+---
+
+### ✅ Medical Device → SPLIT COMPLETE
+
+- **Status:** ✅ Split into two pages
+
+> **Decision:** Split into two pages:
+> 1. **Medical Device Manufacturing** → `medical-device-manufacturing-new.html`
+> 2. **Medical & Dental Instrument Cleaning** → `medical-instrument-cleaning.html`
+
+| Page | File | Use Case | Products | Solution |
+|------|------|----------|----------|----------|
+| **Manufacturing** | `medical-device-manufacturing-new.html` | Newly made devices | P line, xtra ST | Lab Clean N10 |
+| **Instrument Cleaning** | `medical-instrument-cleaning.html` | Pre-sterilization (doctor/dental office) | E Plus, Select | MedClean C7 |
+
+**Completed:**
+- [x] Created separate manufacturing page with Lab Clean N10
+- [x] Created instrument cleaning page with MedClean C7
+- [x] Added CDC reprocessing steps to instrument cleaning page
+- [x] Corrected product recommendations (E Plus/Select for used instruments)
+- [x] Removed irrelevant accessories (solid pans, mats)
+
+**Use Cases to Add:**
+
+- [x] Cleaning of used medical instruments before sterilization
+- [x] Dental instrument cleaning
+- [x] Doctor office tool cleaning
+
+**Content Issues:**
+
+- [ ] "Why" section only discusses manufacturing, not used instrument cleaning
+- [ ] Product recommendations wrong for used instruments (should be E Plus or Select)
+- [ ] Cleaning solution listed (MedClean) is only for used instruments, not newly manufactured
+
+**CDC Compliance:**
+
+- [ ] Add reference to CDC cleaning steps for instrument reprocessing
+
+**Image:**
+
+- [ ] 🔴 Replace with higher resolution image
+
+---
+
+### 🔧 Pharmaceutical & Biotech
+
+- **Status:** 🟡 Needs Review
+- [x] Apply overall fixes
+- [x] Removed mats from Tier 2 accessories (not needed for pharma)
+- [x] Removed solid pans from recommended accessories
+- [x] Added beakers to Tier 2 and recommended accessories
+
+**New Issues Identified:**
+- [ ] **Validation Documentation:** "We do not have validation ready documentation" - remove or clarify this claim
+- [ ] **CIP Concerns:** Clean In Place (CIP) typically doesn't use ultrasonic tanks - consider removing CIP references unless we have supporting documentation
+- [ ] **Production Equipment:** For production, recommend Elmasonic xtra ST line (higher capacity than benchtop)
+- [ ] **Content Review:** "I want to rethink some of the text on this page" - general content needs review for clarity
+
+---
+
+### ✅ Plastics & Injection Molding
+
+- **Status:** ✅ Updated
+
+**Context:** Parts are almost always large and heavy
+
+**Product Changes:**
+
+- [x] Remove P line recommendations
+- [x] Add Shiraclean
+
+**Terminology:**
+
+- [x] Cleaning solution should be called "Mold Release"
+
+**Accessories to Remove:**
+
+- [x] Solid pans
+- [x] Tubs
+- [x] Drying units
+- [x] Mats
+
+**Accessories to Keep:**
+
+- [x] Lids (apply only to xtra ST, so they can stay)
+
+---
+
+### ✅ Precision Machining & Tooling
+
+- **Status:** ✅ Updated
+- [x] Apply overall fixes
+- [x] Removed solid pans from Tier 2 accessories (not needed for machining)
+- [x] Removed mats from Tier 2 and recommended accessories
+
+**Content Updates Needed:**
+- [ ] Clarify: Clean the parts themselves (not just tooling)
+- [ ] Update "common parts" section
+- [ ] Remove "Rust inhibitors" reference
+
+---
+
+### ✅ Optics & Photonics
+
+- **Status:** ✅ Updated (image still needs replacement)
+
+**Products to Add:**
+
+- [x] Elmasolvex VA - Used to clean small optical lenses with volatile solvents that leave no residue
+
+**Image:**
+
+- [ ] 🔴 Replace with higher resolution image
+
+---
+
+### 🔧 Semiconductor & Cleanroom
+
+- **Status:** Needs new image
+
+**Image:**
+
+- [ ] 🔴 Replace with new image (current one not suitable)
+
+---
+
+## Industry Pages Priority Matrix
+
+| Priority | Pages |
+| -------- | ----- |
+| ✅ Completed | Automotive, Firearms, Industrial MRO, Plastics, Aerospace, Medical Device (split), Precision Machining |
+| 🟡 Minor Updates | **Electronics** (add Shiraclean for high throughput), **Laboratory** (wording refinements) |
+| 🟡 Needs Review | **Pharma** (validation claims, CIP references, content review) |
+| 🔴 Remove | **Additive Mfg** (manual removal) |
+| 🔴 Images | Medical Device, Optics, Semiconductor |
+
+---
+
+# Categories
+
+## Overall Category Fixes
+
+- [ ] Benefits over features approach
+
+### Ultrasonic Cleaners
+- [ ] *To be documented*
+
+### Benchtop
+- [ ] *To be documented*
+
+### Industrial
+- [ ] *To be documented*
+
+### Accessories
+- [ ] *To be documented*
+
+### Kits
+- [ ] *To be documented*
+
+### Chemicals
+- [ ] *To be documented*
+
+### Flammable Solvent Cleaning
+- [ ] *To be documented*
+
+### Digital Scales
+- [ ] *To be documented*
+
+### HPLC Flow Meters
+- [ ] *To be documented*
+
+### Moisture Analyzers
+- [ ] *To be documented*
+
+### Ultrasonic Cell Disruptors
+- [ ] *To be documented*
+
+### Steam Jet Cleaners
+- [ ] *To be documented*
+
+### Optical
+- [ ] *To be documented*
+
+---
+
+# Sub-Categories
+
+## Overall Sub-Category Fixes
+
+- [ ] Benefits over features approach
+
+### E Plus
+- [ ] *To be documented*
+
+### P Line
+- [ ] *To be documented*
+
+### Select
+- [ ] *To be documented*
+
+### Sieve Cleaners
+- [ ] *To be documented*
+
+### L&R
+- [ ] *To be documented*
+
+### Crest
+- [ ] *To be documented*
+
+### Xtra
+- [ ] *To be documented*
+
+### Xtra ST
+- [ ] *To be documented*
+
+### Xtra TT
+- [ ] *To be documented*
+
+### Shiraclean
+- [ ] *To be documented*
+
+### Baskets
+- [ ] *To be documented*
+
+### Mute Boxes
+- [ ] *To be documented*
+
+### Drying Units
+- [ ] *To be documented*
+
+### Pans & Tubs
+- [ ] *To be documented*
+
+### Beakers
+- [ ] *To be documented*
+
+### Lids
+- [ ] *To be documented*
+
+### Gun Cleaning Kits
+- [ ] *To be documented*
+
+### Liposomal
+- [ ] *To be documented*
+
+### SOL XP
+- [ ] More recent image needed
+
+### Beaker Kits
+- [ ] *To be documented*
+
+### Elmasolvex
+- [ ] *To be documented*
+
+---
+
+# Learning Center
+
+### How do Ultrasonic Cleaners Work?
+- [ ] *To be documented*
+
+### FAQ
+- [ ] *To be documented*
+
+### Glossary
+- [ ] *To be documented*
+
+### Video Tutorials
+- [ ] *To be documented*
+
+---
+
+# Landing Page
+
+- [ ] Update images
+
+---
+
+# About Us
+
+### Contact Us
+- [ ] *To be documented*
+
+### History
+- [ ] *To be documented*
+
+### Blog
+- [ ] *To be documented*
+
+---
+
+# Product Pages
+
+> **Note:** Written as they come up. We have 200+ products.
+
+| Date | Product | Feedback |
+|------|---------|----------|
+| *To be added* | | |
+
+---
+
+# Cleaning Solutions Reference
+
+| Solution               | Use For                                         | Removes                                         | Dilution      | Links                                                                                                                                       |
+| ---------------------- | ----------------------------------------------- | ----------------------------------------------- | ------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Elma tec clean A4**  | Engine parts, metals, glass, ceramics, plastics | Oil, grease, carbon, soot, combustion residues  | 2-5%          | [2.5L](/elma-tec-clean-a4-degreaser-02-5l/) &#124; [10L](/elma-tec-clean-a4-degreaser-10l/) &#124; [25L](/elma-tec-clean-a4-degreaser-25l/) |
+| **Elma tec clean A1**  | Electronics, PCBs, fine optics                  | Flux, polishing compounds, grease, fingerprints | 3-10%         | [2.5L](/elma-tec-clean-a1-solution-02-5l/) &#124; [10L](/elma-tec-clean-a1-solution-10l/) &#124; [25L](/elma-tec-clean-a1-solution-25l/)    |
+| **Elma tec clean A2**  | Ferrous/non-ferrous metals, brass, copper       | Oil, grease, oxides, buffing compounds          | 3-5%          | [2.5L](/elma-tec-clean-a2-ultrasonic-solution-02-5l/)                                                                                       |
+| **Elma tec clean S1**  | Non-ferrous metals, PCBs, stainless             | Oxide layers, rust, lime, mineral deposits      | 1-5%          | [2.5L](/elma-tec-s1-corrosion-remover-02-5l/) &#124; [10L](/elma-tec-s1-corrosion-remover-10l/)                                             |
+| **Elma tec clean N1**  | Metals, plastics, ceramics, jewelry             | Oils, polishing residues, fingerprints          | 5%            | [2.5L](/elma-tec-clean-n1-neutral-cleaner-02-5l/)                                                                                           |
+| **Elma tec clean KS**  | Steel, cast iron, hard metals                   | Corrosion prevention during/after cleaning      | 0.05-0.5%     | [1.0L](/elma-ks-ultrasonic-solution-1-0l/) &#124; [2.5L](/elma-tec-clean-ks-ultrasonic-solution-02-5l/)                                     |
+| **Elma Lab Clean N10** | Medical/lab instruments, glass, plastics        | Emulsions, labels, light oils, fingerprints     | 1-2%          | [2.5L](/elma-lab-clean-n10-02-5l/) &#124; [10L](/elma-lab-clean-n10-10l/) &#124; [25L](/elma-lab-clean-n10-25l/)                            |
+| **Elma clean 260**     | Aluminum, laser-machined, light alloys          | Cooling emulsions, oils, fingerprints           | 2%            | [2.5L](/elma-tec-clean-260-ultrasonic-solution-02-5l/) &#124; [10L](/elma-clean-260-ultrasonic-solution-10l/)                               |
+| **Shellac Buster**     | Carburetors, engine parts, heavy soils          | Carbon, varnish, shellac, rust, paints          | Full strength | [1Gal](/shellac-buster-cln-sh-rs75-cleaner-1g/) &#124; [5Gal](/shellac-buster-cln-sh-rs75-cleaner-5g/)                                      |
+| **GunClean L6**        | Firearms, rifles, aluminum                      | Carbon, oil, grease, dirt                       | 10%           | [1Gal](/gunclean-l6-firearm-ultrasonic-cleaner-concentrate-1gal/)                                                                           |
+| **GunLube L5**         | Firearms lubrication                            | Post-cleaning lubrication                       | Full strength | [1Gal](/gunlube-l5-ultrasonic-firearm-lubricating-solution-1gal/)                                                                           |
+| **Medclean C7**        | Medical/dental instruments                      | Blood, tissue, bodily fluids                    | 1-3%          | [4x1Gal](/medclean-c7-medical-and-surgical-instrument-cleaner-4x1gal/)                                                                      |
+| **Mold Release**       | Steel molds, injection molding                  | Burnt-on plastic and rubber                     | 50-100%       | [5Gal](/mold-cleaning-concentrate-5-gallon/)                                                                                                |
+| **CLN-SC75**           | Spray guns, tools                               | Polyurea, epoxies, resins, paints               | 50-100%       | [1Gal](/cln-sc75-1-gallon/) &#124; [5Gal](/cln-sc75-5-gallon/)                                                                              |
+| **NTB-100**            | Carbon steel, aluminum, spray guns              | Epoxy resins, lacquer, polyurea coatings        | 50-100%       | [1Gal](/tovatech-ntb-100-1-gallon/) &#124; [5Gal](/tovatech-ntb-100-5-gallon/)                                                              |
+| **Hydro-Sonic**        | Heavy soiled metals, printing plates            | Ink, dyes, grease, varnish                      | 8:1 dilution  | [1Gal](/hydro-sonic-non-ammoniated-cleaning-concentrate-1g/)                                                                                |
+| **JewelryClean S8**    | Silver, platinum, gems                          | Dirt, buffing compounds, oxides                 | 2-5%          | [2Qt](/jewelryclean-s8-precious-metals-gems-cleaner-2qt/)                                                                                   |
+
+---
+
+# Product Reference Quick Guide
+
+| Use Case                       | Recommended Products                      |
+| ------------------------------ | ----------------------------------------- |
+| Small parts, small shops       | E Plus                                    |
+| Heavy grease/oil, large parts  | Shiraclean                                |
+| Lab (entry level)              | E Plus                                    |
+| Lab (advanced)                 | Select, P line                            |
+| Lab sieve cleaning / food labs | Easy 50R                                  |
+| Optics                         | Elmasolvex VA                             |
+| Firearms                       | E Plus, non-Elma kits, gun-specific units |
+| Production / high capacity     | Elmasonic xtra ST                         |
+
+---
+
+## Notes
+
+- **Generated Content Warning:** Several pages contain AI-generated content that doesn't make sense in context. Review all pages for clarity and remove meaningless phrases.
+- **Heat Claims:** All Elma product lines have heat - do not use heat as a differentiator for specific models.
+- **Accessory Alignment:** Each industry has specific accessory needs; don't show irrelevant accessories.
+
+---
+
+_Last updated: February 2, 2026 4:30 PM_
