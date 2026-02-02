@@ -240,3 +240,16 @@ If you want, I can also turn your 2025 data into a concrete checklist like:
 “These 10 new category pages should exist at launch”
 
 “These 10 blog posts need refresh + product modules first”
+
+**Feedback on /ultrasonic-cleaners/**
+Bottom line
+
+Yes — the page structure fits the direction you described: ecommerce-forward, but still strong for SEO because it includes resources, FAQs, and clear subcategory/product-line pathways.
+
+**If you only fix three things next, make it these:**
+
+Make the hero match the top-level page intent + remove the extra H1 conflict
+
+Add tiles for Accessories/Kits/Chemicals so navigation matches the category structure
+
+Clean up the domain/canonical + standardize phone

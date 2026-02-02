@@ -713,4 +713,36 @@ Add FAQ schema markup to these pages for rich snippet potential:
 
 ---
 
+# AI Industries Feedback (Added 02/02/26)
+
+**Source: Ai-Industries.md**
+
+1. **Pillar + Industry Pages Model:**
+   - Keep the broad /ultrasonic-cleaners/ hub for general commercial intent.
+   - Industry pages should target specific verticals (e.g., "ultrasonic cleaning for laboratories").
+   - Avoid keyword cannibalization between hub and industry pages.
+
+2. **Strong CTA on Every Industry Page:**
+   - Add a clear CTA block near the top and bottom of every industry page.
+   - Examples: "Talk to an ultrasonic specialist", "Request a recommendation / quote", "Send us your part + soil + throughput".
+   - Use consistent styling (e.g., industry-cta section).
+
+3. **Heading Structure:**
+   - Each industry page should have only one H1 (prefer "Ultrasonic Cleaning for [Industry]").
+   - Use H2 for secondary titles or breadcrumbs.
+
+4. **Trust Differentiators:**
+   - Add a "Why buy from Tovatech?" section to each industry page.
+   - Include proof points: PhD advice, 4,500 customers, in-stock, warranty, etc.
+
+5. **Consistent Contact Details:**
+   - Standardize phone/email contact info across all pages.
+   - Avoid confusion by using a single, correct contact number/email.
+
+**Bottom Line:**
+- The new hub + industry page approach is correct.
+- Each industry page should have: a clear CTA, clean heading hierarchy, strong internal linking, and Tovatech differentiators.
+
+---
+
 _Last updated: February 2, 2026 5:00 PM_
