@@ -1,4 +1,19 @@
 {{#partial "page"}}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "{{ page.title }}",
+  "description": "{{ page.meta_description }}",
+  "url": "{{ page.url }}",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Tovatech",
+    "telephone": "(908) 965-8677",
+    "url": "https://www.tovatech.com"
+  }
+}
+</script>
 {{!-- industries page --}}
 <style>
 @import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap");
@@ -182,6 +197,64 @@
 .industry-cta p {
   margin: 8px 0 0;
   color: #f0e6dc;
+}
+/* Top CTA bar */
+.industry-cta-top {
+  margin: 20px 0;
+  padding: 16px 20px;
+  background: linear-gradient(135deg, #1b2833 0%, #2d3e4a 100%);
+  border-radius: 12px;
+  text-align: center;
+}
+.industry-cta-top p {
+  margin: 0;
+  color: #f7f2ea;
+  font-size: 1.05rem;
+}
+.industry-cta-top a {
+  color: #f4c7a0;
+  font-weight: 600;
+}
+.industry-cta-top a:hover {
+  color: #ffd9b3;
+}
+/* Why Tovatech trust section */
+.why-tovatech {
+  margin: 32px 0 24px;
+}
+.trust-grid {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: 1fr;
+}
+@media (min-width: 600px) {
+  .trust-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (min-width: 900px) {
+  .trust-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+.trust-item {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 16px;
+  text-align: center;
+}
+.trust-item strong {
+  display: block;
+  font-family: "Source Serif 4", "Times New Roman", serif;
+  font-size: 1.1rem;
+  margin-bottom: 6px;
+  color: var(--accent-dark);
+}
+.trust-item p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--muted);
 }
 </style>
 
