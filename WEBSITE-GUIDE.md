@@ -19,6 +19,7 @@
 7. [Product Pages](#product-pages)
 8. [Cleaning Solutions Reference](#cleaning-solutions-reference)
 9. [Product Reference Quick Guide](#product-reference-quick-guide)
+10. [SEO Analysis & Content Gaps](#seo-analysis--content-gaps)
 
 ---
 
@@ -31,7 +32,7 @@
 | Manufacturing vs. Maintenance | Pages conflate manufacturing and maintenance use cases | Separate content sections or clarify context for each   |
 | Cleaner Suggestions           | Product recommendations need review                    | ✅ DONE - Updated with specific products per industry   |
 | Cleaning Solvents             | Missing ideal cleaning solvent per industry            | ✅ DONE - Added industry-specific solvent links         |
-| Tiering Structure             | Current tiering may be confusing                       | Consider removing tiering; separate Mfg vs. Maintenance |
+| Tiering Structure             | Tiered product suggestions are repetitive              | ✅ DONE - Remove tiers, keep suggestion tables only     |
 
 > **📋 Resource Available:** A complete cleaning solution reference table exists in
 > `tovatech-theme/templates/components/category/cleaner-solutions.html`
@@ -56,26 +57,9 @@
 
 ### ❌ Additive Manufacturing
 
-- **Status:** 🔴 PAGE TO BE REMOVED (manually)
+- **Status:** 🔴 REMOVED (manually)
 
-> **Decision:** No customer calls for this application. Page will be removed manually.
-
-**Technical Complexity:**
-- Most resin-based parts require flammable solvents (IPA) for cleaning
-- IPA cannot go directly in an ultrasonic cleaner - requires secondary container (plastic bag or beaker kit)
-- This only works for very small parts
-- Larger parts require TPM (high flash point solvent) in acid-resistant tub inserted in P300H
-- We used to offer this kit but stopped due to zero sales
-
-**Current Issues:**
-- [ ] Page shows tec clean A4 as cleaning solution - this only removes loose powder, NOT support materials
-- [ ] xtra ST units shown are not applicable unless customer has special non-flammable solution (Tovatech doesn't offer)
-
-**Options:**
-1. Remove page entirely (recommended if no demand)
-2. Keep with heavy disclaimers about solvent requirements
-3. Reframe for powder-based additive manufacturing only
-
+> **Decision:** No customer calls for this application. Page removed manually.
 ---
 
 ### ✅ Aerospace & Defense
@@ -558,6 +542,169 @@ Gun cleaning kits:
 
 ---
 
+# SEO Analysis & Content Gaps
+
+> **📅 Added:** 02/02/26 5:00 PM
+> **Source:** Google Search Console traffic analysis & AI recommendations
+
+## High-Impression Queries (Low CTR Opportunities)
+
+These queries have significant search impressions but low click-through rates, indicating content gaps or optimization opportunities:
+
+| Query | Impressions | Clicks | CTR | Current Status | Action Required |
+|-------|-------------|--------|-----|----------------|-----------------|
+| **sonicator** | 43,000 | 77 | 0.18% | ❌ No dedicated page | 🔴 Create `/sonicators` landing page |
+| **moisture analyzer** | 47,000 | 400+ | ~0.9% | ✅ Page exists | 🟡 Add FAQs, expand content |
+| **ultrasonic cleaner** | 32,000 | varies | low | ✅ Page exists | 🟡 Add FAQ block, schema markup |
+| **digital scale** | 15,000+ | varies | low | ✅ Page exists | 🟡 Add comparison guide |
+| **calibration weights** | 8,000+ | low | low | ❌ No dedicated page | 🟡 Create page if products exist |
+
+---
+
+## Content Gap Analysis
+
+### 🔴 Priority 1: Missing Pages (High Traffic Potential)
+
+#### Sonicators Page
+- **Search Volume:** 43,000 impressions/month
+- **Current State:** No `/sonicators` page exists
+- **Existing Content:** `sonifiers.html` uses different terminology
+- **Issue:** "Sonicator" is common search term; "sonifier" is Branson trademark
+- **Action:**
+  - [ ] Create `/sonicators` landing page with redirect from search
+  - [ ] Include "sonicator bath", "ultrasonic sonicator" terminology
+  - [ ] Cross-link to existing sonifiers.html
+  - [ ] Add product grid, selection guide, applications
+
+#### Ultrasonic Cleaning Solutions Hub
+- **Search Volume:** High (cleaning solution queries)
+- **Current State:** `cleaner-solutions.html` exists but is reference table only
+- **Issue:** No SEO-optimized hub page for cleaning solutions
+- **Action:**
+  - [ ] Create dedicated `/ultrasonic-cleaning-solutions` category hub
+  - [ ] Add buying guide content
+  - [ ] Industry-specific solution recommendations
+  - [ ] FAQ section for solution selection
+
+---
+
+### 🟡 Priority 2: Existing Pages Needing Optimization
+
+#### Moisture Analyzers (`moisture-analyzers.html`)
+- **Current State:** ✅ Good content with industry sections
+- **Improvements Needed:**
+  - [ ] Add FAQ block (common questions about moisture analysis)
+  - [ ] Add structured data/schema markup
+  - [ ] Expand "how to choose" section
+  - [ ] Add comparison table by model
+
+#### Digital Scales (`digital-scales.html`)
+- **Current State:** ✅ Detailed content with scale types
+- **Improvements Needed:**
+  - [ ] Add FAQ block
+  - [ ] Add capacity/readability comparison chart
+  - [ ] Industry application guide
+  - [ ] Calibration weight pairing recommendations
+
+#### Sonifiers (`sonifiers.html`)
+- **Current State:** Basic 62-line template
+- **Improvements Needed:**
+  - [ ] Expand content significantly
+  - [ ] Add "sonicator" terminology throughout (SEO)
+  - [ ] Add applications grid
+  - [ ] Product selection guide
+  - [ ] FAQ section
+
+#### HPLC Flow Meters (`hplc-flow-meters.html`)
+- **Current State:** Basic template exists
+- **Improvements Needed:**
+  - [ ] Add technical specifications guide
+  - [ ] Compatibility information
+  - [ ] FAQ block
+  - [ ] Application examples
+
+---
+
+### ⚪ Priority 3: Future Considerations
+
+#### Calibration Weights Page
+- **Consideration:** Create if sufficient product inventory exists
+- **Content Needed:**
+  - Weight classes (E1, E2, F1, F2, M1, etc.)
+  - Calibration standards explanation
+  - Pairing guide with scales
+- **Action:** [ ] Verify product catalog before creating
+
+#### Ultrasonic Cleaner Subcategory Hubs
+- **Opportunity:** Create optimized landing pages for each cleaner line
+- **Examples:**
+  - `/ultrasonic-cleaners/benchtop` - entry-level buyers
+  - `/ultrasonic-cleaners/industrial` - high-capacity needs
+  - `/ultrasonic-cleaners/laboratory` - research applications
+- **Action:** [ ] Evaluate search volume before prioritizing
+
+---
+
+## Existing Category Templates Inventory
+
+> **Reference:** Templates found in `tovatech-theme/templates/components/category/`
+
+| Template | Status | Notes |
+|----------|--------|-------|
+| `ultrasonic-cleaners.html` | ✅ Exists | Main category hub |
+| `moisture-analyzers.html` | ✅ Good | Has industry sections |
+| `digital-scales.html` | ✅ Good | Has scale type breakdown |
+| `hplc-flow-meters.html` | ✅ Exists | Needs expansion |
+| `sonifiers.html` | 🟡 Basic | 62 lines, needs significant expansion |
+| `cleaner-solutions.html` | 🟡 Reference only | Needs SEO hub page |
+| `benchtop-cleaners.html` | ✅ Exists | Subcategory page |
+| `industrial-cleaners.html` | ✅ Exists | Subcategory page |
+| `accessories.html` | ✅ Exists | General accessories |
+| `baskets.html` | ✅ Exists | Accessory subcategory |
+| `beakers.html` | ✅ Exists | Accessory subcategory |
+| `steam-cleaners.html` | ✅ Exists | Product category |
+
+---
+
+## SEO Quick Wins (Implement First)
+
+### 1. FAQ Blocks on Top 5 Category Pages
+Add FAQ schema markup to these pages for rich snippet potential:
+
+| Page | Suggested FAQs |
+|------|----------------|
+| Ultrasonic Cleaners | How do ultrasonic cleaners work? What size do I need? What solution should I use? |
+| Moisture Analyzers | How accurate are moisture analyzers? Halogen vs infrared? Calibration frequency? |
+| Digital Scales | What readability do I need? How often to calibrate? Legal for trade requirements? |
+| Sonifiers/Sonicators | Sonicator vs ultrasonic bath? What wattage do I need? Sample volume limits? |
+| Cleaning Solutions | How to choose cleaning solution? Dilution ratios? Solution compatibility? |
+
+### 2. Terminology Optimization
+- [ ] Add "sonicator" keyword to sonifiers page title, H1, and content
+- [ ] Add "ultrasonic bath" variations to cleaner pages
+- [ ] Include "laboratory ultrasonic cleaner" in relevant pages
+
+### 3. Internal Linking
+- [ ] Cross-link cleaning solutions from every industry page
+- [ ] Link accessories from product pages
+- [ ] Create "related products" sections
+
+---
+
+## Implementation Priority Order
+
+| Priority | Task | Estimated Impact | Effort |
+|----------|------|------------------|--------|
+| 1 | Create `/sonicators` landing page | 🔥 High (43k impressions) | Medium |
+| 2 | Add FAQ blocks to top 5 categories | 🔥 High (rich snippets) | Low |
+| 3 | Expand `sonifiers.html` with sonicator keywords | High | Low |
+| 4 | Create ultrasonic cleaning solutions hub | Medium | Medium |
+| 5 | Add structured data to category pages | Medium | Low |
+| 6 | Expand moisture analyzer FAQs | Medium | Low |
+| 7 | Create calibration weights page | Low | Medium |
+
+---
+
 ## Notes
 
 - **Generated Content Warning:** Several pages contain AI-generated content that doesn't make sense in context. Review all pages for clarity and remove meaningless phrases.
@@ -566,4 +713,4 @@ Gun cleaning kits:
 
 ---
 
-_Last updated: February 2, 2026 4:30 PM_
+_Last updated: February 2, 2026 5:00 PM_
