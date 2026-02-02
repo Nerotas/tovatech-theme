@@ -135,17 +135,16 @@
         overflow: hidden;
         border: 1px solid var(--line);
         background: #eef6f1;
-        display: flex;
-        align-items: center;
-        justify-content: center;
         min-height: 240px;
     }
 
     .tova-hero-media img {
         width: 100%;
-        height: auto;
-        object-fit: contain;
+        height: 100%;
+        object-fit: cover;
         display: block;
+        image-rendering: -webkit-optimize-contrast;
+        image-rendering: crisp-edges;
     }
 
     .tova-hero-badge {
@@ -329,6 +328,8 @@
     height: 100%;
     object-fit: cover;
     display: block;
+    image-rendering: -webkit-optimize-contrast;
+    image-rendering: crisp-edges;
   }
 
     .tova-category-card:hover {
@@ -411,6 +412,8 @@
         height: 100%;
         object-fit: cover;
         display: block;
+        image-rendering: -webkit-optimize-contrast;
+        image-rendering: crisp-edges;
     }
 
     .tova-industry-body {
@@ -649,7 +652,7 @@
         <div class="tova-category-grid">
       <a class="tova-category-card" href="/ultrasonic-cleaners/">
         <div class="tova-category-media">
-          <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/elma-xtra-header-2.jpg" alt="Ultrasonic cleaning systems">
+          <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/elma-xtra-header-2.jpg" alt="Ultrasonic cleaning system in use">
         </div>
         <div class="tova-card-tags">
           <span class="tova-card-tag">Benchtop to industrial</span>
@@ -673,7 +676,7 @@
             </a>
       <a class="tova-category-card" href="/ultrasonic-cleaners/chemicals/">
         <div class="tova-category-media">
-          <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/Solution-maintenance-is-a-wise-step-for-high-volume-ultrasonic-cleaners1.jpg" alt="Cleaning solution preparation for ultrasonic tanks">
+          <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/solution-maintenance-is-a-wise-step-for-high-volume-ultrasonic-cleaners1.jpg" alt="Cleaning solution preparation for ultrasonic tanks">
         </div>
         <div class="tova-card-tags">
           <span class="tova-card-tag tova-card-tag--green">Solutions chart</span>
@@ -684,7 +687,7 @@
                 <span class="tova-card-link tova-card-link--green" style="color:#fff">View the solutions chart
                     &rarr;</span>
             </a>
-      <a class="tova-category-card" href="/flammable-solvent-cleaning/">
+      <a class="tova-category-card" href="/cleaning-with-flammable-solvents/">
         <div class="tova-category-media">
           <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/sol_xp_small.jpg" alt="Industrial parts cleaned with ultrasonic equipment">
         </div>
@@ -698,7 +701,7 @@
             </a>
       <a class="tova-category-card" href="/digital-scales/">
         <div class="tova-category-media">
-          <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/The-PLT-precision-balance-with-draft-shield.jpg" alt="Precision digital scale control panel">
+          <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/the-plt-precision-balance-with-draft-shield.jpg" alt="Precision digital scale control panel">
         </div>
         <div class="tova-card-tags">
           <span class="tova-card-tag tova-card-tag--green">Precision weighing</span>
@@ -732,20 +735,9 @@
                 compliance needs.</p>
         </div>
         <div class="tova-industry-grid">
-            <a class="tova-industry-card" href="/additive-manufacturing/">
-                <div class="tova-industry-media">
-                    <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/3d-printed-engine-prototype.jpg"
-                        alt="3D printed engine prototype">
-                </div>
-                <div class="tova-industry-body">
-                    <h3>Additive Manufacturing</h3>
-                    <p>Resin removal and post-process cleanup.</p>
-                    <span class="tova-industry-link">View industry &rarr;</span>
-                </div>
-            </a>
             <a class="tova-industry-card" href="/aerospace/">
                 <div class="tova-industry-media">
-                    <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/Cavitation-action-quickly-cleans-aircraft-engine-parts.jpg"
+                    <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/aerospace-parts-clean-bench-.jpg"
                         alt="Aircraft engine parts after ultrasonic cleaning">
                 </div>
                 <div class="tova-industry-body">
@@ -756,7 +748,7 @@
             </a>
             <a class="tova-industry-card" href="/electronics-industry/">
                 <div class="tova-industry-media">
-                    <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/img_pcb_ultraosonic_cleaning.jpeg"
+                    <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/pcb-cleanroom-02.jpg"
                         alt="Printed circuit boards during ultrasonic cleaning">
                 </div>
                 <div class="tova-industry-body">
@@ -776,20 +768,31 @@
                     <span class="tova-industry-link">View industry &rarr;</span>
                 </div>
             </a>
-            <a class="tova-industry-card" href="/medical-device-manufacturing-industry/">
+            <a class="tova-industry-card" href="/automotive-powertrain/">
                 <div class="tova-industry-media">
-                    <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/surgical-instrument-array.jpg"
+                    <img           src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/automotive-clean-carburetor.png?t=1769715033"
+                        alt="Automotive powertrain parts after ultrasonic cleaning">
+                </div>
+                <div class="tova-industry-body">
+                    <h3>Automotive</h3>
+                    <p>Engine, transmission, and powertrain cleaning.</p>
+                    <span class="tova-industry-link">View industry &rarr;</span>
+                </div>
+            </a>
+                     <a class="tova-industry-card" href="/medical-instruments-reprocessing/">
+                <div class="tova-industry-media">
+                    <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/sterile-dental-equipment.png"
                         alt="Surgical instruments arranged for cleaning">
                 </div>
                 <div class="tova-industry-body">
-                    <h3>Medical Device Manufacturing</h3>
-                    <p>Instruments, implants, validation-ready workflows.</p>
+                    <h3>Medical Instrument Cleaning</h3>
+                    <p>Cleaning and reprocessing equipment for sterilization.</p>
                     <span class="tova-industry-link">View industry &rarr;</span>
                 </div>
             </a>
             <a class="tova-industry-card" href="/semiconductor-and-cleanroom/">
                 <div class="tova-industry-media">
-                    <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/Cleanroom-Lithography-in-Solid-State-Physics.jpg"
+                    <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/semiconductor-cleanroom.png"
                         alt="Cleanroom lithography workspace">
                 </div>
                 <div class="tova-industry-body">
@@ -923,6 +926,34 @@
                 <details>
                     <summary>Do you offer short lead time options?</summary>
                     <p>We can suggest ready-to-ship configurations and accessories for faster delivery.</p>
+                </details>
+                <details>
+                    <summary>Do you work with bulk buyers or distributors?</summary>
+                    <p>Yes. For volume orders or distribution partnerships, <a href="/contact-us/">contact us directly</a> with your product list, estimated quantities, and shipping location.</p>
+                </details>
+                <details>
+                    <summary>How do I choose the right tank size?</summary>
+                    <p>Measure your largest part and add 2–3 inches on each side for solution clearance and basket room. We can help you size based on batch volume and throughput. <a href="/blog/choosing-the-right-industrial-ultrasonic-cleaner-features-and-options/">Read more about tank sizing &rarr;</a></p>
+                </details>
+                <details>
+                    <summary>What frequency should I choose?</summary>
+                    <p>Lower frequencies (25–37 kHz) deliver aggressive cleaning for heavy soils and durable parts. Higher frequencies (80+ kHz) are gentler for delicate or precision surfaces. <a href="/blog/avoid-product-damage-by-ultrasonic-waves/">Learn how to avoid part damage &rarr;</a></p>
+                </details>
+                <details>
+                    <summary>How long does a typical cleaning cycle take?</summary>
+                    <p>Most cycles run 3–15 minutes depending on soil type and part geometry. Heavily soiled parts or blind holes may need longer. <a href="/blog/how-to-efficiently-clean-machined-parts/">See our machined parts guide &rarr;</a></p>
+                </details>
+                <details>
+                    <summary>Do you ship internationally?</summary>
+                    <p>Yes. We ship to most countries. <a href="/contact-us/">Contact us</a> with your location and product list for a freight quote and lead time estimate.</p>
+                </details>
+                <details>
+                    <summary>What warranty do you offer?</summary>
+                    <p>Warranty terms vary by manufacturer and product line. Most Elmasonic units include a 2-year warranty. Contact us for specific coverage details before purchase.</p>
+                </details>
+                <details>
+                    <summary>Can I clean different parts in the same tank?</summary>
+                    <p>Yes, as long as the parts share compatible materials and cleaning chemistry. Avoid mixing parts that could cause cross-contamination or require different solutions. <a href="/blog/how-to-select-the-best-ultrasonic-cleaning-solution/">Learn about solution selection &rarr;</a></p>
                 </details>
     </section>
 </div>

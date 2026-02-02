@@ -83,6 +83,8 @@
             {{/if}}
         </h4>
 
+        <p class="card-text card-tank-size" data-product-id="{{id}}" data-tank-size-placeholder style="display:none;"></p>
+
         <div class="card-text" data-test-info-type="price">
             {{#or customer (unless settings.hide_price_from_guests)}}
                 {{> components/products/price price=price}}

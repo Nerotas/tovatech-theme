@@ -542,6 +542,7 @@ category:
 </script>
 
 {{inject "categoryProductsPerPage" theme_settings.categorypage_products_per_page}}
+{{inject "graphQLToken" settings.storefront_api.token}}
 {{#partial "head"}}
     {{#if pagination.category.previous}}
         <link rel="prev" href="{{pagination.category.previous}}">

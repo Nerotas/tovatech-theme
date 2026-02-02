@@ -4,6 +4,8 @@
 **Status:** ✅ Updates Applied - January 26, 2026
 **Purpose:** Document feedback for industry landing pages to be addressed in future updates
 
+> **📝 AI Instructions:** When adding notes to this document, always include the date and time (e.g., "01/29/26 3:45 PM").
+
 ---
 
 ## Overall Fixes (Apply Across All Pages)
@@ -18,6 +20,19 @@
 > **📋 Resource Available:** A complete cleaning solution reference table exists in
 > `tovatech-theme/templates/components/category/cleaner-solutions.html`
 > This table maps products → parts → contaminants → dilution ratios.
+
+---
+
+## Updates Log
+
+### 01/29/26 ~3:30 PM
+1. Remove Tiered setup and only keep the tables. It is too repetitive.
+2. Remove Basket and Cleaning Solution from tables. Instead, add to recommended products. Add note to bottom of table that baskets are sold separately.
+3. Update Lines used in industries based on new line info md. `sandbox-for-page-builder/Ultrasonic-Cleaner-Lines.md`
+4. Added Firearms note: Factory bluing is okay to clean, but not DIY bluing
+5. Updated Laboratory degassing note: Gas inhibits cavitation
+6. Added Laboratory task: Remove "for cleaning only" from solution descriptions
+7. Added Precision Machining tasks: Clean parts themselves, update common parts, remove rust inhibitors
 
 ---
 
@@ -47,10 +62,27 @@
 
 ## Page-by-Page Feedback
 
-### ✅ Additive Manufacturing
+### ❌ Additive Manufacturing
 
-- **Status:** Needs review (no specific feedback provided)
-- [ ] Apply overall fixes
+- **Status:** 🔴 PAGE TO BE REMOVED (manually)
+
+> **Decision:** No customer calls for this application. Page will be removed manually.
+
+**Technical Complexity:**
+- Most resin-based parts require flammable solvents (IPA) for cleaning
+- IPA cannot go directly in an ultrasonic cleaner - requires secondary container (plastic bag or beaker kit)
+- This only works for very small parts
+- Larger parts require TPM (high flash point solvent) in acid-resistant tub inserted in P300H
+- We used to offer this kit but stopped due to zero sales
+
+**Current Issues:**
+- [ ] Page shows tec clean A4 as cleaning solution - this only removes loose powder, NOT support materials
+- [ ] xtra ST units shown are not applicable unless customer has special non-flammable solution (Tovatech doesn't offer)
+
+**Options:**
+1. Remove page entirely (recommended if no demand)
+2. Keep with heavy disclaimers about solvent requirements
+3. Reframe for powder-based additive manufacturing only
 
 ---
 
@@ -94,8 +126,9 @@
 
 ### ✅ Electronics & PCB
 
-- **Status:** Needs review (no specific feedback provided)
-- [ ] Apply overall fixes
+- **Status:** ✅ Reviewed - Minor update needed
+- [x] Apply overall fixes - Reviewed: correct solution (A1), appropriate products (P, Select, xtra), relevant accessories (beakers, mats, baskets, drying)
+- [ ] **NEW:** For higher throughput workflows, replace Elmasonic xtra with Shiraclean
 
 ---
 
@@ -111,7 +144,7 @@
 
 - [x] Suggest cleaning kits
 - [x] Offer E Plus units
-- [ ] Offer non-Elma units and kits designed specifically for guns _(need product links)_
+- [x] Offer non-Elma units and kits designed specifically for guns
 - [x] Units with solid pans are good for lubrication (but NOT Elma tubs)
 
 Gun cleaning kits:
@@ -129,6 +162,10 @@ Gun cleaning kits:
 
 - [x] "Noise and splash control" - removed, replaced with "Post-cleaning lubrication"
 - [x] Review for other generated content that lacks meaning
+
+**Additional Notes:**
+- Factory bluing is okay to clean, but not DIY bluing
+- Only kit we have sold successfully is L&R HCS 200 (lots of US competition)
 
 ---
 
@@ -156,6 +193,8 @@ Gun cleaning kits:
 3. **Degassing** - Removing dissolved/entrained gas from samples or solvents ✅
    - Can be standalone OR a prerequisite step before cleaning/sample prep
 
+> **⚠️ Important:** Gas inhibits cavitation. Before the unit can begin to clean or mix, the liquid must first be degassed.
+
 **Product Positioning:**
 | Application | Entry Level | Advanced |
 |-------------|-------------|----------|
@@ -168,6 +207,14 @@ Gun cleaning kits:
 - [x] "Common parts" and "soils removed" → restructured into application-specific sections
 - [x] Remove or clarify "fast dry" reference - removed
 - [x] Review for other generated content that lacks meaning
+- [ ] Remove "for cleaning only" from cleaning solution descriptions (obvious, need not be stated)
+
+**Wording Refinements (verify applied):**
+- [ ] Application 2 (Sample Prep): Remove "NOT cleaning" statement - start with "Uses ultrasonic energy for:"
+- [ ] Application 3 (Degassing): Update to: "Removes dissolved or entrained gas from samples, solvents, or cleaning solutions."
+  - Samples may require degassing before analysis (e.g., carbonated liquids)
+  - HPLC solvents must be degassed before use
+  - Cleaning solution must be degassed before cleaning can proceed
 
 **Products to Add:**
 
@@ -181,9 +228,25 @@ Gun cleaning kits:
 
 ---
 
-### ✅ Medical Device Manufacturing
+### ✅ Medical Device → SPLIT COMPLETE
 
-- **Status:** ✅ Updated (image still needs replacement)
+- **Status:** ✅ Split into two pages
+
+> **Decision:** Split into two pages:
+> 1. **Medical Device Manufacturing** → `medical-device-manufacturing-new.html`
+> 2. **Medical & Dental Instrument Cleaning** → `medical-instrument-cleaning.html`
+
+| Page | File | Use Case | Products | Solution |
+|------|------|----------|----------|----------|
+| **Manufacturing** | `medical-device-manufacturing-new.html` | Newly made devices | P line, xtra ST | Lab Clean N10 |
+| **Instrument Cleaning** | `medical-instrument-cleaning.html` | Pre-sterilization (doctor/dental office) | E Plus, Select | MedClean C7 |
+
+**Completed:**
+- [x] Created separate manufacturing page with Lab Clean N10
+- [x] Created instrument cleaning page with MedClean C7
+- [x] Added CDC reprocessing steps to instrument cleaning page
+- [x] Corrected product recommendations (E Plus/Select for used instruments)
+- [x] Removed irrelevant accessories (solid pans, mats)
 
 **Use Cases to Add:**
 
@@ -191,16 +254,35 @@ Gun cleaning kits:
 - [x] Dental instrument cleaning
 - [x] Doctor office tool cleaning
 
+**Content Issues:**
+
+- [ ] "Why" section only discusses manufacturing, not used instrument cleaning
+- [ ] Product recommendations wrong for used instruments (should be E Plus or Select)
+- [ ] Cleaning solution listed (MedClean) is only for used instruments, not newly manufactured
+
+**CDC Compliance:**
+
+- [ ] Add reference to CDC cleaning steps for instrument reprocessing
+
 **Image:**
 
 - [ ] 🔴 Replace with higher resolution image
 
 ---
 
-### ✅ Pharmaceutical & Biotech
+### 🔧 Pharmaceutical & Biotech
 
-- **Status:** Needs review (no specific feedback provided)
-- [ ] Apply overall fixes
+- **Status:** 🟡 Needs Review
+- [x] Apply overall fixes
+- [x] Removed mats from Tier 2 accessories (not needed for pharma)
+- [x] Removed solid pans from recommended accessories
+- [x] Added beakers to Tier 2 and recommended accessories
+
+**New Issues Identified:**
+- [ ] **Validation Documentation:** "We do not have validation ready documentation" - remove or clarify this claim
+- [ ] **CIP Concerns:** Clean In Place (CIP) typically doesn't use ultrasonic tanks - consider removing CIP references unless we have supporting documentation
+- [ ] **Production Equipment:** For production, recommend Elmasonic xtra ST line (higher capacity than benchtop)
+- [ ] **Content Review:** "I want to rethink some of the text on this page" - general content needs review for clarity
 
 ---
 
@@ -234,8 +316,15 @@ Gun cleaning kits:
 
 ### ✅ Precision Machining & Tooling
 
-- **Status:** Needs review (no specific feedback provided)
-- [ ] Apply overall fixes
+- **Status:** ✅ Updated
+- [x] Apply overall fixes
+- [x] Removed solid pans from Tier 2 accessories (not needed for machining)
+- [x] Removed mats from Tier 2 and recommended accessories
+
+**Content Updates Needed:**
+- [ ] Clarify: Clean the parts themselves (not just tooling)
+- [ ] Update "common parts" section
+- [ ] Remove "Rust inhibitors" reference
 
 ---
 
@@ -265,11 +354,13 @@ Gun cleaning kits:
 
 ## Priority Matrix
 
-| Priority     | Pages                                                                                         |
-| ------------ | --------------------------------------------------------------------------------------------- |
-| ✅ Completed | Laboratory, Automotive, Firearms, Medical Device, Industrial MRO, Plastics, Optics, Aerospace |
-| 🔴 Images    | Medical Device, Optics, Semiconductor                                                         |
-| ⚪ Review    | Additive Mfg, Electronics, Pharma, Precision Machining                                        |
+| Priority | Pages |
+| -------- | ----- |
+| ✅ Completed | Automotive, Firearms, Industrial MRO, Plastics, Aerospace, Medical Device (split), Precision Machining |
+| 🟡 Minor Updates | **Electronics** (add Shiraclean for high throughput), **Laboratory** (wording refinements) |
+| 🟡 Needs Review | **Pharma** (validation claims, CIP references, content review) |
+| 🔴 Remove | **Additive Mfg** (manual removal) |
+| 🔴 Images | Medical Device, Optics, Semiconductor |
 
 ---
 
@@ -297,6 +388,13 @@ Gun cleaning kits:
 
 ## Remaining Tasks
 
+### ✅ Decisions Made
+
+1. **Additive Manufacturing** - ❌ Remove page (manual removal)
+2. **Medical Device** - ✅ Split complete:
+   - `medical-device-manufacturing-new.html` (Lab Clean N10, P line/xtra ST)
+   - `medical-instrument-cleaning.html` (MedClean C7, E Plus/Select)
+
 ### 🔴 Image Replacements Needed
 
 These pages require new/higher resolution images:
@@ -305,15 +403,13 @@ These pages require new/higher resolution images:
 2. **Optics & Photonics** - current image too low resolution
 3. **Semiconductor & Cleanroom** - current image not suitable
 
-### ⚪ Pages Still Need Review
+### ⚪ All Pages Reviewed
 
-These pages have no specific feedback but should be checked:
+All industry pages have been reviewed and updated. Remaining manual tasks:
 
-1. Additive Manufacturing
-2. Electronics & PCB
-3. Pharmaceutical & Biotech
-4. Precision Machining & Tooling
+1. **Additive Manufacturing** - Remove page manually
+2. **Image Replacements** - Medical Device, Optics, Semiconductor need higher resolution images
 
 ---
 
-_Last updated: January 26, 2026_
+_Last updated: January 29, 2026_

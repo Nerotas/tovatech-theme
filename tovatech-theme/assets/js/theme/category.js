@@ -29,6 +29,91 @@ export default class Category extends CatalogPage {
     );
   }
 
+  /**
+   * Fetch tank_volume_gal custom field for products on the page using GraphQL
+   */
+  async fetchTankSizes() {
+    const $tankSizePlaceholders = $("[data-tank-size-placeholder]");
+    console.log("Tank size placeholders found:", $tankSizePlaceholders.length);
+    if (!$tankSizePlaceholders.length) return;
+
+    // Collect all product IDs from the page
+    const productIds = [];
+    $tankSizePlaceholders.each((_, el) => {
+      const productId = $(el).data("product-id");
+      if (productId) {
+        productIds.push(productId);
+      }
+    });
+
+    console.log("Product IDs to fetch:", productIds);
+    if (!productIds.length) return;
+
+    // GraphQL query to fetch custom fields for multiple products
+    const query = `
+      query getProductCustomFields($productIds: [Int!]) {
+        site {
+          products(entityIds: $productIds, first: 50) {
+            edges {
+              node {
+                entityId
+                customFields {
+                  edges {
+                    node {
+                      name
+                      value
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    `;
+
+    try {
+      const response = await fetch("/graphql", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          "Authorization": `Bearer ${this.context.graphQLToken}`,
+        },
+        credentials: "same-origin",
+        body: JSON.stringify({
+          query,
+          variables: { productIds },
+        }),
+      });
+
+      const data = await response.json();
+      console.log("GraphQL response:", data);
+
+      if (data?.data?.site?.products?.edges) {
+        data.data.site.products.edges.forEach((edge) => {
+          const product = edge.node;
+          const customFields = product.customFields?.edges || [];
+          console.log(`Product ${product.entityId} custom fields:`, customFields);
+
+          // Find tank_volume_gal custom field
+          const tankVolumeField = customFields.find(
+            (cf) => cf.node.name === "tank_volume_gal"
+          );
+
+          if (tankVolumeField) {
+            const $placeholder = $(`[data-tank-size-placeholder][data-product-id="${product.entityId}"]`);
+            console.log(`Setting tank size for product ${product.entityId}:`, tankVolumeField.node.value);
+            $placeholder
+              .text(`Tank: ${tankVolumeField.node.value} gal`)
+              .css("display", "block");
+          }
+        });
+      }
+    } catch (error) {
+      console.error("Error fetching tank sizes:", error);
+    }
+  }
+
   onReady() {
     this.arrangeFocusOnSortBy();
 
@@ -52,6 +137,9 @@ export default class Category extends CatalogPage {
     );
 
     this.ariaNotifyNoProducts();
+
+    // Fetch and display tank sizes for products
+    this.fetchTankSizes();
   }
 
   ariaNotifyNoProducts() {
@@ -102,6 +190,9 @@ export default class Category extends CatalogPage {
           },
           100
         );
+
+        // Re-fetch tank sizes after faceted search updates
+        this.fetchTankSizes();
       },
       {
         validationErrorMessages: {
