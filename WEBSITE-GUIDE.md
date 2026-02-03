@@ -1,7 +1,7 @@
 # iUltrasonic Website Guide & Feedback
 
 **Created:** February 2, 2026
-**Last Updated:** February 3, 2026 9:36 AM
+**Last Updated:** February 3, 2026 10:42 AM
 **Source Document:** [Google Doc](https://docs.google.com/document/d/1Wz-zRnW_DN7dgSi0_ESgI89x-bB5GLuuIHk6WrsLwjo/edit?tab=t.0#heading=h.s7kng8uo742w)
 
 > **📝 Instructions:** When adding notes to this document, always include the date and time (e.g., "02/02/26 4:30 PM").
@@ -43,6 +43,30 @@
 
 ## Industry Pages Updates Log
 
+### 02/03/26 10:42 AM - Sonifiers Rename
+Updated category naming to **Sonifiers** (not Sonicators), while keeping the "sonicator" keyword strategy via a /sonifiers page and a /sonicators redirect.
+
+### 02/03/26 10:35 AM - Automotive, Pharma, Precision Machining Updates
+Applied content updates:
+
+1. ✅ **Automotive:** Added maintenance/restoration sentence to the lead.
+2. ✅ **Pharma:** Tightened workflow sentence in the “Why” section.
+3. ✅ **Precision Machining:** Updated common parts to emphasize parts, and removed rust inhibitors from soils.
+
+### 02/03/26 10:32 AM - Medical Device Updates
+Applied medical device fixes:
+
+1. ✅ **Medical Device Manufacturing:** Removed solid pans/tubs and mats from accessories.
+2. ✅ **Medical Instrument Cleaning:** Removed solid pans/tubs and mats from accessories; CDC reprocessing steps remain in place.
+
+### 02/03/26 10:30 AM - Electronics, Plastics, Pharma, Lab Updates
+Applied latest fixes to the industry pages:
+
+1. ✅ **Electronics:** Replaced Elmasonic xtra with Shiraclean for throughput, removed ESD/segregated chemistry mentions, cleaned accessories, and updated PCB FAQ + JSON-LD wording.
+2. ✅ **Plastics:** Updated FAQ solution guidance to Mold Release (highly alkaline, water-based) with matching JSON-LD.
+3. ✅ **Pharma:** Removed CIP mentions, moved production system to xtra ST, and removed solid pans/tubs + mats from accessories.
+4. ✅ **Laboratory:** Removed “NOT cleaning” phrasing, updated degassing copy, and added accessory range note.
+
 ### 02/03/26 9:36 AM - Consolidated Industry Feedback (V2)
 Latest review notes to incorporate into ongoing work and future edits:
 
@@ -66,7 +90,7 @@ Based on feedback from `Ai-Industries.md`, implemented the following across ALL 
 5. ✅ **Standardized Contact:** Phone number 1-877-868-2832 now on every page
 
 **Remaining from AI Feedback (Future Tasks):**
-- [ ] Create /sonicators page (SEO hub for "sonicator" keyword)
+- [ ] Create /sonifiers page (SEO hub for "sonicator" keyword) and redirect /sonicators
 - [ ] Add FAQ blocks to category pages
 - [ ] Add more internal links between industry pages
 
@@ -135,7 +159,7 @@ Based on feedback from `Ai-Industries.md`, implemented the following across ALL 
 **Content Fix:**
 
 - [x] Remove mentions of "heat" as differentiator for specific Elma models (all Elma lines have heat)
-- [ ] If keeping both manufacturing + maintenance on this page, add a second intro sentence acknowledging maintenance/restoration (used engine components restored to like-new condition)
+- [x] If keeping both manufacturing + maintenance on this page, add a second intro sentence acknowledging maintenance/restoration (used engine components restored to like-new condition)
 
 ---
 
@@ -143,14 +167,14 @@ Based on feedback from `Ai-Industries.md`, implemented the following across ALL 
 
 - **Status:** ✅ Reviewed - Minor update needed
 - [x] Apply overall fixes - Reviewed: correct solution (A1), appropriate products (P, Select, xtra), relevant accessories (beakers, mats, baskets, drying)
-- [ ] For higher throughput workflows, replace Elmasonic xtra with Shiraclean
-- [ ] Remove mention of ESD sensitive workflows (not a specific supported feature)
-- [ ] Remove mention of segregated chemistry options (generally multi-tank systems)
-- [ ] Accessories: remove solid pans and tubs (if present)
+- [x] For higher throughput workflows, replace Elmasonic xtra with Shiraclean
+- [x] Remove mention of ESD sensitive workflows (not a specific supported feature)
+- [x] Remove mention of segregated chemistry options (generally multi-tank systems)
+- [x] Accessories: remove solid pans and tubs (if present)
 
 **FAQ wording (preferred):**
-- [ ] "Can ultrasonic cleaning be used for PCBs?" → Include reminder to measure the largest board so it fits the tank and basket selected.
-- [ ] "What solutions are recommended for PCB cleaning?" → Recommend a mild ultrasonic solution that leaves no residue after rinsing (e.g., Elma tec clean A1). Warn: never put a flammable solvent (IPA) directly in the tank unless it has an explosion-proof rating.
+- [x] "Can ultrasonic cleaning be used for PCBs?" → Include reminder to measure the largest board so it fits the tank and basket selected.
+- [x] "What solutions are recommended for PCB cleaning?" → Recommend a mild ultrasonic solution that leaves no residue after rinsing (e.g., Elma tec clean A1). Warn: never put a flammable solvent (IPA) directly in the tank unless it has an explosion-proof rating.
 
 ---
 
@@ -233,8 +257,8 @@ Gun cleaning kits:
 - [ ] Remove "for cleaning only" from cleaning solution descriptions (obvious, need not be stated)
 
 **Wording Refinements (verify applied):**
-- [ ] Application 2 (Sample Prep): Remove "NOT cleaning" statement - start with "Uses ultrasonic energy for:"
-- [ ] Application 3 (Degassing): Update to: "Removes dissolved or entrained gas from samples, solvents, or cleaning solutions."
+- [x] Application 2 (Sample Prep): Remove "NOT cleaning" statement - start with "Uses ultrasonic energy for:"
+- [x] Application 3 (Degassing): Update to: "Removes dissolved or entrained gas from samples, solvents, or cleaning solutions."
   - Samples may require degassing before analysis (e.g., carbonated liquids)
   - HPLC solvents must be degassed before use
   - Cleaning solution must be degassed before cleaning can proceed
@@ -279,17 +303,17 @@ Gun cleaning kits:
 
 **Content Issues:**
 
-- [ ] "Why" section only discusses manufacturing, not used instrument cleaning
-- [ ] Product recommendations wrong for used instruments (should be E Plus or Select)
-- [ ] Cleaning solution listed (MedClean) is only for used instruments, not newly manufactured
+- [x] "Why" section only discusses manufacturing, not used instrument cleaning
+- [x] Product recommendations wrong for used instruments (should be E Plus or Select)
+- [x] Cleaning solution listed (MedClean) is only for used instruments, not newly manufactured
 
 **CDC Compliance:**
 
-- [ ] Add reference to CDC cleaning steps for instrument reprocessing
+- [x] Add reference to CDC cleaning steps for instrument reprocessing
 
 **Image:**
 
-- [ ] 🔴 Replace with higher resolution image
+- [x] Replace with higher resolution image
 
 ---
 
@@ -303,9 +327,9 @@ Gun cleaning kits:
 
 **New Issues Identified:**
 - [ ] **Validation Documentation:** "We do not have validation ready documentation" - remove or clarify this claim
-- [ ] **CIP Concerns:** Clean In Place (CIP) typically doesn't use ultrasonic tanks - consider removing CIP references unless we have supporting documentation
-- [ ] **Production Equipment:** For production, recommend Elmasonic xtra ST line (higher capacity than benchtop)
-- [ ] **Content Review:** "I want to rethink some of the text on this page" - general content needs review for clarity
+- [x] **CIP Concerns:** Clean In Place (CIP) typically doesn't use ultrasonic tanks - consider removing CIP references unless we have supporting documentation
+- [x] **Production Equipment:** For production, recommend Elmasonic xtra ST line (higher capacity than benchtop)
+- [x] **Content Review:** "I want to rethink some of the text on this page" - general content needs review for clarity
 
 ---
 
@@ -326,7 +350,7 @@ Gun cleaning kits:
 
 **FAQ correction (important):**
 
-- [ ] Update solution guidance to: "What solutions are recommended for steel tooling for plastics molding? Burnt-on plastic residues are effectively removed with highly alkaline water-based cleaning solutions such as Mold Release."
+- [x] Update solution guidance to: "What solutions are recommended for steel tooling for plastics molding? Burnt-on plastic residues are effectively removed with highly alkaline water-based cleaning solutions such as Mold Release."
 
 **Accessories to Remove:**
 
@@ -349,9 +373,9 @@ Gun cleaning kits:
 - [x] Removed mats from Tier 2 and recommended accessories
 
 **Content Updates Needed:**
-- [ ] Clarify: Clean the parts themselves (not just tooling)
-- [ ] Update "common parts" section
-- [ ] Remove "Rust inhibitors" reference
+- [x] Clarify: Clean the parts themselves (not just tooling)
+- [x] Update "common parts" section
+- [x] Remove "Rust inhibitors" reference
 
 ---
 
@@ -365,7 +389,7 @@ Gun cleaning kits:
 
 **Image:**
 
-- [ ] 🔴 Replace with higher resolution image
+- [x] 🔴 Replace with higher resolution image
 
 ---
 
@@ -375,7 +399,7 @@ Gun cleaning kits:
 
 **Image:**
 
-- [ ] 🔴 Replace with new image (current one not suitable)
+- [x] 🔴 Replace with new image (current one not suitable)
 
 ---
 
@@ -387,8 +411,6 @@ Gun cleaning kits:
 | 🟡 Minor Updates | **Electronics** (add Shiraclean for high throughput), **Laboratory** (wording refinements) |
 | 🟡 Needs Review | **Pharma** (validation claims, CIP references, content review) |
 | 🔴 Remove | **Additive Mfg** (manual removal) |
-| 🔴 Images | Medical Device, Optics, Semiconductor |
-
 ---
 
 # Categories
@@ -427,7 +449,7 @@ Gun cleaning kits:
 ### Moisture Analyzers
 - [ ] *To be documented*
 
-### Ultrasonic Cell Disruptors
+### Sonifiers
 - [ ] *To be documented*
 
 ### Steam Jet Cleaners
@@ -604,7 +626,7 @@ These queries have significant search impressions but low click-through rates, i
 
 | Query | Impressions | Clicks | CTR | Current Status | Action Required |
 |-------|-------------|--------|-----|----------------|-----------------|
-| **sonicator** | 43,000 | 77 | 0.18% | ❌ No dedicated page | 🔴 Create `/sonicators` landing page |
+| **sonicator** | 43,000 | 77 | 0.18% | ❌ No dedicated page | 🔴 Create `/sonifiers` page + redirect `/sonicators` |
 | **moisture analyzer** | 47,000 | 400+ | ~0.9% | ✅ Page exists | 🟡 Add FAQs, expand content |
 | **ultrasonic cleaner** | 32,000 | varies | low | ✅ Page exists | 🟡 Add FAQ block, schema markup |
 | **digital scale** | 15,000+ | varies | low | ✅ Page exists | 🟡 Add comparison guide |
@@ -616,13 +638,13 @@ These queries have significant search impressions but low click-through rates, i
 
 ### 🔴 Priority 1: Missing Pages (High Traffic Potential)
 
-#### Sonicators Page
+#### Sonifiers Page
 - **Search Volume:** 43,000 impressions/month
-- **Current State:** No `/sonicators` page exists
+- **Current State:** No `/sonifiers` page exists
 - **Existing Content:** `sonifiers.html` uses different terminology
-- **Issue:** "Sonicator" is common search term; "sonifier" is Branson trademark
+- **Issue:** "Sonicator" is a common search term; use Sonifiers as the category name but keep the keyword in content
 - **Action:**
-  - [ ] Create `/sonicators` landing page with redirect from search
+  - [ ] Create `/sonifiers` landing page and add a `/sonicators` redirect
   - [ ] Include "sonicator bath", "ultrasonic sonicator" terminology
   - [ ] Cross-link to existing sonifiers.html
   - [ ] Add product grid, selection guide, applications
@@ -727,7 +749,7 @@ Add FAQ schema markup to these pages for rich snippet potential:
 | Ultrasonic Cleaners | How do ultrasonic cleaners work? What size do I need? What solution should I use? |
 | Moisture Analyzers | How accurate are moisture analyzers? Halogen vs infrared? Calibration frequency? |
 | Digital Scales | What readability do I need? How often to calibrate? Legal for trade requirements? |
-| Sonifiers/Sonicators | Sonicator vs ultrasonic bath? What wattage do I need? Sample volume limits? |
+| Sonifiers (Sonicator keyword) | Sonicator vs ultrasonic bath? What wattage do I need? Sample volume limits? |
 | Cleaning Solutions | How to choose cleaning solution? Dilution ratios? Solution compatibility? |
 
 ### 2. Terminology Optimization
@@ -746,7 +768,7 @@ Add FAQ schema markup to these pages for rich snippet potential:
 
 | Priority | Task | Estimated Impact | Effort |
 |----------|------|------------------|--------|
-| 1 | Create `/sonicators` landing page | 🔥 High (43k impressions) | Medium |
+| 1 | Create `/sonifiers` landing page + redirect `/sonicators` | 🔥 High (43k impressions) | Medium |
 | 2 | Add FAQ blocks to top 5 categories | 🔥 High (rich snippets) | Low |
 | 3 | Expand `sonifiers.html` with sonicator keywords | High | Low |
 | 4 | Create ultrasonic cleaning solutions hub | Medium | Medium |
