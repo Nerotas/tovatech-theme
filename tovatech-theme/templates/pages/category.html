@@ -550,6 +550,42 @@ category:
     {{#if pagination.category.next}}
         <link rel="next" href="{{pagination.category.next}}">
     {{/if}}
+
+    {{!-- CollectionPage + BreadcrumbList JSON-LD for SEO --}}
+    <script type="application/ld+json" nonce="{{nonce}}">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": ["WebPage", "CollectionPage"],
+          "@id": "{{settings.secure_base_url}}{{category.url}}#webpage",
+          "url": "{{settings.secure_base_url}}{{category.url}}",
+          "name": "{{category.name}} | Tovatech",
+          "description": "{{#if category.metaDescription}}{{category.metaDescription}}{{else}}Shop {{category.name}} at Tovatech. Industrial and lab equipment for precision cleaning and processing.{{/if}}",
+          "isPartOf": { "@id": "{{settings.secure_base_url}}/#website" },
+          "breadcrumb": { "@id": "{{settings.secure_base_url}}{{category.url}}#breadcrumb" },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "{{settings.secure_base_url}}{{category.url}}#breadcrumb",
+          "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{settings.secure_base_url}}/" }
+            {{#each breadcrumbs}}
+            ,{ "@type": "ListItem", "position": {{add @index 2}}, "name": "{{name}}", "item": "{{../settings.secure_base_url}}{{url}}" }
+            {{/each}}
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "{{settings.secure_base_url}}/#website",
+          "url": "{{settings.secure_base_url}}/",
+          "name": "Tovatech",
+          "inLanguage": "en-US"
+        }
+      ]
+    }
+    </script>
 {{/partial}}
 
 {{#partial "page"}}
