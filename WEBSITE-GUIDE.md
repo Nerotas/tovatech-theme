@@ -1,7 +1,7 @@
 # iUltrasonic Website Guide & Feedback
 
 **Created:** February 2, 2026
-**Last Updated:** February 2, 2026 4:30 PM
+**Last Updated:** February 3, 2026 9:36 AM
 **Source Document:** [Google Doc](https://docs.google.com/document/d/1Wz-zRnW_DN7dgSi0_ESgI89x-bB5GLuuIHk6WrsLwjo/edit?tab=t.0#heading=h.s7kng8uo742w)
 
 > **📝 Instructions:** When adding notes to this document, always include the date and time (e.g., "02/02/26 4:30 PM").
@@ -33,6 +33,7 @@
 | Cleaner Suggestions           | Product recommendations need review                    | ✅ DONE - Updated with specific products per industry   |
 | Cleaning Solvents             | Missing ideal cleaning solvent per industry            | ✅ DONE - Added industry-specific solvent links         |
 | Tiering Structure             | Tiered product suggestions are repetitive              | ✅ DONE - Remove tiers, keep suggestion tables only     |
+| H1 vs H2 Titles               | BigCommerce auto-renders an H1 for pages               | Decide on H1 strategy (template logic vs content edit) |
 
 > **📋 Resource Available:** A complete cleaning solution reference table exists in
 > `tovatech-theme/templates/components/category/cleaner-solutions.html`
@@ -41,6 +42,15 @@
 ---
 
 ## Industry Pages Updates Log
+
+### 02/03/26 9:36 AM - Consolidated Industry Feedback (V2)
+Latest review notes to incorporate into ongoing work and future edits:
+
+1. **Overall:** Keep manufacturing vs maintenance clear; avoid tiering if it creates repetition.
+2. **H1 Strategy:** BigCommerce produces an H1; consider theme logic (e.g., in `page.html`) to use the first meaningful H2 as the “visual” title when needed.
+3. **FAQs:** Ensure each industry FAQ includes (a) common parts/items to clean and (b) a reminder to measure the largest part to select the right tank/basket.
+4. **Electronics:** Update recommendations for higher throughput; remove claims we don’t support (ESD/segregated chemistry); tighten PCB FAQ wording.
+5. **Plastics:** Correct solution guidance for steel tooling (Mold Release is highly alkaline, water-based).
 
 ### 02/02/26 ~5:30 PM - AI Industries Feedback Implementation
 Based on feedback from `Ai-Industries.md`, implemented the following across ALL industry pages:
@@ -78,6 +88,13 @@ Based on feedback from `Ai-Industries.md`, implemented the following across ALL 
 - **Status:** 🔴 REMOVED (manually)
 
 > **Decision:** No customer calls for this application. Page removed manually.
+
+**Notes:**
+- Resin post-processing is typically done with flammable solvents (IPA/ethanol). These cannot be put directly into a standard ultrasonic cleaner tank; they require secondary containment (bag/beaker kit) and are practical only for very small parts.
+- A4 would mainly remove loose powder; it will not dissolve many support materials.
+- The xtra ST line is generally not applicable unless the customer has a non-flammable specialty solution (not currently offered).
+- Historical option: TPM in an acid resistant tub in a P300H (kit discontinued due to lack of sales).
+
 ---
 
 ### ✅ Aerospace & Defense
@@ -85,6 +102,9 @@ Based on feedback from `Ai-Industries.md`, implemented the following across ALL 
 - **Status:** ✅ Updated
 - [x] Add cost-saving benefit: "Ultrasonic cleaning substantially reduces manual labor, saving cost"
 - [x] Note: MRO (maintenance) content is already included
+- [ ] If the spec-driven language feels dense, simplify to: "Because aerospace processes are spec-driven, ultrasonic cleaning helps lock in cycle time, temperature, and chemistry for repeatable, inspection-ready results."
+- [ ] Reference idea (blog post): NASA PRC-5001 mentions ultrasonic cleaning
+  - https://www.nasa.gov/wp-content/uploads/2023/03/prc-5001-current.pdf
 
 ---
 
@@ -115,6 +135,7 @@ Based on feedback from `Ai-Industries.md`, implemented the following across ALL 
 **Content Fix:**
 
 - [x] Remove mentions of "heat" as differentiator for specific Elma models (all Elma lines have heat)
+- [ ] If keeping both manufacturing + maintenance on this page, add a second intro sentence acknowledging maintenance/restoration (used engine components restored to like-new condition)
 
 ---
 
@@ -122,7 +143,14 @@ Based on feedback from `Ai-Industries.md`, implemented the following across ALL 
 
 - **Status:** ✅ Reviewed - Minor update needed
 - [x] Apply overall fixes - Reviewed: correct solution (A1), appropriate products (P, Select, xtra), relevant accessories (beakers, mats, baskets, drying)
-- [ ] **NEW:** For higher throughput workflows, replace Elmasonic xtra with Shiraclean
+- [ ] For higher throughput workflows, replace Elmasonic xtra with Shiraclean
+- [ ] Remove mention of ESD sensitive workflows (not a specific supported feature)
+- [ ] Remove mention of segregated chemistry options (generally multi-tank systems)
+- [ ] Accessories: remove solid pans and tubs (if present)
+
+**FAQ wording (preferred):**
+- [ ] "Can ultrasonic cleaning be used for PCBs?" → Include reminder to measure the largest board so it fits the tank and basket selected.
+- [ ] "What solutions are recommended for PCB cleaning?" → Recommend a mild ultrasonic solution that leaves no residue after rinsing (e.g., Elma tec clean A1). Warn: never put a flammable solvent (IPA) directly in the tank unless it has an explosion-proof rating.
 
 ---
 
@@ -158,6 +186,7 @@ Gun cleaning kits:
 - [x] Review for other generated content that lacks meaning
 
 **Additional Notes:**
+
 - Factory bluing is okay to clean, but not DIY bluing
 - Only kit we have sold successfully is L&R HCS 200 (lots of US competition)
 
@@ -294,6 +323,10 @@ Gun cleaning kits:
 **Terminology:**
 
 - [x] Cleaning solution should be called "Mold Release"
+
+**FAQ correction (important):**
+
+- [ ] Update solution guidance to: "What solutions are recommended for steel tooling for plastics molding? Burnt-on plastic residues are effectively removed with highly alkaline water-based cleaning solutions such as Mold Release."
 
 **Accessories to Remove:**
 

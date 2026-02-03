@@ -261,8 +261,59 @@
 {{> components/common/breadcrumbs breadcrumbs=breadcrumbs}}
 
 <main class="page content">
-
-    <h1 class="page-heading">{{ page.title }}</h1>
+  {{#contains page.title 'Aerospace'}}
+    <h1 class="page-heading">Ultrasonic Cleaning for Aerospace & Defense</h1>
+  {{else}}
+    {{#contains page.title 'Automotive'}}
+      <h1 class="page-heading">Ultrasonic Cleaning for Automotive Components</h1>
+    {{else}}
+      {{#contains page.title 'Electronics'}}
+        <h1 class="page-heading">Ultrasonic Cleaning for Electronics & PCBs</h1>
+      {{else}}
+        {{#contains page.title 'Firearms'}}
+          <h1 class="page-heading">Ultrasonic Cleaning for Firearms</h1>
+        {{else}}
+          {{#contains page.title 'Industrial'}}
+            <h1 class="page-heading">Ultrasonic Cleaning for Industrial & MRO</h1>
+          {{else}}
+            {{#contains page.title 'Laboratory'}}
+              <h1 class="page-heading">Ultrasonic Cleaning for Laboratory & Research</h1>
+            {{else}}
+              {{#contains page.title 'Medical Device Manufacturing'}}
+                <h1 class="page-heading">Ultrasonic Cleaning for Medical Device Manufacturing</h1>
+              {{else}}
+                {{#contains page.title 'Medical Instrument'}}
+                  <h1 class="page-heading">Ultrasonic Cleaning for Medical & Dental Instruments</h1>
+                {{else}}
+                  {{#contains page.title 'Optics'}}
+                    <h1 class="page-heading">Ultrasonic Cleaning for Optics & Photonics</h1>
+                  {{else}}
+                    {{#contains page.title 'Pharmaceutical'}}
+                      <h1 class="page-heading">Ultrasonic Cleaning for Pharmaceutical & Biotech</h1>
+                    {{else}}
+                      {{#contains page.title 'Plastics'}}
+                        <h1 class="page-heading">Ultrasonic Cleaning for Plastics & Injection Molding</h1>
+                      {{else}}
+                        {{#contains page.title 'Precision Machining'}}
+                          <h1 class="page-heading">Ultrasonic Cleaning for Precision Machining & Tooling</h1>
+                        {{else}}
+                          {{#contains page.title 'Semiconductor'}}
+                            <h1 class="page-heading">Ultrasonic Cleaning for Semiconductor & Cleanroom</h1>
+                          {{else}}
+                            <h1 class="page-heading">{{ page.title }}</h1>
+                          {{/contains}}
+                        {{/contains}}
+                      {{/contains}}
+                    {{/contains}}
+                  {{/contains}}
+                {{/contains}}
+              {{/contains}}
+            {{/contains}}
+          {{/contains}}
+        {{/contains}}
+      {{/contains}}
+    {{/contains}}
+  {{/contains}}
 
     {{#if page.sub_pages}}
     <nav class="navBar navBar--sub">
