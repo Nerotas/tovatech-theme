@@ -6,11 +6,25 @@
   "name": "{{ page.title }}",
   "description": "{{ page.meta_description }}",
   "url": "{{ page.url }}",
+  "isPartOf": { "@id": "{{settings.secure_base_url}}/#website" },
+  "about": { "@id": "{{settings.secure_base_url}}/#organization" },
   "publisher": {
     "@type": "Organization",
+    "@id": "{{settings.secure_base_url}}/#organization",
     "name": "Tovatech",
-    "telephone": "(908) 965-8677",
-    "url": "https://www.tovatech.com"
+    "telephone": "+1-908-965-8677",
+    "url": "{{settings.secure_base_url}}/",
+    {{#if settings.store_logo.image}}
+    "image": "{{getImage settings.store_logo.image 'logo_size'}}",
+    {{/if}}
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "2512 Summit Avenue, Suite 305, Jupiter Business Park",
+      "addressLocality": "Plano",
+      "addressRegion": "TX",
+      "postalCode": "75074",
+      "addressCountry": "US"
+    }
   }
 }
 </script>
