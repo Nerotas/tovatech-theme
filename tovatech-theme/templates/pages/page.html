@@ -1,4 +1,33 @@
 {{#partial "page"}}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "{{ page.title }}",
+  "description": "{{ page.meta_description }}",
+  "url": "{{settings.secure_base_url}}{{ page.url }}",
+  "isPartOf": { "@id": "{{settings.secure_base_url}}/#website" },
+  "about": { "@id": "{{settings.secure_base_url}}/#organization" },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "{{settings.secure_base_url}}/#organization",
+    "name": "Tovatech",
+    "telephone": "+1-908-965-8677",
+    "url": "{{settings.secure_base_url}}/",
+    {{#if settings.store_logo.image}}
+    "image": "{{getImage settings.store_logo.image 'logo_size'}}",
+    {{/if}}
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "2512 Summit Avenue, Suite 305, Jupiter Business Park",
+      "addressLocality": "Plano",
+      "addressRegion": "TX",
+      "postalCode": "75074",
+      "addressCountry": "US"
+    }
+  }
+}
+</script>
 {{!-- industries page --}}
 <style>
 @import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap");
@@ -183,13 +212,122 @@
   margin: 8px 0 0;
   color: #f0e6dc;
 }
+/* Top CTA bar */
+.industry-cta-top {
+  margin: 20px 0;
+  padding: 16px 20px;
+  background: linear-gradient(135deg, #1b2833 0%, #2d3e4a 100%);
+  border-radius: 12px;
+  text-align: center;
+}
+.industry-cta-top p {
+  margin: 0;
+  color: #f7f2ea;
+  font-size: 1.05rem;
+}
+.industry-cta-top a {
+  color: #f4c7a0;
+  font-weight: 600;
+}
+.industry-cta-top a:hover {
+  color: #ffd9b3;
+}
+/* Why Tovatech trust section */
+.why-tovatech {
+  margin: 32px 0 24px;
+}
+.trust-grid {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: 1fr;
+}
+@media (min-width: 600px) {
+  .trust-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (min-width: 900px) {
+  .trust-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+.trust-item {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 16px;
+  text-align: center;
+}
+.trust-item strong {
+  display: block;
+  font-family: "Source Serif 4", "Times New Roman", serif;
+  font-size: 1.1rem;
+  margin-bottom: 6px;
+  color: var(--accent-dark);
+}
+.trust-item p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
 </style>
 
 {{> components/common/breadcrumbs breadcrumbs=breadcrumbs}}
 
 <main class="page content">
-
-    <h1 class="page-heading">{{ page.title }}</h1>
+  {{#contains page.title 'Aerospace'}}
+    <h1 class="page-heading">Ultrasonic Cleaning for Aerospace & Defense</h1>
+  {{else}}
+    {{#contains page.title 'Automotive'}}
+      <h1 class="page-heading">Ultrasonic Cleaning for Automotive Components</h1>
+    {{else}}
+      {{#contains page.title 'Electronics'}}
+        <h1 class="page-heading">Ultrasonic Cleaning for Electronics & PCBs</h1>
+      {{else}}
+        {{#contains page.title 'Firearms'}}
+          <h1 class="page-heading">Ultrasonic Cleaning for Firearms</h1>
+        {{else}}
+          {{#contains page.title 'Industrial'}}
+            <h1 class="page-heading">Ultrasonic Cleaning for Industrial & MRO</h1>
+          {{else}}
+            {{#contains page.title 'Laboratory'}}
+              <h1 class="page-heading">Ultrasonic Cleaning for Laboratory & Research</h1>
+            {{else}}
+              {{#contains page.title 'Medical Device Manufacturing'}}
+                <h1 class="page-heading">Ultrasonic Cleaning for Medical Device Manufacturing</h1>
+              {{else}}
+                {{#contains page.title 'Medical Instrument'}}
+                  <h1 class="page-heading">Ultrasonic Cleaning for Medical & Dental Instruments</h1>
+                {{else}}
+                  {{#contains page.title 'Optics'}}
+                    <h1 class="page-heading">Ultrasonic Cleaning for Optics & Photonics</h1>
+                  {{else}}
+                    {{#contains page.title 'Pharmaceutical'}}
+                      <h1 class="page-heading">Ultrasonic Cleaning for Pharmaceutical & Biotech</h1>
+                    {{else}}
+                      {{#contains page.title 'Plastics'}}
+                        <h1 class="page-heading">Ultrasonic Cleaning for Plastics & Injection Molding</h1>
+                      {{else}}
+                        {{#contains page.title 'Precision Machining'}}
+                          <h1 class="page-heading">Ultrasonic Cleaning for Precision Machining & Tooling</h1>
+                        {{else}}
+                          {{#contains page.title 'Semiconductor'}}
+                            <h1 class="page-heading">Ultrasonic Cleaning for Semiconductor & Cleanroom</h1>
+                          {{else}}
+                            <h1 class="page-heading">{{ page.title }}</h1>
+                          {{/contains}}
+                        {{/contains}}
+                      {{/contains}}
+                    {{/contains}}
+                  {{/contains}}
+                {{/contains}}
+              {{/contains}}
+            {{/contains}}
+          {{/contains}}
+        {{/contains}}
+      {{/contains}}
+    {{/contains}}
+  {{/contains}}
 
     {{#if page.sub_pages}}
     <nav class="navBar navBar--sub">

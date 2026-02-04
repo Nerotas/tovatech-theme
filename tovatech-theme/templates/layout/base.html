@@ -6,6 +6,55 @@
         {{{ head.meta_tags }}}
         {{{ head.config }}}
         {{#block "head"}} {{/block}}
+
+        {{!-- Sitewide Organization + WebSite JSON-LD schema --}}
+        <script type="application/ld+json" nonce="{{nonce}}">
+        {
+            "@context": "https://schema.org",
+            "@graph": [
+                {
+                    "@type": "Organization",
+                    "@id": "{{settings.secure_base_url}}/#organization",
+                    "name": "Tovatech",
+                    "url": "{{settings.secure_base_url}}/",
+                    "telephone": "+1-908-965-8677"{{#if settings.store_logo.image}},
+                    "logo": {
+                        "@type": "ImageObject",
+                        "@id": "{{settings.secure_base_url}}/#logo",
+                        "url": "{{getImage settings.store_logo.image 'logo_size'}}"
+                    }{{/if}},
+                    "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "2512 Summit Avenue, Suite 305, Jupiter Business Park",
+                        "addressLocality": "Plano",
+                        "addressRegion": "TX",
+                        "postalCode": "75074",
+                        "addressCountry": "US"
+                    }
+                },
+                {
+                    "@type": "WebSite",
+                    "@id": "{{settings.secure_base_url}}/#website",
+                    "url": "{{settings.secure_base_url}}/",
+                    "name": "Tovatech",
+                    "description": "Ultrasonic Cleaners and Lab Equipment",
+                    "publisher": { "@id": "{{settings.secure_base_url}}/#organization" },
+                    "inLanguage": "en-US",
+                    "potentialAction": [
+                        {
+                            "@type": "SearchAction",
+                            "target": {
+                                "@type": "EntryPoint",
+                                "urlTemplate": "{{settings.secure_base_url}}/search.php?search_query={search_term_string}"
+                            },
+                            "query-input": "required name=search_term_string"
+                        }
+                    ]
+                }
+            ]
+        }
+        </script>
+
 <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
         <link href="{{ head.favicon }}" rel="shortcut icon">
         <meta name="viewport" content="width=device-width, initial-scale=1">

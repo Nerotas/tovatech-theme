@@ -1519,7 +1519,6 @@ window.addEventListener("resize", function() {
            $('article.blog').each(function(i) {
            var maxHeight = 0;
            maxHeight = maxHeight > $(this).height() ? maxHeight : $(this).height();
-           console.log(maxHeight);
            $('article.blog').height(maxHeight);
          });
    });
@@ -1528,7 +1527,6 @@ window.addEventListener("resize", function() {
      $('article.blog').each(function(i) {
      var maxHeight = 0;
      maxHeight = maxHeight > $(this).height() ? maxHeight : $(this).height();
-     console.log(maxHeight);
      $('article.blog ').height(maxHeight);
      });
    }, 200);
