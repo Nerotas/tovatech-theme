@@ -97,21 +97,21 @@ Received detailed feedback on all industry pages with specific product, accessib
    - PCB FAQ wording is improved; keep current version
 
 5. **Firearms** (Critical Updates)
-   - [ ] Suggest kits using iUltrasonic gun kits (no Elma kits exist)
-   - [ ] Add target audience: Gun clubs, individual gun owners (not just manufacturers)
-   - [ ] Clarify "Noise and Splash Control" section → Should say "Post-Cleaning Lubrication" instead
-   - [ ] Remove "Generated Content" sections that don't make sense
+   - ✅ Suggest kits using iUltrasonic gun kits (no Elma kits exist)
+   - ✅ Add target audience: Gun clubs, individual gun owners (not just manufacturers)
+   - ✅ Clarify "Noise and Splash Control" section → Now says "Post-Cleaning Lubrication"
+   - ✅ Remove "Generated Content" sections that don't make sense
    - [ ] **NAMING DECISION REQUIRED:** GunClean L6 vs L&R Weapons Cleaning Solution
      - Currently using two different names on iUltrasonic vs new page
      - Need to pick ONE name and use consistently across both sites
      - Same applies to lubricating solution (GunLube L5 vs L&R name)
-   - [ ] Offer E Plus + non-Elma units/kits designed for guns
-   - [ ] Note: Solid pans OK for lubrication, but NOT Elma tubs (only Crest solid pans offered)
-   - [ ] Factory bluing OK to clean, but NOT DIY bluing
-   - [ ] Best seller: L&R HCS 200 kit (competition is heavy in US)
-   - [ ] Recommended Accessories: Only include if promoting Crest tanks (Crest solid pans); otherwise remove section
-   - [ ] Update Post-Cleaning Lubrication section: "Use GunLube L5 full strength in either a solid pan or a separate tank for lubricating firearms after cleaning"
-   - [ ] Gun Cleaning Kits description: "Complete ultrasonic gun cleaning systems with tank, basket, lubricating pan, cleaning solution, and lubricating solution—ready to use out of the box."
+   - ✅ Offer E Plus + non-Elma units/kits designed for guns
+   - ✅ Solid pans OK for lubrication, but NOT Elma tubs (updated accessories section)
+   - ✅ Factory bluing OK to clean, but NOT DIY bluing (added to FAQ + JSON-LD)
+   - ✅ Best seller: L&R HCS 200 kit listed first
+   - ✅ Recommended Accessories: Cleaned up to only show solid pans (for lubrication)
+   - ✅ Update Post-Cleaning Lubrication section: "Use GunLube L5 full strength in either a solid pan or a separate tank for lubricating firearms after cleaning"
+   - ✅ Gun Cleaning Kits description: "Complete ultrasonic gun cleaning systems with tank, basket, lubricating pan, cleaning solution, and lubricating solution—ready to use out of the box."
 
 6. **Industrial & MRO** (Content Update)
    - ✅ DONE: Updated Shiraclean description: "Spray bar and weir remove oil"
@@ -129,11 +129,11 @@ Received detailed feedback on all industry pages with specific product, accessib
    - ✅ DONE: Updated all 3 FAQs with new wording and matching JSON-LD schema
 
 7. **Laboratory** (Complete Rewrite - 3 Applications)
-   - [ ] Rewrite intro to: "Laboratory ultrasonic systems serve three distinct purposes:"
+   - ✅ Rewrite intro to: "Laboratory ultrasonic systems serve three distinct purposes:"
      1. **Cleaning** — "Cleaning with ultrasonic cavitation uses cleaning solution to remove residues, films, and particulates from glassware, holders, and tools."
      2. **Sample Preparation** — "Sample Preparation uses ultrasonic energy for mixing, dispersing, dissolving, deagglomerating, emulsifying, or homogenizing samples before analysis." (Remove "NOT cleaning" statement; start directly with uses)
      3. **Degassing** — "Degassing removes dissolved or entrained gas from samples, solvents, or cleaning solutions. Note: Gas inhibits cavitation, therefore, before the unit can begin to clean or mix, the liquid must first be degassed."
-   - [ ] Application 3 details:
+   - ✅ Application 3 details:
      - Samples may require degassing before analysis, e.g. carbonated liquids
      - HPLC solvents must be degassed before use
      - Cleaning solution must be degassed before cleaning can proceed
