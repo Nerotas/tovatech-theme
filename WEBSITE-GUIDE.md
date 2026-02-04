@@ -218,7 +218,7 @@ Based on feedback from `Ai-Industries.md`, implemented the following across ALL 
 5. ✅ **Standardized Contact:** Phone number 1-877-868-2832 now on every page
 
 **Remaining from AI Feedback (Future Tasks):**
-- [ ] Create /sonifiers page (SEO hub for "sonicator" keyword) and redirect /sonicators
+- [x] Create /sonicators page (Sonicators = product type; Sonifiers = Branson brand)
 - [ ] Add FAQ blocks to category pages
 - [ ] Add more internal links between industry pages
 
@@ -776,7 +776,7 @@ These queries have significant search impressions but low click-through rates, i
 
 | Query | Impressions | Clicks | CTR | Current Status | Action Required |
 |-------|-------------|--------|-----|----------------|-----------------|
-| **sonicator** | 43,000 | 77 | 0.18% | ❌ No dedicated page | 🔴 Create `/sonifiers` page + redirect `/sonicators` |
+| **sonicator** | 43,000 | 77 | 0.18% | ✅ Page exists | 🟡 Expand content, add FAQ block |
 | **moisture analyzer** | 47,000 | 400+ | ~0.9% | ✅ Page exists | 🟡 Add FAQs, expand content |
 | **ultrasonic cleaner** | 32,000 | varies | low | ✅ Page exists | 🟡 Add FAQ block, schema markup |
 | **digital scale** | 15,000+ | varies | low | ✅ Page exists | 🟡 Add comparison guide |
@@ -788,16 +788,17 @@ These queries have significant search impressions but low click-through rates, i
 
 ### 🔴 Priority 1: Missing Pages (High Traffic Potential)
 
-#### Sonifiers Page
+#### Sonicators Page
 - **Search Volume:** 43,000 impressions/month
-- **Current State:** No `/sonifiers` page exists
-- **Existing Content:** `sonifiers.html` uses different terminology
-- **Issue:** "Sonicator" is a common search term; use Sonifiers as the category name but keep the keyword in content
+- **Current State:** ✅ `/sonicators` page exists (`live-sonicators.html`)
+- **Terminology:**
+  - "Sonicators" = product type/category (generic term for probe-style ultrasonic homogenizers)
+  - "Sonifiers" = Branson's brand name for their sonicator products
 - **Action:**
-  - [ ] Create `/sonifiers` landing page and add a `/sonicators` redirect
-  - [ ] Include "sonicator bath", "ultrasonic sonicator" terminology
-  - [ ] Cross-link to existing sonifiers.html
+  - [x] Create `/sonicators` landing page
+  - [ ] Include "sonicator bath", "ultrasonic sonicator", "probe sonicator", "ultrasonic homogenizer" terminology
   - [ ] Add product grid, selection guide, applications
+  - [ ] Add FAQ section with JSON-LD schema
 
 #### Ultrasonic Cleaning Solutions Hub
 - **Search Volume:** High (cleaning solution queries)
@@ -829,14 +830,15 @@ These queries have significant search impressions but low click-through rates, i
   - [ ] Industry application guide
   - [ ] Calibration weight pairing recommendations
 
-#### Sonifiers (`sonifiers.html`)
-- **Current State:** Basic 62-line template
+#### Sonicators (`live-sonicators.html`)
+- **Current State:** ✅ Page exists
+- **Terminology:** Sonicators = product category; Sonifiers = Branson brand
 - **Improvements Needed:**
-  - [ ] Expand content significantly
-  - [ ] Add "sonicator" terminology throughout (SEO)
+  - [ ] Expand content with applications
+  - [ ] Add "probe sonicator", "ultrasonic homogenizer", "cell disrupter" keywords
   - [ ] Add applications grid
   - [ ] Product selection guide
-  - [ ] FAQ section
+  - [ ] FAQ section with JSON-LD
 
 #### HPLC Flow Meters (`hplc-flow-meters.html`)
 - **Current State:** Basic template exists
@@ -878,7 +880,7 @@ These queries have significant search impressions but low click-through rates, i
 | `moisture-analyzers.html` | ✅ Good | Has industry sections |
 | `digital-scales.html` | ✅ Good | Has scale type breakdown |
 | `hplc-flow-meters.html` | ✅ Exists | Needs expansion |
-| `sonifiers.html` | 🟡 Basic | 62 lines, needs significant expansion |
+| `sonifiers.html` | 🟡 Basic | Branson brand page (Sonifiers = Branson's brand name) |
 | `cleaner-solutions.html` | 🟡 Reference only | Needs SEO hub page |
 | `benchtop-cleaners.html` | ✅ Exists | Subcategory page |
 | `industrial-cleaners.html` | ✅ Exists | Subcategory page |
@@ -899,11 +901,11 @@ Add FAQ schema markup to these pages for rich snippet potential:
 | Ultrasonic Cleaners | How do ultrasonic cleaners work? What size do I need? What solution should I use? |
 | Moisture Analyzers | How accurate are moisture analyzers? Halogen vs infrared? Calibration frequency? |
 | Digital Scales | What readability do I need? How often to calibrate? Legal for trade requirements? |
-| Sonifiers (Sonicator keyword) | Sonicator vs ultrasonic bath? What wattage do I need? Sample volume limits? |
+| Sonicators | Sonicator vs ultrasonic bath? What wattage do I need? Sample volume limits? |
 | Cleaning Solutions | How to choose cleaning solution? Dilution ratios? Solution compatibility? |
 
 ### 2. Terminology Optimization
-- [ ] Add "sonicator" keyword to sonifiers page title, H1, and content
+- [x] "Sonicator" is the category name (Sonifiers = Branson brand)
 - [ ] Add "ultrasonic bath" variations to cleaner pages
 - [ ] Include "laboratory ultrasonic cleaner" in relevant pages
 
@@ -971,7 +973,7 @@ Add FAQ schema markup to these pages for rich snippet potential:
 
 | Priority | Task | Estimated Impact | Effort |
 |----------|------|------------------|--------|
-| 1 | Create `/sonifiers` landing page + redirect `/sonicators` | 🔥 High (43k impressions) | Medium |
+| 1 | Expand `/sonicators` page with FAQ + schema | 🔥 High (43k impressions) | Low |
 | 2 | Add FAQ blocks to top 5 categories | 🔥 High (rich snippets) | Low |
 | 3 | Expand `sonifiers.html` with sonicator keywords | High | Low |
 | 4 | Create ultrasonic cleaning solutions hub | Medium | Medium |
