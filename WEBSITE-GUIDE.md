@@ -63,6 +63,7 @@ Received detailed feedback on all industry pages with specific product, accessib
 
 1. **Additive Manufacturing** (Low Priority - Jay says no calls)
    - ✅ Decide: Include or remove this page?
+   - Page removed. Keeping notes in case we change our mind.
    - Note: Most resin parts clean with IPA (flammable solvent via beaker kit or plastic bag)
    - Note: TPM + acid-resistant tub in P300H works for larger parts (legacy kit no longer offered)
    - Current "Tec Clean A4" only removes loose powder, not support materials
@@ -81,12 +82,12 @@ Received detailed feedback on all industry pages with specific product, accessib
    - ✅ Current page content is good; clarity suggestions above are optional
 
 3. **Automotive** (Critical Updates)
-   - [ ] Separate or clearly label Manufacturing vs Maintenance contexts
-   - [ ] Add intro sentence for maintenance: "Restore used engine components to like-new condition for OEM and aftermarket service"
-   - [ ] Common parts to clean (Maintenance): Carburetors, Fuel Injectors, Cylinder Heads
-   - [ ] Recommended Products (Maintenance): E Plus (small parts/small shops) + Shiraclean (oil removal, large parts)
-   - [ ] Remove solid pans and mats from accessories; ADD drying units
-   - [ ] All Elma lines have heat—remove "heat" as differentiator
+   - ✅ Separate or clearly label Manufacturing vs Maintenance contexts
+   - ✅ Add intro sentence for maintenance: "Restore used engine components to like-new condition for OEM and aftermarket service"
+   - ✅ Common parts to clean (Maintenance): Carburetors, Fuel Injectors, Cylinder Heads
+   - ✅ Recommended Products (Maintenance): E Plus (small parts/small shops) + Shiraclean (oil removal, large parts)
+   - ✅ Remove solid pans and mats from accessories; ADD drying units
+   - ✅ All Elma lines have heat—remove "heat" as differentiator
 
 4. **Electronics** (Content Refinement)
    - ✅ DONE: Replaced xtra with Shiraclean for throughput
