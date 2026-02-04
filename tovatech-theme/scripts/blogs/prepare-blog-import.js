@@ -217,6 +217,10 @@ function stripWpComments(html) {
   return html.replace(/<!--\s*\/?wp:[\s\S]*?-->/g, "");
 }
 
+function stripLeadingH1(html) {
+  return html.replace(/^\s*<h1\b[^>]*>[\s\S]*?<\/h1>\s*/i, "");
+}
+
 function collectImageUrls(html) {
   const urls = new Set();
 
@@ -395,6 +399,7 @@ function main() {
 
     let body = extractBody(html);
     if (opts.stripWpComments) body = stripWpComments(body);
+    body = stripLeadingH1(body);
 
     const imageUrls = collectImageUrls(body);
     const replacements = new Map();
