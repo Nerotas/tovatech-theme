@@ -8,7 +8,7 @@ const defaults = {
   htmlDir: path.join(repoRoot, "gitignorethis/blogs/BigCommerceHTML"),
   imagesDir: path.join(repoRoot, "gitignorethis/wp-images"),
   outDir: path.join(repoRoot, "gitignorethis/blogs/migration"),
-  processedDir: path.join(repoRoot, "gitignorethis/blogs/BigCommerceHTML-processed"),
+  processedDir: path.join(repoRoot, "sandbox-for-page-builder/blogs"),
   ignoreHtmlPath: path.join(repoRoot, "gitignorethis/blogs/migration/ignore-html.json"),
   cdnBase: "https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/",
   toUploadDir: path.join(repoRoot, "toUpload"),

@@ -712,7 +712,12 @@ Gun cleaning kits:
 - [ ] *To be documented*
 
 ### Blog
-- [ ] *To be documented*
+- Source of truth: `sandbox-for-page-builder/blogs` (tracked in git)
+- Generate latest HTML: `node tovatech-theme/scripts/blogs/prepare-blog-import.js --no-copy`
+- Migration outputs: `gitignorethis/blogs/migration` (content-pages.json + manifest)
+- Upload flow:
+  - Update existing blog content only (no slug/title changes): `node tovatech-theme/scripts/blogs/upload-blog-posts.js --update-existing --apply`
+  - Dry run: add `--dry-run` (default)
 
 ---
 
