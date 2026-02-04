@@ -1005,17 +1005,37 @@ Add FAQ schema markup to these pages for rich snippet potential:
    - Examples: "Talk to an ultrasonic specialist", "Request a recommendation / quote", "Send us your part + soil + throughput".
    - Use consistent styling (e.g., industry-cta section).
 
-3. **Heading Structure:**
+3. ✅ **Heading Structure:**
    - Each industry page should have only one H1 (prefer "Ultrasonic Cleaning for [Industry]").
    - Use H2 for secondary titles or breadcrumbs.
 
 4. **Trust Differentiators:**
    - Add a "Why buy from Tovatech?" section to each industry page.
    - Include proof points: PhD advice, 4,500 customers, in-stock, warranty, etc.
+   - Proven history
 
-5. **Consistent Contact Details:**
+5. ✅**Consistent Contact Details:**
    - Standardize phone/email contact info across all pages.
    - Avoid confusion by using a single, correct contact number/email.
+
+6. ✅ **Schema parity** *(Completed 02/04/26)*
+    - Audit found home.html and category.html already had full @graph structures
+    - **Fixed:** page.html now uses absolute URLs (`{{settings.secure_base_url}}{{page.url}}`)
+    - **Fixed:** base.html now includes sitewide Organization + WebSite schema
+    - All FAQPage schemas validated across category components and industry pages
+    - [x] BreadcrumbList *(Already in category.html)*
+    - [x] CollectionPage *(Already in category.html)*
+    - [x] WebSite/Organization *(Now sitewide in base.html + home.html)*
+
+**Schema Coverage (02/04/26):**
+
+| Page Type | Organization | WebSite | WebPage | BreadcrumbList | CollectionPage | FAQPage | Product |
+|-----------|:------------:|:-------:|:-------:|:--------------:|:--------------:|:-------:|:-------:|
+| Home | ✅ | ✅ | ✅ | — | — | — | — |
+| Category | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | — |
+| Product | ✅ | ✅ | — | — | — | — | ✅ |
+| Generic Pages | ✅ | ✅ | ✅ | — | — | ❓ | — |
+| Industry Pages | ✅ | ✅ | ✅ | — | — | ✅ | — |
 
 **Bottom Line:**
 - The new hub + industry page approach is correct.
@@ -1024,3 +1044,10 @@ Add FAQ schema markup to these pages for rich snippet potential:
 ---
 
 _Last updated: February 2, 2026 5:00 PM_
+
+What makes us special?
+New brands everyday
+We are high-end.
+Worth the price.
+What keywords can we use to show that we are reliable, high-end, professional units
+We are not knock-offs, we are the real deal, not chearp stuff that breaks in a weak.
