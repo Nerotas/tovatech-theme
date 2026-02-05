@@ -37,10 +37,10 @@
 | 🟡 H1 vs H2 Titles              | BigCommerce auto-renders an H1 for pages               | Decide on H1 strategy (template logic vs content edit) |
 | 🟡 SEO Metas                    | Need complete meta tags                                 | Audit per-page meta titles/descriptions in BigCommerce |
 | 🟡 JSON-LD                      | Need complete JSON-LD for all pages                     | QA FAQ JSON-LD and remove manual-review banners        |
-| 🟡 Manual-review banners        | Warning banners still embedded in several industry pages | Remove once FAQ/JSON-LD accuracy is confirmed          |
+| ✅ Manual-review banners        | Warning banners still embedded in several industry pages | ✅ Removed from active industry pages                  |
 
 **Terminology note (02/05/26):** “Perfect For” feels odd. Consider renaming to something like: Best Uses, Best Applications, Recommended Uses, Primary Uses, Typical Applications, Key Applications, Use Cases, Application Scenarios, Target Applications, Ideal For, Where It Excels, Designed For, Perfect For, Optimized For, Best Suited For, Optimal Applications, Preferred Applications, Recommended Application Areas, Application Fit.
-Current usage varies by page (e.g., "Perfect For", "Best Fit Settings"). Pick one label and apply consistently.
+Current usage varies by page (e.g., "Perfect For", "Best Fit Settings"). Pick one label and apply consistently. Status: ✅ Verified (all active pages use "Perfect For").
 
 > **📋 Resource Available:** A complete cleaning solution reference table exists in
 > `tovatech-theme/templates/components/category/cleaner-solutions.html`
@@ -75,6 +75,27 @@ Verified sandbox industry files against the latest notes (no page edits made).
 - **Pharma:** New copy not yet applied
 - **FAQ/JSON-LD warnings:** Manual-review banners still present on multiple pages
 - **Medical Device:** Manufacturing file is `medical-device-manufacturing.html` (not `-new`)
+
+### 02/05/26 12:00 PM - Next Steps Decisions
+Captured go-forward decisions for pending industry updates:
+
+- **Firearms:** Use GunClean L6 / GunLube L5 naming consistently
+- **Plastics:** Proceed with accessories cleanup
+- **Pharma & Biotech:** Proceed with new copy block + FAQ updates
+- **FAQ/JSON-LD banners:** Remove once updated
+- **Images:** Optics + Semiconductor images marked as done (verify)
+- **Terminology:** "Perfect For" label should be standardized; verify across pages
+- **H1/SEO/JSON-LD:** Defer to next session
+
+### 02/05/26 12:10 PM - Industry Updates Applied (Sandbox)
+Updates completed in sandbox (no API pushes):
+
+- **Firearms:** FAQ + JSON-LD now reference GunClean L6 (no L&R naming)
+- **Plastics:** Removed beakers/solid pans/tubs/drying units/mats from accessories
+- **Pharma & Biotech:** New intro, Where to Use list, Common Parts, Process Priorities, Why section, and FAQ updates applied
+- **FAQ/JSON-LD banners:** Removed from all active industry pages
+- **Terminology:** Medical Instrument page hero label aligned to "Perfect For"
+- **Industries landing:** Medical Instrument link updated to `/medical-instrument-cleaning/`
 
 ### 02/04/26 - Industry Pages Clarifications & New Details
 Received additional clarifications on naming, process priorities, and product positioning:
@@ -348,7 +369,7 @@ Based on feedback from `Ai-Industries.md`, implemented the following across ALL 
 
 ### 🟡 Armory & Gunsmithing (Firearms)
 
-- **Status:** 🟡 Needs decision (naming + accessories)
+- **Status:** 🟡 Updated (naming resolved; accessories decision still open)
 
 **Target Audience:**
 
@@ -382,7 +403,7 @@ Gun cleaning kits:
 - Factory bluing is okay to clean, but not DIY bluing
 - Only kit we have sold successfully is L&R HCS 200 (lots of US competition)
 - If we are NOT promoting Crest units, remove the accessories section entirely (only Crest offers solid pans suitable for lubrication)
-- 🔎 Naming consistency still open: FAQ currently uses "L&R Gun Cleaning Solution" while the page lists GunClean L6 / GunLube L5
+- ✅ Naming decision: Use GunClean L6 / GunLube L5 consistently (FAQ + JSON-LD updated)
 - 🔎 Accessories decision still open: solid pans are Crest-only; remove accessories section if not promoting Crest
 
 ---
@@ -404,9 +425,9 @@ Gun cleaning kits:
 
 ---
 
-### 🟡 Laboratory & Research
+### ✅ Laboratory & Research
 
-- **Status:** ✅ Major restructure complete; 🟡 FAQ/JSON-LD review pending
+- **Status:** ✅ Major restructure complete (banner removed)
 
 **Application Separation (3 distinct uses):**
 
@@ -431,7 +452,7 @@ Gun cleaning kits:
 - ✅ Remove or clarify "fast dry" reference - removed
 - ✅ Review for other generated content that lacks meaning
 - ✅ Remove "for cleaning only" from cleaning solution descriptions (obvious, need not be stated)
-- 🟡 Manual-review banner still present; remove after FAQ/JSON-LD review
+- ✅ Manual-review banner removed
 
 **Wording Refinements (verify applied):**
 - ✅ Application 2 (Sample Prep): Remove "NOT cleaning" statement - start with "Uses ultrasonic energy for:"
@@ -454,7 +475,7 @@ Gun cleaning kits:
 
 ### 🟡 Medical Device → Split Complete (final polish pending)
 
-- **Status:** ✅ Split into two pages; 🔎 title wording + FAQ/JSON-LD review still pending
+- **Status:** ✅ Split into two pages; 🔎 title wording still pending
 
 > **Decision:** Split into two pages:
 > 1. **Medical Device Manufacturing** → `medical-device-manufacturing.html`
@@ -471,7 +492,7 @@ Gun cleaning kits:
 - ✅ Added CDC reprocessing steps to instrument cleaning page
 - ✅ Corrected product recommendations (E Plus/Select for used instruments)
 - ✅ Removed irrelevant accessories (solid pans, mats)
-- 🟡 Manual-review banner still present on both pages; remove after FAQ/JSON-LD review
+- ✅ Manual-review banner removed on both pages
 
 **Use Cases to Add:**
 
@@ -496,10 +517,9 @@ Gun cleaning kits:
 
 ---
 
-### 🔧 Pharmaceutical & Biotech
+### ✅ Pharmaceutical & Biotech
 
-- **Status:** 🟡 Copy update needed (new text provided)
-- 🟡 Manual-review banner still present; remove after FAQ/JSON-LD review
+- **Status:** ✅ Updated (copy + FAQ applied)
 
 **Replace Intro With:**
 > Ultrasonic cleaners remove contaminants from complex, critical pharmaceutical and biotech components that cannot be cleaned any other way.
@@ -544,9 +564,9 @@ Gun cleaning kits:
 
 ---
 
-### 🟡 Plastics & Injection Molding
+### ✅ Plastics & Injection Molding
 
-- **Status:** 🟡 Accessories cleanup + FAQ/JSON-LD review pending
+- **Status:** ✅ Updated
 
 **Context:** Parts are almost always large and heavy
 
@@ -565,23 +585,21 @@ Gun cleaning kits:
 
 **Accessories to Remove:**
 
-- 🟡 Beakers and supports (still listed)
-- 🟡 Solid pans (still listed)
-- 🟡 Tubs (still listed)
-- 🟡 Drying units (still listed)
-- 🟡 Mats (still listed)
+- ✅ Beakers and supports
+- ✅ Solid pans
+- ✅ Tubs
+- ✅ Drying units
+- ✅ Mats
 
 **Accessories to Keep:**
 
 - ✅ Lids (apply only to xtra ST, so they can stay)
-- 🟡 Manual-review banner still present; remove after FAQ/JSON-LD review
 
 ---
 
-### 🟡 Precision Machining & Tooling
+### ✅ Precision Machining & Tooling
 
-- **Status:** 🟡 Updated; FAQ/JSON-LD review pending
-- 🟡 Manual-review banner still present; remove after FAQ/JSON-LD review
+- **Status:** ✅ Updated (banner removed)
 - ✅ Apply overall fixes
 - ✅ Removed solid pans from Tier 2 accessories (not needed for machining)
 - ✅ Removed mats from Tier 2 and recommended accessories
@@ -595,7 +613,7 @@ Gun cleaning kits:
 
 ### 🟡 Optics & Photonics
 
-- **Status:** 🟡 Updated; image + FAQ/JSON-LD review pending
+- **Status:** 🟡 Updated; image verification pending
 
 **Products to Add:**
 
@@ -612,19 +630,19 @@ Gun cleaning kits:
 
 **Image:**
 
-- 🟡 Replace with higher resolution image
-- 🟡 Manual-review banner still present; remove after FAQ/JSON-LD review
+- ✅ Marked done; verify updated image in page builder
+- ✅ Manual-review banner removed
 
 ---
 
-### 🔧 Semiconductor & Cleanroom
+### 🟡 Semiconductor & Cleanroom
 
-- **Status:** 🟡 Needs new image + FAQ/JSON-LD review
+- **Status:** 🟡 Updated; image verification pending
 
 **Image:**
 
-- 🟡 Replace with new image (current one not suitable)
-- 🟡 Manual-review banner still present; remove after FAQ/JSON-LD review
+- ✅ Marked done; verify updated image in page builder
+- ✅ Manual-review banner removed
 
 ---
 
@@ -632,9 +650,9 @@ Gun cleaning kits:
 
 | Priority | Pages |
 | -------- | ----- |
-| ✅ Completed | Aerospace, Automotive, Electronics, Industrial MRO |
-| 🟡 Minor Updates | Firearms (naming/accessories), Plastics (accessories cleanup), Laboratory (remove banner), Medical Device (title + banner), Precision Machining (remove banner), Optics (image + banner), Semiconductor (image + banner) |
-| 🟡 Needs Review | Pharma & Biotech (copy update + validation wording) |
+| ✅ Completed | Aerospace, Automotive, Electronics, Industrial MRO, Plastics, Pharma & Biotech, Laboratory, Precision Machining |
+| 🟡 Minor Updates | Firearms (accessories decision), Medical Device (title wording), Optics (image verification), Semiconductor (image verification) |
+| 🟡 Needs Review | JSON-LD QA pass (global) |
 | 🔴 Remove | **Additive Mfg** (manual removal) |
 ---
 
