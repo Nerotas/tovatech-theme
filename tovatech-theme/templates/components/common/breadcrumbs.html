@@ -2,12 +2,33 @@
     {{#each breadcrumbs}}
         <li class="breadcrumb {{#if @last}}is-active{{/if}}">
             {{#or @last (if url "==" null)}}
-                
+
                 <span class="breadcrumb-label">{{name}}</span>
             {{else}}
                 <a href="{{url}}" class="breadcrumb-label"><span>{{name}}</span></a>
             {{/or}}
-            
+
         </li>
     {{/each}}
 </ul>
+
+{{#if breadcrumbs}}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {{#each breadcrumbs}}
+      {{#if url}}
+      {
+        "@type": "ListItem",
+        "position": {{add @index 1}},
+        "name": {{{JSONstringify name}}},
+        "item": "{{../settings.secure_base_url}}{{url}}"
+      }{{#unless @last}},{{/unless}}
+      {{/if}}
+    {{/each}}
+  ]
+}
+</script>
+{{/if}}
