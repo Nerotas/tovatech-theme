@@ -667,6 +667,11 @@ category:
       {{/if}}
 
 {{!-- Productless pages --}}
+                {{assignVar 'isSonicatorCategory' '0'}}
+                {{#contains category.name 'Sonicators'}}{{assignVar 'isSonicatorCategory' '1'}}{{/contains}}
+                {{#contains category.name 'Sonifiers'}}{{assignVar 'isSonicatorCategory' '1'}}{{/contains}}
+                {{#contains category.url 'sonicator'}}{{assignVar 'isSonicatorCategory' '1'}}{{/contains}}
+                {{#contains category.url 'sonifier'}}{{assignVar 'isSonicatorCategory' '1'}}{{/contains}}
                 {{#contains category.name 'Digital Scales'}}
               {{> components/category/digital-scales}}
           {{/contains}}
@@ -727,9 +732,9 @@ category:
               {{> components/category/accessories}}
           {{/contains}}
 
-          {{#contains category.name 'Sonicators'}}
+          {{#if (getVar 'isSonicatorCategory') '===' '1'}}
               {{> components/category/sonifiers}}
-          {{/contains}}
+          {{/if}}
           {{#contains category.name 'Steam Jet Cleaners'}}
               {{> components/category/steam-jet-dryers}}
           {{/contains}}
@@ -847,7 +852,7 @@ category:
                                                                                                                                                                 {{else}}
                                                                                                                                                                     {{#contains category.name 'Drying Units'}}
                                                                                                                                                                     {{else}}
-                                                                                                                                                                        {{#contains category.name 'Sonicators'}}
+                                                                                                                                                                        {{#if (getVar 'isSonicatorCategory') '===' '1'}}
                                                                                                                                                                         {{else}}
                                                                                                                                                                             {{#contains category.name 'Steam Jet Cleaners'}}
                                                                                                                                                                             {{else}}
@@ -859,7 +864,7 @@ category:
                                                                                                                                                                                     {{/contains}}
                                                                                                                                                                                 {{/contains}}
                                                                                                                                                                             {{/contains}}
-                                                                                                                                                                        {{/contains}}
+                                                                                                                                                                        {{/if}}
                                                                                                                                                                     {{/contains}}
                                                                                                                                                                 {{/contains}}
                                                                                                                                                             {{/contains}}
