@@ -6,12 +6,17 @@ product.shipping_messages}} {{> components/common/alert/alert-info message}}
   {{!-- ShiraClean-line specific product view --}}
   {{> components/products/product-views/shira-clean-product-view settings=../settings schema=true}}
 
+  {{> components/products/has-docs}}
+
   <nav class="tab-navigation" role="navigation" aria-label="Product sections">
     <ul>
       <li><a href="#tab-related">Related Products</a></li>
       <li><a href="#product-line-description">Product Line Description</a></li>
       <li><a href="#model-specifications">Model Specifications</a></li>
       <li><a href="#shiraclean-models">ShiraClean Models</a></li>
+      {{#if (getVar 'hasDocs') '===' '1'}}
+        <li><a href="#downloads">Downloads</a></li>
+      {{/if}}
     </ul>
   </nav>
 
@@ -156,7 +161,9 @@ product.shipping_messages}} {{> components/common/alert/alert-info message}}
 
     {{> components/products/ultrasonic-lineup line="shira-clean"}}
     <!-- Section 4: Downloads & Resources -->
-    {{> components/products/downloads-resources}}
+{{#if (getVar 'hasDocs') '===' '1'}}
+  {{> components/products/downloads-resources}}
+{{/if}}
 
   </div>
 
