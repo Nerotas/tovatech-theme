@@ -413,13 +413,19 @@
   {{!-- Beaker Kits specific product view --}}
   {{> components/products/product-views/beaker-kits-product-view settings=../settings schema=true}}
 
+  {{> components/products/has-docs}}
+
   <nav class="tab-navigation" role="navigation" aria-label="Product sections">
     <ul>
       <li><a href="#tab-related">Related Products</a></li>
       <li><a href="#overview">Overview</a></li>
       <li><a href="#kit-contents">Kit Contents</a></li>
       <li><a href="#comparison">Beaker Kit Comparison</a></li>
+      {{#if (getVar 'hasDocs') '===' '1'}}
+
       <li><a href="#downloads">Downloads</a></li>
+
+      {{/if}}
     </ul>
   </nav>
 
@@ -579,8 +585,9 @@
         </table>
       </div>
     </div>
-
-    {{> components/products/downloads-resources}}
+{{#if (getVar 'hasDocs') '===' '1'}}
+  {{> components/products/downloads-resources}}
+{{/if}}
     </div>
   </div>
 

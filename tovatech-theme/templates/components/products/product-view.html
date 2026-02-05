@@ -238,10 +238,27 @@
                {{/if}}
 
                 {{#each product.custom_fields}}
-                <div class="line-item-details custom-fields">
-                    <dt class="productView-info-name">{{name}}:</dt>
-                    <dd class="productView-info-value">{{{value}}}</dd>
-                </div>
+                    {{#if name '===' 'manual_url'}}
+                    {{else if name '===' 'brochure_url'}}
+                    {{else if name '===' 'spec_sheet_url'}}
+                    {{else if name '===' 'tank_size'}}
+                    {{else if name '===' 'model_label'}}
+                    {{else if name '===' 'tank_volume_gal'}}
+                    {{else if name '===' 'internal_dimensions_in'}}
+                    {{else if name '===' 'features_list'}}
+                    {{else if name '===' 'warranty_years'}}
+                    {{else if name '===' 'ai_related_cleaner_skus'}}
+                    {{else if name '===' 'ai_industries'}}
+                    {{else if name '===' 'ai_use_cases'}}
+                    {{else if name '===' 'ai_process_goal'}}
+                    {{else if name '===' 'ai_constraints'}}
+                    {{else if name '===' 'ai_materials'}}
+                    {{else}}
+                    <div class="line-item-details custom-fields">
+                        <dt class="productView-info-name">{{name}}:</dt>
+                        <dd class="productView-info-value">{{{value}}}</dd>
+                    </div>
+                    {{/if}}
                 {{/each}}
             </dl>
         <div class="productView-options">

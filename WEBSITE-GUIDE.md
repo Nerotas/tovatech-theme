@@ -97,6 +97,22 @@ Updates completed in sandbox (no API pushes):
 - **Terminology:** Medical Instrument page hero label aligned to "Perfect For"
 - **Industries landing:** Medical Instrument link updated to `/medical-instrument-cleaning/`
 
+### 02/05/26 12:20 PM - JSON-LD Audit (Industry Pages)
+Audit results for sandbox industry pages:
+
+- ✅ JSON-LD blocks parse cleanly (no syntax errors)
+- ✅ FAQ questions and answers match visible FAQ content across all industry pages
+- ✅ No missing FAQ items detected
+Next: expand JSON-LD audit to categories/other templates when requested
+
+### 02/05/26 12:35 PM - JSON-LD Audit (Learning Center + Categories + Products + Blogs)
+Audit results:
+
+- ✅ Learning Center FAQ JSON-LD matches visible content (ultrasonic-cleaners-faq.html)
+- ✅ Category template FAQs now align with JSON-LD (accessories + subpages, ultrasonic-cleaners custom page, flammable solvents pages)
+- ✅ No JSON-LD found in blog templates or sandbox blog HTML
+- 🟡 Product JSON-LD and global schema are templated; verify via rendered storefront or API output
+Next: audit rendered product schema output + sitewide schema in production
 ### 02/04/26 - Industry Pages Clarifications & New Details
 Received additional clarifications on naming, process priorities, and product positioning:
 
@@ -652,7 +668,7 @@ Gun cleaning kits:
 | -------- | ----- |
 | ✅ Completed | Aerospace, Automotive, Electronics, Industrial MRO, Plastics, Pharma & Biotech, Laboratory, Precision Machining |
 | 🟡 Minor Updates | Firearms (accessories decision), Medical Device (title wording), Optics (image verification), Semiconductor (image verification) |
-| 🟡 Needs Review | JSON-LD QA pass (global) |
+| 🟡 Needs Review | JSON-LD QA pass (rendered product + sitewide schema) |
 | 🔴 Remove | **Additive Mfg** (manual removal) |
 ---
 
