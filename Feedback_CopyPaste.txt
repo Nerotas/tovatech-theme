@@ -1,0 +1,400 @@
+Industrial Fixes
+Overall fixes
+Manufacturing Vs. Maintenance
+Cleaner suggestion (can be based on anything, even just what we want to sell!)
+Ideal cleaning solvent per industry?
+Possibly remove tiering and manufacturing V.s Maintenance
+H1 titles V2 H2 titles
+Add SEO metas
+Perfect JSON-LDs for everything
+I question whether Best Fit Programs is the right terminology.  It seems odd to me.  I asked ChatGPT for alternatives:
+Best Uses
+Best Applications
+Recommended Uses
+Primary Uses
+Typical Applications
+Key Applications
+Use Cases
+Application Scenarios
+Target Applications
+Ideal For
+Where It Excels
+Designed For
+Perfect For
+Optimized For
+Best Suited For
+Optimal Applications
+Preferred Applications
+Recommended Application Areas
+Application Fit
+
+
+Additive Manufacturing
+This application is a bit complicated.  Most resin-based parts are best cleaned with flammable solvents such as IPA.  Since you can’t put IPA directly in an ultrasonic cleaner, you have to use a secondary container such as a plastic bag https://siraya.tech/blogs/news/how-to-safely-use-solvent-ipa-ethanol-with-ultrasonic-cleaner or beaker kit.  This works only for very small parts.  For larger parts you can clean with TPM (a high flash point solvent) in an acid resistant tub inserted in a P300H. We used to offer this kit, but since sales completely stopped, we stopped offering it.  You currently show tec clean A4 as the cleaning solution.  This solution would work only to remove loose powder, not to dissolve most support materials.
+The xtra ST units are not applicable unless the customer has a special, non-flammable cleaning solution that Tovatech doesn’t offer..
+According to Jay, we don’t get any calls for this application any more. Should we include it anyway?
+Aerospace
+Looks good.  You do talk about MRO, which is the maintenance side of cleaning.  One missing aspect:  Using an ultrasonic cleaner substantially reduces manual labor, which saves cost.
+
+Honestly, I’m not familiar with much of this material so I asked ChatGPT to explain this sentence: “Because processes are spec-driven, ultrasonic cleaning also helps standardize cycle time, temperature, and chemistry so results are repeatable across batches—reducing rework and supporting inspection-ready surface preparation”.  Here’s the answer:
+
+Because aerospace processes are controlled by written specifications, ultrasonic cleaning lets them lock in exact cleaning conditions so every batch is cleaned the same way, every time — which means fewer failures and surfaces that always pass inspection.  Unlike manual or spray washing, ultrasonics makes the cycle time, temperature, chemistry, and cleaning power repeatable.  In other words, ultrasonic cleaning is aerospace compliant because it produces validated, repeatable, auditable cleaning results.
+Why aviation depends on ultrasonics
+Modern aircraft parts have:
+Blind holes
+
+
+Micro-orifices
+
+
+Capillaries
+
+
+Internal passages
+
+
+Fragile coatings
+
+
+No spray, brush, or solvent dip can clean:
+A fuel nozzle
+
+
+A hydraulic spool valve
+
+
+A bearing race
+
+
+Ultrasonics:
+Clean without abrasion
+
+
+Remove particles down to microns
+
+
+Reach internal geometries
+
+
+Are repeatable and controllable
+
+The text above is similar to the current page content.  I’ll let you decide whether to incorporate it in any way.  I don’t see anything incorrect in what is currently on the page.  I just found it a bit hard to understand.
+
+FYI, NASA’s document on Process Specification for Cleaning of Hardware discusses ultrasonic cleaning.  We could reference this somewhere (maybe in a blog post). https://www.nasa.gov/wp-content/uploads/2023/03/prc-5001-current.pdf?utm_source=chatgpt.com
+
+^I added this reference. It’s a link to more information and adds authority to our page.^
+
+
+
+Process Priorities
+Repeatable cavitation and heat control- change to Repeatable controllable cleaning
+Safe cleaning for alloys and coatings
+Spec-driven, documented results
+Fast turnaround for AOG needs
+
+Automotive
+Specify parts that can be cleaned (maintenance applications)
+Carburetor
+Fuel injectors
+Cylinder heads
+Recommended products are different for maintenance applications.  E Plus for small parts, small shops.  Shiraclean for removal of oil from large parts.
+Accessories for automotive do not include solid pans and mats.  Remove those. You could add the dryers.
+All Elma product lines have heat, so mentioning heat as a reason for a specific model doesn’t really make sense.
+If you plan to include both manufacturing and maintenance on this page, the intro sentence needs to be expanded.  Right now it’s written for manufacturing only: Support OEM and Tier suppliers with consistent, production-ready cleaning for injectors, valves, and precision components. A second sentence should be added about restoring used engine components to like-new condition.  See: https://www.omegasonics.com/industry-specialties/engine-valves/ for a representative description of maintenance operations.
+Electronics
+For higher throughput workflows, replace the Elmasoinc xtra with the Shiraclean.
+We should not mention ESD sensitive workflows, since we don’t specifically offer features to support this.
+We should not mention segregated chemistry options.  This is relevant to multi-tank systems, which we generally don’t offer.
+
+
+Accessories: remove solid pans and tubs.
+
+Frequently Asked Questions (see edited text below for 2 of the questions)
+Can ultrasonic cleaning be used for PCBs?
+Yes, ultrasonic cleaning is effective for removing flux, residues, and contaminants from printed circuit boards. Always measure your largest board to ensure that it fits in the tank and basket selected.
+What solutions are recommended for PCB cleaning?
+Use a mild ultrasonic cleaning solution that will leave no residue after rinsing, such as elma tec clean A1. Never put a flammable solvent, such as IPA, directly in the tank unless it has an explosion-proof rating.
+
+Firearms
+Suggest kits- use the kits that are on iUltrasonic.  There are no Elma kits for gun cleaning.
+Also suitable for gun clubs or individual gun owners.
+What is meant by Noise and splash control?  Do you mean that the tanks have lids?
+
+-Generated Content, doesn’t mean anything. If it doesn’t make sense then we should remove it.
+
+We offer both a gun cleaning solution and a gun lubricating solution for after cleaning.
+Offer E Plus and non-Elma units and kits designed for guns.  Units with solid pans are good for lubrications, but this doesn’t include the Elma tubs.
+
+FYI- the only kit we have sold successfully is the L&R HCS 200.  However, we have lots of competition in the US.
+
+Factory bluing is okay, but not DYI.
+
+I’m struggling with which products to offer.  We sell so little into this market it’s hard to guess.
+
+See bolded text for edits below
+Post-Cleaning Lubrication
+GunLube L5 (1 Gallon)
+Use GunLube L5 full strength in either a solid pan or a separate tank for lubricating firearms after cleaning.
+Gun Cleaning Kits
+Complete ultrasonic gun cleaning systems with tank, basket, lubricating pan, cleaning solution, and lubricating solution—ready to use out of the box.
+Recommended Accessories: This depends on which tanks we are promoting.  There are no suitable Elma accessories for this.The only solid pans offered currently on iUltrasonic are for Crest units.  No point in pushing those unless we are suggesting Crest tanks.  None of the other accessories currently listed are relevant.  If we’re not promoting Crest, the accessories section can be removed.
+What cleaning solution should I use for gun parts?  This brings up an interesting question.  We call the solution GunClean L6 on iUltrasonic because we were trying to hide the fact that it’s L&R weapons cleaning solution (the point was to avoid having the customer shop around for a lower price for the same product).  If we are not hiding the identity of the solution, we could change the name on iUltrasonic to L&R’s name.  Right now the new page is using two different names so this won’t work.  We need to pick one and use it on both sites.  Same goes for the lubricating solution.
+Industrial & MRO
+Edit the text for suggested ultrasonic cleaners:
+Shiraclean	Large industrial parts with grease and oil	Spray bar and weir remove oil
+
+Soils Removed
+Grease, oil, and varnish
+Carbon and soot
+Process residue and debris
+Rust and mineral deposits
+
+
+Process Priorities
+Rapid, thorough cleaning
+Easy to use equipment
+Non-toxic cleaning solutions
+Rugged tanks for heavy parts
+
+Frequently Asked Questions
+What industrial parts can be cleaned ultrasonically?
+Bearings, valves, filters, and machine components are commonly cleaned with ultrasonic systems in MRO settings. Always measure your largest part to ensure you select a tank that fits.
+Is ultrasonic cleaning safe for heavy-duty equipment?
+Yes, ultrasonic cleaning is effective and safe for most metals and alloys used in industrial equipment.
+What solutions are recommended for industrial cleaning?
+Alkaline detergents such as tec clean A4 are best for removing oil and grease. A neutral solution such as elma clean 260 d&s is best for aluminum and laser machined parts. A mildly acidic solution such as elma tec clean S1 removes rust and corrosion.
+
+
+
+Laboratory
+
+
+
+You did a good job separating the applications, but it needs editing.
+Application 1 is fine.
+Application 2: Remove statement about NOT cleaning.  This is obvious to an end user.  Start with: Uses ultrasonic energy for:
+Application 3: Degassing. Removes dissolved or entrained gas from samples, solvents, or cleaning solutions.
+Samples may require degassing before analysis, e.g. carbonated liquids
+HPLC solvents must be degassed before use
+Cleaning solution must be degassed before cleaning can proceed
+
+Laboratory ultrasonic systems serve three distinct purposes:
+Cleaning with ultrasonic cavitation uses cleaning solution to remove residues, films, and particulates from glassware, holders, and tools.
+Sample Preparation uses ultrasonic energy for mixing, dispersing, dissolving, deagglomerating, emulsifying, or homogenizing samples before analysis.
+Degassing removes dissolved or entrained gas from samples, solvents, or cleaning solutions. Note: Gas inhibits cavitation, therefore, before the unit can begin to clean or mix, the liquid must first be degassed.
+In the section on Recommended systems, remove the words “for cleaning only” from the cleaning solution descriptions.  This is obvious and need not be stated.
+This would be the section to mention Elma’s broad range of accessories to support different sample types.
+
+What about the Easy 50R sieve cleaner?  It’s designed for laboratory and performs cleaning, sample prep, and degassing.  It was especially designed for food laboratories.
+Medical Device Manufacturing
+Change page title to medical devices or medical device cleaning
+Need to add cleaning of used medical instruments before sterilization, same applies for dental instruments.
+Include cleaning for doctor office tools
+The section on Why does not discuss the reasons for using ultrasonic cleaners for used medical instruments before sterilization.  It addresses only manufacturing.
+For cleaning used instruments we generally sell E Plus or Select.  Not the lines listed.
+The cleaning solution listed is only for used instruments.  Not applicable to newly manufactured.  I wonder if this needs to be two separate pages.  Confusing this way.  For cleaning newly manufactured devices, use lab clean N10.
+CDC Steps:
+Cleaning
+Pharmaceutical and Biotech
+I’m inclined not to mention CIP.
+For production I suggest the Elmasonic xtra ST line. Much higher capacity than the benchtop units.
+
+
+Replace the introductory part with:
+
+Ultrasonic cleaners remove contaminants from complex, critical pharmaceutical and biotech components that cannot be cleaned any other way.
+
+They are incorporated in validated, repeatable, controlled cleaning processes in GMP environments. Their effectiveness is directly measured by residue testing.
+
+Where to Use
+R&D labs
+Process development and scale-up
+QC and analytical labs
+GMP support operations
+
+
+Common Parts:
+Stainless and brass fixtures and fittings
+Pumps, valves, and manifolds
+Sieves, filters, filter housings and hardware
+Lab glassware, plasticware and tools
+
+Soils Removed is good.
+
+Process Priorities
+Rapid, thorough, gentle cleaning
+Validatable cleaning performance
+Reproducible results
+Easy to use
+
+Why Ultrasonic Cleaning for Pharmaceutical and Biotech
+Pharma and biotech production environments require validatable, repeatable cleaning for parts, fixtures, and labware. Ultrasonic cavitation helps remove process films, buffers, media buildup, and light oils from complex geometries with consistent results.
+With controlled cycle parameters and appropriate handling, ultrasonic cleaning supports fast changeovers by cleaning small, hard-to-clean components that are removed from the line.
+Supports repeatable cleaning outcomes for critical parts and fixtures
+Cleans complex parts that are impossible to clean by hand or with spray washers
+Fits changeover, QC, and scale-up support operations
+Suggested Ultrasonic Systems
+
+Elmasonic Select
+Flexible process development
+Programmable digital control for repeatable cycles.
+Elmasonic P
+Sensitive components
+Dual frequency, variable power for controlled cleaning.
+Elmasonic xtra ST
+Daily production support
+Large capacity tanks for large parts or batches.
+
+
+ Frequently Asked Questions
+What pharmaceutical equipment can be cleaned ultrasonically?
+Mixing blades, tools, glassware, and metal, ceramic or plastic components are commonly cleaned with ultrasonic systems in pharma and biotech labs. Always measure your largest item to ensure you select a tank that fits.
+Is ultrasonic cleaning validated for GMP environments?
+Yes, ultrasonic cleaning is often part of validated cleaning protocols. Always document and verify your process for compliance.
+What solutions are recommended for pharma cleaning?
+Use neutral pH or laboratory-grade detergents. Avoid strong acids or bases unless compatible with your equipment.
+
+Plastics Injection Molding
+These parts are almost always large and heavy.  Remove P line and add Shiraclean.
+Cleaning solution is called Mold Release.
+Remove accessories that don’t apply: beakers and supports, solid pans and tubs, drying units, and mats.
+Lids apply only to xtra ST so they can stay.
+
+This statement is not correct:
+What solutions are recommended for plastics tooling?
+Use neutral or mildly alkaline detergents. Avoid harsh solvents that may damage tool surfaces.
+Change to:
+What solutions are recommended for steel tooling for plastics molding?
+Burnt-on plastic residues are effectively removed with highly alkaline water-based cleaning solutions such as Mold Release.
+
+Precision Machining and Tooling
+Clean the parts themselves.
+Update common parts
+Remove “Rust inhibitors”
+Optics
+This section should include the Elmasolvex VA. This unit is used to clean small optical lenses with volatile solvents that leave no residue.
+Change Low-damage to either Gentle or Damage-free.  We don’t want to imply that it does damage!
+
+Best Fit Programs
+Production of small or Micro-optics
+Optical components of lab equipment
+Optical shops
+Pilot scale lens and prism production
+
+Common Parts
+Eyeglasses, lenses, prisms, and mirrors
+Optical mounts and housings
+Fiber and photonics components
+Precision glass parts
+Process Priorities
+Protect sensitive surfaces
+Uniform cleaning distribution
+Residue-free results
+Quiet operation
+
+Medical & Dental Instrument Cleaning
+
+Semiconductor and Cleanroom
+
+Finished:
+We’re working on it!
+
+Elma Brand Page
+Product line cards
+Text and images from current page is good
+Benefits of Elma
+User Journey: New to product. They will need guidance.
+Need selling points/benefits for top
+Categories
+Overall fixes:
+Benefits over features
+Ultrasonic Cleaners:
+
+Benchtop:
+
+Industrial:
+
+Accessories:
+Kits:
+Chemicals:
+Flammable Solvent Cleaning:
+Digital Scales:
+HPLC Flow Meters:
+Moisture Analyzers:
+Ultrasonic Cell Disruptors:
+Steam Jet Cleaners:
+Optical:
+
+
+Sub Categories
+Overall:
+Benefits over features
+E Plus:
+P:
+
+Select:
+
+Sieve Cleaners:
+
+L&R:
+Crest:
+P:
+
+Xtra:
+
+Xtra ST:
+
+Xtra TT:
+
+Shiraclean:
+Baskets:
+Mute Boxes:
+
+Drying Units:
+
+Pans & tubs:
+
+Beakers:
+Lids:
+Gun Cleaning Kits:
+
+Liposomal:
+
+SOL XP:
+More recent image
+Beaker Kits:
+
+Elmasolvex:
+
+Learning Center
+
+
+How do Ultrasonic Cleaners Work?:
+
+FAQ:
+
+Glossary:
+
+Video Tutorials:
+
+Landing Page
+
+Update images
+
+
+About Us
+Contact Us:
+
+History:
+
+
+
+Blog
+Major landing pages
+Needs to be more visually appealing
+Needs CTA
+Links to relevant products
+Fix broken images
+
+Product Pages
+Written as they come up. We have 200+ products.
