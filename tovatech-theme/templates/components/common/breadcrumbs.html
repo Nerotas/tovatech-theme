@@ -11,3 +11,23 @@
         </li>
     {{/each}}
 </ul>
+
+{{#if breadcrumbs}}
+<script type="application/ld+json" nonce="{{nonce}}">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {{#each breadcrumbs}}
+      {
+        "@type": "ListItem",
+        "position": {{add @index 1}},
+        "name": {{{JSONstringify name}}}{{#if url}},
+        "item": "{{../settings.secure_base_url}}{{url}}"{{else if ../urls.current}},
+        "item": "{{../settings.secure_base_url}}{{../urls.current}}"{{/if}}
+      }{{#unless @last}},{{/unless}}
+    {{/each}}
+  ]
+}
+</script>
+{{/if}}

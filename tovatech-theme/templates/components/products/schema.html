@@ -1,4 +1,4 @@
-<script type="application/ld+json">
+<script type="application/ld+json" nonce="{{nonce}}">
     {
         "@context": "https://schema.org/",
         "@type": "Product",
@@ -14,7 +14,7 @@
             "name": {{{JSONstringify product.brand.name}}}
         },
         {{/if}}
-        "description": "{{encodeURI (sanitize product.description)}}",
+        "description": {{{JSONstringify (sanitize product.description)}}},
         "image": "{{getImage product.main_image 'zoom_size' (cdn theme_settings.default_image_product)}}",
         {{#and settings.show_product_reviews product.reviews.list.length}}
         "aggregateRating": {
@@ -44,14 +44,15 @@
         ],
         {{/and}}
         "offers": {
-            "@type": "Offer",
-            "priceCurrency": "{{currency_selector.active_currency_code}}",
             {{#if product.price.price_range}}
-            "minPrice": "{{#if product.price.price_range.min.with_tax}}{{product.price.price_range.min.with_tax.value}}{{else}}{{product.price.price_range.min.without_tax.value}}{{/if}}",
-            "maxPrice": "{{#if product.price.price_range.max.with_tax}}{{product.price.price_range.max.with_tax.value}}{{else}}{{product.price.price_range.max.without_tax.value}}{{/if}}",
+            "@type": "AggregateOffer",
+            "lowPrice": "{{#if product.price.price_range.min.with_tax}}{{product.price.price_range.min.with_tax.value}}{{else}}{{product.price.price_range.min.without_tax.value}}{{/if}}",
+            "highPrice": "{{#if product.price.price_range.max.with_tax}}{{product.price.price_range.max.with_tax.value}}{{else}}{{product.price.price_range.max.without_tax.value}}{{/if}}",
             {{else}}
+            "@type": "Offer",
             "price": "{{#if product.price.with_tax}}{{product.price.with_tax.value}}{{else}}{{product.price.without_tax.value}}{{/if}}",
             {{/if}}
+            "priceCurrency": "{{currency_selector.active_currency_code}}",
             "itemCondition" : "https://schema.org/{{#if product.condition}}{{product.condition}}{{else}}New{{/if}}Condition",
             "availability" : "https://schema.org/{{#if product.pre_order}}PreOrder{{else if product.out_of_stock}}OutOfStock{{else if product.can_purchase '===' false}}OutOfStock{{else}}InStock{{/if}}",
             "url" : "{{product.url}}",
