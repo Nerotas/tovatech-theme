@@ -18,14 +18,6 @@
 <section class="acc-shell">
 
 	<section class="acc-section">
-		<h2 style="text-align:center;">Sonifier Models</h2>
-		<p style="text-align:center; color:#666;">Explore our {{product.product_count}} ultrasonic sonifier products to find the right solution for your application.</p>
-		<div style="text-align:center; margin-top:1rem;">
-			<a class="fl-button" href="{{#if product.url}}{{product.url}}{{else}}/search?filter_category=85{{/if}}">View All Models</a>
-		</div>
-	</section>
-
-	<section class="acc-section">
 		<h2 style="text-align:center;">Common Applications</h2>
 		<div class="acc-grid">
 			<div class="acc-card">
@@ -55,7 +47,58 @@
 		</div>
 	</section>
 
+	<section class="acc-section">
+		<h2 style="text-align:center;">Frequently Asked Questions</h2>
+		<div class="acc-grid">
+			<div class="acc-card">
+				<h3>When should I choose a sonicator over an ultrasonic bath?</h3>
+				<p>Choose a probe (horn) sonicator when you need high-intensity, localized energy for cell lysis, emulsification, or nanoparticle dispersion in a defined reaction zone. Ultrasonic baths provide lower, more diffuse energy and are better for gentle, batch processing such as cleaning or degassing. These systems are often called probe or horn sonicators and may be described as ultrasonic homogenizers, cell disruptors/disrupters, or ultrasonic liquid processors.</p>
+			</div>
+			<div class="acc-card">
+				<h3>What’s the difference between a sonicator and a sonifier?</h3>
+				<p>“Sonifier” is a Branson Ultrasonics brand name. “Sonicator” is the general product category for probe-style ultrasonic homogenizers used for cell disruption, emulsification, and dispersion.</p>
+			</div>
+			<div class="acc-card">
+				<h3>Are sonicators the same as ultrasonic cell disruptors?</h3>
+				<p>Yes. “Ultrasonic cell disruptor/disrupter” is a common synonym for probe sonicators because they deliver focused ultrasonic energy through a probe to lyse cells and process samples.</p>
+			</div>
+		</div>
+	</section>
+
+	<script type="application/ld+json">
+	{
+	  "@context": "https://schema.org",
+	  "@type": "FAQPage",
+	  "mainEntity": [
+	    {
+	      "@type": "Question",
+	      "name": "When should I choose a sonicator over an ultrasonic bath?",
+	      "acceptedAnswer": {
+	        "@type": "Answer",
+	        "text": "Choose a probe (horn) sonicator when you need high-intensity, localized energy for cell lysis, emulsification, or nanoparticle dispersion in a defined reaction zone. Ultrasonic baths provide lower, more diffuse energy and are better for gentle, batch processing such as cleaning or degassing. These systems are often called probe or horn sonicators and may be described as ultrasonic homogenizers, cell disruptors/disrupters, or ultrasonic liquid processors."
+	      }
+	    },
+	    {
+	      "@type": "Question",
+	      "name": "What’s the difference between a sonicator and a sonifier?",
+	      "acceptedAnswer": {
+	        "@type": "Answer",
+	        "text": "“Sonifier” is a Branson Ultrasonics brand name. “Sonicator” is the general product category for probe-style ultrasonic homogenizers used for cell disruption, emulsification, and dispersion."
+	      }
+	    },
+	    {
+	      "@type": "Question",
+	      "name": "Are sonicators the same as ultrasonic cell disruptors?",
+	      "acceptedAnswer": {
+	        "@type": "Answer",
+	        "text": "Yes. “Ultrasonic cell disruptor/disrupter” is a common synonym for probe sonicators because they deliver focused ultrasonic energy through a probe to lyse cells and process samples."
+	      }
+	    }
+	  ]
+	}
+	</script>
+
 	<div style="text-align:center; margin-top:1.5rem;">
-		{{> components/category/cta-section bgColor="#667eea" heading="Need Expert Guidance?" description="Our technical team can help you select the right sonifier for your specific application requirements." ctaText="Contact Our Experts" ctaLink="/contact-us/"}}
+		{{> components/category/cta-section bgColor="#667eea" heading="Need Expert Guidance?" description="Our technical team can help you select the right sonicator for your specific application requirements." ctaText="Contact Our Experts" ctaLink="/contact-us/"}}
 	</div>
 </section>

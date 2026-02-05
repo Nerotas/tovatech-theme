@@ -1,13 +1,153 @@
 ---
 blog:
     posts:
-        limit: 5
+        limit: 12
         pages: 3
         summary: 200
 ---
 {{#partial "page"}}
 
-<main class="page blog">
+<style>
+  .blog-page {
+    --blog-ink: #1b2833;
+    --blog-muted: #5a6772;
+    --blog-accent: #b5532b;
+    --blog-card: #ffffff;
+    --blog-line: #e3e7eb;
+    --blog-warm: #f7f2ea;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 24px;
+  }
+  .blog-page .page-heading {
+    margin: 0 0 1.5rem;
+    font-size: 2.1rem;
+    letter-spacing: -0.01em;
+  }
+  .blog-page .blog-container {
+    display: grid;
+    gap: 24px;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  }
+  .page.blog.blog-page .blog-container article.blog {
+    float: none;
+    width: auto;
+    margin: 0;
+    padding: 18px;
+  }
+  .page.blog.blog-page .blog-container article.blog:nth-child(even),
+  .page.blog.blog-page .blog-container article.blog:nth-of-type(3n) {
+    padding: 18px;
+  }
+  .blog-page .blog {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    background: var(--blog-card);
+    border: 1px solid var(--blog-line);
+    border-radius: 16px;
+    padding: 18px;
+    box-shadow: 0 8px 20px rgba(27, 40, 51, 0.06);
+  }
+  .blog-page .blog-post-figure {
+    margin: 0;
+    width: 100%;
+  }
+  .blog-page .blog-thumbnail,
+  .blog-page .blog-image {
+    margin: 0;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    border-radius: 12px;
+  }
+  .blog-page .blog-thumbnail img,
+  .blog-page .blog-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+  }
+  .blog-page .blog-image.placeholder-image {
+    min-height: 180px;
+    background: linear-gradient(135deg, #f1f4f6, #e6eaee);
+    border: 1px dashed #d2d8de;
+  }
+  .blog-page .blog-post-body {
+    width: 100%;
+    margin: 0;
+    max-width: none;
+    text-align: left;
+  }
+  .blog-page .blog-title {
+    margin: 0 0 0.35rem;
+    font-size: 1.35rem;
+    line-height: 1.3;
+  }
+  .blog-page .blog-title a {
+    color: var(--blog-ink);
+    text-decoration: none;
+  }
+  .blog-page .blog-title a:hover {
+    color: var(--blog-accent);
+  }
+  .blog-page .blog-date {
+    margin: 0 0 0.75rem;
+    font-size: 0.9rem;
+    color: var(--blog-muted);
+    text-align: left;
+  }
+  .blog-page .blog-post {
+    color: var(--blog-ink);
+    line-height: 1.6;
+    text-align: left;
+  }
+  .blog-page .blog-post p {
+    margin: 0 0 0.9rem;
+  }
+  .blog-page .blog-post a,
+  .blog-page .read-more {
+    color: var(--blog-accent);
+    font-weight: 600;
+  }
+  .blog-page .tags {
+    list-style: none;
+    padding: 0;
+    margin: 1rem 0 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .blog-page .tag a {
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 10px;
+    border-radius: 999px;
+    background: var(--blog-warm);
+    border: 1px solid #e6dccd;
+    font-size: 0.8rem;
+    color: var(--blog-muted);
+    text-decoration: none;
+  }
+  .blog-page .tag a:hover {
+    color: var(--blog-ink);
+    border-color: var(--blog-accent);
+  }
+  .blog-page .socialLinks {
+    margin: 0.75rem 0 0;
+  }
+  .blog-page .socialLinks__link {
+    background: #f3f6f8;
+    border-radius: 8px;
+  }
+  @media (min-width: 900px) {
+    .blog-page .blog-container {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+</style>
+
+<main class="page blog blog-page">
   {{> components/common/breadcrumbs breadcrumbs=breadcrumbs}}
     <h1 class="page-heading">{{ blog.name }}</h1>
     <div class="blog-container">

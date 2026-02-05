@@ -1,7 +1,7 @@
 # iUltrasonic Website Guide & Feedback
 
 **Created:** February 2, 2026
-**Last Updated:** February 2, 2026 4:30 PM
+**Last Updated:** February 5, 2026
 **Source Document:** [Google Doc](https://docs.google.com/document/d/1Wz-zRnW_DN7dgSi0_ESgI89x-bB5GLuuIHk6WrsLwjo/edit?tab=t.0#heading=h.s7kng8uo742w)
 
 > **📝 Instructions:** When adding notes to this document, always include the date and time (e.g., "02/02/26 4:30 PM").
@@ -11,14 +11,16 @@
 ## Table of Contents
 
 1. [Industry Pages](#industry-pages)
-2. [Categories](#categories)
-3. [Sub-Categories](#sub-categories)
-4. [Learning Center](#learning-center)
-5. [Landing Page](#landing-page)
-6. [About Us](#about-us)
-7. [Product Pages](#product-pages)
-8. [Cleaning Solutions Reference](#cleaning-solutions-reference)
-9. [Product Reference Quick Guide](#product-reference-quick-guide)
+2. [Elma Brand Page](#elma-brand-page)
+3. [Categories](#categories)
+4. [Sub-Categories](#sub-categories)
+5. [Learning Center](#learning-center)
+6. [Landing Page](#landing-page)
+7. [About Us](#about-us)
+8. [Product Pages](#product-pages)
+9. [Cleaning Solutions Reference](#cleaning-solutions-reference)
+10. [Product Reference Quick Guide](#product-reference-quick-guide)
+11. [SEO Analysis & Content Gaps](#seo-analysis--content-gaps)
 
 ---
 
@@ -28,10 +30,17 @@
 
 | Issue                         | Description                                            | Action Required                                         |
 | ----------------------------- | ------------------------------------------------------ | ------------------------------------------------------- |
-| Manufacturing vs. Maintenance | Pages conflate manufacturing and maintenance use cases | Separate content sections or clarify context for each   |
-| Cleaner Suggestions           | Product recommendations need review                    | ✅ DONE - Updated with specific products per industry   |
-| Cleaning Solvents             | Missing ideal cleaning solvent per industry            | ✅ DONE - Added industry-specific solvent links         |
-| Tiering Structure             | Current tiering may be confusing                       | Consider removing tiering; separate Mfg vs. Maintenance |
+| ✅ Manufacturing vs. Maintenance | Pages conflate manufacturing and maintenance use cases | ✅ Done where applicable; spot-check remaining mixed-use pages |
+| ✅ Cleaner Suggestions          | Product recommendations need review (can prioritize what we want to sell) | ✅ DONE - Updated with specific products per industry   |
+| ✅ Cleaning Solvents            | Missing ideal cleaning solvent per industry            | ✅ DONE - Added industry-specific solvent links         |
+| ✅ Tiering Structure            | Tiered product suggestions are repetitive              | ✅ DONE - Remove tiers, keep suggestion tables only     |
+| 🟡 H1 vs H2 Titles              | BigCommerce auto-renders an H1 for pages               | Decide on H1 strategy (template logic vs content edit) |
+| 🟡 SEO Metas                    | Need complete meta tags                                 | Audit per-page meta titles/descriptions in BigCommerce |
+| 🟡 JSON-LD                      | Need complete JSON-LD for all pages                     | QA FAQ JSON-LD and remove manual-review banners        |
+| ✅ Manual-review banners        | Warning banners still embedded in several industry pages | ✅ Removed from active industry pages                  |
+
+**Terminology note (02/05/26):** “Perfect For” feels odd. Consider renaming to something like: Best Uses, Best Applications, Recommended Uses, Primary Uses, Typical Applications, Key Applications, Use Cases, Application Scenarios, Target Applications, Ideal For, Where It Excels, Designed For, Perfect For, Optimized For, Best Suited For, Optimal Applications, Preferred Applications, Recommended Application Areas, Application Fit.
+Current usage varies by page (e.g., "Perfect For", "Best Fit Settings"). Pick one label and apply consistently. Status: ✅ Verified (all active pages use "Perfect For").
 
 > **📋 Resource Available:** A complete cleaning solution reference table exists in
 > `tovatech-theme/templates/components/category/cleaner-solutions.html`
@@ -40,6 +49,245 @@
 ---
 
 ## Industry Pages Updates Log
+
+### 02/05/26 2:45 PM - Industry Feedback Sync (Aerospace → Optics)
+Integrated latest reviewer notes into the industry guidance:
+
+**Key Updates:**
+- **Aerospace:** Add clearer “why ultrasonics” rationale and parts examples; emphasize controllable, repeatable cleaning and labor savings
+- **Automotive:** Add maintenance/restoration sentence + parts list; reference maintenance ops example (Omega Sonics)
+- **Electronics:** Confirm Shiraclean for throughput; remove ESD + segregated chemistry mentions
+- **Firearms:** Clarify accessories (only Crest pans for lubrication); confirm kit focus + naming consistency
+- **Industrial & MRO:** Add recommended solution guidance to FAQs (A4 / clean 260 / S1)
+- **Laboratory:** Remove “NOT cleaning” phrasing; tighten sample prep + degassing copy
+- **Pharma & Biotech:** Replace intro + section copy; add systems + FAQs
+- **Optics:** Add Elmasolvex VA + change “low-damage” wording to “gentle/damage-free”
+
+### 02/05/26 11:30 AM - Industry Status Audit (Guide Only)
+Verified sandbox industry files against the latest notes (no page edits made).
+
+**Key Findings:**
+- **Aerospace:** "Why aviation depends on ultrasonics" block + labor savings verified in file
+- **Industrial & MRO:** Shiraclean + A4/260/S1 solutions confirmed in file
+- **Laboratory:** Applications section exists; degassing note present
+- **Plastics:** Accessories cleanup still pending (beakers/solid pans/drying/mats still listed)
+- **Firearms:** Naming inconsistency remains (GunClean L6 vs L&R Gun Cleaning Solution)
+- **Pharma:** New copy not yet applied
+- **FAQ/JSON-LD warnings:** Manual-review banners still present on multiple pages
+- **Medical Device:** Manufacturing file is `medical-device-manufacturing.html` (not `-new`)
+
+### 02/05/26 12:00 PM - Next Steps Decisions
+Captured go-forward decisions for pending industry updates:
+
+- **Firearms:** Use GunClean L6 / GunLube L5 naming consistently
+- **Plastics:** Proceed with accessories cleanup
+- **Pharma & Biotech:** Proceed with new copy block + FAQ updates
+- **FAQ/JSON-LD banners:** Remove once updated
+- **Images:** Optics + Semiconductor images marked as done (verify)
+- **Terminology:** "Perfect For" label should be standardized; verify across pages
+- **H1/SEO/JSON-LD:** Defer to next session
+
+### 02/05/26 12:10 PM - Industry Updates Applied (Sandbox)
+Updates completed in sandbox (no API pushes):
+
+- **Firearms:** FAQ + JSON-LD now reference GunClean L6 (no L&R naming)
+- **Plastics:** Removed beakers/solid pans/tubs/drying units/mats from accessories
+- **Pharma & Biotech:** New intro, Where to Use list, Common Parts, Process Priorities, Why section, and FAQ updates applied
+- **FAQ/JSON-LD banners:** Removed from all active industry pages
+- **Terminology:** Medical Instrument page hero label aligned to "Perfect For"
+- **Industries landing:** Medical Instrument link updated to `/medical-instrument-cleaning/`
+
+### 02/05/26 12:20 PM - JSON-LD Audit (Industry Pages)
+Audit results for sandbox industry pages:
+
+- ✅ JSON-LD blocks parse cleanly (no syntax errors)
+- ✅ FAQ questions and answers match visible FAQ content across all industry pages
+- ✅ No missing FAQ items detected
+Next: expand JSON-LD audit to categories/other templates when requested
+
+### 02/05/26 12:35 PM - JSON-LD Audit (Learning Center + Categories + Products + Blogs)
+Audit results:
+
+- ✅ Learning Center FAQ JSON-LD matches visible content (ultrasonic-cleaners-faq.html)
+- ✅ Category template FAQs now align with JSON-LD (accessories + subpages, ultrasonic-cleaners custom page, flammable solvents pages)
+- ✅ No JSON-LD found in blog templates or sandbox blog HTML
+- 🟡 Product JSON-LD and global schema are templated; verify via rendered storefront or API output
+Next: audit rendered product schema output + sitewide schema in production
+### 02/04/26 - Industry Pages Clarifications & New Details
+Received additional clarifications on naming, process priorities, and product positioning:
+
+**Key Updates:**
+- **Aerospace:** Simplify spec-driven language; emphasize labor savings and repeatability
+- **Firearms:** Resolve naming inconsistency between iUltrasonic (GunClean L6/GunLube L5) vs L&R branding
+- **Industrial MRO:** Updated soils list and process priorities; emphasize Shiraclean for oil/grease
+- **Laboratory:** Refined three-application model wording (remove "NOT cleaning" phrasing)
+- **Pharmaceutical:** Confirmed removal of CIP references; recommend xtra ST for production
+
+### 02/03/26 1:15 PM - Comprehensive Industry Pages Review V2
+Received detailed feedback on all industry pages with specific product, accessibility, and content corrections:
+
+**Updates Required (Priority Order):**
+
+1. **Additive Manufacturing** (Low Priority - Jay says no calls)
+   - ✅ Decide: Include or remove this page?
+   - Page removed. Keeping notes in case we change our mind.
+  - Note: Most resin parts require flammable solvents (IPA/ethanol). You can’t put IPA directly in the ultrasonic tank—use a secondary container (plastic bag or beaker kit) for very small parts: https://siraya.tech/blogs/news/how-to-safely-use-solvent-ipa-ethanol-with-ultrasonic-cleaner
+  - Note: Larger parts: TPM (high flash point solvent) in an acid-resistant tub inside a P300H (legacy kit discontinued due to lack of sales)
+  - Current "Tec Clean A4" would only remove loose powder, not dissolve most support materials
+  - Xtra ST not applicable unless customer has a special non-flammable cleaning solution we don’t offer
+
+2. **Aerospace** (Content Enhancement)
+   - ✅ Add labor cost savings angle: "Using an ultrasonic cleaner substantially reduces manual labor, which saves cost."
+   - ✅ Simplify spec-driven language to: "Because aerospace processes are spec-driven, ultrasonic cleaning helps lock in cycle time, temperature, and chemistry for repeatable, inspection-ready results."
+   - ✅ Alternative wording: "Ultrasonic cleaning is aerospace compliant because it produces validated, repeatable, auditable cleaning results"
+   - ✅ Update Process Priorities:
+     - Repeatable controllable cleaning (was: Repeatable cavitation and heat control)
+     - Safe cleaning for alloys and coatings
+     - Spec-driven, documented results
+     - Fast turnaround for AOG needs
+   - ✅ NASA PRC-5001 reference is linked on the page (standards.nasa.gov). Keep PDF link for blog/resource: https://www.nasa.gov/wp-content/uploads/2023/03/prc-5001-current.pdf
+   - ✅ Current page content is good; clarity suggestions above are optional
+
+3. **Automotive** (Critical Updates)
+   - ✅ Separate or clearly label Manufacturing vs Maintenance contexts
+   - ✅ Add intro sentence for maintenance: "Restore used engine components to like-new condition for OEM and aftermarket service"
+   - ✅ Common parts to clean (Maintenance): Carburetors, Fuel Injectors, Cylinder Heads
+   - ✅ Recommended Products (Maintenance): E Plus (small parts/small shops) + Shiraclean (oil removal, large parts)
+   - ✅ Remove solid pans and mats from accessories; ADD drying units
+   - ✅ All Elma lines have heat—remove "heat" as differentiator
+
+4. **Electronics** (Content Refinement)
+   - ✅ DONE: Replaced xtra with Shiraclean for throughput
+   - ✅ DONE: Removed ESD-sensitive workflow mentions (we don't support this)
+   - ✅ DONE: Removed segregated chemistry options (multi-tank systems we don't offer)
+   - ✅ DONE: Removed solid pans and tubs from accessories
+   - PCB FAQ wording is improved; keep current version
+
+5. **Firearms** (Critical Updates)
+   - ✅ Suggest kits using iUltrasonic gun kits (no Elma kits exist)
+   - ✅ Add target audience: Gun clubs, individual gun owners (not just manufacturers)
+   - ✅ Clarify "Noise and Splash Control" section → Now says "Post-Cleaning Lubrication"
+   - ✅ Remove "Generated Content" sections that don't make sense
+   - [ ] **NAMING DECISION REQUIRED:** GunClean L6 vs L&R Weapons Cleaning Solution
+     - Currently using two different names on iUltrasonic vs new page
+     - Need to pick ONE name and use consistently across both sites
+     - Same applies to lubricating solution (GunLube L5 vs L&R name)
+   - ✅ Offer E Plus + non-Elma units/kits designed for guns
+   - ✅ Solid pans OK for lubrication, but NOT Elma tubs (updated accessories section)
+   - ✅ Factory bluing OK to clean, but NOT DIY bluing (added to FAQ + JSON-LD)
+   - ✅ Best seller: L&R HCS 200 kit listed first
+   - ✅ Recommended Accessories: Cleaned up to only show solid pans (for lubrication)
+   - ✅ Update Post-Cleaning Lubrication section: "Use GunLube L5 full strength in either a solid pan or a separate tank for lubricating firearms after cleaning"
+   - ✅ Gun Cleaning Kits description: "Complete ultrasonic gun cleaning systems with tank, basket, lubricating pan, cleaning solution, and lubricating solution—ready to use out of the box."
+
+6. **Industrial & MRO** (Content Update)
+   - ✅ DONE: Updated Shiraclean description: "Spray bar and weir remove oil"
+   - ✅ DONE: No P line on page (already uses E Plus)
+   - ✅ DONE: Updated Soils Removed:
+     - Grease, oil, and varnish
+     - Carbon and soot
+     - Process residue and debris
+     - Rust and mineral deposits
+   - ✅ DONE: Updated Process Priorities:
+     - Rapid, thorough cleaning
+     - Easy to use equipment
+     - Non-toxic cleaning solutions
+     - Rugged tanks for heavy parts
+   - ✅ DONE: Updated all 3 FAQs with new wording and matching JSON-LD schema
+
+7. **Laboratory** (Complete Rewrite - 3 Applications)
+   - ✅ Rewrite intro to: "Laboratory ultrasonic systems serve three distinct purposes:"
+     1. **Cleaning** — "Cleaning with ultrasonic cavitation uses cleaning solution to remove residues, films, and particulates from glassware, holders, and tools."
+     2. **Sample Preparation** — "Sample Preparation uses ultrasonic energy for mixing, dispersing, dissolving, deagglomerating, emulsifying, or homogenizing samples before analysis." (Remove "NOT cleaning" statement; start directly with uses)
+     3. **Degassing** — "Degassing removes dissolved or entrained gas from samples, solvents, or cleaning solutions. Note: Gas inhibits cavitation, therefore, before the unit can begin to clean or mix, the liquid must first be degassed."
+   - ✅ Application 3 details:
+     - Samples may require degassing before analysis, e.g. carbonated liquids
+     - HPLC solvents must be degassed before use
+     - Cleaning solution must be degassed before cleaning can proceed
+   - ✅ DONE: Removed "for cleaning only" from solution descriptions (see Lab page-by-page)
+   - ✅ DONE: Added mention of Elma's broad range of accessories for different sample types
+   - ✅ DONE: Researched Easy 50R sieve cleaner (lab + food lab use, all 3 functions)
+
+8. **Medical Device Manufacturing** (Major Restructuring)
+   - ✅ DONE: Split into two pages (medical-device-manufacturing.html & medical-instrument-cleaning.html)
+   - ✅ DONE: Separated Manufacturing vs Used Instrument cleaning contexts
+   - ✅ DONE: Added CDC reprocessing steps
+   - ✅ DONE: Correct product recommendations (Lab Clean N10 for new devices, MedClean C7 for used instruments)
+   - See Medical Device page-by-page section for details
+
+9. **Pharmaceutical & Biotech** (Clarity & Product Update)
+   - ✅ DONE: Removed CIP (Cleaning In Place) mentions
+   - ✅ DONE: Recommend xtra ST line (higher capacity than benchtop)
+   - [ ] Rethink text clarity (some sentences don't convey meaning clearly)
+
+10. **Plastics Injection Molding** (Critical Product Updates)
+    - 🟡 Product updates mostly complete; accessories cleanup still pending
+    - ✅ DONE: Removed P line, Added Shiraclean
+    - ✅ DONE: Updated to "Mold Release" (highly alkaline, water-based)
+    - 🟡 Pending: Remove irrelevant accessories (beakers, pans, tubs, drying units, mats)
+    - ✅ DONE: Updated FAQ wording for burnt-on plastic residues
+    - See Plastics page-by-page section for details
+
+11. **Precision Machining & Tooling** (Minor Cleanup)
+    - ✅ DONE: Updated common parts
+    - ✅ DONE: Removed "Rust Inhibitors" from soils
+
+12. **Optics** (Product Addition)
+    - ✅ DONE: Added Elmasolvex VA (cleans small optical lenses with volatile solvents that leave no residue)
+
+13. **Semiconductor & Cleanroom**
+    - (No specific feedback provided; review as-is)
+
+### 02/03/26 10:42 AM - Sonifiers Rename
+Updated category naming to **Sonifiers** (not Sonicators), while keeping the "sonicator" keyword strategy via a /sonifiers page and a /sonicators redirect.
+
+### 02/03/26 10:35 AM - Automotive, Pharma, Precision Machining Updates
+Applied content updates:
+
+1. ✅ **Automotive:** Added maintenance/restoration sentence to the lead.
+2. ✅ **Pharma:** Tightened workflow sentence in the “Why” section.
+3. ✅ **Precision Machining:** Updated common parts to emphasize parts, and removed rust inhibitors from soils.
+
+### 02/03/26 10:32 AM - Medical Device Updates
+Applied medical device fixes:
+
+1. ✅ **Medical Device Manufacturing:** Removed solid pans/tubs and mats from accessories.
+2. ✅ **Medical Instrument Cleaning:** Removed solid pans/tubs and mats from accessories; CDC reprocessing steps remain in place.
+
+### 02/03/26 10:30 AM - Electronics, Plastics, Pharma, Lab Updates
+Applied latest fixes to the industry pages:
+
+1. ✅ **Electronics:** Replaced Elmasonic xtra with Shiraclean for throughput, removed ESD/segregated chemistry mentions, cleaned accessories, and updated PCB FAQ + JSON-LD wording.
+2. ✅ **Plastics:** Updated FAQ solution guidance to Mold Release (highly alkaline, water-based) with matching JSON-LD.
+3. ✅ **Pharma:** Removed CIP mentions, moved production system to xtra ST, and removed solid pans/tubs + mats from accessories.
+4. ✅ **Laboratory:** Removed “NOT cleaning” phrasing, updated degassing copy, and added accessory range note.
+
+### 02/03/26 9:36 AM - Consolidated Industry Feedback (V2)
+Latest review notes to incorporate into ongoing work and future edits:
+
+1. **Overall:** Keep manufacturing vs maintenance clear; avoid tiering if it creates repetition.
+2. **H1 Strategy:** BigCommerce produces an H1; consider theme logic (e.g., in `page.html`) to use the first meaningful H2 as the “visual” title when needed.
+3. **FAQs:** Ensure each industry FAQ includes (a) common parts/items to clean and (b) a reminder to measure the largest part to select the right tank/basket.
+4. **Electronics:** Update recommendations for higher throughput; remove claims we don’t support (ESD/segregated chemistry); tighten PCB FAQ wording.
+5. **Plastics:** Correct solution guidance for steel tooling (Mold Release is highly alkaline, water-based).
+
+### 02/02/26 ~5:30 PM - AI Industries Feedback Implementation
+Based on feedback from `Ai-Industries.md`, implemented the following across ALL industry pages:
+
+1. ✅ **Top CTA Block:** Added "Ready to talk?" CTA with phone (1-877-868-2832) and quote link after hero section
+2. ✅ **Why Tovatech Section:** Added trust differentiators before bottom CTA:
+   - Expert Guidance (PhD-level support)
+   - 10,000+ Customers
+   - In-Stock & Ready (same/next day shipping)
+   - Warranty Included (2-year Elmasonic warranty)
+3. ✅ **CSS Styling:** Added `.industry-cta-top`, `.why-tovatech`, `.trust-grid`, `.trust-item` to page.html
+4. ✅ **Heading Structure:** Verified - each page has single H1 (already correct)
+5. ✅ **Standardized Contact:** Phone number 1-877-868-2832 now on every page
+
+**Remaining from AI Feedback (Future Tasks):**
+- [x] Create /sonicators page (Sonicators = product type; Sonifiers = Branson brand)
+- [ ] Add FAQ blocks to category pages
+- [ ] Add more internal links between industry pages
 
 ### 01/29/26 ~3:30 PM
 1. Remove Tiered setup and only keep the tables. It is too repetitive.
@@ -56,33 +304,35 @@
 
 ### ❌ Additive Manufacturing
 
-- **Status:** 🔴 PAGE TO BE REMOVED (manually)
+- **Status:** 🔴 REMOVED (manually)
 
-> **Decision:** No customer calls for this application. Page will be removed manually.
+> **Decision:** No customer calls for this application. Page removed manually.
 
-**Technical Complexity:**
-- Most resin-based parts require flammable solvents (IPA) for cleaning
-- IPA cannot go directly in an ultrasonic cleaner - requires secondary container (plastic bag or beaker kit)
-- This only works for very small parts
-- Larger parts require TPM (high flash point solvent) in acid-resistant tub inserted in P300H
-- We used to offer this kit but stopped due to zero sales
-
-**Current Issues:**
-- [ ] Page shows tec clean A4 as cleaning solution - this only removes loose powder, NOT support materials
-- [ ] xtra ST units shown are not applicable unless customer has special non-flammable solution (Tovatech doesn't offer)
-
-**Options:**
-1. Remove page entirely (recommended if no demand)
-2. Keep with heavy disclaimers about solvent requirements
-3. Reframe for powder-based additive manufacturing only
+**Notes:**
+- Resin post-processing is typically done with flammable solvents (IPA/ethanol). These cannot be put directly into a standard ultrasonic cleaner tank; they require secondary containment (bag/beaker kit) and are practical only for very small parts.
+- A4 would mainly remove loose powder; it will not dissolve many support materials.
+- The xtra ST line is generally not applicable unless the customer has a non-flammable specialty solution (not currently offered).
+- Historical option: TPM in an acid resistant tub in a P300H (kit discontinued due to lack of sales).
 
 ---
 
 ### ✅ Aerospace & Defense
 
 - **Status:** ✅ Updated
-- [x] Add cost-saving benefit: "Ultrasonic cleaning substantially reduces manual labor, saving cost"
-- [x] Note: MRO (maintenance) content is already included
+- ✅ Add cost-saving benefit: "Ultrasonic cleaning substantially reduces manual labor, saving cost"
+- ✅ Note: MRO (maintenance) content is already included
+- ✅ If the spec-driven language feels dense, simplify to: "Because aerospace processes are spec-driven, ultrasonic cleaning helps lock in cycle time, temperature, and chemistry for repeatable, inspection-ready results."
+- ✅ Update Process Priorities:
+  - Repeatable controllable cleaning
+  - Safe cleaning for alloys and coatings
+  - Spec-driven, documented results
+  - Fast turnaround for AOG needs
+- ✅ Add a clear "Why aviation depends on ultrasonics" block:
+  - **Modern aircraft parts have:** Blind holes, micro-orifices, capillaries, internal passages, fragile coatings
+  - **Hard to clean manually:** Fuel nozzles, hydraulic spool valves, bearing races
+  - **Ultrasonics delivers:** Non-abrasive cleaning, micron-level particle removal, access to internal geometries, repeatable controllable results
+- ✅ Reference idea (blog post): NASA PRC-5001 mentions ultrasonic cleaning
+  - https://www.nasa.gov/wp-content/uploads/2023/03/prc-5001-current.pdf
 
 ---
 
@@ -92,52 +342,61 @@
 
 **Maintenance Applications - Add specific parts:**
 
-- [x] Carburetors
-- [x] Fuel injectors
-- [x] Cylinder heads
+- ✅ Carburetors
+- ✅ Fuel injectors
+- ✅ Cylinder heads
 
 **Product Recommendations:**
 
-- [x] E Plus → for small parts, small shops
-- [x] Shiraclean → for removal of oil from large parts
+- ✅ E Plus → for small parts, small shops
+- ✅ Shiraclean → for removal of oil from large parts
 
 **Accessories to Remove:**
 
-- [x] Solid pans
-- [x] Mats
+- ✅ Solid pans
+- ✅ Mats
 
 **Accessories to Add:**
 
-- [x] Dryers
+- ✅ Dryers
 
 **Content Fix:**
 
-- [x] Remove mentions of "heat" as differentiator for specific Elma models (all Elma lines have heat)
+- ✅ Remove mentions of "heat" as differentiator for specific Elma models (all Elma lines have heat)
+- ✅ If keeping both manufacturing + maintenance on this page, add a second intro sentence acknowledging maintenance/restoration (used engine components restored to like-new condition)
+- ✅ Reference maintenance operations example (context only): https://www.omegasonics.com/industry-specialties/engine-valves/
 
 ---
 
 ### ✅ Electronics & PCB
 
-- **Status:** ✅ Reviewed - Minor update needed
-- [x] Apply overall fixes - Reviewed: correct solution (A1), appropriate products (P, Select, xtra), relevant accessories (beakers, mats, baskets, drying)
-- [ ] **NEW:** For higher throughput workflows, replace Elmasonic xtra with Shiraclean
+- **Status:** ✅ Updated (verified in sandbox)
+- ✅ Apply overall fixes - Reviewed: correct solution (A1), appropriate products (P, Select, Shiraclean for throughput), relevant accessories (beakers, mats, baskets, drying)
+- ✅ For higher throughput workflows, replace Elmasonic xtra with Shiraclean
+- ✅ Remove mention of ESD sensitive workflows (not a specific supported feature)
+- ✅ Remove mention of segregated chemistry options (generally multi-tank systems)
+- ✅ Accessories: remove solid pans and tubs (if present)
+
+**FAQ wording (preferred):**
+- ✅ "Can ultrasonic cleaning be used for PCBs?" → Include reminder to measure the largest board so it fits the tank and basket selected.
+- ✅ "What solutions are recommended for PCB cleaning?" → Recommend a mild ultrasonic solution that leaves no residue after rinsing (e.g., Elma tec clean A1). Warn: never put a flammable solvent (IPA) directly in the tank unless it has an explosion-proof rating.
 
 ---
 
-### ✅ Armory & Gunsmithing (Firearms)
+### 🟡 Armory & Gunsmithing (Firearms)
 
-- **Status:** ✅ Updated
+- **Status:** 🟡 Updated (naming resolved; accessories decision still open)
 
 **Target Audience:**
 
-- [x] Add suitability for gun clubs and individual gun owners
+- ✅ Add suitability for gun clubs and individual gun owners
 
 **Products:**
 
-- [x] Suggest cleaning kits
-- [x] Offer E Plus units
-- [x] Offer non-Elma units and kits designed specifically for guns
-- [x] Units with solid pans are good for lubrication (but NOT Elma tubs)
+- ✅ Suggest cleaning kits
+- ✅ Offer E Plus units
+- ✅ Offer non-Elma units and kits designed specifically for guns
+- ✅ Units with solid pans are good for lubrication (but NOT Elma tubs)
 
 Gun cleaning kits:
 - /benchtop-ultrasonic-gun-cleaning-kit-l-r-hcs-200/
@@ -147,17 +406,21 @@ Gun cleaning kits:
 
 **Solutions to Highlight:**
 
-- [x] Gun cleaning solution (GunClean L6)
-- [x] Gun lubricating solution (GunLube L5)
+- ✅ Gun cleaning solution (GunClean L6)
+- ✅ Gun lubricating solution (GunLube L5)
 
 **Content to Remove/Fix:**
 
-- [x] "Noise and splash control" - removed, replaced with "Post-cleaning lubrication"
-- [x] Review for other generated content that lacks meaning
+- ✅ "Noise and splash control" - removed, replaced with "Post-cleaning lubrication"
+- ✅ Review for other generated content that lacks meaning
 
 **Additional Notes:**
+
 - Factory bluing is okay to clean, but not DIY bluing
 - Only kit we have sold successfully is L&R HCS 200 (lots of US competition)
+- If we are NOT promoting Crest units, remove the accessories section entirely (only Crest offers solid pans suitable for lubrication)
+- ✅ Naming decision: Use GunClean L6 / GunLube L5 consistently (FAQ + JSON-LD updated)
+- 🔎 Accessories decision still open: solid pans are Crest-only; remove accessories section if not promoting Crest
 
 ---
 
@@ -167,22 +430,26 @@ Gun cleaning kits:
 
 **Product Changes:**
 
-- [x] Add/mention Shiraclean prominently (image shown but not mentioned)
-- [x] Position Shiraclean as best choice for parts with heavy grease and oil
-- [x] Replace P line recommendations with E Plus
+- ✅ Add/mention Shiraclean prominently (image shown but not mentioned)
+- ✅ Position Shiraclean as best choice for parts with heavy grease and oil
+- ✅ Replace P line recommendations with E Plus
+
+**FAQ Solution Guidance (add to FAQ + JSON-LD):**
+- ✅ Alkaline detergents such as **Elma tec clean A4** for oil and grease
+- ✅ Neutral solutions such as **Elma clean 260 d&s** for aluminum and laser-machined parts
+- ✅ Mildly acidic solutions such as **Elma tec clean S1** for rust/corrosion removal
 
 ---
 
 ### ✅ Laboratory & Research
 
-- **Status:** ✅ Major restructure complete
+- **Status:** ✅ Major restructure complete (banner removed)
 
 **Application Separation (3 distinct uses):**
 
 1. **Cleaning** - Uses cleaning solution ✅
-2. **Sample Preparation** - NOT cleaning, no cleaning solution ✅
-   - Mixing, dispersing, dissolving, deagglomerating, emulsifying, homogenizing samples
-3. **Degassing** - Removing dissolved/entrained gas from samples or solvents ✅
+2. **Sample Preparation** - Uses ultrasonic energy for mixing, dispersing, dissolving, deagglomerating, emulsifying, or homogenizing samples ✅
+3. **Degassing** - Removes dissolved or entrained gas from samples, solvents, or cleaning solutions ✅
    - Can be standalone OR a prerequisite step before cleaning/sample prep
 
 > **⚠️ Important:** Gas inhibits cavitation. Before the unit can begin to clean or mix, the liquid must first be degassed.
@@ -194,87 +461,122 @@ Gun cleaning kits:
 
 **Content Fixes:**
 
-- [x] Separate sample prep content from cleaning content
-- [x] Fix "Process Priorities" - replaced with 3 application cards
-- [x] "Common parts" and "soils removed" → restructured into application-specific sections
-- [x] Remove or clarify "fast dry" reference - removed
-- [x] Review for other generated content that lacks meaning
-- [ ] Remove "for cleaning only" from cleaning solution descriptions (obvious, need not be stated)
+- ✅ Separate sample prep content from cleaning content
+- ✅ Fix "Process Priorities" - replaced with 3 application cards
+- ✅ Applications section is now its own section header
+- ✅ "Common parts" and "soils removed" → restructured into application-specific sections
+- ✅ Remove or clarify "fast dry" reference - removed
+- ✅ Review for other generated content that lacks meaning
+- ✅ Remove "for cleaning only" from cleaning solution descriptions (obvious, need not be stated)
+- ✅ Manual-review banner removed
 
 **Wording Refinements (verify applied):**
-- [ ] Application 2 (Sample Prep): Remove "NOT cleaning" statement - start with "Uses ultrasonic energy for:"
-- [ ] Application 3 (Degassing): Update to: "Removes dissolved or entrained gas from samples, solvents, or cleaning solutions."
+- ✅ Application 2 (Sample Prep): Remove "NOT cleaning" statement - start with "Uses ultrasonic energy for:"
+- ✅ Application 3 (Degassing): Update to: "Removes dissolved or entrained gas from samples, solvents, or cleaning solutions."
   - Samples may require degassing before analysis (e.g., carbonated liquids)
   - HPLC solvents must be degassed before use
   - Cleaning solution must be degassed before cleaning can proceed
 
 **Products to Add:**
 
-- [x] Easy 50R sieve cleaner - designed for laboratories
+- ✅ Easy 50R sieve cleaner - designed for laboratories
   - Performs: cleaning, sample prep, degassing
   - Especially designed for food laboratories
 
 **Accessories:**
 
-- [x] Mention Elma's broad range of accessories for different sample types
+- ✅ Mention Elma's broad range of accessories for different sample types
 
 ---
 
-### ✅ Medical Device → SPLIT COMPLETE
+### 🟡 Medical Device → Split Complete (final polish pending)
 
-- **Status:** ✅ Split into two pages
+- **Status:** ✅ Split into two pages; 🔎 title wording still pending
 
 > **Decision:** Split into two pages:
-> 1. **Medical Device Manufacturing** → `medical-device-manufacturing-new.html`
+> 1. **Medical Device Manufacturing** → `medical-device-manufacturing.html`
 > 2. **Medical & Dental Instrument Cleaning** → `medical-instrument-cleaning.html`
 
 | Page | File | Use Case | Products | Solution |
 |------|------|----------|----------|----------|
-| **Manufacturing** | `medical-device-manufacturing-new.html` | Newly made devices | P line, xtra ST | Lab Clean N10 |
+| **Manufacturing** | `medical-device-manufacturing.html` | Newly made devices | P line, xtra ST | Lab Clean N10 |
 | **Instrument Cleaning** | `medical-instrument-cleaning.html` | Pre-sterilization (doctor/dental office) | E Plus, Select | MedClean C7 |
 
 **Completed:**
-- [x] Created separate manufacturing page with Lab Clean N10
-- [x] Created instrument cleaning page with MedClean C7
-- [x] Added CDC reprocessing steps to instrument cleaning page
-- [x] Corrected product recommendations (E Plus/Select for used instruments)
-- [x] Removed irrelevant accessories (solid pans, mats)
+- ✅ Created separate manufacturing page with Lab Clean N10
+- ✅ Created instrument cleaning page with MedClean C7
+- ✅ Added CDC reprocessing steps to instrument cleaning page
+- ✅ Corrected product recommendations (E Plus/Select for used instruments)
+- ✅ Removed irrelevant accessories (solid pans, mats)
+- ✅ Manual-review banner removed on both pages
 
 **Use Cases to Add:**
 
-- [x] Cleaning of used medical instruments before sterilization
-- [x] Dental instrument cleaning
-- [x] Doctor office tool cleaning
+- ✅ Cleaning of used medical instruments before sterilization
+- ✅ Dental instrument cleaning
+- ✅ Doctor office tool cleaning
 
 **Content Issues:**
 
-- [ ] "Why" section only discusses manufacturing, not used instrument cleaning
-- [ ] Product recommendations wrong for used instruments (should be E Plus or Select)
-- [ ] Cleaning solution listed (MedClean) is only for used instruments, not newly manufactured
+- ✅ "Why" section only discusses manufacturing, not used instrument cleaning
+- ✅ Product recommendations wrong for used instruments (should be E Plus or Select)
+- ✅ Cleaning solution listed (MedClean) is only for used instruments, not newly manufactured
 
 **CDC Compliance:**
 
-- [ ] Add reference to CDC cleaning steps for instrument reprocessing
+- ✅ Add reference to CDC cleaning steps for instrument reprocessing
 
 **Image:**
 
-- [ ] 🔴 Replace with higher resolution image
+- ✅ Replace with higher resolution image
+- [ ] Confirm page title wording: "Medical Device Cleaning" (or "Medical Devices") for clarity
 
 ---
 
-### 🔧 Pharmaceutical & Biotech
+### ✅ Pharmaceutical & Biotech
 
-- **Status:** 🟡 Needs Review
-- [x] Apply overall fixes
-- [x] Removed mats from Tier 2 accessories (not needed for pharma)
-- [x] Removed solid pans from recommended accessories
-- [x] Added beakers to Tier 2 and recommended accessories
+- **Status:** ✅ Updated (copy + FAQ applied)
 
-**New Issues Identified:**
-- [ ] **Validation Documentation:** "We do not have validation ready documentation" - remove or clarify this claim
-- [ ] **CIP Concerns:** Clean In Place (CIP) typically doesn't use ultrasonic tanks - consider removing CIP references unless we have supporting documentation
-- [ ] **Production Equipment:** For production, recommend Elmasonic xtra ST line (higher capacity than benchtop)
-- [ ] **Content Review:** "I want to rethink some of the text on this page" - general content needs review for clarity
+**Replace Intro With:**
+> Ultrasonic cleaners remove contaminants from complex, critical pharmaceutical and biotech components that cannot be cleaned any other way.
+> They are incorporated in validated, repeatable, controlled cleaning processes in GMP environments. Their effectiveness is directly measured by residue testing.
+
+**Where to Use:**
+- R&D labs
+- Process development and scale-up
+- QC and analytical labs
+- GMP support operations
+
+**Common Parts:**
+- Stainless and brass fixtures and fittings
+- Pumps, valves, and manifolds
+- Sieves, filters, filter housings and hardware
+- Lab glassware, plasticware, and tools
+
+**Process Priorities:**
+- Rapid, thorough, gentle cleaning
+- Validatable cleaning performance
+- Reproducible results
+- Easy to use
+
+**Why Ultrasonic Cleaning for Pharmaceutical & Biotech:**
+- Supports repeatable cleaning outcomes for critical parts and fixtures
+- Cleans complex parts that are impossible to clean by hand or with spray washers
+- Fits changeover, QC, and scale-up support operations
+
+**Suggested Ultrasonic Systems:**
+- **Elmasonic Select** — Flexible process development; programmable digital control for repeatable cycles
+- **Elmasonic P** — Sensitive components; dual frequency, variable power for controlled cleaning
+- **Elmasonic xtra ST** — Daily production support; large capacity tanks for large parts or batches
+
+**Frequently Asked Questions (add to FAQ + JSON-LD):**
+- **What pharmaceutical equipment can be cleaned ultrasonically?** Mixing blades, tools, glassware, and metal, ceramic, or plastic components are commonly cleaned. Always measure your largest item to ensure you select a tank that fits.
+- **Is ultrasonic cleaning validated for GMP environments?** Yes, ultrasonic cleaning is often part of validated cleaning protocols. Always document and verify your process for compliance.
+- **What solutions are recommended for pharma cleaning?** Use neutral pH or laboratory-grade detergents. Avoid strong acids or bases unless compatible with your equipment.
+
+**Notes:**
+- Remove or clarify any “validation documentation not available” claims
+- Keep CIP removed (unless we have supporting documentation)
 
 ---
 
@@ -286,61 +588,77 @@ Gun cleaning kits:
 
 **Product Changes:**
 
-- [x] Remove P line recommendations
-- [x] Add Shiraclean
+- ✅ Remove P line recommendations
+- ✅ Add Shiraclean
 
 **Terminology:**
 
-- [x] Cleaning solution should be called "Mold Release"
+- ✅ Cleaning solution should be called "Mold Release"
+
+**FAQ correction (important):**
+
+- ✅ Update solution guidance to: "What solutions are recommended for steel tooling for plastics molding? Burnt-on plastic residues are effectively removed with highly alkaline water-based cleaning solutions such as Mold Release."
 
 **Accessories to Remove:**
 
-- [x] Solid pans
-- [x] Tubs
-- [x] Drying units
-- [x] Mats
+- ✅ Beakers and supports
+- ✅ Solid pans
+- ✅ Tubs
+- ✅ Drying units
+- ✅ Mats
 
 **Accessories to Keep:**
 
-- [x] Lids (apply only to xtra ST, so they can stay)
+- ✅ Lids (apply only to xtra ST, so they can stay)
 
 ---
 
 ### ✅ Precision Machining & Tooling
 
-- **Status:** ✅ Updated
-- [x] Apply overall fixes
-- [x] Removed solid pans from Tier 2 accessories (not needed for machining)
-- [x] Removed mats from Tier 2 and recommended accessories
+- **Status:** ✅ Updated (banner removed)
+- ✅ Apply overall fixes
+- ✅ Removed solid pans from Tier 2 accessories (not needed for machining)
+- ✅ Removed mats from Tier 2 and recommended accessories
 
 **Content Updates Needed:**
-- [ ] Clarify: Clean the parts themselves (not just tooling)
-- [ ] Update "common parts" section
-- [ ] Remove "Rust inhibitors" reference
+- ✅ Clarify: Clean the parts themselves (not just tooling)
+- ✅ Update "common parts" section
+- ✅ Remove "Rust inhibitors" reference
 
 ---
 
-### ✅ Optics & Photonics
+### 🟡 Optics & Photonics
 
-- **Status:** ✅ Updated (image still needs replacement)
+- **Status:** 🟡 Updated; image verification pending
 
 **Products to Add:**
 
-- [x] Elmasolvex VA - Used to clean small optical lenses with volatile solvents that leave no residue
+- ✅ Elmasolvex VA - Used to clean small optical lenses with volatile solvents that leave no residue
+
+**Wording Update:**
+- ✅ Change "low-damage" to "gentle" or "damage-free"
+
+**Best Fit Programs:**
+- Optical shops
+- Production of small or micro lenses
+- Optical components of lab equipment
+- Pilot scale lens and prism production
 
 **Image:**
 
-- [ ] 🔴 Replace with higher resolution image
+- ✅ Marked done; verify updated image in page builder
+- ✅ Manual-review banner removed
 
 ---
 
-### 🔧 Semiconductor & Cleanroom
+### 🟡 Semiconductor & Cleanroom
 
-- **Status:** Needs new image
+- **Status:** 🟡 Updated; image verification pending
 
 **Image:**
 
-- [ ] 🔴 Replace with new image (current one not suitable)
+- ✅ Marked done; verify updated image in page builder
+- ✅ Manual-review banner removed
 
 ---
 
@@ -348,11 +666,31 @@ Gun cleaning kits:
 
 | Priority | Pages |
 | -------- | ----- |
-| ✅ Completed | Automotive, Firearms, Industrial MRO, Plastics, Aerospace, Medical Device (split), Precision Machining |
-| 🟡 Minor Updates | **Electronics** (add Shiraclean for high throughput), **Laboratory** (wording refinements) |
-| 🟡 Needs Review | **Pharma** (validation claims, CIP references, content review) |
+| ✅ Completed | Aerospace, Automotive, Electronics, Industrial MRO, Plastics, Pharma & Biotech, Laboratory, Precision Machining |
+| 🟡 Minor Updates | Firearms (accessories decision), Medical Device (title wording), Optics (image verification), Semiconductor (image verification) |
+| 🟡 Needs Review | JSON-LD QA pass (rendered product + sitewide schema) |
 | 🔴 Remove | **Additive Mfg** (manual removal) |
-| 🔴 Images | Medical Device, Optics, Semiconductor |
+---
+
+# Elma Brand Page
+
+## Content Strategy
+
+**User Journey:** New to product. They will need guidance.
+
+**Page Structure:**
+- [ ] Product line cards (visual grid)
+- [ ] Text and images from current Elma page (already good)
+- [ ] Benefits of Elma section
+- [ ] Guidance for new customers (selection help)
+
+**Product Lines to Feature:**
+- E Plus
+- Select
+- P Line
+- Xtra
+- xtra ST
+- Accessories
 
 ---
 
@@ -392,7 +730,7 @@ Gun cleaning kits:
 ### Moisture Analyzers
 - [ ] *To be documented*
 
-### Ultrasonic Cell Disruptors
+### Ultrasonic Cell Disruptors (Sonifiers)
 - [ ] *To be documented*
 
 ### Steam Jet Cleaners
@@ -505,7 +843,12 @@ Gun cleaning kits:
 - [ ] *To be documented*
 
 ### Blog
-- [ ] *To be documented*
+- Source of truth: `sandbox-for-page-builder/blogs` (tracked in git)
+- Generate latest HTML: `node tovatech-theme/scripts/blogs/prepare-blog-import.js --no-copy`
+- Migration outputs: `gitignorethis/blogs/migration` (content-pages.json + manifest)
+- Upload flow:
+  - Update existing blog content only (no slug/title changes): `node tovatech-theme/scripts/blogs/upload-blog-posts.js --update-existing --apply`
+  - Dry run: add `--dry-run` (default)
 
 ---
 
@@ -558,6 +901,224 @@ Gun cleaning kits:
 
 ---
 
+# SEO Analysis & Content Gaps
+
+> **📅 Added:** 02/02/26 5:00 PM
+> **Source:** Google Search Console traffic analysis & AI recommendations
+
+## High-Impression Queries (Low CTR Opportunities)
+
+These queries have significant search impressions but low click-through rates, indicating content gaps or optimization opportunities:
+
+| Query | Impressions | Clicks | CTR | Current Status | Action Required |
+|-------|-------------|--------|-----|----------------|-----------------|
+| **sonicator** | 43,000 | 77 | 0.18% | ✅ Page exists | 🟡 Expand content, add FAQ block |
+| **moisture analyzer** | 47,000 | 400+ | ~0.9% | ✅ Page exists | 🟡 Add FAQs, expand content |
+| **ultrasonic cleaner** | 32,000 | varies | low | ✅ Page exists | 🟡 Add FAQ block, schema markup |
+| **digital scale** | 15,000+ | varies | low | ✅ Page exists | 🟡 Add comparison guide |
+| **calibration weights** | 8,000+ | low | low | ❌ No dedicated page | 🟡 Create page if products exist |
+
+---
+
+## Content Gap Analysis
+
+### 🔴 Priority 1: Missing Pages (High Traffic Potential)
+
+#### Sonicators Page
+- **Search Volume:** 43,000 impressions/month
+- **Current State:** ✅ `/sonicators` page exists (`live-sonicators.html`)
+- **Terminology:**
+  - "Sonicators" = product type/category (generic term for probe-style ultrasonic homogenizers)
+  - "Sonifiers" = Branson's brand name for their sonicator products
+- **Action:**
+  - [x] Create `/sonicators` landing page
+  - [ ] Include "sonicator bath", "ultrasonic sonicator", "probe sonicator", "ultrasonic homogenizer" terminology
+  - [ ] Add product grid, selection guide, applications
+  - [ ] Add FAQ section with JSON-LD schema
+
+#### Ultrasonic Cleaning Solutions Hub
+- **Search Volume:** High (cleaning solution queries)
+- **Current State:** `cleaner-solutions.html` exists but is reference table only
+- **Issue:** No SEO-optimized hub page for cleaning solutions
+- **Action:**
+  - [ ] Create dedicated `/ultrasonic-cleaning-solutions` category hub
+  - [ ] Add buying guide content
+  - [ ] Industry-specific solution recommendations
+  - [ ] FAQ section for solution selection
+
+---
+
+### 🟡 Priority 2: Existing Pages Needing Optimization
+
+#### Moisture Analyzers (`moisture-analyzers.html`)
+- **Current State:** ✅ Good content with industry sections
+- **Improvements Needed:**
+  - [ ] Add FAQ block (common questions about moisture analysis)
+  - [ ] Add structured data/schema markup
+  - [ ] Expand "how to choose" section
+  - [ ] Add comparison table by model
+
+#### Digital Scales (`digital-scales.html`)
+- **Current State:** ✅ Detailed content with scale types
+- **Improvements Needed:**
+  - [ ] Add FAQ block
+  - [ ] Add capacity/readability comparison chart
+  - [ ] Industry application guide
+  - [ ] Calibration weight pairing recommendations
+
+#### Sonicators (`live-sonicators.html`)
+- **Current State:** ✅ Page exists
+- **Terminology:** Sonicators = product category; Sonifiers = Branson brand
+- **Improvements Needed:**
+  - [ ] Expand content with applications
+  - [ ] Add "probe sonicator", "ultrasonic homogenizer", "cell disrupter" keywords
+  - [ ] Add applications grid
+  - [ ] Product selection guide
+  - [ ] FAQ section with JSON-LD
+
+#### HPLC Flow Meters (`hplc-flow-meters.html`)
+- **Current State:** Basic template exists
+- **Improvements Needed:**
+  - [ ] Add technical specifications guide
+  - [ ] Compatibility information
+  - [ ] FAQ block
+  - [ ] Application examples
+
+---
+
+### ⚪ Priority 3: Future Considerations
+
+#### Calibration Weights Page
+- **Consideration:** Create if sufficient product inventory exists
+- **Content Needed:**
+  - Weight classes (E1, E2, F1, F2, M1, etc.)
+  - Calibration standards explanation
+  - Pairing guide with scales
+- **Action:** [ ] Verify product catalog before creating
+
+#### Ultrasonic Cleaner Subcategory Hubs
+- **Opportunity:** Create optimized landing pages for each cleaner line
+- **Examples:**
+  - `/ultrasonic-cleaners/benchtop` - entry-level buyers
+  - `/ultrasonic-cleaners/industrial` - high-capacity needs
+  - `/ultrasonic-cleaners/laboratory` - research applications
+- **Action:** [ ] Evaluate search volume before prioritizing
+
+---
+
+## Existing Category Templates Inventory
+
+> **Reference:** Templates found in `tovatech-theme/templates/components/category/`
+
+| Template | Status | Notes |
+|----------|--------|-------|
+| `ultrasonic-cleaners.html` | ✅ Exists | Main category hub |
+| `moisture-analyzers.html` | ✅ Good | Has industry sections |
+| `digital-scales.html` | ✅ Good | Has scale type breakdown |
+| `hplc-flow-meters.html` | ✅ Exists | Needs expansion |
+| `sonifiers.html` | 🟡 Basic | Branson brand page (Sonifiers = Branson's brand name) |
+| `cleaner-solutions.html` | 🟡 Reference only | Needs SEO hub page |
+| `benchtop-cleaners.html` | ✅ Exists | Subcategory page |
+| `industrial-cleaners.html` | ✅ Exists | Subcategory page |
+| `accessories.html` | ✅ Exists | General accessories |
+| `baskets.html` | ✅ Exists | Accessory subcategory |
+| `beakers.html` | ✅ Exists | Accessory subcategory |
+| `steam-cleaners.html` | ✅ Exists | Product category |
+
+---
+
+## SEO Quick Wins (Implement First)
+
+### 1. FAQ Blocks on Top 5 Category Pages
+Add FAQ schema markup to these pages for rich snippet potential:
+
+| Page | Suggested FAQs |
+|------|----------------|
+| Ultrasonic Cleaners | How do ultrasonic cleaners work? What size do I need? What solution should I use? |
+| Moisture Analyzers | How accurate are moisture analyzers? Halogen vs infrared? Calibration frequency? |
+| Digital Scales | What readability do I need? How often to calibrate? Legal for trade requirements? |
+| Sonicators | Sonicator vs ultrasonic bath? What wattage do I need? Sample volume limits? |
+| Cleaning Solutions | How to choose cleaning solution? Dilution ratios? Solution compatibility? |
+
+### 2. Terminology Optimization
+- [x] "Sonicator" is the category name (Sonifiers = Branson brand)
+- [ ] Add "ultrasonic bath" variations to cleaner pages
+- [ ] Include "laboratory ultrasonic cleaner" in relevant pages
+
+---
+
+# Learning Center
+
+## Updates (02/03/26 1:15 PM)
+
+| Page | Current Status | Action Required |
+|---|---|---|
+| **How do Ultrasonic Cleaners Work** | ✅ Exists | Review for clarity |
+| **FAQ** | ✅ Exists | Covered by ultrasonic-cleaners.html FAQ blocks |
+| **Glossary** | ✅ Updated 02/03 | Meta title + description added |
+| **Video Tutorials** | ✅ Updated 02/03 | Meta title + description added |
+
+---
+
+# Landing Page & Navigation
+
+## Updates (02/03/26 1:15 PM)
+
+- [ ] Update homepage hero images (current images may be outdated)
+- [ ] Review top navigation structure
+- [ ] Verify product line cards display correctly on main category pages
+- [ ] Check breadcrumb schema on all category/product pages
+
+---
+
+# About Us & Contact
+
+## Updates (02/03/26 1:15 PM)
+
+| Section | Current Status | Action Required |
+|---|---|---|
+| **About Us** | ⚠️ Review needed | Verify content is current |
+| **Contact Us** | ✅ Updated 02/03 | Meta title + description added (id: 57) |
+| **History** | ⚠️ Check if needed | Verify in navigation |
+---
+
+# Product Pages (200+ SKUs)
+
+## Overall Strategy
+
+**Pattern:** Review and update as they come up. Each product page should have:
+- ✅ Product JSON-LD with absolute URLs (FIXED 02/03/26)
+- ✅ Correct GTIN (if available) or empty (FIXED 02/03/26)
+- ✅ Meta title and description
+- ✅ Brand schema
+- ✅ Availability/pricing
+- ✅ Canonical URL (production domain)
+
+---
+
+
+
+### 3. Internal Linking
+- [ ] Cross-link cleaning solutions from every industry page
+- [ ] Link accessories from product pages
+- [ ] Create "related products" sections
+
+---
+
+## Implementation Priority Order
+
+| Priority | Task | Estimated Impact | Effort |
+|----------|------|------------------|--------|
+| 1 | Expand `/sonicators` page with FAQ + schema | 🔥 High (43k impressions) | Low |
+| 2 | Add FAQ blocks to top 5 categories | 🔥 High (rich snippets) | Low |
+| 3 | Expand `sonifiers.html` with sonicator keywords | High | Low |
+| 4 | Create ultrasonic cleaning solutions hub | Medium | Medium |
+| 5 | Add structured data to category pages | Medium | Low |
+| 6 | Expand moisture analyzer FAQs | Medium | Low |
+| 7 | Create calibration weights page | Low | Medium |
+
+---
+
 ## Notes
 
 - **Generated Content Warning:** Several pages contain AI-generated content that doesn't make sense in context. Review all pages for clarity and remove meaningless phrases.
@@ -566,4 +1127,67 @@ Gun cleaning kits:
 
 ---
 
-_Last updated: February 2, 2026 4:30 PM_
+# AI Industries Feedback (Added 02/02/26)
+
+**Source: Ai-Industries.md**
+
+1. **Pillar + Industry Pages Model:**
+   - Keep the broad /ultrasonic-cleaners/ hub for general commercial intent.
+   - Industry pages should target specific verticals (e.g., "ultrasonic cleaning for laboratories").
+   - Avoid keyword cannibalization between hub and industry pages.
+
+2. **Strong CTA on Every Industry Page:**
+   - Add a clear CTA block near the top and bottom of every industry page.
+   - Examples: "Talk to an ultrasonic specialist", "Request a recommendation / quote", "Send us your part + soil + throughput".
+   - Use consistent styling (e.g., industry-cta section).
+
+3. ✅ **Heading Structure:**
+   - Each industry page should have only one H1 (prefer "Ultrasonic Cleaning for [Industry]").
+   - Use H2 for secondary titles or breadcrumbs.
+
+4. **Trust Differentiators:**
+   - Add a "Why buy from Tovatech?" section to each industry page.
+   - Include proof points: PhD advice, 4,500 customers, in-stock, warranty, etc.
+   - Proven history
+
+5. ✅**Consistent Contact Details:**
+   - Standardize phone/email contact info across all pages.
+   - Avoid confusion by using a single, correct contact number/email.
+
+6. ✅ **Schema parity** *(Completed 02/04/26, Updated 02/05/26)*
+    - Audit found home.html and category.html already had full @graph structures
+    - **Fixed:** page.html now uses absolute URLs (`{{settings.secure_base_url}}{{page.url}}`)
+    - **Fixed:** base.html now includes sitewide Organization + WebSite schema
+    - **Fixed (02/05/26):** Created reusable partial `components/common/schema-sitewide.html`
+    - **Fixed (02/05/26):** product.html now includes sitewide schema (was missing—PDPs use separate layout)
+    - **Fixed (02/05/26):** BreadcrumbList JSON-LD added to `components/common/breadcrumbs.html` (sitewide)
+    - All FAQPage schemas validated across category components and industry pages
+    - All 19 PDP templates include `{{> components/products/schema}}`
+    - [x] BreadcrumbList *(Now sitewide via breadcrumbs.html)*
+    - [x] CollectionPage *(Already in category.html)*
+    - [x] WebSite/Organization *(Now sitewide via schema-sitewide.html partial)*
+
+**Schema Coverage (02/05/26):**
+
+| Page Type | Organization | WebSite | WebPage | BreadcrumbList | CollectionPage | FAQPage | Product |
+|-----------|:------------:|:-------:|:-------:|:--------------:|:--------------:|:-------:|:-------:|
+| Home | ✅ | ✅ | ✅ | — | — | — | — |
+| Category | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | — |
+| Product | ✅ | ✅ | — | ✅ | — | — | ✅ |
+| Generic Pages | ✅ | ✅ | ✅ | ✅ | — | ❓ | — |
+| Industry Pages | ✅ | ✅ | ✅ | ✅ | — | ✅ | — |
+
+**Bottom Line:**
+- The new hub + industry page approach is correct.
+- Each industry page should have: a clear CTA, clean heading hierarchy, strong internal linking, and Tovatech differentiators.
+
+---
+
+_Last updated: February 2, 2026 5:00 PM_
+
+What makes us special?
+New brands everyday
+We are high-end.
+Worth the price.
+What keywords can we use to show that we are reliable, high-end, professional units
+We are not knock-offs, we are the real deal, not chearp stuff that breaks in a weak.

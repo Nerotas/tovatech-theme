@@ -212,13 +212,73 @@
     margin: 8px 0 0;
     color: #f0e6dc;
   }
+
+  /* Top CTA bar */
+  .industry-cta-top {
+    margin: 20px 0;
+    padding: 16px 20px;
+    background: linear-gradient(135deg, #1b2833 0%, #2d3e4a 100%);
+    border-radius: 12px;
+    text-align: center;
+  }
+  .industry-cta-top p {
+    margin: 0;
+    color: #f7f2ea;
+    font-size: 1.05rem;
+  }
+  .industry-cta-top a {
+    color: #f4c7a0;
+    font-weight: 600;
+  }
+  .industry-cta-top a:hover {
+    color: #ffd9b3;
+  }
+
+  /* Why Tovatech trust section */
+  .why-tovatech {
+    margin: 32px 0 24px;
+  }
+  .trust-grid {
+    display: grid;
+    gap: 16px;
+    grid-template-columns: 1fr;
+  }
+  @media (min-width: 600px) {
+    .trust-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+  @media (min-width: 900px) {
+    .trust-grid {
+      grid-template-columns: repeat(4, 1fr);
+    }
+  }
+  .trust-item {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 16px;
+    text-align: center;
+  }
+  .trust-item strong {
+    display: block;
+    font-family: "Source Serif 4", "Times New Roman", serif;
+    font-size: 1.1rem;
+    margin-bottom: 6px;
+    color: var(--accent-dark);
+  }
+  .trust-item p {
+    margin: 0;
+    font-size: 0.9rem;
+    color: var(--muted);
+  }
 </style>
 
 <div class="industry-page">
   <section class="industry-hero">
     <div class="hero-copy">
       <p class="eyebrow">Professional Armory and Gunsmithing</p>
-      <h1>Ultrasonic Cleaning for Firearms Maintenance</h1>
+      <h2>Fast, thorough ultrasonic cleaning for firearm components—reduce fouling and downtime with the right basket and chemistry.</h2>
       <p class="lead">Professional-grade cleaning for armorers, agencies, gunsmiths, gun clubs, and individual gun
         owners to remove carbon and fouling from critical components.</p>
     </div>
@@ -229,7 +289,7 @@
           alt="Firearm parts ready for cleaning">
       </div>
       <div class="hero-card">
-        <h3>Best Fit Programs</h3>
+        <h3>Perfect For</h3>
         <ul>
           <li>Armory and agency maintenance</li>
           <li>Gunsmithing and rebuild shops</li>
@@ -240,6 +300,10 @@
       </div>
     </div>
   </section>
+
+  <div class="industry-cta-top">
+    <p><strong>Ready to talk?</strong> Call <a href="tel:(908) 965-8677">(908) 965-8677</a> or <a href="/contact-us/">request a quote</a> to get started.</p>
+  </div>
 
   <section class="industry-grid">
     <div class="card">
@@ -261,7 +325,7 @@
       </ul>
     </div>
     <div class="card">
-      <h3>Process Priorities</h3>
+      <h3>Ultrasonic Cleaning Benefits</h3>
       <ul>
         <li>Fast turnaround times</li>
         <li>Safe handling for finishes</li>
@@ -285,76 +349,12 @@
     </ul>
   </div>
 
-  <h2 class="section-title">Ideal Setup (Tiered)</h2>
-  <section class="industry-grid">
-    <div class="card">
-      <h3>Tier 1: Individual Gun Owners and Small Shops</h3>
-      <ul>
-        <li><strong>System:</strong> <a href="/ultrasonic-cleaners/benchtop/elmasonic-e-plus/">Elmasonic E Plus</a> or
-          <a href="#gun-kits">gun cleaning kits</a> for reliable cleaning
-        </li>
-        <li><strong>Accessories:</strong> <a
-            href="/ultrasonic-cleaners/accessories/stainless-steel-baskets/">baskets</a> + solid pans (for lubrication
-          step)</li>
-        <li><strong>Cleaning solution:</strong> <a
-            href="/gunclean-l6-firearm-ultrasonic-cleaner-concentrate-1gal/">GunClean L6</a> (<a
-            href="/gunclean-l6-firearm-ultrasonic-cleaner-concentrate-1gal/">1Gal</a>) – dilute to 10% for carbon, oil,
-          and fouling</li>
-        <li><strong>Lubricating solution:</strong> <a
-            href="/gunlube-l5-ultrasonic-firearm-lubricating-solution-1gal/">GunLube L5</a> (<a
-            href="/gunlube-l5-ultrasonic-firearm-lubricating-solution-1gal/">1Gal</a>) – use full strength for
-          post-cleaning lubrication</li>
-        <li><strong>Best for:</strong> individual owners, small shops, and gun club members</li>
-      </ul>
-    </div>
-    <div class="card">
-      <h3>Tier 2: Gun Clubs and Daily Maintenance</h3>
-      <ul>
-        <li><strong>System:</strong> <a href="/ultrasonic-cleaners/benchtop/elmasonic-e-plus/">Elmasonic E Plus</a> for
-          reliable daily use (lids included)</li>
-        <li><strong>Accessories:</strong> <a
-            href="/ultrasonic-cleaners/accessories/stainless-steel-baskets/">baskets</a> sized to the tank + solid pans
-          (for lubrication)</li>
-        <li><strong>Cleaning solution:</strong> <a
-            href="/gunclean-l6-firearm-ultrasonic-cleaner-concentrate-1gal/">GunClean L6</a> (<a
-            href="/gunclean-l6-firearm-ultrasonic-cleaner-concentrate-1gal/">1Gal</a>) – dilute to 10% for carbon, oil,
-          and fouling</li>
-        <li><strong>Lubricating solution:</strong> <a
-            href="/gunlube-l5-ultrasonic-firearm-lubricating-solution-1gal/">GunLube L5</a> (<a
-            href="/gunlube-l5-ultrasonic-firearm-lubricating-solution-1gal/">1Gal</a>) – use full strength for
-          post-cleaning lubrication</li>
-        <li><strong>Best for:</strong> gun clubs, ranges, and predictable maintenance routines</li>
-      </ul>
-    </div>
-    <div class="card">
-      <h3>Tier 3: Armory and Agency High Volume</h3>
-      <ul>
-        <li><strong>System:</strong> <a href="/ultrasonic-cleaners/benchtop/elmasonic-xtra/">Elmasonic xtra</a> for
-          heavy daily use (lids included)</li>
-        <li><strong>Accessories:</strong> <a
-            href="/ultrasonic-cleaners/accessories/stainless-steel-baskets/">baskets</a> sized to the tank + <a
-            href="/ultrasonic-cleaners/accessories/drying-units/">drying</a></li>
-        <li><strong>Cleaning solution:</strong> <a
-            href="/gunclean-l6-firearm-ultrasonic-cleaner-concentrate-1gal/">GunClean L6</a> (<a
-            href="/gunclean-l6-firearm-ultrasonic-cleaner-concentrate-1gal/">1Gal</a>) – dilute to 10% for carbon, oil,
-          and fouling</li>
-        <li><strong>Lubricating solution:</strong> <a
-            href="/gunlube-l5-ultrasonic-firearm-lubricating-solution-1gal/">GunLube L5</a> (<a
-            href="/gunlube-l5-ultrasonic-firearm-lubricating-solution-1gal/">1Gal</a>) – use full strength for
-          post-cleaning lubrication</li>
-        <li><strong>Best for:</strong> armories, agencies, and high volume programs</li>
-      </ul>
-    </div>
-  </section>
-
   <h2 class="section-title">Suggested Ultrasonic Systems</h2>
   <div class="table-wrap">
     <table class="industry-table">
       <thead>
         <tr>
           <th scope="col">Ultrasonic Cleaner</th>
-          <th scope="col">Basket Accessory</th>
-          <th scope="col">Cleaning Solution</th>
           <th scope="col">Best Fit</th>
           <th scope="col">Why It Works</th>
         </tr>
@@ -362,31 +362,39 @@
       <tbody>
         <tr>
           <td><a href="/ultrasonic-cleaners/benchtop/elmasonic-e-plus/">Elmasonic E Plus</a></td>
-          <td><a href="/ultrasonic-cleaners/accessories/stainless-steel-baskets/">Stainless Steel Baskets</a></td>
-          <td><a href="/gunclean-l6-firearm-ultrasonic-cleaner-concentrate-1gal/">GunClean L6</a> (10%)</td>
           <td>Gun clubs, individual owners, small shops</td>
           <td>Reliable entry-level cleaning with consistent results.</td>
         </tr>
         <tr>
-          <td><a href="/ultrasonic-cleaners/benchtop/elmasonic-xtra/">Elmasonic xtra</a></td>
-          <td><a href="/ultrasonic-cleaners/accessories/stainless-steel-baskets/">Stainless Steel Baskets</a></td>
-          <td><a href="/gunclean-l6-firearm-ultrasonic-cleaner-concentrate-1gal/">GunClean L6</a> (10%)</td>
+          <td><a href="/ultrasonic-cleaners/benchtop/elmasonic-xtra/">Elmasonic Xtra</a></td>
           <td>Armories and agencies</td>
           <td>Reinforced tabletop units for heavy daily use.</td>
-        </tr>
-        <tr>
-          <td colspan="5" style="background: #f8f4ee; padding: 12px 14px;"><strong>Post-Cleaning Lubrication:</strong>
-            Use <a href="/gunlube-l5-ultrasonic-firearm-lubricating-solution-1gal/">GunLube L5</a> (full strength) in a
-            separate tank
-            with solid pan for lubricating firearms after cleaning.</td>
         </tr>
       </tbody>
     </table>
   </div>
 
+  <h2 class="section-title">Recommended Baskets</h2>
+  <div class="chip-row">
+    <a class="chip" href="/ultrasonic-cleaners/accessories/stainless-steel-baskets/">Stainless Steel Baskets</a>
+  </div>
+  <p style="margin-top: 8px; color: #5a6874; font-size: 0.9rem;">Note: Baskets are sold separately and should be sized to match your tank.</p>
+
+  <h2 class="section-title">Recommended Cleaning Solutions</h2>
+  <div class="chip-row">
+    <a class="chip" href="/gunclean-l6-firearm-ultrasonic-cleaner-concentrate-1gal/">GunClean L6 (1 Gallon)</a>
+  </div>
+  <p style="margin-top: 8px; color: #5a6874; font-size: 0.9rem;">Dilute GunClean L6 to 10% for removing powder residue, carbon, and fouling from firearms.</p>
+
+  <h2 class="section-title">Post-Cleaning Lubrication</h2>
+  <div class="chip-row">
+    <a class="chip" href="/gunlube-l5-ultrasonic-firearm-lubricating-solution-1gal/">GunLube L5 (1 Gallon)</a>
+  </div>
+  <p style="margin-top: 8px; color: #5a6874; font-size: 0.9rem;">Use GunLube L5 full strength in either a solid pan or a separate tank for lubricating firearms after cleaning.</p>
+
   <h2 class="section-title" id="gun-kits">Gun Cleaning Kits</h2>
-  <p style="color: var(--muted); margin-bottom: 16px;">Complete ultrasonic gun cleaning systems with tank, basket, and
-    cleaning solution—ready to use out of the box.</p>
+  <p style="color: var(--muted); margin-bottom: 16px;">Complete ultrasonic gun cleaning systems with tank, basket, lubricating pan,
+    cleaning solution, and lubricating solution—ready to use out of the box.</p>
   <div class="chip-row">
     <a class="chip" href="/benchtop-ultrasonic-gun-cleaning-kit-l-r-hcs-200/">L&R HCS-200 Handgun Kit</a>
     <a class="chip" href="/sharpertek-handgun-gun-cleaning-system/">SharperTek Handgun System</a>
@@ -397,10 +405,82 @@
 
   <h2 class="section-title">Recommended Accessories</h2>
   <div class="chip-row">
-    <a class="chip" href="/ultrasonic-cleaners/accessories/stainless-steel-baskets/">Stainless Steel Baskets</a>
     <a class="chip" href="/ultrasonic-cleaners/accessories/solid-pans-and-tubs/">Solid Pans (for lubrication)</a>
-    <a class="chip" href="/ultrasonic-cleaners/accessories/drying-units/">Drying Units</a>
   </div>
+  <p style="margin-top: 8px; color: #5a6874; font-size: 0.9rem;">Note: Solid pans are used for the lubrication step. Check compatibility with your tank model.</p>
+
+  <section class="industry-faq">
+    <h2 class="section-title">Frequently Asked Questions</h2>
+    <div class="faq-list">
+      <div class="faq-item">
+        <strong>What types of firearms can be cleaned with ultrasonic cleaners?</strong>
+        <p>Handguns, rifles, shotguns, and even suppressors can be safely cleaned using ultrasonic technology. Always measure your longest firearm or part to ensure it fits in the tank.</p>
+      </div>
+      <div class="faq-item">
+        <strong>What cleaning solution should I use for gun parts?</strong>
+        <p>Use a solution formulated for firearms, such as GunClean L6 or Elma tec clean A4. Always rinse and lubricate after cleaning.</p>
+      </div>
+      <div class="faq-item">
+        <strong>Will ultrasonic cleaning harm gun finishes?</strong>
+        <p>Properly used, ultrasonic cleaning is safe for most finishes including factory bluing. Avoid harsh chemistries on blued or delicate surfaces. Note: DIY bluing may not withstand ultrasonic cleaning.</p>
+      </div>
+    </div>
+  </section>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What types of firearms can be cleaned with ultrasonic cleaners?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Handguns, rifles, shotguns, and even suppressors can be safely cleaned using ultrasonic technology. Always measure your longest firearm or part to ensure it fits in the tank."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What cleaning solution should I use for gun parts?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Use a solution formulated for firearms, such as GunClean L6 or Elma tec clean A4. Always rinse and lubricate after cleaning."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Will ultrasonic cleaning harm gun finishes?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Properly used, ultrasonic cleaning is safe for most finishes including factory bluing. Avoid harsh chemistries on blued or delicate surfaces. Note: DIY bluing may not withstand ultrasonic cleaning."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <section class="why-tovatech">
+    <h2 class="section-title">Why Buy from Tovatech?</h2>
+    <div class="trust-grid">
+      <div class="trust-item">
+        <strong>Expert Guidance</strong>
+        <p>PhD-level support helps you select the right cleaner, chemistry, and process.</p>
+      </div>
+      <div class="trust-item">
+        <strong>10,000+ Customers</strong>
+        <p>Trusted by labs, manufacturers, and service centers across industries.</p>
+      </div>
+      <div class="trust-item">
+        <strong>In-Stock & Ready</strong>
+        <p>Most systems ship same or next business day from our US warehouse.</p>
+      </div>
+      <div class="trust-item">
+        <strong>Warranty Included</strong>
+        <p>All Elmasonic cleaners include a 2-year manufacturer warranty.</p>
+      </div>
+    </div>
+  </section>
 
   <div class="industry-cta">
     <h3>Need a setup for your armory?</h3>

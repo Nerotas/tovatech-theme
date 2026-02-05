@@ -410,6 +410,8 @@
 <div>
   {{> components/products/product-view settings=../settings schema=true}}
 
+  {{> components/products/has-docs}}
+
   <nav class="tab-navigation" role="navigation" aria-label="Product sections">
     <ul>
       <li><a href="#tab-related">Related Products</a></li>
@@ -417,7 +419,11 @@
       <li><a href="#product-description">Product Description</a></li>
       <li><a href="#model-specifications">Model Specifications</a></li>
       <li><a href="#accessory-lineup">Other Products in the Line</a></li>
+      {{#if (getVar 'hasDocs') '===' '1'}}
+
       <li><a href="#downloads">Downloads</a></li>
+
+      {{/if}}
     </ul>
   </nav>
 
@@ -505,7 +511,9 @@
         </table>
       </div>
     </div>
-    {{> components/products/downloads-resources}}
+{{#if (getVar 'hasDocs') '===' '1'}}
+  {{> components/products/downloads-resources}}
+{{/if}}
     {{> components/products/accessory-lineup}}
 
 

@@ -76,3 +76,9 @@ ignorethis
 gitignorethis
 toUpload
 iUltrasonic
+uploadQueue
+tovatech-theme/assets/dist/theme-bundle.polyfills.js
+tovatech-theme/assets/dist/theme-bundle.polyfill_form_data.js
+tovatech-theme/assets/dist/theme-bundle.main.js
+tovatech-theme/assets/dist/theme-bundle.head_async.js
+tovatech-theme/assets/dist/theme-bundle.font.js

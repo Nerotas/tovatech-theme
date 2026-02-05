@@ -7,6 +7,55 @@
         {{{ head.config }}}
         {{#block "head"}} {{/block}}
 
+                <script type="application/ld+json" nonce="{{nonce}}">
+                {
+                    "@context": "https://schema.org",
+                    "@graph": [
+                        {
+                            "@type": "Organization",
+                            "@id": "{{settings.secure_base_url}}/#organization",
+                            "name": "Tovatech",
+                            "url": "{{settings.secure_base_url}}/",
+                            "telephone": "+1-908-965-8677"{{#if settings.store_logo.image}},
+                            "logo": {
+                                "@type": "ImageObject",
+                                "@id": "{{settings.secure_base_url}}/#logo",
+                                "url": "{{getImage settings.store_logo.image 'logo_size'}}"
+                            }{{/if}}
+                        },
+                        {
+                            "@type": "WebSite",
+                            "@id": "{{settings.secure_base_url}}/#website",
+                            "url": "{{settings.secure_base_url}}/",
+                            "name": "Tovatech",
+                            "description": "Ultrasonic Cleaners and Lab Equipment",
+                            "publisher": { "@id": "{{settings.secure_base_url}}/#organization" },
+                            "inLanguage": "en-US",
+                            "potentialAction": [
+                                {
+                                    "@type": "SearchAction",
+                                    "target": {
+                                        "@type": "EntryPoint",
+                                        "urlTemplate": "{{settings.secure_base_url}}/search.php?search_query={search_term_string}"
+                                    },
+                                    "query-input": "required name=search_term_string"
+                                }
+                            ]
+                        },
+                        {
+                            "@type": "WebPage",
+                            "@id": "{{settings.secure_base_url}}/#webpage",
+                            "url": "{{settings.secure_base_url}}/",
+                            "name": "Ultrasonic Cleaners and lab equipment | Tovatech",
+                            "description": "Explore our broad selection of the best ultrasonic cleaners for medical, manufacturing, aerospace, automotive, and laboratory industries.",
+                            "isPartOf": { "@id": "{{settings.secure_base_url}}/#website" },
+                            "about": { "@id": "{{settings.secure_base_url}}/#organization" },
+                            "inLanguage": "en-US"
+                        }
+                    ]
+                }
+                </script>
+
         <link href="{{ head.favicon }}" rel="shortcut icon">
         <meta name="viewport" content="width=device-width, initial-scale=1">
 

@@ -5,12 +5,12 @@
         "name": {{{JSONstringify product.title}}},
         {{#if product.sku}}"sku": "{{product.sku}}",{{/if}}
         {{#if product.mpn}}"mpn": "{{product.mpn}}",{{/if}}
-        {{#if product.gtin}}"gtin{{length product.gtin}}": "{{product.gtin}}",{{/if}}
-        "url" : "{{product.url}}",
+        {{#if product.upc}}"gtin": "{{product.upc}}",{{/if}}
+        "url" : "{{settings.secure_base_url}}{{product.url}}",
         {{#if product.brand}}
         "brand": {
             "@type": "Brand",
-            "url": "{{product.brand.url}}",
+            "url": "{{settings.secure_base_url}}{{product.brand.url}}",
             "name": {{{JSONstringify product.brand.name}}}
         },
         {{/if}}
@@ -55,7 +55,7 @@
             "priceCurrency": "{{currency_selector.active_currency_code}}",
             "itemCondition" : "https://schema.org/{{#if product.condition}}{{product.condition}}{{else}}New{{/if}}Condition",
             "availability" : "https://schema.org/{{#if product.pre_order}}PreOrder{{else if product.out_of_stock}}OutOfStock{{else if product.can_purchase '===' false}}OutOfStock{{else}}InStock{{/if}}",
-            "url" : "{{product.url}}",
+            "url" : "{{settings.secure_base_url}}{{product.url}}",
             "priceValidUntil": "{{moment (moment add='31536000000') 'YYYY-MM-DD' }}"
         }
     }

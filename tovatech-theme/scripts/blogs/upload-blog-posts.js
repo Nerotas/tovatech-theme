@@ -14,6 +14,7 @@ const defaults = {
   onlyTitle: null,
   limit: null,
   fetchExisting: true,
+  updateExisting: false,
 };
 
 function parseArgs() {
@@ -52,6 +53,8 @@ function parseArgs() {
       i += 1;
     } else if (arg === "--no-fetch-existing") {
       opts.fetchExisting = false;
+    } else if (arg === "--update-existing") {
+      opts.updateExisting = true;
     }
   }
   return opts;
@@ -125,10 +128,10 @@ async function main() {
     });
   }
 
-  let existingUrls = new Set();
+  let existingByUrl = new Map();
   if (opts.fetchExisting) {
     const existing = await fetchAllPosts();
-    existingUrls = new Set(existing.map((post) => post.url));
+    existingByUrl = new Map(existing.map((post) => [stripDomain(post.url), post]));
   }
 
   let filtered = pages;
@@ -167,8 +170,44 @@ async function main() {
       continue;
     }
 
-    if (existingUrls.has(urlPath)) {
-      logEntry.reason = "exists";
+    const existing = existingByUrl.get(urlPath);
+    if (existing) {
+      if (!opts.updateExisting) {
+        logEntry.reason = "exists";
+        appendLog(opts.logPath, logEntry);
+        continue;
+      }
+
+      const newBody = page.body || "";
+      if (typeof existing.body === "string" && existing.body.trim() === newBody.trim()) {
+        logEntry.reason = "no_change";
+        appendLog(opts.logPath, logEntry);
+        continue;
+      }
+
+      if (opts.dryRun) {
+        logEntry.status = "dry_run_update";
+        logEntry.blog_id = existing.id || null;
+        appendLog(opts.logPath, logEntry);
+        continue;
+      }
+
+      try {
+        await apiRequest("PUT", `/v2/blog/posts/${existing.id}`, { body: newBody });
+        logEntry.status = "updated";
+        logEntry.blog_id = existing.id || null;
+        appendLog(opts.logPath, logEntry);
+        continue;
+      } catch (err) {
+        logEntry.status = "error";
+        logEntry.reason = err.message;
+        appendLog(opts.logPath, logEntry);
+        throw err;
+      }
+    }
+
+    if (opts.updateExisting) {
+      logEntry.reason = "missing";
       appendLog(opts.logPath, logEntry);
       continue;
     }

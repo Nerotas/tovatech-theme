@@ -1,0 +1,68 @@
+According to a document from October 7, 2025, your current homepage is very “classic WordPress SEO”: Yoast-managed title/description/canonical/OG tags + JSON‑LD schema, plus a super keyword-forward H1 that lists your main product categories.
+
+Your new BigCommerce homepage is much more “ecommerce-first”: strong conversion hero + proof points, then clear category and industry pathways (which is exactly the right direction if you want SEO wins that also turn into leads).
+
+Below is the “Pro-level” comparison + what I’d prioritize.
+
+Does the new page fit your SEO goals?
+
+Yes — directionally it fits. The new homepage is built around:
+
+A clear value prop (“applications team helps you choose the right… frequency, tank size, baskets, chemistry”) which aligns with how people actually search + decide.
+
+Trust + expertise proof points (process-first guidance, right-size equipment, long-term support). That’s “E‑E‑A‑T” without sounding like it’s trying too hard.
+
+Strong internal linking to money pages (Ultrasonic Cleaners, Accessories, Chemicals, Flammable Solvent/Explosion Proof, etc.) with descriptive headings + copy (good for SEO and UX).
+
+Industry pathways (Aerospace, Electronics, etc.) that can capture high-intent searches like “ultrasonic cleaning aerospace parts” or “flux removal ultrasonic electronics.”
+
+That’s exactly how you turn “traffic” into “qualified traffic.”
+
+Biggest differences: old vs new
+1) Title + Meta Description
+
+Old (current):
+
+Title: “Ultrasonic Cleaners & Precision Lab Equipment - Tovatech”
+
+Description: mentions premium ultrasonic cleaners + accessories + “almost 20 years”
+
+New (BigCommerce):
+
+Title: “Ultrasonic Cleaners and lab equipment | Tovatech”
+
+Description: focuses on “best ultrasonic cleaners” + industries list (medical, manufacturing, aerospace, automotive, laboratory)
+
+Implication:
+The new title/description are fine, but they’re leaving a CTR win on the table. The old meta description had stronger trust/history language; the new one has stronger “industry relevance.” Best outcome is to blend both.
+
+Also: your “years in business” messaging is inconsistent: old says almost 20 years while the new page says “Over 15 years”. Pick one truth and standardize it everywhere.
+
+2) Canonical + launch risk (this is the big red flag)
+
+Old canonical: https://tovatech.com/
+
+New canonical (in your HTML export): https://tovatech-1785306.mybigcommerce.com/
+
+Implication:
+When you launch, the canonical must be the final production URL (tovatech.com). If canonicals (or internal links) accidentally point to staging, you can bleed rankings or confuse Google about which site/version is authoritative.
+
+This is a “fix-before-launch” item, not a “later when we have time” item.
+
+3) H1 strategy: keywords vs conversion
+
+Old H1 (very keyword-heavy):
+“Tovatech stocks the leading brands of ultrasonic cleaners, digital scales, lab refrigerators…”
+
+New H1 (very conversion/problem-focused):
+“Build a cleaning system that matches your parts, soils, and throughput”
+
+Implication:
+Your new H1 is great for humans (and I like it), but for SEO wins I’d tweak it slightly to include the core term without losing the punch.
+
+Example tweak (same vibe, more SEO-aligned):
+
+“Build an ultrasonic cleaning system that matches your parts, soils, and throughput”
+
+You already have “ultrasonic” language in the supporting copy (frequency, tank size, etc.), which helps.
+This small H1 adjustment just makes the page more obvious to both users and search engines.
