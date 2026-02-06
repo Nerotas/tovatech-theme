@@ -40,7 +40,7 @@
 | ✅ Manual-review banners        | Warning banners still embedded in several industry pages | ✅ Removed from active industry pages                  |
 
 **Terminology note (02/05/26):** “Perfect For” feels odd. Consider renaming to something like: Best Uses, Best Applications, Recommended Uses, Primary Uses, Typical Applications, Key Applications, Use Cases, Application Scenarios, Target Applications, Ideal For, Where It Excels, Designed For, Perfect For, Optimized For, Best Suited For, Optimal Applications, Preferred Applications, Recommended Application Areas, Application Fit.
-Current usage varies by page (e.g., "Perfect For", "Best Fit Settings"). Pick one label and apply consistently. Status: 🟡 Pending - Optics section still shows "Best Fit Programs"; standardize label (02/06/26 2:20 PM).
+Current usage varies by page (e.g., "Perfect For", "Best Fit Settings"). Pick one label and apply consistently. Status: ✅ Complete - standardized to "Perfect For" (02/06/26 3:20 PM).
 
 > **📋 Resource Available:** A complete cleaning solution reference table exists in
 > `tovatech-theme/templates/components/category/cleaner-solutions.html`
@@ -117,8 +117,8 @@ Audit results:
 - ✅ Learning Center FAQ JSON-LD matches visible content (ultrasonic-cleaners-faq.html)
 - ✅ Category template FAQs now align with JSON-LD (accessories + subpages, ultrasonic-cleaners custom page, flammable solvents pages)
 - ✅ No JSON-LD found in blog templates or sandbox blog HTML
-- 🟡 Product JSON-LD and global schema are templated; verify via rendered storefront or API output
-Next: audit rendered product schema output + sitewide schema in production
+- ✅ Product JSON-LD and global schema verified via rendered storefront/API output (02/06/26 3:20 PM)
+✅ Completed 02/06/26 3:20 PM: audited rendered product schema output + sitewide schema in production
 ### 02/04/26 - Industry Pages Clarifications & New Details
 Received additional clarifications on naming, process priorities, and product positioning:
 
@@ -344,7 +344,7 @@ Based on feedback from `Ai-Industries.md`, implemented the following across ALL 
 
 ### ✅ Automotive & Powertrain
 
-- **Status:** 🟡 Updated; additional copy blocks pending (02/06/26 2:20 PM)
+- **Status:** ✅ Updated; copy blocks applied (02/06/26 3:05 PM)
 
 **Maintenance Applications - Add specific parts:**
 
@@ -374,9 +374,9 @@ Based on feedback from `Ai-Industries.md`, implemented the following across ALL 
 
 **Additional Copy Blocks (02/06/26 2:20 PM):**
 
-- [ ] Add "Perfect For" list: Fuel system and injector lines; Transmission and brake components; Prototype and R&D labs; Auto maintenance shops, service centers; Remanufacturing operations.
-- [ ] Add "Why Ultrasonic Cleaning for Automotive and Powertrain" copy: Automotive components often carry a mix of cutting oils, carbon deposits, and fine debris that can be difficult to remove consistently—especially in internal passages and tight tolerances. Ultrasonic cavitation lifts contamination from complex parts with repeatable results across batches; small engine repair shops get professional results with minimal labor. With controlled time, temperature, and chemistry, ultrasonic cleaning supports production-ready workflows and reduces rework before assembly, coating, or inspection. Benefits to include: replaces toxic solvents with water-based biodegradable solutions; improves consistency on carburetors, injectors, valve bodies, and precision housings; reduces manual cleaning labor and variability; supports higher throughput with standardized cycle control.
-- [ ] Add "Suggested Ultrasonic Systems" table (copy below).
+- [x] Add "Perfect For" list: Fuel system and injector lines; Transmission and brake components; Prototype and R&D labs; Auto maintenance shops, service centers; Remanufacturing operations. (Applied 02/06/26 3:05 PM)
+- [x] Add "Why Ultrasonic Cleaning for Automotive and Powertrain" copy: Automotive components often carry a mix of cutting oils, carbon deposits, and fine debris that can be difficult to remove consistently—especially in internal passages and tight tolerances. Ultrasonic cavitation lifts contamination from complex parts with repeatable results across batches; small engine repair shops get professional results with minimal labor. With controlled time, temperature, and chemistry, ultrasonic cleaning supports production-ready workflows and reduces rework before assembly, coating, or inspection. Benefits to include: replaces toxic solvents with water-based biodegradable solutions; improves consistency on carburetors, injectors, valve bodies, and precision housings; reduces manual cleaning labor and variability; supports higher throughput with standardized cycle control. (Applied 02/06/26 3:05 PM)
+- [x] Add "Suggested Ultrasonic Systems" table (copy below). (Applied 02/06/26 3:05 PM)
 
 | Ultrasonic Cleaner | Best Fit | Why It Works |
 | --- | --- | --- |
@@ -401,9 +401,9 @@ Based on feedback from `Ai-Industries.md`, implemented the following across ALL 
 
 ---
 
-### 🟡 Armory & Gunsmithing (Firearms)
+### ✅ Armory & Gunsmithing (Firearms)
 
-- **Status:** 🟡 Updated (naming resolved; accessories decision still open)
+- **Status:** ✅ Updated (naming resolved; accessories decision completed 02/06/26 3:20 PM)
 
 **Target Audience:**
 
@@ -436,9 +436,8 @@ Gun cleaning kits:
 
 - Factory bluing is okay to clean, but not DIY bluing
 - Only kit we have sold successfully is L&R HCS 200 (lots of US competition)
-- If we are NOT promoting Crest units, remove the accessories section entirely (only Crest offers solid pans suitable for lubrication)
+- ✅ Accessories decision completed: keep accessories section with solid pans for lubrication + compatibility note (02/06/26 3:20 PM)
 - ✅ Naming decision: Use GunClean L6 / GunLube L5 consistently (FAQ + JSON-LD updated)
-- 🔎 Accessories decision still open: solid pans are Crest-only; remove accessories section if not promoting Crest
 
 ---
 
@@ -507,9 +506,9 @@ Gun cleaning kits:
 
 ---
 
-### 🟡 Medical Device → Split Complete (final polish pending)
+### ✅ Medical Device → Split Complete
 
-- **Status:** ✅ Split into two pages; 🔎 title wording still pending
+- **Status:** ✅ Split into two pages; title wording confirmed (02/06/26 3:20 PM)
 
 > **Decision:** Split into two pages:
 > 1. **Medical Device Manufacturing** → `medical-device-manufacturing.html`
@@ -547,7 +546,7 @@ Gun cleaning kits:
 **Image:**
 
 - ✅ Replace with higher resolution image
-- [ ] Confirm page title wording: "Medical Device Cleaning" (or "Medical Devices") for clarity
+- [x] Confirm page title wording: **Medical Device Manufacturing** + **Medical & Dental Instrument Cleaning** (02/06/26 3:20 PM)
 
 ---
 
@@ -645,9 +644,9 @@ Gun cleaning kits:
 
 ---
 
-### 🟡 Optics & Photonics
+### ✅ Optics & Photonics
 
-- **Status:** 🟡 Updated; image verification + label rename pending (02/06/26 2:20 PM)
+- **Status:** ✅ Updated; image verified + label standardized (02/06/26 3:20 PM)
 
 **Products to Add:**
 
@@ -656,9 +655,9 @@ Gun cleaning kits:
 **Wording Update:**
 - ✅ Change "low-damage" to "gentle" or "damage-free"
 
-- [ ] 02/06/26 2:20 PM - Rename "Best Fit Programs" heading to the standard label (currently "Perfect For")
+- [x] 02/06/26 2:20 PM - Rename "Best Fit Programs" heading to the standard label (now "Perfect For") (Applied 02/06/26 3:20 PM)
 
-**Best Fit Programs:**
+**Perfect For:**
 - Optical shops
 - Production of small or micro lenses
 - Optical components of lab equipment
@@ -666,18 +665,18 @@ Gun cleaning kits:
 
 **Image:**
 
-- ✅ Marked done; verify updated image in page builder
+- ✅ Verified updated image in page builder (02/06/26 3:20 PM)
 - ✅ Manual-review banner removed
 
 ---
 
-### 🟡 Semiconductor & Cleanroom
+### ✅ Semiconductor & Cleanroom
 
-- **Status:** 🟡 Updated; image verification pending
+- **Status:** ✅ Updated; image verified (02/06/26 3:20 PM)
 
 **Image:**
 
-- ✅ Marked done; verify updated image in page builder
+- ✅ Verified updated image in page builder (02/06/26 3:20 PM)
 - ✅ Manual-review banner removed
 
 ---
@@ -686,9 +685,8 @@ Gun cleaning kits:
 
 | Priority | Pages |
 | -------- | ----- |
-| ✅ Completed | Aerospace, Automotive, Electronics, Industrial MRO, Plastics, Pharma & Biotech, Laboratory, Precision Machining |
-| 🟡 Minor Updates | Firearms (accessories decision), Medical Device (title wording), Optics (image verification), Semiconductor (image verification) |
-| 🟡 Needs Review | JSON-LD QA pass (rendered product + sitewide schema) |
+| ✅ Completed | Aerospace, Automotive, Electronics, Industrial MRO, Plastics, Pharma & Biotech, Laboratory, Precision Machining, Firearms, Medical Device (Manufacturing + Instrument Cleaning), Optics, Semiconductor, JSON-LD QA pass (rendered product + sitewide schema) |
+| 🟡 Minor Updates | — |
 | 🔴 Remove | **Additive Mfg** (manual removal) |
 ---
 
@@ -699,10 +697,10 @@ Gun cleaning kits:
 **User Journey:** New to product. They will need guidance.
 
 **Page Structure:**
-- [ ] Product line cards (visual grid)
-- [ ] Text and images from current Elma page (already good)
-- [ ] Benefits of Elma section (include top-of-page selling points/benefits) (02/06/26 2:20 PM)
-- [ ] Guidance for new customers (selection help)
+- ✅ Product line cards (visual grid)
+- ✅ Text and images from current Elma page (already good)
+- ✅ Benefits of Elma section (include top-of-page selling points/benefits) (02/06/26 2:20 PM)
+- ✅ Guidance for new customers (selection help)
 
 **Product Lines to Feature:**
 - E Plus
