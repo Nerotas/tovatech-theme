@@ -101,6 +101,36 @@ Recommended products are different for maintenance applications.  E Plus for sma
 Accessories for automotive do not include solid pans and mats.  Remove those. You could add the dryers.
 All Elma product lines have heat, so mentioning heat as a reason for a specific model doesn’t really make sense.
 If you plan to include both manufacturing and maintenance on this page, the intro sentence needs to be expanded.  Right now it’s written for manufacturing only: Support OEM and Tier suppliers with consistent, production-ready cleaning for injectors, valves, and precision components. A second sentence should be added about restoring used engine components to like-new condition.  See: https://www.omegasonics.com/industry-specialties/engine-valves/ for a representative description of maintenance operations.
+
+Perfect For
+Fuel system and injector lines
+Transmission and brake components
+Prototype and R&D labs
+Auto maintenance shops, service centers
+Remanufacturing operations
+
+Why Ultrasonic Cleaning for Automotive and Powertrain
+Automotive components often carry a mix of cutting oils, carbon deposits, and fine debris that can be difficult to remove consistently—especially in internal passages and tight tolerances. Ultrasonic cavitation helps lift contamination from complex parts with repeatable results across batches. Small engine repair shops get professional results with virtually no labor.
+With controlled time, temperature, and chemistry, ultrasonic cleaning supports production-ready workflows and reduces rework before assembly, coating, or inspection.
+Replaces toxic solvents with water-based biodegradable cleaning solutions
+Improves consistency on carburetors, injectors, valve bodies, and precision housings
+Reduces manual cleaning labor and variability
+Supports higher throughput with standardized cycle control
+Suggested Ultrasonic Systems
+Ultrasonic Cleaner
+Best Fit
+Why It Works
+Shiraclean
+Large industrial parts with grease and oil. Great for manufacturing operations
+Spray bar and weir remove oil. Filtration removes particulates
+Elmasonic Xtra
+Maintenance for mid-size batches and prototype runs
+Heavy-duty tanks designed to run 8 hours/day
+Elmasonic E Plus
+Maintenance for carburetors, injectors, small parts
+Powerful cleaning and simple operation
+
+
 Electronics
 For higher throughput workflows, replace the Elmasoinc xtra with the Shiraclean.
 We should not mention ESD sensitive workflows, since we don’t specifically offer features to support this.
@@ -195,6 +225,8 @@ For cleaning used instruments we generally sell E Plus or Select.  Not the lines
 The cleaning solution listed is only for used instruments.  Not applicable to newly manufactured.  I wonder if this needs to be two separate pages.  Confusing this way.  For cleaning newly manufactured devices, use lab clean N10.
 CDC Steps:
 Cleaning
+Medical & Dental Instrument Cleaning
+
 Pharmaceutical and Biotech
 I’m inclined not to mention CIP.
 For production I suggest the Elmasonic xtra ST line. Much higher capacity than the benchtop units.
@@ -297,7 +329,7 @@ Medical & Dental Instrument Cleaning
 Semiconductor and Cleanroom
 
 Finished:
-We’re working on it!
+Automotive is ready to be completed
 
 Elma Brand Page
 Product line cards
@@ -305,6 +337,8 @@ Text and images from current page is good
 Benefits of Elma
 User Journey: New to product. They will need guidance.
 Need selling points/benefits for top
+
+
 Categories
 Overall fixes:
 Benefits over features
@@ -315,14 +349,36 @@ Benchtop:
 Industrial:
 
 Accessories:
+Acid Tubs
+Fix header
+Lids
+Fix header
 Kits:
 Chemicals:
+Fix header
 Flammable Solvent Cleaning:
+Fix header
 Digital Scales:
 HPLC Flow Meters:
 Moisture Analyzers:
-Ultrasonic Cell Disruptors:
+Fix header
+Sonicator:
+Fix header
+
 Steam Jet Cleaners:
+Fix header
+
+Sol XP:
+Fix header
+Need current images
+
+Beaker Kits
+Fix header
+
+Elmasolvex
+Fix header
+
+
 Optical:
 
 

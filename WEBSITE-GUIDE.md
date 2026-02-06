@@ -1,7 +1,7 @@
 # iUltrasonic Website Guide & Feedback
 
 **Created:** February 2, 2026
-**Last Updated:** February 5, 2026
+**Last Updated:** February 6, 2026
 **Source Document:** [Google Doc](https://docs.google.com/document/d/1Wz-zRnW_DN7dgSi0_ESgI89x-bB5GLuuIHk6WrsLwjo/edit?tab=t.0#heading=h.s7kng8uo742w)
 
 > **📝 Instructions:** When adding notes to this document, always include the date and time (e.g., "02/02/26 4:30 PM").
@@ -40,7 +40,7 @@
 | ✅ Manual-review banners        | Warning banners still embedded in several industry pages | ✅ Removed from active industry pages                  |
 
 **Terminology note (02/05/26):** “Perfect For” feels odd. Consider renaming to something like: Best Uses, Best Applications, Recommended Uses, Primary Uses, Typical Applications, Key Applications, Use Cases, Application Scenarios, Target Applications, Ideal For, Where It Excels, Designed For, Perfect For, Optimized For, Best Suited For, Optimal Applications, Preferred Applications, Recommended Application Areas, Application Fit.
-Current usage varies by page (e.g., "Perfect For", "Best Fit Settings"). Pick one label and apply consistently. Status: ✅ Verified (all active pages use "Perfect For").
+Current usage varies by page (e.g., "Perfect For", "Best Fit Settings"). Pick one label and apply consistently. Status: 🟡 Pending - Optics section still shows "Best Fit Programs"; standardize label (02/06/26 2:20 PM).
 
 > **📋 Resource Available:** A complete cleaning solution reference table exists in
 > `tovatech-theme/templates/components/category/cleaner-solutions.html`
@@ -49,6 +49,12 @@ Current usage varies by page (e.g., "Perfect For", "Best Fit Settings"). Pick on
 ---
 
 ## Industry Pages Updates Log
+
+### 02/06/26 2:20 PM - Feedback_CopyPaste Additions
+Added new pending copy blocks and terminology standardization tasks:
+
+- **Automotive:** Add "Perfect For" list, "Why Ultrasonic Cleaning" copy, and a "Suggested Ultrasonic Systems" table
+- **Optics:** Rename "Best Fit Programs" to the standard label (currently "Perfect For")
 
 ### 02/05/26 2:45 PM - Industry Feedback Sync (Aerospace → Optics)
 Integrated latest reviewer notes into the industry guidance:
@@ -338,7 +344,7 @@ Based on feedback from `Ai-Industries.md`, implemented the following across ALL 
 
 ### ✅ Automotive & Powertrain
 
-- **Status:** ✅ Updated
+- **Status:** 🟡 Updated; additional copy blocks pending (02/06/26 2:20 PM)
 
 **Maintenance Applications - Add specific parts:**
 
@@ -365,6 +371,18 @@ Based on feedback from `Ai-Industries.md`, implemented the following across ALL 
 - ✅ Remove mentions of "heat" as differentiator for specific Elma models (all Elma lines have heat)
 - ✅ If keeping both manufacturing + maintenance on this page, add a second intro sentence acknowledging maintenance/restoration (used engine components restored to like-new condition)
 - ✅ Reference maintenance operations example (context only): https://www.omegasonics.com/industry-specialties/engine-valves/
+
+**Additional Copy Blocks (02/06/26 2:20 PM):**
+
+- [ ] Add "Perfect For" list: Fuel system and injector lines; Transmission and brake components; Prototype and R&D labs; Auto maintenance shops, service centers; Remanufacturing operations.
+- [ ] Add "Why Ultrasonic Cleaning for Automotive and Powertrain" copy: Automotive components often carry a mix of cutting oils, carbon deposits, and fine debris that can be difficult to remove consistently—especially in internal passages and tight tolerances. Ultrasonic cavitation lifts contamination from complex parts with repeatable results across batches; small engine repair shops get professional results with minimal labor. With controlled time, temperature, and chemistry, ultrasonic cleaning supports production-ready workflows and reduces rework before assembly, coating, or inspection. Benefits to include: replaces toxic solvents with water-based biodegradable solutions; improves consistency on carburetors, injectors, valve bodies, and precision housings; reduces manual cleaning labor and variability; supports higher throughput with standardized cycle control.
+- [ ] Add "Suggested Ultrasonic Systems" table (copy below).
+
+| Ultrasonic Cleaner | Best Fit | Why It Works |
+| --- | --- | --- |
+| Shiraclean | Large industrial parts with grease and oil (manufacturing) | Spray bar and weir remove oil; filtration removes particulates |
+| Elmasonic xtra | Maintenance for mid-size batches and prototype runs | Heavy-duty tanks designed to run 8 hours/day |
+| Elmasonic E Plus | Maintenance for carburetors, injectors, small parts | Powerful cleaning and simple operation |
 
 ---
 
@@ -629,7 +647,7 @@ Gun cleaning kits:
 
 ### 🟡 Optics & Photonics
 
-- **Status:** 🟡 Updated; image verification pending
+- **Status:** 🟡 Updated; image verification + label rename pending (02/06/26 2:20 PM)
 
 **Products to Add:**
 
@@ -637,6 +655,8 @@ Gun cleaning kits:
 
 **Wording Update:**
 - ✅ Change "low-damage" to "gentle" or "damage-free"
+
+- [ ] 02/06/26 2:20 PM - Rename "Best Fit Programs" heading to the standard label (currently "Perfect For")
 
 **Best Fit Programs:**
 - Optical shops
@@ -681,7 +701,7 @@ Gun cleaning kits:
 **Page Structure:**
 - [ ] Product line cards (visual grid)
 - [ ] Text and images from current Elma page (already good)
-- [ ] Benefits of Elma section
+- [ ] Benefits of Elma section (include top-of-page selling points/benefits) (02/06/26 2:20 PM)
 - [ ] Guidance for new customers (selection help)
 
 **Product Lines to Feature:**
@@ -716,10 +736,10 @@ Gun cleaning kits:
 - [ ] *To be documented*
 
 ### Chemicals
-- [ ] *To be documented*
+- [ ] Fix header (02/06/26 2:20 PM)
 
 ### Flammable Solvent Cleaning
-- [ ] *To be documented*
+- [ ] Fix header (02/06/26 2:20 PM)
 
 ### Digital Scales
 - [ ] *To be documented*
@@ -728,13 +748,13 @@ Gun cleaning kits:
 - [ ] *To be documented*
 
 ### Moisture Analyzers
-- [ ] *To be documented*
+- [ ] Fix header (02/06/26 2:20 PM)
 
 ### Ultrasonic Cell Disruptors (Sonifiers)
-- [ ] *To be documented*
+- [ ] Fix header to align with "Sonicators" naming (02/06/26 2:20 PM)
 
 ### Steam Jet Cleaners
-- [ ] *To be documented*
+- [ ] Fix header (02/06/26 2:20 PM)
 
 ### Optical
 - [ ] *To be documented*
@@ -789,11 +809,14 @@ Gun cleaning kits:
 ### Pans & Tubs
 - [ ] *To be documented*
 
+### Acid Tubs
+- [ ] Fix header (02/06/26 2:20 PM)
+
 ### Beakers
 - [ ] *To be documented*
 
 ### Lids
-- [ ] *To be documented*
+- [ ] Fix header (02/06/26 2:20 PM)
 
 ### Gun Cleaning Kits
 - [ ] *To be documented*
@@ -802,13 +825,13 @@ Gun cleaning kits:
 - [ ] *To be documented*
 
 ### SOL XP
-- [ ] More recent image needed
+- [ ] Fix header and use a more recent image (02/06/26 2:20 PM)
 
 ### Beaker Kits
-- [ ] *To be documented*
+- [ ] Fix header (02/06/26 2:20 PM)
 
 ### Elmasolvex
-- [ ] *To be documented*
+- [ ] Fix header (02/06/26 2:20 PM)
 
 ---
 
@@ -843,6 +866,11 @@ Gun cleaning kits:
 - [ ] *To be documented*
 
 ### Blog
+- [ ] Build major blog landing pages (02/06/26 2:20 PM)
+- [ ] Improve visual appeal of blog landing pages/templates (02/06/26 2:20 PM)
+- [ ] Add CTA blocks on blog pages (02/06/26 2:20 PM)
+- [ ] Add links to relevant products from blog pages (02/06/26 2:20 PM)
+- [ ] Fix broken images in blog content/templates (02/06/26 2:20 PM)
 - Source of truth: `sandbox-for-page-builder/blogs` (tracked in git)
 - Generate latest HTML: `node tovatech-theme/scripts/blogs/prepare-blog-import.js --no-copy`
 - Migration outputs: `gitignorethis/blogs/migration` (content-pages.json + manifest)
