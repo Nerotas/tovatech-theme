@@ -23,6 +23,15 @@ const defaults = {
   only: null,
 };
 
+function normalizeHtml(html) {
+  return String(html || "")
+    .replace(/\r\n/g, "\n")
+    .split("\n")
+    .map((line) => line.replace(/\s+$/g, ""))
+    .join("\n")
+    .trim();
+}
+
 function parseArgs() {
   const args = process.argv.slice(2);
   const opts = { ...defaults };
@@ -110,6 +119,7 @@ async function main() {
 
   const results = {
     updated: [],
+    unchanged: [],
     skippedMissingPage: [],
     skippedMissingFile: [],
     skippedFiltered: [],
@@ -135,13 +145,19 @@ async function main() {
 
     const body = fs.readFileSync(filePath, "utf8");
 
+    const full = await apiRequest("GET", `/v3/content/pages/${page.id}`);
+    const payload = full && full.data ? full.data : full;
+    const remoteBody = payload && typeof payload.body === "string" ? payload.body : "";
+
+    if (normalizeHtml(body) === normalizeHtml(remoteBody)) {
+      results.unchanged.push({ ...entry, id: page.id });
+      continue;
+    }
+
     if (opts.dryRun) {
       results.updated.push({ ...entry, id: page.id, dryRun: true });
       continue;
     }
-
-    const full = await apiRequest("GET", `/v3/content/pages/${page.id}`);
-    const payload = full && full.data ? full.data : full;
 
     fs.mkdirSync(opts.backupDir, { recursive: true });
     const backupFile = path.join(
@@ -160,6 +176,10 @@ async function main() {
 
   console.log(`Channel ${opts.channelId} learning center update ${opts.dryRun ? "(dry-run)" : ""}`);
   console.log(`Updated: ${results.updated.length}`);
+  console.log(`Unchanged: ${results.unchanged.length}`);
+  if (results.unchanged.length) {
+    results.unchanged.forEach((e) => console.log(`  - ${e.url} (${e.file})`));
+  }
   if (results.skippedMissingPage.length) {
     console.log(`Missing pages: ${results.skippedMissingPage.length}`);
     results.skippedMissingPage.forEach((e) => console.log(`  - ${e.url} (${e.file})`));
