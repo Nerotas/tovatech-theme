@@ -1,5 +1,7 @@
 Industrial Fixes
 Overall fixes
+None of the Elma solutions come in a 5L size.  They come in 2.5L, 10L, and 25L.  In some cases we stock only the two smaller sizes.  Check SF or ask me.  You included a 5L size on several pages.
+
 Manufacturing Vs. Maintenance
 Cleaner suggestion (can be based on anything, even just what we want to sell!)
 Ideal cleaning solvent per industry?
@@ -217,14 +219,40 @@ This would be the section to mention Elma’s broad range of accessories to supp
 
 What about the Easy 50R sieve cleaner?  It’s designed for laboratory and performs cleaning, sample prep, and degassing.  It was especially designed for food laboratories.
 Medical Device Manufacturing
-Change page title to medical devices or medical device cleaning
-Need to add cleaning of used medical instruments before sterilization, same applies for dental instruments.
-Include cleaning for doctor office tools
-The section on Why does not discuss the reasons for using ultrasonic cleaners for used medical instruments before sterilization.  It addresses only manufacturing.
-For cleaning used instruments we generally sell E Plus or Select.  Not the lines listed.
-The cleaning solution listed is only for used instruments.  Not applicable to newly manufactured.  I wonder if this needs to be two separate pages.  Confusing this way.  For cleaning newly manufactured devices, use lab clean N10.
-CDC Steps:
-Cleaning
+Ultrasonic cleaning for medical devices—thorough, repeatable cleanliness
+Precision cleaning for newly manufactured surgical instruments, implants, and device assemblies.
+Perfect For
+Pilot scale or prototype device production
+Surgical instruments
+Implant and orthopedic components
+Precision assemblies and housings
+Final cleaning before packaging
+.
+Why Ultrasonic Cleaning for Medical Device Manufacturing
+
+Reaches fine features and complex assemblies consistently
+Can be incorporated into validated methods
+Pairs with drying for production flow efficiency
+
+Suggested Ultrasonic Systems
+Ultrasonic Cleaner
+Best Fit
+Why It Works
+Elmasonic P
+Delicate instruments and implants
+Dual frequency and variable power for controlled cleaning
+Elmasonic Xtra
+Extended duty production
+Reinforced construction for daily use
+Elmasonic xtra ST
+Large batch processing
+Industrial tanks for higher throughput
+
+
+Recommended Cleaning Solutions
+Lab Clean N10 (2.5L)Lab Clean N10 (5L)Lab Clean N10 (10L)- Raffi, there is no 5L size.  It comes in 2.5L, 10L, and 25L.
+
+
 Medical & Dental Instrument Cleaning
 
 Pharmaceutical and Biotech
@@ -303,6 +331,11 @@ Precision Machining and Tooling
 Clean the parts themselves.
 Update common parts
 Remove “Rust inhibitors”
+
+Remove 5L elma tec clean A4 and add 25L.
+What solutions are recommended for machining tools?
+Use neutral or alkaline detergents. Rinse thoroughly after cleaning to prevent residue. Add rust inhibitor to rinse if needed.
+
 Optics
 This section should include the Elmasolvex VA. This unit is used to clean small optical lenses with volatile solvents that leave no residue.
 Change Low-damage to either Gentle or Damage-free.  We don’t want to imply that it does damage!
@@ -325,9 +358,20 @@ Residue-free results
 Quiet operation
 
 Medical & Dental Instrument Cleaning
-
+Ultrasonic Cleaning Benefits
+Thorough soil removal
+Reaching hinges and crevices
+Safe handling of sharps
+CDC-compliant workflow
+Preparation for sterilization
+Frequently Asked Questions
+Are ultrasonic cleaners safe for surgical instruments?
+Yes, ultrasonic cleaning is widely used for surgical and dental instruments, providing thorough cleaning without manual scrubbing. Common items include forceps, scissors, clamps, and dental tools. Always measure your largest instrument to ensure it fits in the basket.
+What solution should I use for medical devices?
+Use enzymatic detergents designed for medical instruments. Use non-enzymatic cleaning solution for ophthalmic instruments. Always follow manufacturer guidelines.
+Do we want to mention the Crest cleaning solution that we offer?  Do we want to use our ‘made-up’ name (Medclean C7) or the original name (Chem-Crest 14EZ)?
 Semiconductor and Cleanroom
-
+Leave out this entire section.
 Finished:
 Automotive is ready to be completed
 
@@ -450,7 +494,6 @@ Major landing pages
 Needs to be more visually appealing
 Needs CTA
 Links to relevant products
-Fix broken images
 
 Product Pages
 Written as they come up. We have 200+ products.

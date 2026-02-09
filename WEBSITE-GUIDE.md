@@ -1,7 +1,7 @@
 # iUltrasonic Website Guide & Feedback
 
 **Created:** February 2, 2026
-**Last Updated:** February 6, 2026
+**Last Updated:** February 9, 2026
 **Source Document:** [Google Doc](https://docs.google.com/document/d/1Wz-zRnW_DN7dgSi0_ESgI89x-bB5GLuuIHk6WrsLwjo/edit?tab=t.0#heading=h.s7kng8uo742w)
 
 > **📝 Instructions:** When adding notes to this document, always include the date and time (e.g., "02/02/26 4:30 PM").
@@ -33,6 +33,7 @@
 | ✅ Manufacturing vs. Maintenance | Pages conflate manufacturing and maintenance use cases | ✅ Done where applicable; spot-check remaining mixed-use pages |
 | ✅ Cleaner Suggestions          | Product recommendations need review (can prioritize what we want to sell) | ✅ DONE - Updated with specific products per industry   |
 | ✅ Cleaning Solvents            | Missing ideal cleaning solvent per industry            | ✅ DONE - Added industry-specific solvent links         |
+| ✅ Elma Solution Sizes          | Elma solutions are 2.5L / 10L / 25L only (no 5L)       | ✅ Done for industry pages (02/09/26 6:25 PM). Remaining checks: Learning Center + blogs if needed. |
 | ✅ Tiering Structure            | Tiered product suggestions are repetitive              | ✅ DONE - Remove tiers, keep suggestion tables only     |
 | 🟡 H1 vs H2 Titles              | BigCommerce auto-renders an H1 for pages               | Decide on H1 strategy (template logic vs content edit) |
 | 🟡 SEO Metas                    | Need complete meta tags                                 | Audit per-page meta titles/descriptions in BigCommerce |
@@ -49,6 +50,26 @@ Current usage varies by page (e.g., "Perfect For", "Best Fit Settings"). Pick on
 ---
 
 ## Industry Pages Updates Log
+
+### 02/09/26 4:55 PM - Feedback_CopyPaste Updates
+Added new pending fixes from the latest feedback:
+
+- **Global:** Remove any 5L references for Elma solutions (sizes are 2.5L / 10L / 25L).
+- **Medical Device Manufacturing:** Add new intro + Perfect For list + Why section + Suggested Systems; fix Lab Clean N10 size references (no 5L).
+- **Medical & Dental Instrument Cleaning:** Add benefits list + FAQ solution guidance; decide MedClean C7 vs Chem-Crest 14EZ naming.
+- **Precision Machining:** Replace 5L A4 references with 25L; add rust inhibitor note in rinse guidance if needed.
+- **Optics:** Add Common Parts + Process Priorities lists (confirm wording aligns with new guidance).
+- **Semiconductor & Cleanroom:** Leave out/remove section (needs confirmation on what to omit).
+
+### 02/09/26 6:25 PM - Applied Sandbox Updates
+Applied the latest Feedback_CopyPaste changes to sandbox industry pages:
+
+- ✅ Removed 5L Elma solution references from active industry pages (Aerospace, Electronics, Industrial MRO, Lab, Pharma, Medical Device, Optics, Precision Machining, Semiconductor).
+- ✅ Medical Device Manufacturing: updated hero copy, expanded Perfect For, updated Why bullets, Elmasonic P row, and Lab Clean N10 sizes.
+- ✅ Medical & Dental Instrument Cleaning: added “Safe handling of sharps” benefit; updated FAQ + JSON-LD solution guidance (enzymatic vs non-enzymatic for ophthalmic).
+- ✅ Precision Machining: updated A4 size to 25L; updated FAQ + JSON-LD rinse guidance (add rust inhibitor if needed).
+- ✅ Optics: updated Perfect For list, Common Parts, and Process Priorities; replaced A1 5L with 25L.
+- 🟡 Semiconductor & Cleanroom: only size fix applied; full “leave out/remove section” decision still pending.
 
 ### 02/06/26 2:20 PM - Feedback_CopyPaste Additions
 Added new pending copy blocks and terminology standardization tasks:
@@ -319,6 +340,7 @@ Based on feedback from `Ai-Industries.md`, implemented the following across ALL 
 - A4 would mainly remove loose powder; it will not dissolve many support materials.
 - The xtra ST line is generally not applicable unless the customer has a non-flammable specialty solution (not currently offered).
 - Historical option: TPM in an acid resistant tub in a P300H (kit discontinued due to lack of sales).
+- [ ] Reconfirm whether to keep this page for SEO despite low demand (02/09/26 4:55 PM)
 
 ---
 
@@ -527,6 +549,18 @@ Gun cleaning kits:
 - ✅ Removed irrelevant accessories (solid pans, mats)
 - ✅ Manual-review banner removed on both pages
 
+**Updates Applied (02/09/26 6:25 PM):**
+- ✅ **Medical Device Manufacturing:** Updated intro line to “Ultrasonic cleaning for medical devices—thorough, repeatable cleanliness.”
+- ✅ **Medical Device Manufacturing:** Updated "Perfect For" list (pilot/prototype production; surgical instruments; implant/orthopedic; precision assemblies; final cleaning).
+- ✅ **Medical Device Manufacturing:** Updated "Why" bullets (fine features/complex assemblies; validated methods; drying for production flow).
+- ✅ **Medical Device Manufacturing:** Updated Elmasonic P row to include dual frequency + variable power.
+- ✅ **Medical Device Manufacturing:** Removed Lab Clean N10 5L reference; now 2.5L / 10L / 25L only.
+- ✅ **Medical & Dental Instrument Cleaning:** Added “Safe handling of sharps” benefit.
+- ✅ **Medical & Dental Instrument Cleaning:** Updated FAQ + JSON-LD solution guidance (enzymatic vs non-enzymatic for ophthalmic).
+
+**Pending Decision:**
+- [ ] **Medical & Dental Instrument Cleaning:** Decide whether to name solution as MedClean C7 or Chem-Crest 14EZ (consistent naming across sites).
+
 **Use Cases to Add:**
 
 - ✅ Cleaning of used medical instruments before sterilization
@@ -641,6 +675,8 @@ Gun cleaning kits:
 - ✅ Clarify: Clean the parts themselves (not just tooling)
 - ✅ Update "common parts" section
 - ✅ Remove "Rust inhibitors" reference
+- ✅ Remove any Elma tec clean A4 5L references; use 25L instead (Applied 02/09/26 6:25 PM)
+- ✅ FAQ/rinse guidance: "Add rust inhibitor to rinse if needed" (Applied 02/09/26 6:25 PM)
 
 ---
 
@@ -663,6 +699,10 @@ Gun cleaning kits:
 - Optical components of lab equipment
 - Pilot scale lens and prism production
 
+**Additions Applied (02/09/26 6:25 PM):**
+- ✅ **Common Parts:** Eyeglasses, lenses, prisms, mirrors; optical mounts/housings; fiber & photonics components; precision glass parts
+- ✅ **Process Priorities:** Protect sensitive surfaces; uniform cleaning distribution; residue-free results; quiet operation
+
 **Image:**
 
 - ✅ Verified updated image in page builder (02/06/26 3:20 PM)
@@ -672,7 +712,9 @@ Gun cleaning kits:
 
 ### ✅ Semiconductor & Cleanroom
 
-- **Status:** ✅ Updated; image verified (02/06/26 3:20 PM)
+- **Status:** 🟡 Review pending (02/09/26 4:55 PM)
+- ✅ Updated cleaning solution size (A1 5L → 25L) in sandbox (02/09/26 6:25 PM)
+- [ ] Leave out/remove this section per latest feedback (confirm scope) (02/09/26 4:55 PM)
 
 **Image:**
 
@@ -685,8 +727,8 @@ Gun cleaning kits:
 
 | Priority | Pages |
 | -------- | ----- |
-| ✅ Completed | Aerospace, Automotive, Electronics, Industrial MRO, Plastics, Pharma & Biotech, Laboratory, Precision Machining, Firearms, Medical Device (Manufacturing + Instrument Cleaning), Optics, Semiconductor, JSON-LD QA pass (rendered product + sitewide schema) |
-| 🟡 Minor Updates | — |
+| ✅ Completed | Aerospace, Automotive, Electronics, Industrial MRO, Plastics, Pharma & Biotech, Laboratory, Firearms, Medical Device (Manufacturing + Instrument Cleaning), Precision Machining, Optics, JSON-LD QA pass (rendered product + sitewide schema) |
+| 🟡 Minor Updates | Semiconductor |
 | 🔴 Remove | **Additive Mfg** (manual removal) |
 ---
 
@@ -701,6 +743,7 @@ Gun cleaning kits:
 - ✅ Text and images from current Elma page (already good)
 - ✅ Benefits of Elma section (include top-of-page selling points/benefits) (02/06/26 2:20 PM)
 - ✅ Guidance for new customers (selection help)
+- [ ] Verify top-of-page selling points/benefits are present in final layout (02/09/26 4:55 PM)
 
 **Product Lines to Feature:**
 - E Plus
@@ -717,6 +760,7 @@ Gun cleaning kits:
 ## Overall Category Fixes
 
 - [ ] Benefits over features approach
+- [ ] Refresh header images where noted (need current images) (02/09/26 4:55 PM)
 
 ### Ultrasonic Cleaners
 - [ ] *To be documented*
@@ -764,6 +808,7 @@ Gun cleaning kits:
 ## Overall Sub-Category Fixes
 
 - [ ] Benefits over features approach
+- [ ] Refresh header images where noted (need current images) (02/09/26 4:55 PM)
 
 ### E Plus
 - [ ] *To be documented*
@@ -851,7 +896,7 @@ Gun cleaning kits:
 
 # Landing Page
 
-- [ ] Update images
+- [ ] Update images (02/09/26 4:55 PM)
 
 ---
 
@@ -1150,6 +1195,7 @@ Add FAQ schema markup to these pages for rich snippet potential:
 - **Generated Content Warning:** Several pages contain AI-generated content that doesn't make sense in context. Review all pages for clarity and remove meaningless phrases.
 - **Heat Claims:** All Elma product lines have heat - do not use heat as a differentiator for specific models.
 - **Accessory Alignment:** Each industry has specific accessory needs; don't show irrelevant accessories.
+- **Elma Solution Sizes (02/09/26 4:55 PM):** Elma solutions are 2.5L / 10L / 25L only. Remove any 5L references in copy (check Salesforce for stocked sizes).
 
 ---
 
