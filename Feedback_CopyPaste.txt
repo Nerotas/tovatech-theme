@@ -38,6 +38,8 @@ According to Jay, we don’t get any calls for this application any more. Should
 Aerospace
 Looks good.  You do talk about MRO, which is the maintenance side of cleaning.  One missing aspect:  Using an ultrasonic cleaner substantially reduces manual labor, which saves cost.
 
+I suggest moving the last bullet under Perfect For to the section on Ultrasonic Cleaning Benefits where it fits better.  It could be shortened to: Reduces manual labor; saves cost
+
 Honestly, I’m not familiar with much of this material so I asked ChatGPT to explain this sentence: “Because processes are spec-driven, ultrasonic cleaning also helps standardize cycle time, temperature, and chemistry so results are repeatable across batches—reducing rework and supporting inspection-ready surface preparation”.  Here’s the answer:
 
 Because aerospace processes are controlled by written specifications, ultrasonic cleaning lets them lock in exact cleaning conditions so every batch is cleaned the same way, every time — which means fewer failures and surfaces that always pass inspection.  Unlike manual or spray washing, ultrasonics makes the cycle time, temperature, chemistry, and cleaning power repeatable.  In other words, ultrasonic cleaning is aerospace compliant because it produces validated, repeatable, auditable cleaning results.
@@ -104,12 +106,23 @@ Accessories for automotive do not include solid pans and mats.  Remove those. Yo
 All Elma product lines have heat, so mentioning heat as a reason for a specific model doesn’t really make sense.
 If you plan to include both manufacturing and maintenance on this page, the intro sentence needs to be expanded.  Right now it’s written for manufacturing only: Support OEM and Tier suppliers with consistent, production-ready cleaning for injectors, valves, and precision components. A second sentence should be added about restoring used engine components to like-new condition.  See: https://www.omegasonics.com/industry-specialties/engine-valves/ for a representative description of maintenance operations.
 
+Support manufacturing, OEM, and Tier suppliers with consistent, production-ready cleaning for injectors, valves, and precision components.
+
 Perfect For
 Fuel system and injector lines
 Transmission and brake components
 Prototype and R&D labs
 Auto maintenance shops, service centers
 Remanufacturing operations
+
+Ultrasonic Cleaning Benefits
+Repeatable cycle control
+Reduced manual labor
+High throughput performance
+No toxic solvents
+Surface prep for coating
+Low rework and rejects
+
 
 Why Ultrasonic Cleaning for Automotive and Powertrain
 Automotive components often carry a mix of cutting oils, carbon deposits, and fine debris that can be difficult to remove consistently—especially in internal passages and tight tolerances. Ultrasonic cavitation helps lift contamination from complex parts with repeatable results across batches. Small engine repair shops get professional results with virtually no labor.
@@ -126,7 +139,7 @@ Shiraclean
 Large industrial parts with grease and oil. Great for manufacturing operations
 Spray bar and weir remove oil. Filtration removes particulates
 Elmasonic Xtra
-Maintenance for mid-size batches and prototype runs
+Prototype runs and maintenance for mid-size batches
 Heavy-duty tanks designed to run 8 hours/day
 Elmasonic E Plus
 Maintenance for carburetors, injectors, small parts
@@ -147,7 +160,26 @@ Yes, ultrasonic cleaning is effective for removing flux, residues, and contamina
 What solutions are recommended for PCB cleaning?
 Use a mild ultrasonic cleaning solution that will leave no residue after rinsing, such as elma tec clean A1. Never put a flammable solvent, such as IPA, directly in the tank unless it has an explosion-proof rating.
 
+I am thinking about this page. This is still a work in progress. ‘Repeatable rinse and dry’ is much more applicable to a cleaning line (which we don’t sell) than to our products. This concept is in at least 4 places on the page.  My gut feeling is that we should remove this language and replace with something else.   I’d like to ask Justin and Jay if they agree.
+
+Also, micro-mechanical parts can be cleaned in the Elmasolvex VA with solvent.  Considering adding that to the page.
+
+A missing concept is cleaning as part of a board repair process.
+
+Will try to revise this page today.
 Firearms
+
+Fast, thorough ultrasonic cleaning for firearm components—reduce fouling and downtime with the right tank, basket and chemistry.
+
+Ultrasonic Cleaning Benefits
+Fast turnaround times
+Reduced manual labor
+Safe handling for finishes
+Repeatable cleaning cycles
+Post-cleaning lubrication
+
+In my opinion, the kits should be on the page right below the table with the suggested ultrasonic systems.
+
 Suggest kits- use the kits that are on iUltrasonic.  There are no Elma kits for gun cleaning.
 Also suitable for gun clubs or individual gun owners.
 What is meant by Noise and splash control?  Do you mean that the tanks have lids?
@@ -171,6 +203,9 @@ Gun Cleaning Kits
 Complete ultrasonic gun cleaning systems with tank, basket, lubricating pan, cleaning solution, and lubricating solution—ready to use out of the box.
 Recommended Accessories: This depends on which tanks we are promoting.  There are no suitable Elma accessories for this.The only solid pans offered currently on iUltrasonic are for Crest units.  No point in pushing those unless we are suggesting Crest tanks.  None of the other accessories currently listed are relevant.  If we’re not promoting Crest, the accessories section can be removed.
 What cleaning solution should I use for gun parts?  This brings up an interesting question.  We call the solution GunClean L6 on iUltrasonic because we were trying to hide the fact that it’s L&R weapons cleaning solution (the point was to avoid having the customer shop around for a lower price for the same product).  If we are not hiding the identity of the solution, we could change the name on iUltrasonic to L&R’s name.  Right now the new page is using two different names so this won’t work.  We need to pick one and use it on both sites.  Same goes for the lubricating solution.
+What types of firearms can be cleaned with ultrasonic cleaners?
+Handguns, rifles, shotguns, and even suppressors can be safely cleaned using ultrasonic technology. Always measure your longest firearm or part to ensure it fits in the basket.
+
 Industrial & MRO
 Edit the text for suggested ultrasonic cleaners:
 Shiraclean	Large industrial parts with grease and oil	Spray bar and weir remove oil
@@ -213,7 +248,7 @@ Cleaning solution must be degassed before cleaning can proceed
 Laboratory ultrasonic systems serve three distinct purposes:
 Cleaning with ultrasonic cavitation uses cleaning solution to remove residues, films, and particulates from glassware, holders, and tools.
 Sample Preparation uses ultrasonic energy for mixing, dispersing, dissolving, deagglomerating, emulsifying, or homogenizing samples before analysis.
-Degassing removes dissolved or entrained gas from samples, solvents, or cleaning solutions. Note: Gas inhibits cavitation, therefore, before the unit can begin to clean or mix, the liquid must first be degassed.
+Degassing removes dissolved or entrained gas from samples, solvents, or cleaning solutions. Note: Gas inhibits cavitation, therefore, before the unit can begin to clean or mix, the liquid must first be degassed.  This section has a layout problem. The last two lines are outside the text box.
 In the section on Recommended systems, remove the words “for cleaning only” from the cleaning solution descriptions.  This is obvious and need not be stated.
 This would be the section to mention Elma’s broad range of accessories to support different sample types.
 
@@ -491,9 +526,10 @@ History:
 
 Blog
 Major landing pages
-Needs to be more visually appealing
-Needs CTA
-Links to relevant products
+[x] Needs to be more visually appealing
+[x] Needs CTA
+[ ] Links to relevant products
+[x] Fix broken images
 
 Product Pages
 Written as they come up. We have 200+ products.

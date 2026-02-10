@@ -1,7 +1,7 @@
 # iUltrasonic Website Guide & Feedback
 
 **Created:** February 2, 2026
-**Last Updated:** February 9, 2026
+**Last Updated:** February 10, 2026
 **Source Document:** [Google Doc](https://docs.google.com/document/d/1Wz-zRnW_DN7dgSi0_ESgI89x-bB5GLuuIHk6WrsLwjo/edit?tab=t.0#heading=h.s7kng8uo742w)
 
 > **📝 Instructions:** When adding notes to this document, always include the date and time (e.g., "02/02/26 4:30 PM").
@@ -70,6 +70,36 @@ Applied the latest Feedback_CopyPaste changes to sandbox industry pages:
 - ✅ Precision Machining: updated A4 size to 25L; updated FAQ + JSON-LD rinse guidance (add rust inhibitor if needed).
 - ✅ Optics: updated Perfect For list, Common Parts, and Process Priorities; replaced A1 5L with 25L.
 - 🟡 Semiconductor & Cleanroom: only size fix applied; full “leave out/remove section” decision still pending.
+
+### 02/10/26 10:15 AM - Feedback_CopyPaste Delta
+Captured additional feedback additions from the latest diff:
+
+- **Aerospace:** Move last "Perfect For" bullet to "Ultrasonic Cleaning Benefits" and shorten to "Reduces manual labor; saves cost."
+- **Automotive:** Add new opening sentence + add "Ultrasonic Cleaning Benefits" list; update Elmasonic Xtra row copy.
+- **Electronics:** Remove "repeatable rinse and dry" language (line-based cleaning concept); consider adding Elmasolvex VA for micro-mechanical parts; add board-repair context; confirm with Justin/Jay.
+- **Firearms:** Add new hero line + benefits list; place gun kits right below suggested systems; add FAQ for firearm types.
+- **Laboratory:** Fix layout issue where degassing lines fall outside the text box.
+- **Blog:** Marked visual improvements + CTA + broken image fixes as completed; product links still pending.
+
+### 02/10/26 11:25 AM - Electronics Applied
+Applied Electronics & PCB updates in sandbox:
+
+- ✅ Removed "repeatable rinse and dry" language.
+- ✅ Added Elmasolvex VA for micro‑mechanical parts.
+- ✅ Added board repair workflow context.
+
+### 02/10/26 11:40 AM - Firearms Applied
+Applied Firearms updates in sandbox:
+
+- ✅ Hero line updated to include tank + basket + chemistry.
+- ✅ Added "Reduced manual labor" to benefits list.
+- ✅ Gun kits confirmed directly below Suggested Ultrasonic Systems.
+- ✅ Added firearm types FAQ (handguns, rifles, shotguns, suppressors + measure longest part).
+
+### 02/10/26 11:55 AM - Laboratory Applied
+Applied Laboratory layout fix in sandbox:
+
+- ✅ Moved degassing lines into the Application 3 card so the text stays inside the box.
 
 ### 02/06/26 2:20 PM - Feedback_CopyPaste Additions
 Added new pending copy blocks and terminology standardization tasks:
@@ -362,6 +392,9 @@ Based on feedback from `Ai-Industries.md`, implemented the following across ALL 
 - ✅ Reference idea (blog post): NASA PRC-5001 mentions ultrasonic cleaning
   - https://www.nasa.gov/wp-content/uploads/2023/03/prc-5001-current.pdf
 
+**Updates Applied (02/10/26 10:45 AM):**
+- ✅ Moved the last "Perfect For" bullet into "Ultrasonic Cleaning Benefits" as: "Reduces manual labor; saves cost."
+
 ---
 
 ### ✅ Automotive & Powertrain
@@ -400,6 +433,17 @@ Based on feedback from `Ai-Industries.md`, implemented the following across ALL 
 - [x] Add "Why Ultrasonic Cleaning for Automotive and Powertrain" copy: Automotive components often carry a mix of cutting oils, carbon deposits, and fine debris that can be difficult to remove consistently—especially in internal passages and tight tolerances. Ultrasonic cavitation lifts contamination from complex parts with repeatable results across batches; small engine repair shops get professional results with minimal labor. With controlled time, temperature, and chemistry, ultrasonic cleaning supports production-ready workflows and reduces rework before assembly, coating, or inspection. Benefits to include: replaces toxic solvents with water-based biodegradable solutions; improves consistency on carburetors, injectors, valve bodies, and precision housings; reduces manual cleaning labor and variability; supports higher throughput with standardized cycle control. (Applied 02/06/26 3:05 PM)
 - [x] Add "Suggested Ultrasonic Systems" table (copy below). (Applied 02/06/26 3:05 PM)
 
+**Updates Applied (02/10/26 11:05 AM):**
+- ✅ Opening sentence updated: "Support manufacturing, OEM, and Tier suppliers with consistent, production-ready cleaning for injectors, valves, and precision components."
+- ✅ Added "Ultrasonic Cleaning Benefits" list:
+  - Repeatable cycle control
+  - Reduced manual labor
+  - High throughput performance
+  - No toxic solvents
+  - Surface prep for coating
+  - Low rework and rejects
+- ✅ Elmasonic Xtra row copy updated to: "Prototype runs and maintenance for mid-size batches."
+
 | Ultrasonic Cleaner | Best Fit | Why It Works |
 | --- | --- | --- |
 | Shiraclean | Large industrial parts with grease and oil (manufacturing) | Spray bar and weir remove oil; filtration removes particulates |
@@ -420,6 +464,11 @@ Based on feedback from `Ai-Industries.md`, implemented the following across ALL 
 **FAQ wording (preferred):**
 - ✅ "Can ultrasonic cleaning be used for PCBs?" → Include reminder to measure the largest board so it fits the tank and basket selected.
 - ✅ "What solutions are recommended for PCB cleaning?" → Recommend a mild ultrasonic solution that leaves no residue after rinsing (e.g., Elma tec clean A1). Warn: never put a flammable solvent (IPA) directly in the tank unless it has an explosion-proof rating.
+
+**Updates Applied (02/10/26 11:25 AM):**
+- ✅ Removed "repeatable rinse and dry" language (line-based cleaning concept).
+- ✅ Added Elmasolvex VA for micro‑mechanical parts (solvent cleaning).
+- ✅ Added board repair workflow context (cleaning as part of PCB repair process).
 
 ---
 
@@ -460,6 +509,12 @@ Gun cleaning kits:
 - Only kit we have sold successfully is L&R HCS 200 (lots of US competition)
 - ✅ Accessories decision completed: keep accessories section with solid pans for lubrication + compatibility note (02/06/26 3:20 PM)
 - ✅ Naming decision: Use GunClean L6 / GunLube L5 consistently (FAQ + JSON-LD updated)
+
+**Updates Applied (02/10/26 11:40 AM):**
+- ✅ Hero line updated to include "tank, basket, and chemistry."
+- ✅ Added "Reduced manual labor" to the Ultrasonic Cleaning Benefits list.
+- ✅ Gun kits are placed directly below the Suggested Ultrasonic Systems table.
+- ✅ FAQ added: firearm types + measure longest part guidance.
 
 ---
 
@@ -515,6 +570,7 @@ Gun cleaning kits:
   - Samples may require degassing before analysis (e.g., carbonated liquids)
   - HPLC solvents must be degassed before use
   - Cleaning solution must be degassed before cleaning can proceed
+- ✅ Fix layout issue: degassing text spills outside the text box (last two lines) (Applied 02/10/26 10:30 AM)
 
 **Products to Add:**
 
@@ -727,7 +783,7 @@ Gun cleaning kits:
 
 | Priority | Pages |
 | -------- | ----- |
-| ✅ Completed | Aerospace, Automotive, Electronics, Industrial MRO, Plastics, Pharma & Biotech, Laboratory, Firearms, Medical Device (Manufacturing + Instrument Cleaning), Precision Machining, Optics, JSON-LD QA pass (rendered product + sitewide schema) |
+| ✅ Completed | Aerospace, Automotive, Electronics, Firearms, Industrial MRO, Laboratory, Plastics, Pharma & Biotech, Medical Device (Manufacturing + Instrument Cleaning), Precision Machining, Optics, JSON-LD QA pass (rendered product + sitewide schema) |
 | 🟡 Minor Updates | Semiconductor |
 | 🔴 Remove | **Additive Mfg** (manual removal) |
 ---
@@ -910,10 +966,10 @@ Gun cleaning kits:
 
 ### Blog
 - [ ] Build major blog landing pages (02/06/26 2:20 PM)
-- [ ] Improve visual appeal of blog landing pages/templates (02/06/26 2:20 PM)
-- [ ] Add CTA blocks on blog pages (02/06/26 2:20 PM)
+- [x] Improve visual appeal of blog landing pages/templates (02/10/26 10:15 AM)
+- [x] Add CTA blocks on blog pages (02/10/26 10:15 AM)
 - [ ] Add links to relevant products from blog pages (02/06/26 2:20 PM)
-- [ ] Fix broken images in blog content/templates (02/06/26 2:20 PM)
+- [x] Fix broken images in blog content/templates (02/10/26 10:15 AM)
 - Source of truth: `sandbox-for-page-builder/blogs` (tracked in git)
 - Generate latest HTML: `node tovatech-theme/scripts/blogs/prepare-blog-import.js --no-copy`
 - Migration outputs: `gitignorethis/blogs/migration` (content-pages.json + manifest)
