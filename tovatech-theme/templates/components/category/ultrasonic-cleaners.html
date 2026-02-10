@@ -1,202 +1,468 @@
 <style>
-/* Hero Banner */
-.uc-hero-banner {
-	display: flex;
-	align-items: center;
-	justify-content: space-between;
-	gap: 2rem;
-	background: linear-gradient(135deg, #0b4d7a 0%, #1a365d 100%);
-	padding: 3rem 2.5rem;
-	border-radius: 16px;
-	margin: 1.5rem 0 2.5rem;
-	min-height: 320px;
-	box-shadow: 0 8px 32px rgba(11, 77, 122, 0.25);
-}
-.uc-hero-content {
-	flex: 1;
-	max-width: 560px;
-}
-.uc-hero-banner h1 {
-	color: #fff;
-	font-size: 2.4rem;
-	margin: 0 0 1rem;
-	line-height: 1.2;
-}
-.uc-hero-banner p {
-	color: rgba(255, 255, 255, 0.92);
-	font-size: 1.1rem;
-	line-height: 1.6;
-	margin: 0 0 1.5rem;
-}
-.uc-hero-cta {
-	display: flex;
-	gap: 0.75rem;
-	flex-wrap: wrap;
-}
-.uc-hero-btn {
-	display: inline-block;
-	background: #fff;
-	color: #0b4d7a;
-	font-weight: 600;
-	padding: 0.85rem 1.5rem;
-	border-radius: 999px;
-	text-decoration: none;
-	font-size: 0.95rem;
-	transition: background 0.2s, transform 0.2s, box-shadow 0.2s;
-	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
-}
-.uc-hero-btn:hover {
-	background: #f0f7ff;
-	transform: translateY(-2px);
-	box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
-}
-.uc-hero-btn.secondary {
-	background: transparent;
-	color: #fff;
-	border: 2px solid rgba(255, 255, 255, 0.7);
-}
-.uc-hero-btn.secondary:hover {
-	background: rgba(255, 255, 255, 0.1);
-	border-color: #fff;
-}
-.uc-hero-image {
-	flex-shrink: 0;
-}
-.uc-hero-image img {
-	max-width: 380px;
-	height: auto;
-	border-radius: 12px;
-	box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
-}
-@media (max-width: 900px) {
+	/* Hero Banner */
 	.uc-hero-banner {
-		flex-direction: column;
-		text-align: center;
-		padding: 2rem 1.5rem;
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		gap: 2rem;
+		background: linear-gradient(135deg, #0b4d7a 0%, #1a365d 100%);
+		padding: 3rem 2.5rem;
+		border-radius: 16px;
+		margin: 1.5rem 0 2.5rem;
+		min-height: 320px;
+		box-shadow: 0 8px 32px rgba(11, 77, 122, 0.25);
 	}
-	.uc-hero-content { max-width: 100%; }
-	.uc-hero-cta { justify-content: center; }
-	.uc-hero-image img { max-width: 100%; }
-}
-@media (max-width: 480px) {
-	.uc-hero-banner h1 { font-size: 1.8rem; }
-	.uc-hero-banner p { font-size: 1rem; }
-	.uc-hero-btn { width: 100%; text-align: center; }
-}
 
-.uc-hero { margin: 2rem 0; text-align: center; }
-.uc-hero h2 { margin-bottom: 0.5rem; }
-.uc-hero ul { list-style: disc; margin: 1rem auto; padding-left: 1.5rem; max-width: 720px; text-align: left; }
-.uc-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; margin: 2rem 0; }
-.uc-tile { padding: 1.25rem; border: 1px solid #e2e2e2; border-radius: 8px; background: #fafafa; text-align: left; text-decoration: none; color: inherit; }
-.uc-tile h3 { margin: 0 0 0.5rem; }
-.uc-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; }
-.uc-card { border: 1px solid #e2e2e2; border-radius: 8px; overflow: hidden; text-decoration: none; color: inherit; background: #fff; display: flex; flex-direction: column; height: 100%; }
-.uc-card img { width: 100%; height: auto; object-fit: cover; }
-.uc-card-thumb { height: 120px; background: linear-gradient(135deg, #f1f5f9, #e4ecf5); color: #0b4d7a; display: flex; align-items: center; justify-content: center; font-weight: 700; letter-spacing: 0.02em; text-transform: uppercase; font-size: 0.9rem; }
-.uc-card-body { padding: 1rem; display: flex; flex-direction: column; gap: 0.5rem; }
-.uc-resources { margin: 3rem 0; }
-.uc-resources ul { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 0.75rem; }
-.uc-resources li { border: 1px solid #e2e2e2; border-radius: 8px; padding: 0.75rem 1rem; background: #fafafa; }
-.uc-feature-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; margin: 2rem 0; }
-.uc-feature-card { border: 1px solid #e2e2e2; border-radius: 8px; padding: 1rem 1.25rem; background: #fff; display: flex; flex-direction: column; gap: 0.35rem; }
-.uc-feature-card h4 { margin: 0; }
-.uc-feature-card h5 { margin: 0; font-size: 0.95rem; color: #0b4d7a; }
-.uc-feature-card ul { margin: 0.35rem 0 0; padding-left: 1.1rem; }
-.uc-uses { margin: 2.5rem 0; }
-.uc-uses h3 { margin-bottom: 0.75rem; }
-.uc-uses .uc-card img { height: 160px; object-fit: cover; }
-.uc-uses .uc-grid p { margin: 0; }
-.uc-faq { margin: 2.5rem 0; }
-.uc-faq details { border: 1px solid #e2e2e2; border-radius: 8px; padding: 0.75rem 1rem; background: #fafafa; }
-.uc-faq summary { font-weight: 600; cursor: pointer; }
-.uc-faq p { margin: 0.5rem 0 0; }
-.uc-faq-note { margin: 0 0 0.75rem; color: #555; font-size: 0.95rem; }
-.uc-cta { margin: 3rem 0; padding: 1.5rem; border: 1px solid #e2e2e2; border-radius: 10px; background: linear-gradient(135deg, #f7fbff, #eef3f9); text-align: center; }
-.uc-cta h3 { margin: 0 0 0.35rem; }
-.uc-cta p { margin: 0 0 1rem; }
-.uc-cta .uc-cta-button { display: inline-flex; align-items: center; justify-content: center; gap: 0.35rem; padding: 0.75rem 1.25rem; border-radius: 999px; background: #0b4d7a; color: #fff; text-decoration: none; font-weight: 700; border: 1px solid #08385b; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12); }
-.uc-cta .uc-cta-button:hover { background: #095f94; border-color: #095f94; }
-@media (max-width: 640px) { .uc-hero ul { padding-left: 1rem; } }
-.acc-section { margin: 2.5rem 0; }
-.acc-section h2 { font-size: 1.8rem; margin: 0 0 1rem; color: #1a365d; text-align: center; }
-.acc-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; }
-.acc-card { background: #f8f9fb; border: 1px solid #e3e8ef; border-radius: 8px; padding: 1.25rem; box-shadow: 0 4px 10px rgba(0, 0, 0, 0.04); }
-.acc-card h3 { margin: 0 0 0.5rem; font-size: 1.05rem; color: #1a365d; }
-.acc-card p { margin: 0; line-height: 1.55; color: #425466; font-size: 0.95rem; }
-.acc-faq { margin-top: 2rem; }
-.bt-hero {
-	display: flex;
-	align-items: center;
-	justify-content: space-between;
-	background: url('https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/Elmasonic_Select_Hero_v1.jpg') center/cover no-repeat;
-	padding: 3rem 2rem;
-	border-radius: 18px;
-	margin: 2.5rem 0 2rem;
-	min-height: 340px;
-	box-shadow: 0 4px 24px rgba(0,0,0,0.10);
-}
-.bt-hero > div {
-	max-width: 540px;
-	color: #fff;
-	background: rgba(0,0,0,0.38);
-	padding: 2rem 2.5rem 2rem 2rem;
-	border-radius: 12px;
-	box-shadow: 0 2px 8px rgba(0,0,0,0.10);
-}
-.bt-hero h1 {
-	color: #fff;
-	font-size: 2.2rem;
-	margin-bottom: 0.7rem;
-}
-.bt-hero p {
-	color: #fff;
-	font-size: 1.15rem;
-	margin-bottom: 1.5rem;
-}
-.bt-cta-row {
-	display: flex;
-	gap: 1rem;
-	flex-wrap: wrap;
-}
-.bt-btn {
-	display: inline-block;
-	background: #0b4d7a;
-	color: #fff;
-	font-weight: 600;
-	padding: 0.75rem 1.5rem;
-	border-radius: 999px;
-	text-decoration: none;
-	font-size: 1rem;
-	transition: background 0.2s, color 0.2s;
-	border: none;
-	box-shadow: 0 2px 8px rgba(0,0,0,0.10);
-}
-.bt-btn.secondary {
-	background: #fff;
-	color: #0b4d7a;
-	border: 2px solid #0b4d7a;
-}
-.bt-btn:hover {
-	background: #095f94;
-	color: #fff;
-}
-.bt-btn.secondary:hover {
-	background: #eaf3fa;
-	color: #0b4d7a;
-}
-.bt-hero img {
-	max-width: 160px;
-	height: auto;
-	margin-left: 2.5rem;
-	border-radius: 12px;
-	background: #fff;
-	box-shadow: 0 2px 8px rgba(0,0,0,0.10);
-}
-@media (max-width: 900px) {
-	.bt-hero { flex-direction: column; align-items: flex-start; }
-	.bt-hero img { margin: 2rem 0 0 0; }
-}
+	.uc-hero-content {
+		flex: 1;
+		max-width: 560px;
+	}
+
+	.uc-hero-banner h1 {
+		color: #fff;
+		font-size: 2.4rem;
+		margin: 0 0 1rem;
+		line-height: 1.2;
+	}
+
+	.uc-hero-banner p {
+		color: rgba(255, 255, 255, 0.92);
+		font-size: 1.1rem;
+		line-height: 1.6;
+		margin: 0 0 1.5rem;
+	}
+
+	.uc-hero-cta {
+		display: flex;
+		gap: 0.75rem;
+		flex-wrap: wrap;
+	}
+
+	.uc-hero-btn {
+		display: inline-block;
+		background: #fff;
+		color: #0b4d7a;
+		font-weight: 600;
+		padding: 0.85rem 1.5rem;
+		border-radius: 999px;
+		text-decoration: none;
+		font-size: 0.95rem;
+		transition: background 0.2s, transform 0.2s, box-shadow 0.2s;
+		box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+	}
+
+	.uc-hero-btn:hover {
+		background: #f0f7ff;
+		transform: translateY(-2px);
+		box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+	}
+
+	.uc-hero-btn.secondary {
+		background: transparent;
+		color: #fff;
+		border: 2px solid rgba(255, 255, 255, 0.7);
+	}
+
+	.uc-hero-btn.secondary:hover {
+		background: rgba(255, 255, 255, 0.1);
+		border-color: #fff;
+	}
+
+	.uc-hero-image {
+		flex-shrink: 0;
+	}
+
+	.uc-hero-image img {
+		max-width: 380px;
+		height: auto;
+		border-radius: 12px;
+		box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+	}
+
+	@media (max-width: 900px) {
+		.uc-hero-banner {
+			flex-direction: column;
+			text-align: center;
+			padding: 2rem 1.5rem;
+		}
+
+		.uc-hero-content {
+			max-width: 100%;
+		}
+
+		.uc-hero-cta {
+			justify-content: center;
+		}
+
+		.uc-hero-image img {
+			max-width: 100%;
+		}
+	}
+
+	@media (max-width: 480px) {
+		.uc-hero-banner h1 {
+			font-size: 1.8rem;
+		}
+
+		.uc-hero-banner p {
+			font-size: 1rem;
+		}
+
+		.uc-hero-btn {
+			width: 100%;
+			text-align: center;
+		}
+	}
+
+	.uc-hero {
+		margin: 2rem 0;
+		text-align: center;
+	}
+
+	.uc-hero h2 {
+		margin-bottom: 0.5rem;
+	}
+
+	.uc-hero ul {
+		list-style: disc;
+		margin: 1rem auto;
+		padding-left: 1.5rem;
+		max-width: 720px;
+		text-align: left;
+	}
+
+	.uc-tiles {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+		gap: 1rem;
+		margin: 2rem 0;
+	}
+
+	.uc-tile {
+		padding: 1.25rem;
+		border: 1px solid #e2e2e2;
+		border-radius: 8px;
+		background: #fafafa;
+		text-align: left;
+		text-decoration: none;
+		color: inherit;
+	}
+
+	.uc-tile h3 {
+		margin: 0 0 0.5rem;
+	}
+
+	.uc-grid {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+		gap: 1rem;
+	}
+
+	.uc-card {
+		border: 1px solid #e2e2e2;
+		border-radius: 8px;
+		overflow: hidden;
+		text-decoration: none;
+		color: inherit;
+		background: #fff;
+		display: flex;
+		flex-direction: column;
+		height: 100%;
+	}
+
+	.uc-card img {
+		width: 100%;
+		height: auto;
+		object-fit: cover;
+	}
+
+	.uc-card-thumb {
+		height: 120px;
+		background: linear-gradient(135deg, #f1f5f9, #e4ecf5);
+		color: #0b4d7a;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		font-weight: 700;
+		letter-spacing: 0.02em;
+		text-transform: uppercase;
+		font-size: 0.9rem;
+	}
+
+	.uc-card-body {
+		padding: 1rem;
+		display: flex;
+		flex-direction: column;
+		gap: 0.5rem;
+	}
+
+	.uc-resources {
+		margin: 3rem 0;
+	}
+
+	.uc-resources ul {
+		list-style: none;
+		padding: 0;
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+		gap: 0.75rem;
+	}
+
+	.uc-resources li {
+		border: 1px solid #e2e2e2;
+		border-radius: 8px;
+		padding: 0.75rem 1rem;
+		background: #fafafa;
+	}
+
+	.uc-feature-grid {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+		gap: 1rem;
+		margin: 2rem 0;
+	}
+
+	.uc-feature-card {
+		border: 1px solid #e2e2e2;
+		border-radius: 8px;
+		padding: 1rem 1.25rem;
+		background: #fff;
+		display: flex;
+		flex-direction: column;
+		gap: 0.35rem;
+	}
+
+	.uc-feature-card h4 {
+		margin: 0;
+	}
+
+	.uc-feature-card h5 {
+		margin: 0;
+		font-size: 0.95rem;
+		color: #0b4d7a;
+	}
+
+	.uc-feature-card ul {
+		margin: 0.35rem 0 0;
+		padding-left: 1.1rem;
+	}
+
+	.uc-uses {
+		margin: 2.5rem 0;
+	}
+
+	.uc-uses h3 {
+		margin-bottom: 0.75rem;
+	}
+
+	.uc-uses .uc-card img {
+		height: 160px;
+		object-fit: cover;
+	}
+
+	.uc-uses .uc-grid p {
+		margin: 0;
+	}
+
+	.uc-faq {
+		margin: 2.5rem 0;
+	}
+
+	.uc-faq details {
+		border: 1px solid #e2e2e2;
+		border-radius: 8px;
+		padding: 0.75rem 1rem;
+		background: #fafafa;
+	}
+
+	.uc-faq summary {
+		font-weight: 600;
+		cursor: pointer;
+	}
+
+	.uc-faq p {
+		margin: 0.5rem 0 0;
+	}
+
+	.uc-faq-note {
+		margin: 0 0 0.75rem;
+		color: #555;
+		font-size: 0.95rem;
+	}
+
+	.uc-cta {
+		margin: 3rem 0;
+		padding: 1.5rem;
+		border: 1px solid #e2e2e2;
+		border-radius: 10px;
+		background: linear-gradient(135deg, #f7fbff, #eef3f9);
+		text-align: center;
+	}
+
+	.uc-cta h3 {
+		margin: 0 0 0.35rem;
+	}
+
+	.uc-cta p {
+		margin: 0 0 1rem;
+	}
+
+	.uc-cta .uc-cta-button {
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		gap: 0.35rem;
+		padding: 0.75rem 1.25rem;
+		border-radius: 999px;
+		background: #0b4d7a;
+		color: #fff;
+		text-decoration: none;
+		font-weight: 700;
+		border: 1px solid #08385b;
+		box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+	}
+
+	.uc-cta .uc-cta-button:hover {
+		background: #095f94;
+		border-color: #095f94;
+	}
+
+	@media (max-width: 640px) {
+		.uc-hero ul {
+			padding-left: 1rem;
+		}
+	}
+
+	.acc-section {
+		margin: 2.5rem 0;
+	}
+
+	.acc-section h2 {
+		font-size: 1.8rem;
+		margin: 0 0 1rem;
+		color: #1a365d;
+		text-align: center;
+	}
+
+	.acc-grid {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+		gap: 1rem;
+	}
+
+	.acc-card {
+		background: #f8f9fb;
+		border: 1px solid #e3e8ef;
+		border-radius: 8px;
+		padding: 1.25rem;
+		box-shadow: 0 4px 10px rgba(0, 0, 0, 0.04);
+	}
+
+	.acc-card h3 {
+		margin: 0 0 0.5rem;
+		font-size: 1.05rem;
+		color: #1a365d;
+	}
+
+	.acc-card p {
+		margin: 0;
+		line-height: 1.55;
+		color: #425466;
+		font-size: 0.95rem;
+	}
+
+	.acc-faq {
+		margin-top: 2rem;
+	}
+
+	.bt-hero {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		background: url('https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/Elmasonic_Select_Hero_v1.jpg') center/cover no-repeat;
+		padding: 3rem 2rem;
+		border-radius: 18px;
+		margin: 2.5rem 0 2rem;
+		min-height: 340px;
+		box-shadow: 0 4px 24px rgba(0, 0, 0, 0.10);
+	}
+
+	.bt-hero>div {
+		max-width: 540px;
+		color: #fff;
+		background: rgba(0, 0, 0, 0.38);
+		padding: 2rem 2.5rem 2rem 2rem;
+		border-radius: 12px;
+		box-shadow: 0 2px 8px rgba(0, 0, 0, 0.10);
+	}
+
+	.bt-hero h1 {
+		color: #fff;
+		font-size: 2.2rem;
+		margin-bottom: 0.7rem;
+	}
+
+	.bt-hero p {
+		color: #fff;
+		font-size: 1.15rem;
+		margin-bottom: 1.5rem;
+	}
+
+	.bt-cta-row {
+		display: flex;
+		gap: 1rem;
+		flex-wrap: wrap;
+	}
+
+	.bt-btn {
+		display: inline-block;
+		background: #0b4d7a;
+		color: #fff;
+		font-weight: 600;
+		padding: 0.75rem 1.5rem;
+		border-radius: 999px;
+		text-decoration: none;
+		font-size: 1rem;
+		transition: background 0.2s, color 0.2s;
+		border: none;
+		box-shadow: 0 2px 8px rgba(0, 0, 0, 0.10);
+	}
+
+	.bt-btn.secondary {
+		background: #fff;
+		color: #0b4d7a;
+		border: 2px solid #0b4d7a;
+	}
+
+	.bt-btn:hover {
+		background: #095f94;
+		color: #fff;
+	}
+
+	.bt-btn.secondary:hover {
+		background: #eaf3fa;
+		color: #0b4d7a;
+	}
+
+	.bt-hero img {
+		max-width: 160px;
+		height: auto;
+		margin-left: 2.5rem;
+		border-radius: 12px;
+		background: #fff;
+		box-shadow: 0 2px 8px rgba(0, 0, 0, 0.10);
+	}
+
+	@media (max-width: 900px) {
+		.bt-hero {
+			flex-direction: column;
+			align-items: flex-start;
+		}
+
+		.bt-hero img {
+			margin: 2rem 0 0 0;
+		}
+	}
 </style>
 
 <section class="uc-tiles">
@@ -217,7 +483,8 @@
 	<h3>Benchtop Lineup</h3>
 	<div class="uc-grid">
 		<a class="uc-card" href="/ultrasonic-cleaners/elmasonic-e-plus/">
-			<img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/elmasonic-easyplus-group-front.jpg?t=1765903219" alt="Elmasonic E Plus" loading="lazy">
+			<img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/elmasonic-easyplus-group-front.jpg?t=1765903219"
+				alt="Elmasonic E Plus" loading="lazy">
 			<div class="uc-card-body">
 				<h4>Elmasonic E Plus</h4>
 				<p>Dynamic and Eco modes for routine cleaning and mixing; nine tank sizes up to 7.5 gal.</p>
@@ -229,7 +496,8 @@
 			</div>
 		</a>
 		<a class="uc-card" href="/ultrasonic-cleaners/elmasonic-select/">
-			<img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/header-elma-select-with-unit.jpg?t=1765903698" alt="Elmasonic Select" loading="lazy">
+			<img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/header-elma-select-with-unit.jpg?t=1765903698"
+				alt="Elmasonic Select" loading="lazy">
 			<div class="uc-card-body">
 				<h4>Elmasonic Select</h4>
 				<p>Programmable cleaning with five modes, long timers, and heat.</p>
@@ -242,7 +510,8 @@
 		</a>
 
 		<a class="uc-card" href="/ultrasonic-cleaners/elmasonic-p/">
-			<img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/p30-se-lid-off.jpg?t=1765398382" alt="Elmasonic P" loading="lazy">
+			<img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/p30-se-lid-off.jpg?t=1765398382"
+				alt="Elmasonic P" loading="lazy">
 			<div class="uc-card-body">
 				<h4>Elmasonic P</h4>
 				<p>Dual frequency and variable power for demanding lab/service work.</p>
@@ -260,17 +529,20 @@
 	<h3>Industrial Lineup</h3>
 	<div class="uc-grid">
 		<a class="uc-card" href="/ultrasonic-cleaners/elmasonic-xtra-tt/">
-			<img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/img-elma-xtra-tt-group-v1-1.jpeg?t=1765903697" alt="Elmasonic Xtra TT" loading="lazy">
+			<img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/img-elma-xtra-tt-group-v1-1.jpeg?t=1765903697"
+				alt="Elmasonic Xtra TT" loading="lazy">
 			<div class="uc-card-body">
 				<h4>Elmasonic Xtra TT</h4>
 				<p>Benchtop industrial power with Sweep and Dynamic modes; built for 8-hour production duty.</p>
 			</div>
 		</a>
 		<a class="uc-card" href="/ultrasonic-cleaners/elmasonic-xtra-st/">
-			<img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/header-elma-xtra-st-v3.jpg?t=1765903696" alt="Elmasonic Xtra ST" loading="lazy">
+			<img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/header-elma-xtra-st-v3.jpg?t=1765903696"
+				alt="Elmasonic Xtra ST" loading="lazy">
 			<div class="uc-card-body">
 				<h4>Elmasonic Xtra ST</h4>
-				<p>Dual-frequency floor units (25/45 kHz) with Sweep, Pulse, and Dynamic for coarse and fine cleaning.</p>
+				<p>Dual-frequency floor units (25/45 kHz) with Sweep, Pulse, and Dynamic for coarse and fine cleaning.
+				</p>
 			</div>
 		</a>
 	</div>
@@ -279,9 +551,12 @@
 <section class="uc-resources">
 	<h3>Helpful Resources</h3>
 	<ul>
-		<li><a href="https://tovatech.com/blog/27774/ultrasonic-cleaner-blogs/ultrasonic-cleaner-machine-10-selection-tips" target="_blank" rel="noopener">Specifying an Ultrasonic Cleaner</a></li>
-		<li><a href="https://tovatech.com/blog/25879/ultrasonic-cleaner-blogs/selecting-ultrasonic-cleaning-solutions" target="_blank" rel="noopener">Ultrasonic Cleaning Solutions</a></li>
-		<li><a href="https://tovatech.com/ultrasonic-cleaners/faqs" target="_blank" rel="noopener">Ultrasonic Cleaner FAQs</a></li>
+		<li><a href="https://tovatech.com/blog/27774/ultrasonic-cleaner-blogs/ultrasonic-cleaner-machine-10-selection-tips"
+				target="_blank" rel="noopener">Specifying an Ultrasonic Cleaner</a></li>
+		<li><a href="https://tovatech.com/blog/25879/ultrasonic-cleaner-blogs/selecting-ultrasonic-cleaning-solutions"
+				target="_blank" rel="noopener">Ultrasonic Cleaning Solutions</a></li>
+		<li><a href="https://tovatech.com/ultrasonic-cleaners/faqs" target="_blank" rel="noopener">Ultrasonic Cleaner
+				FAQs</a></li>
 	</ul>
 </section>
 
@@ -289,94 +564,99 @@
 	<h3>Industries We Serve</h3>
 	<div class="uc-grid">
 		<a class="uc-card" href="/additive-manufacturing/">
-			<img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/3d-printed-engine-prototype.jpg" alt="3D printed engine prototype" loading="lazy">
+			<img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/3d-printed-engine-prototype.jpg"
+				alt="3D printed engine prototype" loading="lazy">
 			<div class="uc-card-body">
 				<h4>Additive Manufacturing</h4>
 				<p>Resin removal and post-process cleanup.</p>
 			</div>
 		</a>
 		<a class="uc-card" href="/aerospace/">
-			<img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/aerospace-parts-clean-bench-.jpg" alt="Aerospace parts on clean bench" loading="lazy">
+			<img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/aerospace-parts-clean-bench-.jpg"
+				alt="Aerospace parts on clean bench" loading="lazy">
 			<div class="uc-card-body">
 				<h4>Aerospace</h4>
 				<p>Precision parts and tight-tolerance cleaning.</p>
 			</div>
 		</a>
 		<a class="uc-card" href="/automotive-industry/">
-			<img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/automotive-clean-carburetor.png" alt="Clean automotive carburetor" loading="lazy">
+			<img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/automotive-clean-carburetor.png"
+				alt="Clean automotive carburetor" loading="lazy">
 			<div class="uc-card-body">
 				<h4>Automotive</h4>
 				<p>Injectors, valves, DPF/EGR components.</p>
 			</div>
 		</a>
 		<a class="uc-card" href="/electronics-industry/">
-			<img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/pcb-cleanroom-02.jpg" alt="PCB in cleanroom environment" loading="lazy">
+			<img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/pcb-cleanroom-02.jpg"
+				alt="PCB in cleanroom environment" loading="lazy">
 			<div class="uc-card-body">
 				<h4>Electronics</h4>
 				<p>Flux removal and delicate assemblies.</p>
 			</div>
 		</a>
 		<a class="uc-card" href="/firearms-industry/">
-			<img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/gun-parts-cleaning.png" alt="Firearm parts ready for cleaning" loading="lazy">
+			<img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/gun-parts-cleaning.png"
+				alt="Firearm parts ready for cleaning" loading="lazy">
 			<div class="uc-card-body">
 				<h4>Firearms</h4>
 				<p>Firearm maintenance and parts prep.</p>
 			</div>
 		</a>
 		<a class="uc-card" href="/industrial-mro/">
-			<img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/industrial-mro-temp.png" alt="Industrial ultrasonic cleaning system" loading="lazy">
+			<img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/industrial-mro-temp.png"
+				alt="Industrial ultrasonic cleaning system" loading="lazy">
 			<div class="uc-card-body">
 				<h4>Industrial &amp; MRO</h4>
 				<p>Process prep, part rework, surface prep.</p>
 			</div>
 		</a>
 		<a class="uc-card" href="/laboratory-industry/">
-			<img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/sample-preparation-laboratory.jpg" alt="Laboratory sample preparation workspace" loading="lazy">
+			<img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/sample-preparation-laboratory.jpg"
+				alt="Laboratory sample preparation workspace" loading="lazy">
 			<div class="uc-card-body">
 				<h4>Laboratory</h4>
 				<p>Sample prep, precision glassware, degassing.</p>
 			</div>
 		</a>
 		<a class="uc-card" href="/medical-device-manufacturing-industry/">
-			<img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/medical-equip-manufactoring.png" alt="Medical device production" loading="lazy">
+			<img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/medical-equip-manufactoring.png"
+				alt="Medical device production" loading="lazy">
 			<div class="uc-card-body">
 				<h4>Medical Device Manufacturing</h4>
 				<p>Instruments, implants, validation-ready workflows.</p>
 			</div>
 		</a>
 		<a class="uc-card" href="/pharmaceutical-and-biotech/">
-			<img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/header-pharmaceutical-production.jpg" alt="Pharmaceutical production environment" loading="lazy">
+			<img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/header-pharmaceutical-production.jpg"
+				alt="Pharmaceutical production environment" loading="lazy">
 			<div class="uc-card-body">
 				<h4>Pharmaceutical and Biotech</h4>
 				<p>Clean-in-process parts and fixtures.</p>
 			</div>
 		</a>
 		<a class="uc-card" href="/plastics-injection-molding-industry/">
-			<img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/injection-molds-require-careful-cleaning.jpg" alt="Injection mold tooling components" loading="lazy">
+			<img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/injection-molds-require-careful-cleaning.jpg"
+				alt="Injection mold tooling components" loading="lazy">
 			<div class="uc-card-body">
 				<h4>Plastics Injection Molding</h4>
 				<p>Molds, tooling, and surface preparation.</p>
 			</div>
 		</a>
 		<a class="uc-card" href="/precision-machining-and-tooling/">
-			<img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/create-an-image-of-a-metal-worker-using-a-ultrasonic-cleaning-machine-in-a-shop.jpg" alt="Metal worker using ultrasonic cleaning machine" loading="lazy">
+			<img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/create-an-image-of-a-metal-worker-using-a-ultrasonic-cleaning-machine-in-a-shop.jpg"
+				alt="Metal worker using ultrasonic cleaning machine" loading="lazy">
 			<div class="uc-card-body">
 				<h4>Precision Machining and Tooling</h4>
 				<p>CNC parts, molds, dies, fixtures.</p>
 			</div>
 		</a>
 		<a class="uc-card" href="/optics-industry/">
-			<img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/optics-hero.png" alt="Optics and photonics cleaning" loading="lazy">
+			<img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/optics-hero.png"
+				alt="Optics and photonics cleaning" loading="lazy">
 			<div class="uc-card-body">
 				<h4>Optics</h4>
 				<p>Lens assemblies, coatings, scratch-free cleaning.</p>
-			</div>
-		</a>
-		<a class="uc-card" href="/semiconductor-and-cleanroom/">
-			<img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/semiconductor-cleanroom.png" alt="Semiconductor cleanroom environment" loading="lazy">
-			<div class="uc-card-body">
-				<h4>Semiconductor and Cleanroom</h4>
-				<p>Contamination control and ultra-clean parts.</p>
 			</div>
 		</a>
 	</div>
@@ -387,51 +667,66 @@
 	<div class="acc-grid">
 		<div class="acc-card">
 			<h3>How do ultrasonic cleaners work and what is cavitation?</h3>
-			<p>Transducers vibrate the tank to create high-frequency pressure waves. These form and collapse microscopic bubbles (cavitation) that scrub surfaces, including crevices, without abrasion.</p>
+			<p>Transducers vibrate the tank to create high-frequency pressure waves. These form and collapse microscopic
+				bubbles (cavitation) that scrub surfaces, including crevices, without abrasion.</p>
 		</div>
 		<div class="acc-card">
 			<h3>What size tank do I need?</h3>
-			<p>Match internal dimensions to the largest part and its basket; allow clearance for solution fill level and avoid resting parts on the tank bottom.</p>
+			<p>Match internal dimensions to the largest part and its basket; allow clearance for solution fill level and
+				avoid resting parts on the tank bottom.</p>
 		</div>
 		<div class="acc-card">
 			<h3>What frequency should I use?</h3>
-			<p>Lower frequencies (25-37 kHz) suit heavy soils and rugged parts; higher frequencies (45-80 kHz) suit delicate items or fine features.</p>
+			<p>Lower frequencies (25-37 kHz) suit heavy soils and rugged parts; higher frequencies (45-80 kHz) suit
+				delicate items or fine features.</p>
 		</div>
 		<div class="acc-card">
 			<h3>What is Sweep, Pulse, Dynamic, and Eco mode?</h3>
-			<p>Sweep evens out energy for uniform results; Pulse adds bursts for stubborn soils; Dynamic boosts power for throughput; Eco lowers power to reduce noise and energy use.</p>
+			<p>Sweep evens out energy for uniform results; Pulse adds bursts for stubborn soils; Dynamic boosts power
+				for throughput; Eco lowers power to reduce noise and energy use.</p>
 		</div>
 		<div class="acc-card">
 			<h3>What liquids can I put in the tank?</h3>
-			<p>Use water with purpose-formulated ultrasonic solutions for the soil and material. <strong>For flammable solvents, only use an <a href="/cleaning-with-flammable-solvents/" target="_blank" rel="noopener">explosion proof ultrasonic cleaner</a></strong> rated for hazardous materials.</p>
+			<p>Use water with purpose-formulated ultrasonic solutions for the soil and material. <strong>For flammable
+					solvents, only use an <a href="/cleaning-with-flammable-solvents/" target="_blank"
+						rel="noopener">explosion proof ultrasonic cleaner</a></strong> rated for hazardous materials.
+			</p>
 		</div>
 		<div class="acc-card">
 			<h3>Do you offer explosion proof ultrasonic cleaners?</h3>
-			<p>Yes! We offer <a href="/cleaning-with-flammable-solvents/" target="_blank" rel="noopener">explosion proof ultrasonic cleaners</a> designed for safe use with flammable solvents and hazardous environments. <a href="/cleaning-with-flammable-solvents/" target="_blank" rel="noopener">Learn more here</a>.</p>
+			<p>Yes! We offer <a href="/cleaning-with-flammable-solvents/" target="_blank" rel="noopener">explosion proof
+					ultrasonic cleaners</a> designed for safe use with flammable solvents and hazardous environments. <a
+					href="/cleaning-with-flammable-solvents/" target="_blank" rel="noopener">Learn more here</a>.</p>
 		</div>
 		<div class="acc-card">
 			<h3>Can I put dishwashing liquid in the tank?</h3>
-			<p>No, this is not recommended. Use only approved ultrasonic chemistries or tank-safe cleaning solutions.</p>
+			<p>No, this is not recommended. Use only approved ultrasonic chemistries or tank-safe cleaning solutions.
+			</p>
 		</div>
 		<div class="acc-card">
 			<h3>What temperature should I use?</h3>
-			<p>Follow the chemistry guidance; many detergents work best around 40-60°C. Heat speeds cleaning but confirm compatibility for sensitive parts.</p>
+			<p>Follow the chemistry guidance; many detergents work best around 40-60°C. Heat speeds cleaning but confirm
+				compatibility for sensitive parts.</p>
 		</div>
 		<div class="acc-card">
 			<h3>How long should I clean my parts?</h3>
-			<p>Typical cycles run a few to 20 minutes depending on soil load, chemistry, and frequency. Validate on your parts and record the winning recipe.</p>
+			<p>Typical cycles run a few to 20 minutes depending on soil load, chemistry, and frequency. Validate on your
+				parts and record the winning recipe.</p>
 		</div>
 		<div class="acc-card">
 			<h3>Do I need a basket?</h3>
-			<p>Yes—keep parts off the tank bottom to protect transducers and improve cavitation. Fixtures also prevent parts from touching each other.</p>
+			<p>Yes—keep parts off the tank bottom to protect transducers and improve cavitation. Fixtures also prevent
+				parts from touching each other.</p>
 		</div>
 		<div class="acc-card">
 			<h3>How can I check if my ultrasonic tank is working properly?</h3>
-			<p>Periodically verify with a wattmeter and a foil test: stable power draw and uniform foil pitting indicate healthy cavitation.</p>
+			<p>Periodically verify with a wattmeter and a foil test: stable power draw and uniform foil pitting indicate
+				healthy cavitation.</p>
 		</div>
 		<div class="acc-card">
 			<h3>How often should I change the cleaning solution?</h3>
-			<p>Change when visibly dirty, oily, or when results slow. Skim oils, filter if available, and refresh to maintain performance.</p>
+			<p>Change when visibly dirty, oily, or when results slow. Skim oils, filter if available, and refresh to
+				maintain performance.</p>
 		</div>
 	</div>
 </div>
@@ -585,9 +880,11 @@
 
 <section class="uc-cta">
 	<h3>Not sure which cleaner fits?</h3>
-	<p>Tell us your parts, soils, and throughput and we will recommend the right ultrasonic setup. A quick call or email gets you a tailored solution.</p>
+	<p>Tell us your parts, soils, and throughput and we will recommend the right ultrasonic setup. A quick call or email
+		gets you a tailored solution.</p>
 	<a class="uc-cta-button" href="/contact-us/">Message an ultrasonic specialist</a>
-	<a class="uc-cta-button" style="margin-left: 0.5rem;" href="#" onclick="if(window.olark){olark('api.box.expand');} return false;">Chat with us now</a>
+	<a class="uc-cta-button" style="margin-left: 0.5rem;" href="#"
+		onclick="if(window.olark){olark('api.box.expand');} return false;">Chat with us now</a>
 	<p style="margin-top: 0.75rem;">
 		<strong>Prefer to talk?</strong>
 		<a href="tel:908-402-7243">(908) 402-7243</a> ·
@@ -601,19 +898,22 @@
 		<div class="uc-card">
 			<div class="uc-card-body">
 				<h4>How it works</h4>
-				<p>Ultrasonic cavitation scrubs surfaces with microscopic bubbles, reaching crevices brushes and sprays miss.</p>
+				<p>Ultrasonic cavitation scrubs surfaces with microscopic bubbles, reaching crevices brushes and sprays
+					miss.</p>
 			</div>
 		</div>
 		<div class="uc-card">
 			<div class="uc-card-body">
 				<h4>Benefits</h4>
-				<p>Thorough, repeatable cleaning that is gentle on parts, saves time, and supports water-based chemistries.</p>
+				<p>Thorough, repeatable cleaning that is gentle on parts, saves time, and supports water-based
+					chemistries.</p>
 			</div>
 		</div>
 		<div class="uc-card">
 			<div class="uc-card-body">
 				<h4>Applications</h4>
-				<p>Industrial parts, precision assemblies, dental and medical instruments, jewelry, optics, and lab glassware.</p>
+				<p>Industrial parts, precision assemblies, dental and medical instruments, jewelry, optics, and lab
+					glassware.</p>
 			</div>
 		</div>
 	</div>
