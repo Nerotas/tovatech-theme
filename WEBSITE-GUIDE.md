@@ -34,6 +34,7 @@
 | ✅ Cleaner Suggestions          | Product recommendations need review (can prioritize what we want to sell) | ✅ DONE - Updated with specific products per industry   |
 | ✅ Cleaning Solvents            | Missing ideal cleaning solvent per industry            | ✅ DONE - Added industry-specific solvent links         |
 | ✅ Elma Solution Sizes          | Elma solutions are 2.5L / 10L / 25L only (no 5L)       | ✅ Done for industry pages (02/09/26 6:25 PM). Remaining checks: Learning Center + blogs if needed. |
+| ? Solution Size Order          | Size chips were out of order after 5L ? 25L updates     | ? Reordered chips to 2.5L ? 10L ? 25L across industry pages (02/10/26 2:30 PM) |
 | ✅ Tiering Structure            | Tiered product suggestions are repetitive              | ✅ DONE - Remove tiers, keep suggestion tables only     |
 | 🟡 H1 vs H2 Titles              | BigCommerce auto-renders an H1 for pages               | Decide on H1 strategy (template logic vs content edit) |
 | 🟡 SEO Metas                    | Need complete meta tags                                 | Audit per-page meta titles/descriptions in BigCommerce |
@@ -100,6 +101,22 @@ Applied Firearms updates in sandbox:
 Applied Laboratory layout fix in sandbox:
 
 - ✅ Moved degassing lines into the Application 3 card so the text stays inside the box.
+
+### 02/10/26 12:20 PM - Feedback_CopyPaste Delta
+New delta notes captured:
+
+- **Global:** Reorder solution size chips to 2.5L → 10L → 25L (currently out of order after 5L swaps).
+- **Electronics:** New preferred copy block (hero, lead, benefits, why, bullets, suggested systems) supersedes prior edits.
+- **Laboratory:** Remove redundant degassing lines (standalone lines after Application 3).
+- **Semiconductor & Cleanroom:** Remove the page (per feedback).
+
+### 02/10/26 2:30 PM - Applied 12:20 PM Delta
+Applied remaining pending updates:
+
+- ? **Global:** Reordered solution size chips to 2.5L ? 10L ? 25L across industry pages.
+- ? **Electronics:** Applied new preferred copy block (hero, lead, benefits, why, bullets, suggested systems).
+- ? **Laboratory:** Removed redundant degassing lines after Application 3.
+- ? **Semiconductor & Cleanroom:** Removed sandbox page file; production removal still pending.
 
 ### 02/06/26 2:20 PM - Feedback_CopyPaste Additions
 Added new pending copy blocks and terminology standardization tasks:
@@ -293,7 +310,7 @@ Received detailed feedback on all industry pages with specific product, accessib
     - ✅ DONE: Added Elmasolvex VA (cleans small optical lenses with volatile solvents that leave no residue)
 
 13. **Semiconductor & Cleanroom**
-    - (No specific feedback provided; review as-is)
+    - ?? Remove page (per feedback 02/10/26); sandbox file removed 02/10/26
 
 ### 02/03/26 10:42 AM - Sonifiers Rename
 Updated category naming to **Sonifiers** (not Sonicators), while keeping the "sonicator" keyword strategy via a /sonifiers page and a /sonicators redirect.
@@ -470,6 +487,24 @@ Based on feedback from `Ai-Industries.md`, implemented the following across ALL 
 - ✅ Added Elmasolvex VA for micro‑mechanical parts (solvent cleaning).
 - ✅ Added board repair workflow context (cleaning as part of PCB repair process).
 
+**Updates Applied (02/10/26 2:30 PM):**
+- ? Replace hero + lead with:
+  - Hero: "Electronics-safe ultrasonic cleaning for assemblies and PCBs reduces residue risk."
+  - Lead: "Precision cleaning to remove flux residues, water damage, and other contaminants on delicate assemblies with controlled cavitation."
+- ? Update "Ultrasonic Cleaning Benefits" to:
+  - Gentle yet thorough cleaning
+  - Reproducible cleaning results
+  - Eliminates toxic, flammable solvents
+  - Reduces manual labor
+- ? Replace "Why Ultrasonic Cleaning for Electronics and PCB" body + bullets:
+  - Keep existing paragraph about controlled energy + chemistry (flux residues, ionic films, particulates; cavitation reaches under components).
+  - Follow with: "With the right frequency, temperature control, and process safeguards, ultrasonic cleaning supports repeatable results for assembly, rework, and production workflows."
+  - Bullets: Reaches tight geometries; Supports repeatable results across batches; Environmentally friendly.
+- ? Update suggested systems copy:
+  - Elmasonic P: Dual frequency and adjustable power for precise cleaning control.
+  - Elmasonic Select: Digital programmable for repeatable cleaning. Wide range of tank sizes.
+  - Shiraclean: Industrial capacity for larger batches and higher volumes.
+
 ---
 
 ### ✅ Armory & Gunsmithing (Firearms)
@@ -571,6 +606,7 @@ Gun cleaning kits:
   - HPLC solvents must be degassed before use
   - Cleaning solution must be degassed before cleaning can proceed
 - ✅ Fix layout issue: degassing text spills outside the text box (last two lines) (Applied 02/10/26 10:30 AM)
+- ? Remove redundant degassing lines (standalone "Degassing can be a standalone step..." + warning) (Applied 02/10/26 2:30 PM)
 
 **Products to Add:**
 
@@ -768,14 +804,9 @@ Gun cleaning kits:
 
 ### ✅ Semiconductor & Cleanroom
 
-- **Status:** 🟡 Review pending (02/09/26 4:55 PM)
-- ✅ Updated cleaning solution size (A1 5L → 25L) in sandbox (02/09/26 6:25 PM)
-- [ ] Leave out/remove this section per latest feedback (confirm scope) (02/09/26 4:55 PM)
-
-**Image:**
-
-- ✅ Verified updated image in page builder (02/06/26 3:20 PM)
-- ✅ Manual-review banner removed
+- **Status:** ?? Remove page (per feedback, 02/10/26 12:20 PM)
+- ? Removed Semiconductor & Cleanroom page from sandbox (file deleted) (02/10/26 2:30 PM)
+- [ ] Remove Semiconductor & Cleanroom page from production (BigCommerce) (manual) (02/10/26 2:30 PM)
 
 ---
 
@@ -784,8 +815,8 @@ Gun cleaning kits:
 | Priority | Pages |
 | -------- | ----- |
 | ✅ Completed | Aerospace, Automotive, Electronics, Firearms, Industrial MRO, Laboratory, Plastics, Pharma & Biotech, Medical Device (Manufacturing + Instrument Cleaning), Precision Machining, Optics, JSON-LD QA pass (rendered product + sitewide schema) |
-| 🟡 Minor Updates | Semiconductor |
-| 🔴 Remove | **Additive Mfg** (manual removal) |
+| ?? Minor Updates | ? |
+| ?? Remove | **Additive Mfg** (manual removal), **Semiconductor & Cleanroom** (production removal pending) |
 ---
 
 # Elma Brand Page

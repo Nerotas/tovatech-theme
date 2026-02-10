@@ -1,6 +1,6 @@
 Industrial Fixes
 Overall fixes
-None of the Elma solutions come in a 5L size.  They come in 2.5L, 10L, and 25L.  In some cases we stock only the two smaller sizes.  Check SF or ask me.  You included a 5L size on several pages.
+None of the Elma solutions come in a 5L size.  They come in 2.5L, 10L, and 25L.  In some cases we stock only the two smaller sizes.  Check SF or ask me.  You included a 5L size on several pages. I see you replaced the 5 L with 25 L, but now they are not in size order.  Please reorder.
 
 Manufacturing Vs. Maintenance
 Cleaner suggestion (can be based on anything, even just what we want to sell!)
@@ -160,13 +160,37 @@ Yes, ultrasonic cleaning is effective for removing flux, residues, and contamina
 What solutions are recommended for PCB cleaning?
 Use a mild ultrasonic cleaning solution that will leave no residue after rinsing, such as elma tec clean A1. Never put a flammable solvent, such as IPA, directly in the tank unless it has an explosion-proof rating.
 
-I am thinking about this page. This is still a work in progress. ‘Repeatable rinse and dry’ is much more applicable to a cleaning line (which we don’t sell) than to our products. This concept is in at least 4 places on the page.  My gut feeling is that we should remove this language and replace with something else.   I’d like to ask Justin and Jay if they agree.
+Electronics-safe ultrasonic cleaning for assemblies and PCBs reduces residue risk.
+Precision cleaning to remove flux residues, water damage, and other contaminants on delicate assemblies with controlled cavitation.
 
-Also, micro-mechanical parts can be cleaned in the Elmasolvex VA with solvent.  Considering adding that to the page.
+Ultrasonic Cleaning Benefits
+Gentle yet thorough cleaning
+Reproducible cleaning results
+Eliminates toxic, flammable solvents
+Reduces manual labor
 
-A missing concept is cleaning as part of a board repair process.
+Why Ultrasonic Cleaning for Electronics and PCB
+Electronics cleaning requires controlled energy and compatible chemistry to remove flux residues, ionic films, and particulates without damaging delicate components. Ultrasonic cavitation provides uniform cleaning action that reaches under components and into tight features where brushing can leave residues behind.
+With the right frequency, temperature control, and process safeguards, ultrasonic cleaning supports repeatable results for assembly, rework, and production workflows.
+Reaches tight geometries and under-component areas more consistently
+Supports repeatable cleaning results across batches
+Environmentally friendly
 
-Will try to revise this page today.
+Suggested Ultrasonic Systems
+Ultrasonic Cleaner
+Best Fit
+Why It Works
+Elmasonic P
+Delicate parts and mixed materials
+Dual frequency and adjustable power for precise cleaning control.
+Elmasonic Select
+Flexible lab and production cycles
+Digital programmable for repeatable cleaning. Wide range of tank sizes.
+Shiraclean
+Higher throughput workflows
+Industrial capacity for larger batches and higher volumes.
+
+
 Firearms
 
 Fast, thorough ultrasonic cleaning for firearm components—reduce fouling and downtime with the right tank, basket and chemistry.
@@ -248,7 +272,11 @@ Cleaning solution must be degassed before cleaning can proceed
 Laboratory ultrasonic systems serve three distinct purposes:
 Cleaning with ultrasonic cavitation uses cleaning solution to remove residues, films, and particulates from glassware, holders, and tools.
 Sample Preparation uses ultrasonic energy for mixing, dispersing, dissolving, deagglomerating, emulsifying, or homogenizing samples before analysis.
-Degassing removes dissolved or entrained gas from samples, solvents, or cleaning solutions. Note: Gas inhibits cavitation, therefore, before the unit can begin to clean or mix, the liquid must first be degassed.  This section has a layout problem. The last two lines are outside the text box.
+Degassing removes dissolved or entrained gas from samples, solvents, or cleaning solutions. Note: Gas inhibits cavitation, therefore, before the unit can begin to clean or mix, the liquid must first be degassed.
+
+Degassing can be a standalone step or a prerequisite before cleaning or sample preparation.
+⚠️ Gas inhibits cavitation, so liquids must be degassed before the unit can effectively clean or mix.
+Delete the two lines above.  They are redundant.
 In the section on Recommended systems, remove the words “for cleaning only” from the cleaning solution descriptions.  This is obvious and need not be stated.
 This would be the section to mention Elma’s broad range of accessories to support different sample types.
 
@@ -405,7 +433,7 @@ Yes, ultrasonic cleaning is widely used for surgical and dental instruments, pro
 What solution should I use for medical devices?
 Use enzymatic detergents designed for medical instruments. Use non-enzymatic cleaning solution for ophthalmic instruments. Always follow manufacturer guidelines.
 Do we want to mention the Crest cleaning solution that we offer?  Do we want to use our ‘made-up’ name (Medclean C7) or the original name (Chem-Crest 14EZ)?
-Semiconductor and Cleanroom
+Semiconductor and Cleanroom- remove this page
 Leave out this entire section.
 Finished:
 Automotive is ready to be completed
