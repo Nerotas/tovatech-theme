@@ -20,7 +20,6 @@ const INDUSTRY_PAGES = [
   { file: "pharmaceutical-biotech.html", url: "/pharmaceutical-and-biotech/" },
   { file: "plastics-injection-molding.html", url: "/plastics-injection-molding-industry/" },
   { file: "precision-machining-tooling.html", url: "/precision-machining-and-tooling/" },
-  { file: "semiconductor-cleanroom.html", url: "/semiconductor-and-cleanroom/" },
 ];
 
 const defaults = {
