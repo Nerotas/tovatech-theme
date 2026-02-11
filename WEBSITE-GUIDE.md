@@ -1,7 +1,7 @@
 # iUltrasonic Website Guide & Feedback
 
 **Created:** February 2, 2026
-**Last Updated:** February 10, 2026
+**Last Updated:** February 11, 2026
 **Source Document:** [Google Doc](https://docs.google.com/document/d/1Wz-zRnW_DN7dgSi0_ESgI89x-bB5GLuuIHk6WrsLwjo/edit?tab=t.0#heading=h.s7kng8uo742w)
 
 > **📝 Instructions:** When adding notes to this document, always include the date and time (e.g., "02/02/26 4:30 PM").
@@ -34,7 +34,7 @@
 | ✅ Cleaner Suggestions          | Product recommendations need review (can prioritize what we want to sell) | ✅ DONE - Updated with specific products per industry   |
 | ✅ Cleaning Solvents            | Missing ideal cleaning solvent per industry            | ✅ DONE - Added industry-specific solvent links         |
 | ✅ Elma Solution Sizes          | Elma solutions are 2.5L / 10L / 25L only (no 5L)       | ✅ Done for industry pages (02/09/26 6:25 PM). Remaining checks: Learning Center + blogs if needed. |
-| ? Solution Size Order          | Size chips were out of order after 5L ? 25L updates     | ? Reordered chips to 2.5L ? 10L ? 25L across industry pages (02/10/26 2:30 PM) |
+| ✅ Solution Size Order          | Size chips were out of order after 5L ? 25L updates     | ✅ Reordered chips to 2.5L → 10L → 25L across industry pages (verified 02/11/26 10:15 AM) |
 | ✅ Tiering Structure            | Tiered product suggestions are repetitive              | ✅ DONE - Remove tiers, keep suggestion tables only     |
 | 🟡 H1 vs H2 Titles              | BigCommerce auto-renders an H1 for pages               | Decide on H1 strategy (template logic vs content edit) |
 | 🟡 SEO Metas                    | Need complete meta tags                                 | Audit per-page meta titles/descriptions in BigCommerce |
@@ -52,12 +52,23 @@ Current usage varies by page (e.g., "Perfect For", "Best Fit Settings"). Pick on
 
 ## Industry Pages Updates Log
 
+### 02/11/26 10:15 AM - Feedback_CopyPaste Sync (Sandbox + Guide)
+Applied the latest feedback updates:
+
+- **Firearms:** Moved Gun Cleaning Kits directly below the Suggested Ultrasonic Systems table.
+- **Precision Machining:** Removed the manual-review warning banner.
+- **Learning Center FAQ:** Updated the “Need help choosing a system?” CTA; updated Dynamic Mode description + supported lines (E Plus, Select, Xtra, xtra TT, xtra ST); removed the oscillation section (not offered in the USA); updated cleaning effectiveness factors + solution-change guidance (including daily changes for used medical instruments).
+- **Global:** Verified solution size chips ordered 2.5L → 10L → 25L on active industry pages.
+
+### 02/11/26 10:25 AM - Naming Decision
+- **Medical & Dental Instrument Cleaning:** Confirmed solution naming remains **MedClean C7** across sites.
+
 ### 02/09/26 4:55 PM - Feedback_CopyPaste Updates
 Added new pending fixes from the latest feedback:
 
 - **Global:** Remove any 5L references for Elma solutions (sizes are 2.5L / 10L / 25L).
 - **Medical Device Manufacturing:** Add new intro + Perfect For list + Why section + Suggested Systems; fix Lab Clean N10 size references (no 5L).
-- **Medical & Dental Instrument Cleaning:** Add benefits list + FAQ solution guidance; decide MedClean C7 vs Chem-Crest 14EZ naming.
+- **Medical & Dental Instrument Cleaning:** Add benefits list + FAQ solution guidance; decide MedClean C7 vs Chem-Crest 14EZ naming. ✅ Decision: keep MedClean C7 (02/11/26 10:25 AM).
 - **Precision Machining:** Replace 5L A4 references with 25L; add rust inhibitor note in rinse guidance if needed.
 - **Optics:** Add Common Parts + Process Priorities lists (confirm wording aligns with new guidance).
 - **Semiconductor & Cleanroom:** Leave out/remove section (needs confirmation on what to omit).
@@ -650,8 +661,8 @@ Gun cleaning kits:
 - ✅ **Medical & Dental Instrument Cleaning:** Added “Safe handling of sharps” benefit.
 - ✅ **Medical & Dental Instrument Cleaning:** Updated FAQ + JSON-LD solution guidance (enzymatic vs non-enzymatic for ophthalmic).
 
-**Pending Decision:**
-- [ ] **Medical & Dental Instrument Cleaning:** Decide whether to name solution as MedClean C7 or Chem-Crest 14EZ (consistent naming across sites).
+**Decision:**
+- ✅ **Medical & Dental Instrument Cleaning:** Keep solution name as **MedClean C7** consistently across sites (02/11/26 10:25 AM).
 
 **Use Cases to Add:**
 
@@ -971,7 +982,11 @@ Gun cleaning kits:
 - [ ] *To be documented*
 
 ### FAQ
-- [ ] *To be documented*
+- [x] Update “Need help choosing a system?” CTA copy (02/11/26 10:15 AM)
+- [x] Update “What is Dynamic Mode?” to list E Plus, Select, Xtra, xtra TT, xtra ST (02/11/26 10:15 AM)
+- [x] Remove “What is oscillation?” section (not offered in USA) (02/11/26 10:15 AM)
+- [x] Update “What factors affect ultrasonic cleaning effectiveness?” to include prep steps, validation, and rinsing guidance (02/11/26 10:15 AM)
+- [x] Update “How often should I change the cleaning solution?” to include oily contaminants and daily changes for used medical instruments (02/11/26 10:15 AM)
 
 ### Glossary
 - [ ] *To be documented*

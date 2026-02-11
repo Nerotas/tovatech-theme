@@ -535,6 +535,18 @@ Learning Center
 How do Ultrasonic Cleaners Work?:
 
 FAQ:
+Need help choosing a system?
+Tell us what you want to clean.  Share the type and size of your part, soils, and throughput. We'll recommend the right tank size, frequency, accessories, and cleaning chemistry.
+Contact our applications team
+
+What is Dynamic Mode?
+The dynamic mode optimizes cleaning results by automatically combining the sweep mode for uniform cleaning with the pulse mode that removes stubborn contaminants. It is a feature found in the Elmasonic E Plus, Elmasonic Select, Elmasonic Xtra, Elmasonic xtra TT, and Elmasonic xtra ST ultrasonic cleaners.
+What is oscillation?- this section should be deleted.  We don’t offer this feature in the USA
+Oscillation, also called agitation, is precisely controlling the up-and-down movement (+/- 2 cm) of cleaning baskets to maximize the efficacy of the cavitation process. Precision is critical because if movement is more severe it will in effect reduce or even eliminate the cavitation action. Oscillation is offered as a Move option on the Elmasonic xtra ST industrial ultrasonic cleaners.
+What factors affect ultrasonic cleaning effectiveness?
+In addition to the ultrasonic frequency, ultrasonic power, cleaning solution chemistry, temperature, time, ultrasonic mode (sweep, pulse, dynamic, eco, degas...) and bath maintenance we suggest this: remove gross contaminants first, disassemble complex components, separate parts in the basket, inspect and reposition if necessary. The user manual provides information on effective operation, and running a performance validation will indicate your unit is operating properly or needs attention.  When a high level of cleanliness is required, rinsing after cleaning is critical and multiple rinses may be required.
+How often should I change the cleaning solution?
+The lifetime of the solution depends primarily on how much soil is being removed from parts. Oily contaminants removed during ultrasonic cleaning cycles either rise to the surface or are suspended in the solution. Hard contaminants settle to the tank bottom and unless removed may cause damage. Solution replacement is signaled when cleaning efficiency drops off. Drain the tank and dispose of spent solution according to local regulations, and take the time to clean the tank following user manual instructions. Check the section "where contaminants go" in our post on how ultrasonic cleaners work. Note that solutions for cleaning used medical instruments should be replaced daily.
 
 Glossary:
 
