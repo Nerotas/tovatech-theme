@@ -1,7 +1,7 @@
 # iUltrasonic Website Guide & Feedback
 
 **Created:** February 2, 2026
-**Last Updated:** February 11, 2026
+**Last Updated:** February 12, 2026
 **Source Document:** [Google Doc](https://docs.google.com/document/d/1Wz-zRnW_DN7dgSi0_ESgI89x-bB5GLuuIHk6WrsLwjo/edit?tab=t.0#heading=h.s7kng8uo742w)
 
 > **📝 Instructions:** When adding notes to this document, always include the date and time (e.g., "02/02/26 4:30 PM").
@@ -51,6 +51,26 @@ Current usage varies by page (e.g., "Perfect For", "Best Fit Settings"). Pick on
 ---
 
 ## Industry Pages Updates Log
+
+### 02/12/26 3:14 PM - Learning Center Basket Section Applied
+Applied the new basket-guidance copy in:
+
+- `sandbox-for-page-builder/LearningCenter/how-do-ultrasonic-cleaners-work.html`
+
+Completed updates:
+- Added/refined the **Why You Need an Ultrasonic Cleaner Basket** section.
+- Clarified that parts should be suspended (not resting on tank floor) for full cavitation access.
+- Updated basket guidance to include perforated stainless and mesh options.
+- Added note for large-capacity industrial units that use bottom racks.
+- Clarified wear risk from part contact with vibrating tank bottom.
+- Updated working-depth guidance to emphasize full submersion when sizing a unit.
+
+### 02/12/26 3:08 PM - Feedback_CopyPaste Git Delta
+Captured new/updated feedback by diffing `Feedback_CopyPaste.txt`:
+
+- **Learning Center (How do Ultrasonic Cleaners Work?):** New copy block added: **"Why You Need an Ultrasonic Cleaner Basket"** (suspension for cavitation access, basket protection against tank-bottom contact, and working-depth sizing guidance).
+- **Completion note:** Reviewer added **"ALL OF THEM!!!!"** under Finished notes (after "Automotive is ready to be completed"), indicating completion confirmation for that review pass.
+- **Guide action:** Added pending Learning Center tasks for the new basket section in this guide.
 
 ### 02/11/26 10:15 AM - Feedback_CopyPaste Sync (Sandbox + Guide)
 Applied the latest feedback updates:
@@ -983,7 +1003,11 @@ Gun cleaning kits:
 # Learning Center
 
 ### How do Ultrasonic Cleaners Work?
-- [ ] *To be documented*
+- [x] Add section: **Why You Need an Ultrasonic Cleaner Basket** (02/12/26 3:14 PM)
+- [x] Explain that parts should be suspended in solution (not resting on the tank floor) so cavitation can access all surfaces. (02/12/26 3:14 PM)
+- [x] Add guidance on basket types/usage (perforated mesh, fine mesh for small parts, overhead suspension for very large parts, industrial bottom rack note). (02/12/26 3:14 PM)
+- [x] Add warning: part contact with vibrating tank bottom can wear/damage both parts and tank. (02/12/26 3:14 PM)
+- [x] Add sizing guidance: include **working depth** (basket bottom to solution surface) so parts can be fully submerged. (02/12/26 3:14 PM)
 
 ### FAQ
 - [x] Update “Need help choosing a system?” CTA copy (02/11/26 10:15 AM)
@@ -1230,7 +1254,7 @@ Add FAQ schema markup to these pages for rich snippet potential:
 
 | Page | Current Status | Action Required |
 |---|---|---|
-| **How do Ultrasonic Cleaners Work** | ✅ Exists | Review for clarity |
+| **How do Ultrasonic Cleaners Work** | ✅ Exists | ✅ Basket-guidance section applied (02/12/26 3:14 PM) |
 | **FAQ** | ✅ Exists | Covered by ultrasonic-cleaners.html FAQ blocks |
 | **Glossary** | ✅ Updated 02/03 | Meta title + description added |
 | **Video Tutorials** | ✅ Updated 02/03 | Meta title + description added |
