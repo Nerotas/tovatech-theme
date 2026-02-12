@@ -26,6 +26,15 @@ node scripts/bc-service.js get-sku TVT-025G
 node scripts/bc-service.js patch-product 428 '{"price": 5999}'
 ```
 
+### updates/bulk-update-products.js
+
+Bulk update products from a JSON file.
+
+```bash
+node scripts/updates/bulk-update-products.js --file ./exports/products-2026-02-12-sale-price-clear.upsert.json --dry-run
+node scripts/updates/bulk-update-products.js --file ./exports/products-2026-02-12-sale-price-clear.upsert.json
+```
+
 **Update category:**
 
 ```bash
