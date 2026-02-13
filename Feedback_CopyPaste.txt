@@ -9,6 +9,8 @@ Possibly remove tiering and manufacturing V.s Maintenance
 H1 titles V2 H2 titles
 Add SEO metas
 Perfect JSON-LDs for everything
+Move suggested Ultrasonic Systems under hero
+Increase image size. Move Perfect fit to below H2?
 I question whether Best Fit Programs is the right terminology.  It seems odd to me.  I asked ChatGPT for alternatives:
 Best Uses
 Best Applications
@@ -450,24 +452,28 @@ Need selling points/benefits for top
 Categories
 Overall fixes:
 Benefits over features
+Need images, this is a sitewide issue. Justin to gather images and videos for Raffi.
+Redesign benefits in top categories. Center align is weird, and display is boring.
+Remove “Compare” popup
+Remove “Add To Cart” popup
 Ultrasonic Cleaners:
+Table-align images.
+Text looks boring?
 
 Benchtop:
-
+TBD
 Industrial:
-
-Accessories:
-Acid Tubs
-Fix header
-Lids
-Fix header
-Kits:
+TBD
 Chemicals:
 Fix header
+Move to top category instead of subcategory
+Consider renaming to “Ultrasonic Cleaning Chemical Solutions”
 Flammable Solvent Cleaning:
 Fix header
 Digital Scales:
+Needs products added
 HPLC Flow Meters:
+Note that this is service
 Moisture Analyzers:
 Fix header
 Sonicator:
@@ -486,50 +492,59 @@ Fix header
 Elmasolvex
 Fix header
 
-
 Optical:
-
-
-Sub Categories
-Overall:
-Benefits over features
+Non-priority page. Doesn’t need much, just to exist.
 E Plus:
+Fix images
+Remove “Digital” from timer, it is analog
+Missing EP10 & EP10H from product table and chip links
+Remove “Heater” feature from non-heating units (missing an H)
+Remove “Drain” feature from units less than 60
+All SKUs need to be updated
 P:
-
+Fix images
+Remove “Drain” feature from P30SE
+Dual frequency selling point
 Select:
-
+Fix images
+Missing Select 500 & Select 900 from product table and chip links
+Feature cards broken
+All SKUs need to be updated
 Sieve Cleaners:
-
-L&R:
-Crest:
-P:
-
+Fix images
 Xtra:
+Fix images
+Add “Industrial Grade” feature card from “xtra ST” line
 
-Xtra ST:
+xtra ST:
+Fix images
+Consistent naming. Should always be “xtra ST” instead of “Xtra ST”
+Has a digital LED countdown instead of a timer
 
-Xtra TT:
+xtra TT:
+Fix images
+Keep until sold out
+Consistent naming. Should always be “xtra TT” instead of “Xtra TT”
 
 Shiraclean:
-Baskets:
-Mute Boxes:
+Fix images
+Replace all “ShiraClean” with “Shiraclean” capitalization
+Expand specs
+Feature cards are broken
+Missing the 200
+Change names from “25Gal” to SKU name like “Shiraclean TVT-025G”
+L&R:
+Fix images
+Crest:
+Fix images
 
-Drying Units:
-
-Pans & tubs:
-
-Beakers:
-Lids:
-Gun Cleaning Kits:
-
-Liposomal:
-
-SOL XP:
-More recent image
-Beaker Kits:
-
-Elmasolvex:
-
+Accessories:
+Fix images
+Acid Tubs
+Fix header
+Lids
+Fix header
+Kits:
 Learning Center
 
 
@@ -577,6 +592,7 @@ Video Tutorials:
 Landing Page
 
 Update images
+Add gTag to detect if the FAQ is clicked.
 
 
 About Us

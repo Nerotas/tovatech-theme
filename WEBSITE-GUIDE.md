@@ -52,6 +52,28 @@ Current usage varies by page (e.g., "Perfect For", "Best Fit Settings"). Pick on
 
 ## Industry Pages Updates Log
 
+### 02/13/26 11:47 AM - FAQ gTag Tracking Started
+Implemented baseline FAQ click tracking in theme JS:
+
+- Added `tovatech-theme/assets/js/theme/global/faq-click-tracking.js`
+- Wired into global init via `tovatech-theme/assets/js/theme/global.js`
+- Tracks clicks on FAQ `<summary>` items when inside FAQ-marked sections/classes.
+- Sends `faq_click` event to `gtag` when available; falls back to `dataLayer.push`.
+- Captured payload fields: `faq_question`, `faq_section`, `faq_action` (open/close), `page_path`.
+
+Validation:
+- Local bundle build passed: `npm run buildDev` (02/13/26 11:47 AM).
+
+### 02/13/26 11:40 AM - Feedback_CopyPaste Delta (Categories + Sub-Categories + Landing)
+Captured new/updated feedback items from `Feedback_CopyPaste.txt` and started the next update cycle:
+
+- **Global UX/layout:** Move Suggested Ultrasonic Systems under hero where applicable; increase image size; evaluate moving "Perfect For" below H2 sections.
+- **Category UX:** Benefits sections need redesign (current centered layout feels weak), improve text presentation, and address sitewide image gaps.
+- **Popups:** Remove storefront "Compare" popup and "Add To Cart" popup behavior.
+- **Categories updates queued:** Chemicals positioning/rename, Digital Scales products, HPLC as service note, Optical as low-priority maintenance page.
+- **Sub-categories updates queued:** image fixes + SKU/spec/name cleanup across E Plus, P, Select, Sieve Cleaners, Xtra/xtra ST/xtra TT, Shiraclean, L&R, Crest, and Accessories cluster.
+- **Landing page tracking:** Add gTag event tracking for FAQ click interactions.
+
 ### 02/13/26 9:33 AM - Learning Center Video Re-Mapping Applied
 Applied simple video tutorial fixes in:
 
@@ -909,33 +931,43 @@ Gun cleaning kits:
 
 - [ ] Benefits over features approach
 - [ ] Refresh header images where noted (need current images) (02/09/26 4:55 PM)
+- [ ] Sitewide category image refresh: Justin to gather updated images/videos for Raffi (02/13/26 11:40 AM)
+- [ ] Redesign "Benefits" layout on top categories (current center-aligned presentation is weak/boring)
+- [ ] Remove "Compare" popup behavior
+- [ ] Remove "Add To Cart" popup behavior
 
 ### Ultrasonic Cleaners
-- [ ] *To be documented*
+- [ ] Move Suggested Ultrasonic Systems section under hero (02/13/26 11:40 AM)
+- [ ] Increase hero/top image size
+- [ ] Evaluate moving "Perfect For" directly below key H2
+- [ ] Table-align images
+- [ ] Improve copy presentation/tone where content feels flat
 
 ### Benchtop
-- [ ] *To be documented*
+- [ ] TBD per latest feedback pass (02/13/26 11:40 AM)
 
 ### Industrial
-- [ ] *To be documented*
+- [ ] TBD per latest feedback pass (02/13/26 11:40 AM)
 
 ### Accessories
-- [ ] *To be documented*
+- [ ] Fix images
 
 ### Kits
 - [ ] *To be documented*
 
 ### Chemicals
 - [ ] Fix header (02/06/26 2:20 PM)
+- [ ] Move Chemicals into top-level category nav/placement (not sub-category)
+- [ ] Consider rename to: **Ultrasonic Cleaning Chemical Solutions**
 
 ### Flammable Solvent Cleaning
 - [ ] Fix header (02/06/26 2:20 PM)
 
 ### Digital Scales
-- [ ] *To be documented*
+- [ ] Add products to page/category listing
 
 ### HPLC Flow Meters
-- [ ] *To be documented*
+- [ ] Add explicit note that this is a service
 
 ### Moisture Analyzers
 - [ ] Fix header (02/06/26 2:20 PM)
@@ -947,7 +979,7 @@ Gun cleaning kits:
 - [ ] Fix header (02/06/26 2:20 PM)
 
 ### Optical
-- [ ] *To be documented*
+- [ ] Non-priority page: keep presence/basic maintenance only
 
 ---
 
@@ -957,36 +989,58 @@ Gun cleaning kits:
 
 - [ ] Benefits over features approach
 - [ ] Refresh header images where noted (need current images) (02/09/26 4:55 PM)
+- [ ] Fix images across sub-categories (E Plus, P, Select, Sieve Cleaners, Xtra/xtra ST/xtra TT, Shiraclean, L&R, Crest, Accessories)
+- [ ] Ensure naming consistency for xtra lines and Shiraclean capitalization
 
 ### E Plus
-- [ ] *To be documented*
+- [ ] Fix images
+- [ ] Remove "Digital" from timer language (timer is analog)
+- [ ] Add missing EP10 and EP10H to product table and chip links
+- [ ] Remove "Heater" feature from non-heating units (units missing trailing "H")
+- [ ] Remove "Drain" feature from units smaller than 60
+- [ ] Update all SKUs
 
 ### P Line
-- [ ] *To be documented*
+- [ ] Fix images
+- [ ] Remove "Drain" feature from P30SE
+- [ ] Emphasize dual-frequency selling point
 
 ### Select
-- [ ] *To be documented*
+- [ ] Fix images
+- [ ] Add missing Select 500 and Select 900 to product table and chip links
+- [ ] Repair broken feature cards
+- [ ] Update all SKUs
 
 ### Sieve Cleaners
-- [ ] *To be documented*
+- [ ] Fix images
 
 ### L&R
-- [ ] *To be documented*
+- [ ] Fix images
 
 ### Crest
-- [ ] *To be documented*
+- [ ] Fix images
 
 ### Xtra
-- [ ] *To be documented*
+- [ ] Fix images
+- [ ] Add "Industrial Grade" feature card (carried from xtra ST messaging)
 
-### Xtra ST
-- [ ] *To be documented*
+### xtra ST
+- [ ] Fix images
+- [ ] Enforce naming: always "xtra ST" (not "Xtra ST")
+- [ ] Update feature text: digital LED countdown (not generic timer)
 
-### Xtra TT
-- [ ] *To be documented*
+### xtra TT
+- [ ] Fix images
+- [ ] Keep listed until sold out
+- [ ] Enforce naming: always "xtra TT" (not "Xtra TT")
 
 ### Shiraclean
-- [ ] *To be documented*
+- [ ] Fix images
+- [ ] Replace all "ShiraClean" with "Shiraclean"
+- [ ] Expand specs content
+- [ ] Repair broken feature cards
+- [ ] Add missing 200 model
+- [ ] Rename display names from "25Gal" format to SKU-style names (example: "Shiraclean TVT-025G")
 
 ### Baskets
 - [ ] *To be documented*
@@ -1058,6 +1112,7 @@ Gun cleaning kits:
 # Landing Page
 
 - [ ] Update images (02/09/26 4:55 PM)
+- [x] Add gTag event tracking for FAQ clicks (baseline implemented in theme JS, 02/13/26 11:47 AM)
 
 ---
 
