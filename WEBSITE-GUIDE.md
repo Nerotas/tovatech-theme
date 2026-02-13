@@ -1,7 +1,7 @@
 # iUltrasonic Website Guide & Feedback
 
 **Created:** February 2, 2026
-**Last Updated:** February 12, 2026
+**Last Updated:** February 13, 2026
 **Source Document:** [Google Doc](https://docs.google.com/document/d/1Wz-zRnW_DN7dgSi0_ESgI89x-bB5GLuuIHk6WrsLwjo/edit?tab=t.0#heading=h.s7kng8uo742w)
 
 > **📝 Instructions:** When adding notes to this document, always include the date and time (e.g., "02/02/26 4:30 PM").
@@ -51,6 +51,32 @@ Current usage varies by page (e.g., "Perfect For", "Best Fit Settings"). Pick on
 ---
 
 ## Industry Pages Updates Log
+
+### 02/13/26 9:33 AM - Learning Center Video Re-Mapping Applied
+Applied simple video tutorial fixes in:
+
+- `sandbox-for-page-builder/LearningCenter/video-tutorials.html`
+
+Completed:
+- Audited all embedded Learning Center videos against actual YouTube titles.
+- Reattached videos to the correct descriptive paragraph cards using video title as source of truth.
+- Kept descriptive paragraph text unchanged.
+
+Notes:
+- This pass intentionally did **not** replace/remove outdated videos (manual decision step still pending).
+- Outdated/replacement candidates remain tracked below (Benchtop + Accessories).
+
+### 02/13/26 9:27 AM - Learning Center Video Review Delta (Feedback)
+Started the next update cycle based on latest feedback review notes:
+
+- **Learning Center review status:** Complete except **Video Tutorials** section.
+- **Video QA issue:** Many videos are attached to the wrong descriptive paragraph.
+- **Required fix:** Match each embedded video to the paragraph/title that describes that video (use video title as source of truth).
+- **Potential removals/replacements:**
+  - Review whether to keep **"Commercial Benchtop Ultrasonic Cleaners"** video (models covered are largely discontinued).
+  - Replace or retire the **accessories** video (outdated; missing newer accessories).
+- **Outdated content signal:** Videos featuring Bob are most likely outdated; videos featuring Raffi are still valid.
+- **Constraint:** Do **not** edit descriptive paragraph copy; only correct video mapping and outdated video selections.
 
 ### 02/12/26 3:14 PM - Learning Center Basket Section Applied
 Applied the new basket-guidance copy in:
@@ -1020,7 +1046,12 @@ Gun cleaning kits:
 - [ ] *To be documented*
 
 ### Video Tutorials
-- [ ] *To be documented*
+- [x] Audit all Learning Center videos for title-to-paragraph match (02/13/26 9:33 AM)
+- [x] Reattach each video to the correct descriptive paragraph using the video title as source of truth. (02/13/26 9:33 AM)
+- [x] Keep descriptive paragraph text unchanged while fixing video mappings and selections. (02/13/26 9:33 AM)
+- [ ] Prioritize replacing/removing outdated videos featuring Bob; keep Raffi videos unless a specific issue is found.
+- [ ] Evaluate/removal candidate: **Commercial Benchtop Ultrasonic Cleaners** (many referenced models discontinued).
+- [ ] Evaluate/removal candidate: **Accessories** video (outdated lineup; missing newer accessories).
 
 ---
 
@@ -1257,7 +1288,7 @@ Add FAQ schema markup to these pages for rich snippet potential:
 | **How do Ultrasonic Cleaners Work** | ✅ Exists | ✅ Basket-guidance section applied (02/12/26 3:14 PM) |
 | **FAQ** | ✅ Exists | Covered by ultrasonic-cleaners.html FAQ blocks |
 | **Glossary** | ✅ Updated 02/03 | Meta title + description added |
-| **Video Tutorials** | ✅ Updated 02/03 | Meta title + description added |
+| **Video Tutorials** | 🟡 Partial complete | ✅ Video-to-paragraph remap done without paragraph edits (02/13/26 9:33 AM); pending manual outdated video replacement decisions (Benchtop + Accessories). |
 
 ---
 

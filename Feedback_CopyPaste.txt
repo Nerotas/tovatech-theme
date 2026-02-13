@@ -534,10 +534,28 @@ Learning Center
 
 
 How do Ultrasonic Cleaners Work?:
+How to Choose an Ultrasonic Cleaner Frequency
+Ultrasonic is typically defined as sound above the human range of hearing. Low frequencies such as 25,000 cycles per second or 25 kHz produce relatively large bubbles that implode more violently than those created at higher frequencies such as 37, 80 or 130 kHz that produce progressively gentle cleaning action. As an example, the radius of a cavitation bubble produced at 37 kHz is approximately 88 microns. At 80 kHz it is 41 microns.
+As a bit of digression, the implosion of cavitation bubbles produce shock waves radiating from the site of the collapse and create temperatures in excess of 10,000°F and pressures in excess of 10,000 psi at the implosion site.  Yet the process is so fast that there is little heat buildup and no damage to parts being cleaned. That said, one should  never  reach into an operating ultrasonic cleaner to check, reposition or remove parts for examination.
+The majority of cleaning tasks can be accomplished in the frequency range of 35-45 kHz.  Removing coarse contaminants from robust parts such as fabricated or cast metals may require lower frequency cleaners. Softer metals with polished surfaces and very fragile parts should be cleaned at higher frequencies. In addition to protecting polished surfaces smaller bubbles are better able to penetrate tight areas such as seams and crevices. If you'd like more information on this particular topic check this article on  selecting ultrasonic cleaner frequencies .
+Our point is that purchasing decisions for an ultrasonic cleaner should be made on more than price.
 Why You Need an Ultrasonic Cleaner Basket
 Ultrasonic cleaners work best when cavitation bubbles access all surfaces immersed in the cleaning solution. This is best accomplished when parts are suspended in the solution, not reposing on the cleaning tank floor. In the majority of instances, baskets are used to hold the parts at the proper distance from the tank bottom. Baskets typically are of perforated stainless steel or stainless steel mesh. Small parts such as screws can be placed in fine mesh baskets that either rest in the tank basket or are suspended in the solution. Very large parts can be suspended from overhead supports to the correct depth for cleaning.  Some large capacity industrial tanks have a bottom rack to support large parts without using a basket.
 Why is a basket usually needed? In addition to promoting more efficient cleaning, baskets keep parts from contact with the vibrating tank bottom. Metal parts in contact with this vibrating surface will cause wear to the tank. Eventually this may lead to holes being developed in the tank and vibration damage to the parts being cleaned.
 This brings up a point when considering the size of your ultrasonic cleaner. Ultrasonic cleaners work best when parts are totally immersed in the solution. In addition to noting the width and length of the parts basket, pay attention to the working depth of the unit, or the distance between the bottom of the basket and the surface of the cleaning solution. When selecting your unit, keep in mind that this distance determines whether your parts can be totally submerged.
+An Explanation of Ultrasonic Cleaner Bells and Whistles
+Ultrasonic cleaners work best when they provide features that make the cleaning faster, more thorough and hence more efficient. Earlier we mentioned that basic units may be equipped only with a simple on-off switch, but indicated other features that can lead to the desired results. Here is a brief rundown of those:
+Timers let you program the length of the cleaning cycle (often gained through experience) so you can set the time and do other tasks while cleaning takes place.
+Temperature controls let you set the cleaning temperature as recommended by the cleaning solution provider. Some units are equipped to provide auto-start when the set temperature is reached.
+Sweep Mode provides a small continuous ± variation in ultrasonic frequency that prevents what are called hot spots (potentially damaging high cavitation), dead zones (low or no cleaning action) and harmonic vibration that can damage delicate parts such as printed circuit boards. The opposite of Sweep is Normal, or fixed frequency, which has use in labs for sample preparation. Some units offer a choice of Sweep and Normal.
+Degas Mode drives off trapped air in fresh cleaning solutions. Trapped gas interferes with cleaning action. If the tank does not have Degas Mode, running the unit without a load will eventually degas the solution but takes longer.
+Pulse Mode delivers pulses of increased ultrasonic power to blast away tenacious contaminants or for intensive mixing.
+Dynamic Mode alternates between Sweep and Pulse to provide optimized cleaning.
+Eco Mode is a reduced power Sweep Mode.  Cleaning in this mode is quiet, gentle, uses less energy, and prolongs the lifetime of the tank.
+Ultrasonic frequency can be varied on certain units, letting users set the frequency best-suited for the job and thereby broadening the use of their ultrasonic cleaner. Examples are 25/45 kHz and 37/80 kHz.
+Ultrasonic power is adjustable on certain models, letting users set the best cleaning parameters for the jobs at hand. Some models allow 10% increments from 30 to 100%.
+Safety shutoffs help protect the unit and contents against excess temperatures and overlong cleaning cycles that may cause cleaning solution evaporation below recommended levels.
+
 FAQ:
 Need help choosing a system?
 Tell us what you want to clean.  Share the type and size of your part, soils, and throughput. We'll recommend the right tank size, frequency, accessories, and cleaning chemistry.
