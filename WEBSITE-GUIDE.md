@@ -291,7 +291,7 @@ Received detailed feedback on all industry pages with specific product, accessib
   - Note: Most resin parts require flammable solvents (IPA/ethanol). You can’t put IPA directly in the ultrasonic tank—use a secondary container (plastic bag or beaker kit) for very small parts: https://siraya.tech/blogs/news/how-to-safely-use-solvent-ipa-ethanol-with-ultrasonic-cleaner
   - Note: Larger parts: TPM (high flash point solvent) in an acid-resistant tub inside a P300H (legacy kit discontinued due to lack of sales)
   - Current "Tec Clean A4" would only remove loose powder, not dissolve most support materials
-  - Xtra ST not applicable unless customer has a special non-flammable cleaning solution we don’t offer
+  - xtra ST not applicable unless customer has a special non-flammable cleaning solution we don’t offer
 
 2. **Aerospace** (Content Enhancement)
    - ✅ Add labor cost savings angle: "Using an ultrasonic cleaner substantially reduces manual labor, which saves cost."

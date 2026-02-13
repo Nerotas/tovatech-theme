@@ -7,7 +7,7 @@
 | **P**     | Yes           | Yes   | Yes          | Yes               | Yes                 |                       | Yes          | 37/80 (auto)         | 1–60          | 12                   |
 | **Select**| Yes           | Yes   |              | Yes               | Yes                 | Yes                   |              | 37                   | 1–360 (6 hrs) | **see below          |
 | **Xtra**  |               |       | Yes          |                   |                     |                       |              | 37                   | 1–30          | 6*                   |
-| **Xtra ST** | Yes         |       | Yes          | Yes               |                     |                       |              | 25/45                | 1–30          | 12                   |
+| **xtra ST** | Yes         |       | Yes          | Yes               |                     |                       |              | 25/45                | 1–30          | 12                   |
 
 *Notes:*
 - All models can be set from 30–80°C (except E PLus units) in 5°C increments.
@@ -35,7 +35,7 @@
 **Xtra Line**
 : Should be written as `xtra`, not `Xtra`? Molded tank, heavy duty, designed for extended operation. Features dynamic and eco modes. Side-mounted drain.
 
-**Xtra ST Line**
+**xtra ST Line**
 : [Need info]
 
 **Elmasolvex**

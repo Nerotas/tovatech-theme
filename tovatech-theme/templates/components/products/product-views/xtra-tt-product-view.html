@@ -1,4 +1,4 @@
-{{!-- Xtra TT Line Product View Partial --}}
+{{!-- xtra TT Line Product View Partial --}}
 {{> components/common/breadcrumbs breadcrumbs=breadcrumbs}}
 <div class="productView" {{#if settings.data_tag_enabled}} data-event-type="product" data-entity-id="{{product.id}}" data-name="{{product.title}}" data-product-category="{{#each product.category}}{{#if @last}}{{this}}{{else}}{{this}}, {{/if}}{{/each}}" data-product-brand="{{product.brand.name}}" data-product-price="{{#if product.price.with_tax}}{{product.price.with_tax.value}}{{else}}{{product.price.without_tax.value}}{{/if}}" data-product-variant="single-product-option"{{/if}}>
 {{#each product.reviews.messages}}
@@ -278,10 +278,10 @@
             </div>
 
 
-    <h3 id="models-heading">Xtra TT Models:</h3>
+    <h3 id="models-heading">xtra TT Models:</h3>
     <div class="pline-button-group" role="navigation" aria-labelledby="models-heading">
-        <a href="/elma-xtra-tt-30h-ultrasonic-cleaner/" aria-label="Navigate to Xtra TT30H product page">TT30H</a>
-       <a href="/elma-xtra-tt-200h-ultrasonic-cleaner/" aria-label="Navigate to Xtra TT200H product page">TT200H</a>
+        <a href="/elma-xtra-tt-30h-ultrasonic-cleaner/" aria-label="Navigate to xtra TT30H product page">TT30H</a>
+       <a href="/elma-xtra-tt-200h-ultrasonic-cleaner/" aria-label="Navigate to xtra TT200H product page">TT200H</a>
     </div>
 
         <div class="productView-options">

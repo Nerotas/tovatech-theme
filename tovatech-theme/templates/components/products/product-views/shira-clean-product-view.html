@@ -1,4 +1,4 @@
-{{!-- ShiraClean Line Product View Partial --}}
+{{!-- Shiraclean Line Product View Partial --}}
 {{> components/common/breadcrumbs breadcrumbs=breadcrumbs}}
 
 <div class="productView" {{#if settings.data_tag_enabled}} data-event-type="product" data-entity-id="{{product.id}}" data-name="{{product.title}}" data-product-category="{{#each product.category}}{{#if @last}}{{this}}{{else}}{{this}}, {{/if}}{{/each}}" data-product-brand="{{product.brand.name}}" data-product-price="{{#if product.price.with_tax}}{{product.price.with_tax.value}}{{else}}{{product.price.without_tax.value}}{{/if}}" data-product-variant="single-product-option"{{/if}}>
@@ -188,7 +188,7 @@
                         <div class="desc_table">
                                 {{#each product.custom_fields}}
                                     {{#if name '===' 'model_label'}}
-                                        <h3>ShiraClean {{value}} overview</h3>
+                                        <h3>Shiraclean {{value}} overview</h3>
                                     {{/if}}
                                 {{/each}}
                                 <div class="table-container">
@@ -216,7 +216,7 @@
                                                 </tbody>
                                         </table>
                                 </div>
-                                <p>ShiraClean high-capacity industrial ultrasonic cleaners are designed to clean a wide range of parts in machine shops and laboratories. Typical applications include removal of chips and coolant from machined parts, solder flux removal, injection mold cleaning, and 3-D mold support removal.</p>
+                                <p>Shiraclean high-capacity industrial ultrasonic cleaners are designed to clean a wide range of parts in machine shops and laboratories. Typical applications include removal of chips and coolant from machined parts, solder flux removal, injection mold cleaning, and 3-D mold support removal.</p>
                                 <ul>
                                         <li>Powerful high-capacity ultrasonic tank with 40 kHz Sweep frequency</li>
                                         <li>Dual cartridge filtration with particle and carbon oil filters</li>
@@ -226,7 +226,7 @@
                                         <li>Fully insulated stainless steel tank with Hammertone powder-coat exterior</li>
                                         <li>Mounted on casters for portability</li>
                                 </ul>
-                                <p>All ShiraClean models include a stainless steel basket and hinged cover, plus a solution filtration system with a particle filter and a carbon oil filter. Solution filtration extends bath life and helps reduce waste-disposal costs.</p>
+                                <p>All Shiraclean models include a stainless steel basket and hinged cover, plus a solution filtration system with a particle filter and a carbon oil filter. Solution filtration extends bath life and helps reduce waste-disposal costs.</p>
                                 <p>Ordering information: Basket, hinged lid, and one set of disposable filters are included. Optional UL certification is ordered separately.</p>
                         </div>
 

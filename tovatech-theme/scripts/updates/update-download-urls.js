@@ -53,11 +53,11 @@ const fileNameMappings = {
   'PI-PL_Elmasonic_Xtra_English (1).pdf': 'pi_pl_elmasonic_xtra_english_1.pdf',
   'Brochure-Elmasonic-Xtra_Single-EN.pdf': 'brochure_elmasonic_xtra_single_en.pdf',
 
-  // Xtra TT
+  // xtra TT
   'Brochure_Elmasonic_xtra_TT_EN.pdf': 'Brochure_Elmasonic_xtra_TT_EN.pdf',
   'Spec Sheet_Elmasonic_xtra_TT_EN.pdf': 'spec_sheet_elmasonic_xtra_tt_en.pdf',
 
-  // Xtra ST
+  // xtra ST
   'Manual_Elmasonic_xtra_ST.pdf': 'Manual_Elmasonic_xtra_ST.pdf',
   'Brochure_Elmasonic xtra ST with Peripherals 2024.pdf': 'brochure_elmasonic_xtra_st_with_peripherals_2024.pdf',
   'PP_Elmasonic_xtra_ST_EN.pdf.pdf': 'PP_Elmasonic_xtra_ST_EN.pdf.pdf'
