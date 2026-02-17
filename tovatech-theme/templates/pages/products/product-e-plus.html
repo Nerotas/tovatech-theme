@@ -26,6 +26,44 @@ product.shipping_messages}} {{> components/common/alert/alert-info message}}
 
   <!-- Accordion Container -->
   <div id="accordion" data-e-plus-line="true">
+    {{assignVar 'eplusHasHeater' '1'}}
+    {{assignVar 'eplusHasDrain' '1'}}
+    {{#each product.custom_fields}}
+      {{#if name '===' 'model_label'}}
+        {{#if value '===' 'EP10'}}
+          {{assignVar 'eplusHasHeater' '0'}}
+        {{/if}}
+        {{#if value '===' 'EP20'}}
+          {{assignVar 'eplusHasHeater' '0'}}
+        {{/if}}
+        {{#if value '===' 'EP30'}}
+          {{assignVar 'eplusHasHeater' '0'}}
+        {{/if}}
+
+        {{#if value '===' 'EP10'}}
+          {{assignVar 'eplusHasDrain' '0'}}
+        {{/if}}
+        {{#if value '===' 'EP10H'}}
+          {{assignVar 'eplusHasDrain' '0'}}
+        {{/if}}
+        {{#if value '===' 'EP20'}}
+          {{assignVar 'eplusHasDrain' '0'}}
+        {{/if}}
+        {{#if value '===' 'EP20H'}}
+          {{assignVar 'eplusHasDrain' '0'}}
+        {{/if}}
+        {{#if value '===' 'EP30'}}
+          {{assignVar 'eplusHasDrain' '0'}}
+        {{/if}}
+        {{#if value '===' 'EP30H'}}
+          {{assignVar 'eplusHasDrain' '0'}}
+        {{/if}}
+        {{#if value '===' 'EP40H'}}
+          {{assignVar 'eplusHasDrain' '0'}}
+        {{/if}}
+      {{/if}}
+    {{/each}}
+
     <!-- Section 1: Product Line Description -->
     <h3 id="product-line-description">
       <svg
@@ -58,13 +96,13 @@ product.shipping_messages}} {{> components/common/alert/alert-info message}}
           </p>
         </div>
         <div class="info-box">
-                 <span aria-hidden="true" style="display:inline-block;vertical-align:middle;">
+          <span aria-hidden="true" style="display:inline-block;vertical-align:middle;">
             <svg width="140" height="32" viewBox="0 0 140 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="vertical-align:middle;">
               <rect x="0" y="0" width="140" height="32" rx="6" fill="#222" stroke="#444" stroke-width="2"/>
               <text x="70" y="22" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="22" fill="#39FF14" font-weight="bold">12:34</text>
             </svg>
           </span>
-          <h3>Digital Timer</h3>
+          <h3>Timer</h3>
           <p>
             Select the cleaning time from 1-30 minutes. Or set the unit for continuous operation. In this mode you can stop the cleaning manually.
           </p>
@@ -76,13 +114,16 @@ product.shipping_messages}} {{> components/common/alert/alert-info message}}
             Eco Mode offers reduced-power gentle cleaning, quiet operation, and extends tank lifetime.
           </p>
         </div>
+        {{#if (getVar 'eplusHasHeater') '===' '1'}}
         <div class="info-box">
           <span class="material-icons" aria-hidden="true">whatshot</span>
           <h3>Heater</h3>
           <p>
-            Set the cleaning temperature from 30°C to 80°C in increments of 5°C. (EP10, EP20, and EP30 models do not have heating)
+            Set the cleaning temperature from 30°C to 80°C in increments of 5°C.
           </p>
         </div>
+        {{/if}}
+        {{#if (getVar 'eplusHasDrain') '===' '1'}}
         <div class="info-box">
           <span class="material-icons" aria-hidden="true">water_drop</span>
           <h3>Drain</h3>
@@ -90,6 +131,7 @@ product.shipping_messages}} {{> components/common/alert/alert-info message}}
             E Plus line models from EP60H to EP300H have a rear drain with a valve for easy emptying of the tank. The valve is located on the side of the tank for easy access.
           </p>
         </div>
+        {{/if}}
       </div>
     </div>
 
@@ -127,16 +169,16 @@ product.shipping_messages}} {{> components/common/alert/alert-info message}}
                 <tr><td>Tank internal dimensions L/W/D</td><td>{{value}} in</td></tr>
               {{/if}}
             {{/each}}
-            <tr><td>Heat</td><td>30°C to 80°C</td></tr>
-            {{#each product.custom_fields}}
-              {{#if name '===' 'features_list'}}
-                {{#contains value 'Drain'}}
-                  <tr><td>Drain</td><td>Equipped</td></tr>
-                {{else}}
-                  <tr><td>Drain</td><td>Not Equipped</td></tr>
-                {{/contains}}
-              {{/if}}
-            {{/each}}
+            {{#if (getVar 'eplusHasHeater') '===' '1'}}
+              <tr><td>Heat</td><td>30°C to 80°C</td></tr>
+            {{else}}
+              <tr><td>Heat</td><td>Not Equipped</td></tr>
+            {{/if}}
+            {{#if (getVar 'eplusHasDrain') '===' '1'}}
+              <tr><td>Drain</td><td>Equipped</td></tr>
+            {{else}}
+              <tr><td>Drain</td><td>Not Equipped</td></tr>
+            {{/if}}
             <tr><td>Mains voltage (V~)</td><td>115</td></tr>
             <tr><td>Ultrasonic frequency (kHz)</td><td>37 single frequency</td></tr>
           </tbody>

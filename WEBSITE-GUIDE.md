@@ -48,9 +48,21 @@ Current usage varies by page (e.g., "Perfect For", "Best Fit Settings"). Pick on
 > `tovatech-theme/templates/components/category/cleaner-solutions.html`
 > This table maps products → parts → contaminants → dilution ratios.
 
+- [x] Move Suggested Ultrasonic Systems section under hero (02/13/26 11:40 AM) (Applied 02/13/26 12:35 PM)
+- [x] Increase hero/top image size (Applied 02/13/26 12:35 PM)
+- [x] Evaluate moving "Perfect For" directly below key H2 (Applied 02/13/26 12:35 PM)
+
 ---
 
 ## Industry Pages Updates Log
+
+### 02/13/26 12:35 PM - Industry Hero/Layout Pass Applied
+Applied layout refinements across active industry pages:
+
+- Moved the **Suggested Ultrasonic Systems** section directly below each hero block.
+- Moved **Perfect For** into the hero-copy column directly below the key hero heading.
+- Increased top hero media emphasis via larger hero image sizing in shared industry styling.
+- Confirmed structure updates in 12 active industry pages plus firearms page-specific styling parity.
 
 ### 02/13/26 11:47 AM - FAQ gTag Tracking Started
 Implemented baseline FAQ click tracking in theme JS:
@@ -933,21 +945,20 @@ Gun cleaning kits:
 - [ ] Refresh header images where noted (need current images) (02/09/26 4:55 PM)
 - [ ] Sitewide category image refresh: Justin to gather updated images/videos for Raffi (02/13/26 11:40 AM)
 - [ ] Redesign "Benefits" layout on top categories (current center-aligned presentation is weak/boring)
-- [ ] Remove "Compare" popup behavior
+- [x] Remove "Compare" popup behavior
 - [ ] Remove "Add To Cart" popup behavior
 
 ### Ultrasonic Cleaners
-- [ ] Move Suggested Ultrasonic Systems section under hero (02/13/26 11:40 AM)
-- [ ] Increase hero/top image size
-- [ ] Evaluate moving "Perfect For" directly below key H2
-- [ ] Table-align images
-- [ ] Improve copy presentation/tone where content feels flat
+- [x] Align Product line cards, consistent image size (Applied 02/13/26 12:35 PM)
+- [x] Improve copy presentation/tone where content feels flat (Applied 02/13/26 12:35 PM)
+- [x] Remove gray overlay under text from hero (Applied 02/13/26 12:35 PM)
+
 
 ### Benchtop
-- [ ] TBD per latest feedback pass (02/13/26 11:40 AM)
+- [ ] TBD
 
 ### Industrial
-- [ ] TBD per latest feedback pass (02/13/26 11:40 AM)
+- [ ] TBD
 
 ### Accessories
 - [ ] Fix images
@@ -994,10 +1005,10 @@ Gun cleaning kits:
 
 ### E Plus
 - [ ] Fix images
-- [ ] Remove "Digital" from timer language (timer is analog)
-- [ ] Add missing EP10 and EP10H to product table and chip links
-- [ ] Remove "Heater" feature from non-heating units (units missing trailing "H")
-- [ ] Remove "Drain" feature from units smaller than 60
+- [x] Remove "Digital" from timer language (timer is analog)
+- [x] Add missing EP10 and EP10H to product table and chip links
+- [x] Remove "Heater" feature from non-heating units (units missing trailing "H")
+- [x] Remove "Drain" feature from units smaller than 60
 - [ ] Update all SKUs
 
 ### P Line
@@ -1007,8 +1018,8 @@ Gun cleaning kits:
 
 ### Select
 - [ ] Fix images
-- [ ] Add missing Select 500 and Select 900 to product table and chip links
-- [ ] Repair broken feature cards
+- [x] Add missing Select 500 and Select 900 to product table and chip links
+- [x] Repair broken feature cards
 - [ ] Update all SKUs
 
 ### Sieve Cleaners
@@ -1022,23 +1033,23 @@ Gun cleaning kits:
 
 ### Xtra
 - [ ] Fix images
-- [ ] Add "Industrial Grade" feature card (carried from xtra ST messaging)
+- [x] Add "Industrial Grade" feature card (carried from xtra ST messaging) (Applied 02/17/26)
 
 ### xtra ST
 - [ ] Fix images
-- [ ] Enforce naming: always "xtra ST" (not "Xtra ST")
+- [x] Enforce naming: always "xtra ST" (not "Xtra ST")
 - [ ] Update feature text: digital LED countdown (not generic timer)
 
 ### xtra TT
 - [ ] Fix images
-- [ ] Keep listed until sold out
-- [ ] Enforce naming: always "xtra TT" (not "Xtra TT")
+- [x] Keep listed until sold out
+- [x] Enforce naming: always "xtra TT" (not "Xtra TT")
 
 ### Shiraclean
 - [ ] Fix images
-- [ ] Replace all "ShiraClean" with "Shiraclean"
-- [ ] Expand specs content
-- [ ] Repair broken feature cards
+- [x] Replace all "ShiraClean" with "Shiraclean"
+- [ ] Expand specs content - Awaiting spect sheet
+- [x] Repair broken feature cards (Applied 02/17/26)
 - [ ] Add missing 200 model
 - [ ] Rename display names from "25Gal" format to SKU-style names (example: "Shiraclean TVT-025G")
 
@@ -1103,7 +1114,7 @@ Gun cleaning kits:
 - [x] Audit all Learning Center videos for title-to-paragraph match (02/13/26 9:33 AM)
 - [x] Reattach each video to the correct descriptive paragraph using the video title as source of truth. (02/13/26 9:33 AM)
 - [x] Keep descriptive paragraph text unchanged while fixing video mappings and selections. (02/13/26 9:33 AM)
-- [ ] Prioritize replacing/removing outdated videos featuring Bob; keep Raffi videos unless a specific issue is found.
+- [ ] Prioritize replacing/removing outdated videos featuring Bob; keep Rachel videos unless a specific issue is found.
 - [ ] Evaluate/removal candidate: **Commercial Benchtop Ultrasonic Cleaners** (many referenced models discontinued).
 - [ ] Evaluate/removal candidate: **Accessories** video (outdated lineup; missing newer accessories).
 
@@ -1125,7 +1136,7 @@ Gun cleaning kits:
 - [ ] *To be documented*
 
 ### Blog
-- [ ] Build major blog landing pages (02/06/26 2:20 PM)
+- [x] Build major blog landing pages (02/06/26 2:20 PM)
 - [x] Improve visual appeal of blog landing pages/templates (02/10/26 10:15 AM)
 - [x] Add CTA blocks on blog pages (02/10/26 10:15 AM)
 - [ ] Add links to relevant products from blog pages (02/06/26 2:20 PM)

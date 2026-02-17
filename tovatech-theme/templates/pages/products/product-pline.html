@@ -26,6 +26,23 @@ product.shipping_messages}} {{> components/common/alert/alert-info message}}
 
   <!-- Accordion Container -->
   <div id="accordion" data-pline="true">
+    {{assignVar 'plineHasDrain' '1'}}
+    {{#each product.custom_fields}}
+      {{#if name '===' 'model_label'}}
+        {{#if value '===' 'P30SE'}}
+          {{assignVar 'plineHasDrain' '0'}}
+        {{/if}}
+        {{#if value '===' 'P30E'}}
+          {{assignVar 'plineHasDrain' '0'}}
+        {{/if}}
+      {{/if}}
+      {{#if name '===' 'features_list'}}
+        {{#contains value 'No Drain'}}
+          {{assignVar 'plineHasDrain' '0'}}
+        {{/contains}}
+      {{/if}}
+    {{/each}}
+
     <!-- Section 1: Product Line Description -->
     <h3 id="product-line-description">
       <svg
@@ -140,15 +157,17 @@ product.shipping_messages}} {{> components/common/alert/alert-info message}}
             liquid in the tank.
           </p>
         </div>
-        <div class="info-box">
-          <span class="material-icons" aria-hidden="true">water_drop</span>
-          <h3>Drain</h3>
-          <p>
-            All P line models (except P30SE) have a rear drain with a valve for
-            easy emptying of the tank. The valve is located on the side of the
-            tank for easy access.
-          </p>
-        </div>
+        {{#if (getVar 'plineHasDrain') '===' '1'}}
+          <div class="info-box">
+            <span class="material-icons" aria-hidden="true">water_drop</span>
+            <h3>Drain</h3>
+            <p>
+              All P line models (except P30SE) have a rear drain with a valve for
+              easy emptying of the tank. The valve is located on the side of the
+              tank for easy access.
+            </p>
+          </div>
+        {{/if}}
         <div class="info-box">
           <img
             src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/2-year-warranty.png"

@@ -174,6 +174,26 @@
 		width: 100%;
 		height: auto;
 		object-fit: cover;
+		display: block;
+	}
+
+	.uc-lineup-grid {
+		grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+		gap: 1.25rem;
+	}
+
+	.uc-card-media {
+		width: 100%;
+		aspect-ratio: 4 / 3;
+		overflow: hidden;
+		background: linear-gradient(135deg, #f1f5f9, #e4ecf5);
+	}
+
+	.uc-card-media img {
+		width: 100%;
+		height: 100%;
+		object-fit: cover;
+		display: block;
 	}
 
 	.uc-card-thumb {
@@ -390,22 +410,24 @@
 	.bt-hero>div {
 		max-width: 540px;
 		color: #fff;
-		background: rgba(0, 0, 0, 0.38);
-		padding: 2rem 2.5rem 2rem 2rem;
-		border-radius: 12px;
-		box-shadow: 0 2px 8px rgba(0, 0, 0, 0.10);
+		background: transparent;
+		padding: 0;
+		border-radius: 0;
+		box-shadow: none;
 	}
 
 	.bt-hero h1 {
 		color: #fff;
 		font-size: 2.2rem;
 		margin-bottom: 0.7rem;
+		text-shadow: 0 4px 18px rgba(0, 0, 0, 0.4);
 	}
 
 	.bt-hero p {
 		color: #fff;
 		font-size: 1.15rem;
 		margin-bottom: 1.5rem;
+		text-shadow: 0 3px 14px rgba(0, 0, 0, 0.35);
 	}
 
 	.bt-cta-row {
@@ -481,13 +503,15 @@
 
 <section>
 	<h3>Benchtop Lineup</h3>
-	<div class="uc-grid">
+	<div class="uc-grid uc-lineup-grid">
 		<a class="uc-card" href="/ultrasonic-cleaners/elmasonic-e-plus/">
-			<img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/elmasonic-easyplus-group-front.jpg?t=1765903219"
-				alt="Elmasonic E Plus" loading="lazy">
+			<div class="uc-card-media">
+				<img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/elmasonic-easyplus-group-front.jpg?t=1765903219"
+					alt="Elmasonic E Plus" loading="lazy">
+			</div>
 			<div class="uc-card-body">
 				<h4>Elmasonic E Plus</h4>
-				<p>Dynamic and Eco modes for routine cleaning and mixing; nine tank sizes up to 7.5 gal.</p>
+				<p>Straightforward benchtop performance for daily cleaning, mixing, and degassing workflows.</p>
 				<ul>
 					<li>Dynamic + Eco; timer 1-30 min or continuous</li>
 					<li>Heat to 80°C on heated models</li>
@@ -496,11 +520,13 @@
 			</div>
 		</a>
 		<a class="uc-card" href="/ultrasonic-cleaners/elmasonic-select/">
-			<img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/header-elma-select-with-unit.jpg?t=1765903698"
-				alt="Elmasonic Select" loading="lazy">
+			<div class="uc-card-media">
+				<img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/header-elma-select-with-unit.jpg?t=1765903698"
+					alt="Elmasonic Select" loading="lazy">
+			</div>
 			<div class="uc-card-body">
 				<h4>Elmasonic Select</h4>
-				<p>Programmable cleaning with five modes, long timers, and heat.</p>
+				<p>Program-driven cleaning for teams that need repeatable cycles and tighter process control.</p>
 				<ul>
 					<li>5 modes; timer 1 min-6 hrs; heat to 80°C</li>
 					<li>Stores 4 programs (time, temp, mode)</li>
@@ -510,11 +536,13 @@
 		</a>
 
 		<a class="uc-card" href="/ultrasonic-cleaners/elmasonic-p/">
-			<img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/p30-se-lid-off.jpg?t=1765398382"
-				alt="Elmasonic P" loading="lazy">
+			<div class="uc-card-media">
+				<img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/p30-se-lid-off.jpg?t=1765398382"
+					alt="Elmasonic P" loading="lazy">
+			</div>
 			<div class="uc-card-body">
 				<h4>Elmasonic P</h4>
-				<p>Dual frequency and variable power for demanding lab/service work.</p>
+				<p>Dual-frequency precision for delicate parts, narrow channels, and critical lab/service tasks.</p>
 				<ul>
 					<li>Dual freq 37/80 kHz; 4 modes</li>
 					<li>Variable power; timer and heat to 80°C</li>
@@ -527,22 +555,25 @@
 
 <section style="margin-top: 2.5rem;">
 	<h3>Industrial Lineup</h3>
-	<div class="uc-grid">
+	<div class="uc-grid uc-lineup-grid">
 		<a class="uc-card" href="/ultrasonic-cleaners/elmasonic-xtra-tt/">
-			<img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/img-elma-xtra-tt-group-v1-1.jpeg?t=1765903697"
-				alt="Elmasonic xtra TT" loading="lazy">
+			<div class="uc-card-media">
+				<img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/img-elma-xtra-tt-group-v1-1.jpeg?t=1765903697"
+					alt="Elmasonic xtra TT" loading="lazy">
+			</div>
 			<div class="uc-card-body">
 				<h4>Elmasonic xtra TT</h4>
-				<p>Benchtop industrial power with Sweep and Dynamic modes; built for 8-hour production duty.</p>
+				<p>Industrial benchtop output for long production shifts, heavier soils, and higher daily throughput.</p>
 			</div>
 		</a>
 		<a class="uc-card" href="/ultrasonic-cleaners/elmasonic-xtra-st/">
-			<img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/header-elma-xtra-st-v3.jpg?t=1765903696"
-				alt="Elmasonic xtra ST" loading="lazy">
+			<div class="uc-card-media">
+				<img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/header-elma-xtra-st-v3.jpg?t=1765903696"
+					alt="Elmasonic xtra ST" loading="lazy">
+			</div>
 			<div class="uc-card-body">
 				<h4>Elmasonic xtra ST</h4>
-				<p>Dual-frequency floor units (25/45 kHz) with Sweep, Pulse, and Dynamic for coarse and fine cleaning.
-				</p>
+				<p>High-capacity floor systems with dual-frequency flexibility for large parts and demanding processes.</p>
 			</div>
 		</a>
 	</div>
