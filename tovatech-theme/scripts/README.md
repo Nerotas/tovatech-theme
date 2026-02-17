@@ -35,6 +35,24 @@ node scripts/updates/bulk-update-products.js --file ./exports/products-2026-02-1
 node scripts/updates/bulk-update-products.js --file ./exports/products-2026-02-12-sale-price-clear.upsert.json
 ```
 
+### updates/bulk-update-variants.js
+
+Bulk update product variants from a JSON file.
+
+```bash
+node scripts/updates/bulk-update-variants.js --file ./exports/products-2026-02-17-eplus-variant-sku-fix.upsert.json --dry-run
+node scripts/updates/bulk-update-variants.js --file ./exports/products-2026-02-17-eplus-variant-sku-fix.upsert.json
+```
+
+### updates/bulk-delete-variants.js
+
+Bulk delete product variants from a JSON file (useful when stale default variants conflict with product SKU updates).
+
+```bash
+node scripts/updates/bulk-delete-variants.js --file ./exports/products-2026-02-17-eplus-variant-sku-fix.upsert.json --dry-run
+node scripts/updates/bulk-delete-variants.js --file ./exports/products-2026-02-17-eplus-variant-sku-fix.upsert.json
+```
+
 **Update category:**
 
 ```bash

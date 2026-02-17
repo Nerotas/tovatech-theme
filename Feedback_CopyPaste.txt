@@ -501,6 +501,8 @@ Missing EP10 & EP10H from product table and chip links
 Remove “Heater” feature from non-heating units (missing an H)
 Remove “Drain” feature from units less than 60
 All SKUs need to be updated
+Timer
+Select the cleaning time on the microprocessor-controlled timer from 1-30 minutes.  Or set the unit for continuous operation up to 6 hours. In this mode you can stop the cleaning manually.
 P:
 Fix images
 Remove “Drain” feature from P30SE
@@ -531,7 +533,7 @@ Fix images
 Replace all “ShiraClean” with “Shiraclean” capitalization
 Expand specs
 Feature cards are broken
-Missing the 200
+Missing the 135 & 204
 Change names from “25Gal” to SKU name like “Shiraclean TVT-025G”
 L&R:
 Fix images
@@ -586,8 +588,12 @@ How often should I change the cleaning solution?
 The lifetime of the solution depends primarily on how much soil is being removed from parts. Oily contaminants removed during ultrasonic cleaning cycles either rise to the surface or are suspended in the solution. Hard contaminants settle to the tank bottom and unless removed may cause damage. Solution replacement is signaled when cleaning efficiency drops off. Drain the tank and dispose of spent solution according to local regulations, and take the time to clean the tank following user manual instructions. Check the section "where contaminants go" in our post on how ultrasonic cleaners work. Note that solutions for cleaning used medical instruments should be replaced daily.
 
 Glossary:
+No major issues found
+Add id’s so link to specific words in possible
 
 Video Tutorials:
+Match video and description
+Replace Bob videos - Need new videos first!
 
 Landing Page
 
@@ -611,3 +617,6 @@ Major landing pages
 
 Product Pages
 Written as they come up. We have 200+ products.
+
+Checkout
+Not yet touched

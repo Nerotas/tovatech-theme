@@ -56,6 +56,26 @@ Current usage varies by page (e.g., "Perfect For", "Best Fit Settings"). Pick on
 
 ## Industry Pages Updates Log
 
+### 02/17/26 9:40 AM - Learning Center Glossary Anchors Applied
+Applied term-level anchor IDs in:
+
+- `sandbox-for-page-builder/LearningCenter/glossary.html`
+
+Completed:
+- Added direct-link IDs on glossary terms (for deep links from other pages).
+- Added compatibility anchor for existing legacy link `#normal-mix`.
+
+Blocked:
+- Bob video replacements are still pending because replacement videos do not exist yet.
+
+### 02/17/26 9:37 AM - Feedback_CopyPaste Delta (Learning Center)
+Started the next update cycle based on the latest `Feedback_CopyPaste.txt` changes:
+
+- **Glossary:** No major issues flagged in feedback.
+- **Glossary follow-up:** Add term-level IDs so glossary terms can be linked directly where possible.
+- **Video Tutorials:** Reconfirmed title-to-description matching as the source of truth.
+- **Video Tutorials follow-up:** Replace outdated videos featuring Bob.
+
 ### 02/13/26 12:35 PM - Industry Hero/Layout Pass Applied
 Applied layout refinements across active industry pages:
 
@@ -1009,11 +1029,11 @@ Gun cleaning kits:
 - [x] Add missing EP10 and EP10H to product table and chip links
 - [x] Remove "Heater" feature from non-heating units (units missing trailing "H")
 - [x] Remove "Drain" feature from units smaller than 60
-- [ ] Update all SKUs
+- [x] Update all SKUs
 
 ### P Line
 - [ ] Fix images
-- [ ] Remove "Drain" feature from P30SE
+- [x] Remove "Drain" feature from P30SE
 - [ ] Emphasize dual-frequency selling point
 
 ### Select
@@ -1108,13 +1128,14 @@ Gun cleaning kits:
 - [x] Update “How often should I change the cleaning solution?” to include oily contaminants and daily changes for used medical instruments (02/11/26 10:15 AM)
 
 ### Glossary
-- [ ] *To be documented*
+- [x] No major issues found in latest feedback pass (02/17/26 9:37 AM)
+- [x] Add term-level IDs to support direct links to specific glossary words where possible (Applied 02/17/26 9:40 AM)
 
 ### Video Tutorials
 - [x] Audit all Learning Center videos for title-to-paragraph match (02/13/26 9:33 AM)
 - [x] Reattach each video to the correct descriptive paragraph using the video title as source of truth. (02/13/26 9:33 AM)
 - [x] Keep descriptive paragraph text unchanged while fixing video mappings and selections. (02/13/26 9:33 AM)
-- [ ] Prioritize replacing/removing outdated videos featuring Bob; keep Rachel videos unless a specific issue is found.
+- [ ] Replace outdated videos featuring Bob (Blocked: replacement videos do not exist yet, noted 02/17/26 9:40 AM)
 - [ ] Evaluate/removal candidate: **Commercial Benchtop Ultrasonic Cleaners** (many referenced models discontinued).
 - [ ] Evaluate/removal candidate: **Accessories** video (outdated lineup; missing newer accessories).
 

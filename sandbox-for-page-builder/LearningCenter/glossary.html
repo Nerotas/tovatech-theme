@@ -71,6 +71,15 @@
     font-size: 1.2rem;
     margin: 0 0 8px;
   }
+  .tova-lc-anchor-target {
+    scroll-margin-top: 96px;
+  }
+  .tova-lc-term-alias {
+    display: block;
+    position: relative;
+    top: -96px;
+    visibility: hidden;
+  }
   .tova-lc-glossary-item p {
     margin: 0;
     color: var(--muted);
@@ -124,47 +133,48 @@
 
   <div class="tova-lc-glossary-list">
     <div class="tova-lc-glossary-item">
-      <h2>Cavitation</h2>
+      <h2 class="tova-lc-anchor-target" id="cavitation">Cavitation</h2>
       <p>Formation of tiny bubbles in a liquid as a result of high-frequency sound waves.</p>
     </div>
     <div class="tova-lc-glossary-item">
-      <h2>Degas mode</h2>
+      <h2 class="tova-lc-anchor-target" id="degas-mode">Degas mode</h2>
       <p>On/off cycling of ultrasonic power to rapidly remove dissolved gas from a freshly filled bath. If not removed, dissolved gas will inhibit ultrasonic cleaning.</p>
     </div>
     <div class="tova-lc-glossary-item">
-      <h2>Dynamic mode</h2>
+      <h2 class="tova-lc-anchor-target" id="dynamic-mode">Dynamic mode</h2>
       <p>Alternates between Sweep mode and Pulse mode providing the benefits of both modes: uniform high-intensity cleaning.</p>
     </div>
     <div class="tova-lc-glossary-item">
-      <h2>Eco mode</h2>
+      <h2 class="tova-lc-anchor-target" id="eco-mode">Eco mode</h2>
       <p>Low-intensity Sweep mode for gentle cleaning of delicate objects. Operating in this mode extends the tank lifetime.</p>
     </div>
     <div class="tova-lc-glossary-item">
-      <h2>Foil test</h2>
+      <h2 class="tova-lc-anchor-target" id="foil-test">Foil test</h2>
       <p>A simple qualitative method using aluminum foil to test performance of an ultrasonic cleaner. The foil is suspended in the tank, the ultrasonic power is activated for a short period, and the foil is examined for a ‘pin prick’ pattern.</p>
     </div>
     <div class="tova-lc-glossary-item">
-      <h2>Pulse mode</h2>
+      <h2 class="tova-lc-anchor-target" id="pulse-mode">Pulse mode</h2>
       <p>Modulates ultrasonic power to produce intermittent sharp spikes. Operating in this mode increases cleaning and mixing intensity.</p>
     </div>
     <div class="tova-lc-glossary-item">
-      <h2>Sweep mode</h2>
+      <span class="tova-lc-term-alias" id="normal-mix" aria-hidden="true"></span>
+      <h2 class="tova-lc-anchor-target" id="sweep-mode">Sweep mode</h2>
       <p>Continuous small variation of the ultrasonic frequency above and below a central frequency. Sweep enhances the cleaning uniformity within a tank.</p>
     </div>
     <div class="tova-lc-glossary-item">
-      <h2>Transducer</h2>
+      <h2 class="tova-lc-anchor-target" id="transducer">Transducer</h2>
       <p>A device that converts electrical energy into mechanical energy in the form of sound waves. Electrical energy from a generator causes the transducer to vibrate.</p>
     </div>
     <div class="tova-lc-glossary-item">
-      <h2>Ultrasonic frequency</h2>
+      <h2 class="tova-lc-anchor-target" id="ultrasonic-frequency">Ultrasonic frequency</h2>
       <p>Sound waves in an ultrasonic tank are produced by the rapid vibration of transducers bonded to the tank. The number of vibrations per second is the ultrasonic frequency. Ultrasonic frequency determines the cavitation bubble size. Higher frequency produces smaller bubbles. The amount of energy released by the collapsing bubble is directly related to the bubble size. Smaller bubbles release less energy.</p>
     </div>
     <div class="tova-lc-glossary-item">
-      <h2>Ultrasonic power</h2>
+      <h2 class="tova-lc-anchor-target" id="ultrasonic-power">Ultrasonic power</h2>
       <p>Ultrasonic power, normally expressed in watts, is the output power of an ultrasonic generator which delivers electrical energy to the transducers. The relationship between ultrasonic power and ultrasonic cleaning intensity is complicated; higher generator output power does not always translate to more powerful cleaning.</p>
     </div>
     <div class="tova-lc-glossary-item">
-      <h2>Wier and Spray Bar</h2>
+      <h2 class="tova-lc-anchor-target" id="weir-and-spray-bar">Wier and Spray Bar</h2>
       <p>A weir is an overflow section built into an ultrasonic tank. A spray bar is a perforated tube that directs a spray of cleaning solution across the surface of the liquid towards the weir. The combination of weir and spray bar removes oil floating on the liquid surface.</p>
     </div>
   </div>
