@@ -162,10 +162,16 @@ product.shipping_messages}} {{> components/common/alert/alert-info message}}
         {{/if}}
       {{/each}}
       {{#if (getVar 'hasEpProductDescription') '===' '0'}}
-        <p>
-          Add model-specific E Plus description content in custom field
-          <strong>ep_product_description</strong>.
-        </p>
+        <div class="ep-product-description-content">
+          <p>The 37 kHz Elmasonic E Plus ultrasonic cleaner series includes nine tank sizes with simple, user-friendly operation. The E Plus thoroughly cleans a broad range of parts made of metal, glass, or plastic. Use Dynamic mode for powerful cleaning, to degas fresh cleaning solutions, or to mix, dissolve, and disperse samples. Use Eco mode for gentle cleaning of sensitive parts. Sweep frequency with power tracking assures consistent, uniform cleaning. An economical product for industrial or laboratory applications.</p>
+          <p>Choose the easily operated Elmasonic E Plus for fast and thorough cleaning of a wide range of parts and instruments. Dynamic mode combines sweep frequency for uniform cleaning action with bursts of power to remove stubborn contaminants, quickly degas fresh cleaning solutions, or prepare lab samples. Eco mode offers quiet, gentle cleaning at reduced power. This economical product line is manufactured in Germany to the highest quality standards and is backed by a 2-year warranty from your purchase date.</p>
+          {{#if (getVar 'eplusHasHeater') '===' '1'}}
+            <p>Easy to use: set the timer and heater knobs and press the start key to begin cleaning. The Elmasonic E Plus is surprisingly quiet during operation.</p>
+          {{else}}
+            <p>Easy to use: set the timer knob and press the start key to begin cleaning. The Elmasonic E Plus is surprisingly quiet during operation.</p>
+          {{/if}}
+          <p>The microprocessor-controlled generator maintains constant ultrasonic power, sensing and adjusting for light or heavy loads in the tank. Digital operation with power tracking ensures reproducible performance from run to run.</p>
+        </div>
       {{/if}}
     </div>
 
