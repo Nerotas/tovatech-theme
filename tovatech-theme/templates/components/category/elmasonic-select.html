@@ -147,16 +147,13 @@
   <div class="select-hero-shell">
     <div class="select-hero-right">
       <div class="select-hero-visual">
-        {{#if category.image}}
-          {{> components/common/responsive-img
-              image=category.image
-              class="select-hero-image"
-              fallback_size=theme_settings.zoom_size
-              lazyload=theme_settings.lazyload_mode
-          }}
-        {{else}}
-          <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/header-elma-select-with-unit.jpg?t=1765903698" alt="Elmasonic Select line" loading="lazy" />
-        {{/if}}
+        {{> components/common/responsive-img
+            image=category.image
+            class="select-hero-image"
+            fallback_size=theme_settings.zoom_size
+            lazyload=theme_settings.lazyload_mode
+            default_image=theme_settings.default_image_product
+        }}
         <div class="select-hero-badges" aria-label="Elmasonic Select highlights">
           <span>11 tank sizes</span>
           <span>5 ultrasonic modes</span>
@@ -177,8 +174,8 @@
     </div>
     <div class="select-hero-copy">
       <div class="select-copy-media">
-        <a href="/elmasonic-select-900-ultrasonic-cleaner/" aria-label="View Elmasonic Select 900 Ultrasonic Cleaner">
-          <img class="select-copy-product-image" src="https://cdn11.bigcommerce.com/s-ladgb845w3/products/370/images/870/Elmasonic_Select_900_front_isolated__44432.1724337880.386.513.jpg?c=1" alt="Elmasonic Select 900 Ultrasonic Cleaner" loading="lazy" />
+        <a href="/elmasonic-select-300-ultrasonic-cleaner/" aria-label="View Elmasonic Select 300 Ultrasonic Cleaner">
+          <img class="select-copy-product-image" src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/select-300-lab.png?t=1771439158" alt="Elmasonic Select 300 Ultrasonic Cleaner" loading="lazy" />
         </a>
       </div>
       <p class="select-kicker">Elmasonic Select</p>

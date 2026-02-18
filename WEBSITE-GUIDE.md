@@ -1,7 +1,7 @@
 # iUltrasonic Website Guide & Feedback
 
 **Created:** February 2, 2026
-**Last Updated:** February 13, 2026
+**Last Updated:** February 18, 2026
 **Source Document:** [Google Doc](https://docs.google.com/document/d/1Wz-zRnW_DN7dgSi0_ESgI89x-bB5GLuuIHk6WrsLwjo/edit?tab=t.0#heading=h.s7kng8uo742w)
 
 > **📝 Instructions:** When adding notes to this document, always include the date and time (e.g., "02/02/26 4:30 PM").
@@ -55,6 +55,15 @@ Current usage varies by page (e.g., "Perfect For", "Best Fit Settings"). Pick on
 ---
 
 ## Industry Pages Updates Log
+
+### 02/18/26 2:16 PM - ProductFeedback Folder Sync (Guide)
+Synced notes from `ProductFeedback/` into this guide:
+
+- **E Plus (line + product detail):** Added approved messaging requirements (Easy/Economical/Effective framing, Dynamic + Eco, 37 kHz sweep, 30-80C heating, timer behavior, and "lid included / basket sold separately" positioning).
+- **P Line:** Added ordering/content guidance to present 80 kHz before 37 kHz where both frequencies are shown and reinforce power-over-volume positioning.
+- **Benchtop category:** Added line-by-line copy tasks for E Plus, P, Select, and Sieve Cleaners.
+- **Shiraclean:** Updated missing-model note from "200" to "135 and 204."
+- **SOL XP:** Added pending tasks to validate brochure/spec accuracy and include remote-generator details.
 
 ### 02/17/26 9:40 AM - Learning Center Glossary Anchors Applied
 Applied term-level anchor IDs in:
@@ -975,7 +984,10 @@ Gun cleaning kits:
 
 
 ### Benchtop
-- [ ] TBD
+- [ ] Add/verify line copy: "Elmasonic E Plus - Easy, economical, and effective for everyday shop, lab, or clinic cleaning."
+- [ ] Add/verify line copy: "Elmasonic P - Extremely powerful with advanced process control; dual frequency and variable power."
+- [ ] Add/verify line copy: "Elmasonic Select - Powerful, programmable cleaning and mixing; 11 models from 0.8 to 24 gal."
+- [ ] Add/verify line copy: "Elmasonic Sieve Cleaners - Gentle yet thorough cleaning of sieves and mesh tooling."
 
 ### Industrial
 - [ ] TBD
@@ -1030,11 +1042,17 @@ Gun cleaning kits:
 - [x] Remove "Heater" feature from non-heating units (units missing trailing "H")
 - [x] Remove "Drain" feature from units smaller than 60
 - [x] Update all SKUs
+- [ ] Apply headline/message set: "Easy, Economical, Effective."
+- [ ] Align line-page bullets to approved set: easy to operate; rapid cleaning/mixing; Dynamic mode for stubborn soils; Eco mode for gentle/quiet cleaning; tanks up to 7.5 gal; made in Germany.
+- [ ] Product detail pages: keep shared bullets + add model-specific bullet(s); include "Lid included" and "Basket sold separately."
+- [ ] Timer copy standardization: "microprocessor-controlled timer from 1-30 minutes or continuous operation up to 6 hours."
 
 ### P Line
 - [ ] Fix images
 - [x] Remove "Drain" feature from P30SE
 - [ ] Emphasize dual-frequency selling point
+- [ ] Present frequency order as 80 kHz then 37 kHz where both are listed.
+- [ ] Emphasize power-over-volume positioning in buyer-facing copy.
 
 ### Select
 - [ ] Fix images
@@ -1070,7 +1088,7 @@ Gun cleaning kits:
 - [x] Replace all "ShiraClean" with "Shiraclean"
 - [ ] Expand specs content - Awaiting spect sheet
 - [x] Repair broken feature cards (Applied 02/17/26)
-- [ ] Add missing 200 model
+- [ ] Add missing 135 and 204 models
 - [ ] Rename display names from "25Gal" format to SKU-style names (example: "Shiraclean TVT-025G")
 
 ### Baskets
@@ -1102,6 +1120,9 @@ Gun cleaning kits:
 
 ### SOL XP
 - [ ] Fix header and use a more recent image (02/06/26 2:20 PM)
+- [ ] Validate page copy/specs against latest brochure (current information flagged as inaccurate).
+- [ ] Add/verify remote-generator detail in feature/spec content.
+- [ ] Ensure brochure link/resource is available on-page.
 
 ### Beaker Kits
 - [ ] Fix header (02/06/26 2:20 PM)

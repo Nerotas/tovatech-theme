@@ -27,7 +27,77 @@
                }}
            </div>
        </a>
-        <figcaption class="card-figcaption desktop">
+        {{#unless hide_card_figcaption}}
+            <figcaption class="card-figcaption desktop">
+                <div class="card-figcaption-body">
+                    {{#unless hide_product_quick_view}}
+                        {{#if theme_settings.show_product_quick_view}}
+                            {{#unless demo}}
+                                {{#if settings.data_tag_enabled}}
+                                    <a href="#" class="button button--small card-figcaption-button quickview" data-event-type="product-click" data-product-id="{{id}}">{{lang 'products.quick_view'}}</a>
+                                {{else}}
+                                    <a href="#" class="button button--small card-figcaption-button quickview" data-product-id="{{id}}">{{lang 'products.quick_view'}}</a>
+                                {{/if}}
+                            {{/unless}}
+                        {{/if}}
+                    {{/unless}}
+                    {{#if show_compare}}
+                        <label class="button button--small card-figcaption-button" for="compare-{{id}}">
+                            {{lang 'products.compare'}} <input type="checkbox" name="products[]" value="{{id}}" id="compare-{{id}}" data-compare-id="{{id}}">
+                        </label>
+                    {{/if}}
+                    {{#or customer (if theme_settings.restrict_to_login '!==' true)}}
+                        {{#if show_cart_action}}
+                            {{#if has_options}}
+                                <a href="{{url}}" data-event-type="product-click" class="button button--small card-figcaption-button" data-product-id="{{id}}">{{lang 'products.choose_options'}}</a>
+                            {{/if}}
+                            {{#if pre_order}}
+                                <a href="{{pre_order_add_to_cart_url}}" data-event-type="product-click" class="button button--small card-figcaption-button">{{lang 'products.pre_order'}}</a>
+                            {{/if}}
+                            {{#if add_to_cart_url }}
+                                <a href="{{add_to_cart_url}}" data-event-type="product-click" class="button button--small card-figcaption-button">{{lang 'products.add_to_cart'}}</a>
+                            {{/if}}
+                            {{#if out_of_stock_message }}
+                                <a href="{{url}}" data-event-type="product-click" class="button button--small card-figcaption-button" data-product-id="{{id}}">{{out_of_stock_message}}</a>
+                            {{/if}}
+                        {{/if}}
+                    {{/or}}
+                 </div>
+            </figcaption> <!-- card-figcaption desktop -->
+        {{/unless}}
+    </figure>
+    <div class="card-body">
+        {{#and rating show_rating}}
+            <p class="card-text" data-test-info-type="productRating">
+                <span class="rating--small">
+                    {{> components/products/ratings rating=rating}}
+                </span>
+            </p>
+        {{/and}}
+        {{#if brand.name}}
+            <p class="card-text" data-test-info-type="brandName">{{brand.name}}</p>
+        {{/if}}
+        <h4 class="card-title">
+            {{#if demo}}
+                {{name}}
+            {{else}}
+                <a href="{{url}}" {{#if settings.data_tag_enabled}} data-event-type="product-click" {{/if}}>{{name}}</a>
+            {{/if}}
+        </h4>
+
+        <p class="card-text card-tank-size" data-product-id="{{id}}" data-tank-size-placeholder style="display:none;"></p>
+
+        <div class="card-text" data-test-info-type="price">
+            {{#or customer (unless settings.hide_price_from_guests)}}
+                {{> components/products/price price=price}}
+            {{else}}
+                {{> components/common/login-for-pricing}}
+            {{/or}}
+        </div>
+        {{> components/products/bulk-discount-rates}}
+    </div>
+    {{#unless hide_card_figcaption}}
+        <figcaption class="card-figcaption mobile">
             <div class="card-figcaption-body">
                 {{#unless hide_product_quick_view}}
                     {{#if theme_settings.show_product_quick_view}}
@@ -62,72 +132,6 @@
                     {{/if}}
                 {{/or}}
              </div>
-        </figcaption> <!-- card-figcaption desktop -->
-    </figure>
-    <div class="card-body">
-        {{#and rating show_rating}}
-            <p class="card-text" data-test-info-type="productRating">
-                <span class="rating--small">
-                    {{> components/products/ratings rating=rating}}
-                </span>
-            </p>
-        {{/and}}
-        {{#if brand.name}}
-            <p class="card-text" data-test-info-type="brandName">{{brand.name}}</p>
-        {{/if}}
-        <h4 class="card-title">
-            {{#if demo}}
-                {{name}}
-            {{else}}
-                <a href="{{url}}" {{#if settings.data_tag_enabled}} data-event-type="product-click" {{/if}}>{{name}}</a>
-            {{/if}}
-        </h4>
-
-        <p class="card-text card-tank-size" data-product-id="{{id}}" data-tank-size-placeholder style="display:none;"></p>
-
-        <div class="card-text" data-test-info-type="price">
-            {{#or customer (unless settings.hide_price_from_guests)}}
-                {{> components/products/price price=price}}
-            {{else}}
-                {{> components/common/login-for-pricing}}
-            {{/or}}
-        </div>
-        {{> components/products/bulk-discount-rates}}
-    </div>
-    <figcaption class="card-figcaption mobile">
-        <div class="card-figcaption-body">
-            {{#unless hide_product_quick_view}}
-                {{#if theme_settings.show_product_quick_view}}
-                    {{#unless demo}}
-                        {{#if settings.data_tag_enabled}}
-                            <a href="#" class="button button--small card-figcaption-button quickview" data-event-type="product-click" data-product-id="{{id}}">{{lang 'products.quick_view'}}</a>
-                        {{else}}
-                            <a href="#" class="button button--small card-figcaption-button quickview" data-product-id="{{id}}">{{lang 'products.quick_view'}}</a>
-                        {{/if}}
-                    {{/unless}}
-                {{/if}}
-            {{/unless}}
-            {{#if show_compare}}
-                <label class="button button--small card-figcaption-button" for="compare-{{id}}">
-                    {{lang 'products.compare'}} <input type="checkbox" name="products[]" value="{{id}}" id="compare-{{id}}" data-compare-id="{{id}}">
-                </label>
-            {{/if}}
-            {{#or customer (if theme_settings.restrict_to_login '!==' true)}}
-                {{#if show_cart_action}}
-                    {{#if has_options}}
-                        <a href="{{url}}" data-event-type="product-click" class="button button--small card-figcaption-button" data-product-id="{{id}}">{{lang 'products.choose_options'}}</a>
-                    {{/if}}
-                    {{#if pre_order}}
-                        <a href="{{pre_order_add_to_cart_url}}" data-event-type="product-click" class="button button--small card-figcaption-button">{{lang 'products.pre_order'}}</a>
-                    {{/if}}
-                    {{#if add_to_cart_url }}
-                        <a href="{{add_to_cart_url}}" data-event-type="product-click" class="button button--small card-figcaption-button">{{lang 'products.add_to_cart'}}</a>
-                    {{/if}}
-                    {{#if out_of_stock_message }}
-                        <a href="{{url}}" data-event-type="product-click" class="button button--small card-figcaption-button" data-product-id="{{id}}">{{out_of_stock_message}}</a>
-                    {{/if}}
-                {{/if}}
-            {{/or}}
-         </div>
-    </figcaption> <!-- card-figcaption mobile -->
+        </figcaption> <!-- card-figcaption mobile -->
+    {{/unless}}
 </article>

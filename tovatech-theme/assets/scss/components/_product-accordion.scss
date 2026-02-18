@@ -1,8 +1,19 @@
 /* Shared accordion affordance and product accordion styles */
 
 /* Chevron rotate affordance for accordion headers */
-#accordion h3 svg.accordion-chevron { transition: transform 0.2s ease; }
-#accordion h3.is-open svg.accordion-chevron { transform: rotate(90deg); }
+#accordion h3 svg.accordion-chevron {
+  display: inline-block;
+  transform: rotate(0deg);
+  transform-origin: center;
+  transition: transform 0.2s ease;
+}
+
+/* Use shared expansion state so jQuery UI and custom accordions behave the same. */
+#accordion h3.is-open svg.accordion-chevron,
+#accordion h3.ui-accordion-header-active svg.accordion-chevron,
+#accordion h3[aria-expanded="true"] svg.accordion-chevron {
+  transform: rotate(90deg);
+}
 
 /* Product accordion (AMP-compatible class names included) */
 .productAccordion-title, .accordion-header { font-weight: 600; cursor: pointer; }

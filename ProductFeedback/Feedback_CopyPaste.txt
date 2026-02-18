@@ -10,6 +10,7 @@ H1 titles V2 H2 titles
 Add SEO metas
 Perfect JSON-LDs for everything
 Move suggested Ultrasonic Systems under hero
+Check all links in all pages.
 Increase image size. Move Perfect fit to below H2?
 I question whether Best Fit Programs is the right terminology.  It seems odd to me.  I asked ChatGPT for alternatives:
 Best Uses
@@ -453,7 +454,7 @@ Categories
 Overall fixes:
 Benefits over features
 Need images, this is a sitewide issue. Justin to gather images and videos for Raffi.
-Redesign benefits in top categories. Center align is weird, and display is boring.
+Redesign benefits in top categories. Center alignment is weird, and the display is boring.
 Remove “Compare” popup
 Remove “Add To Cart” popup
 Ultrasonic Cleaners:
@@ -461,7 +462,11 @@ Table-align images.
 Text looks boring?
 
 Benchtop:
-TBD
+Elmasonic E Plus- Easy, economical, and effective for everyday shop, lab, or clinic cleaning
+Elmasonic P- Extremely powerful with advanced process control. Dual frequency, variable power.
+Elmasonic Select- Powerful, programmable cleaning and mixing. 11 models, 0.8 to 24 gal.
+Elmasonic Sieve Cleaners- Gentle yet thorough cleaning of sieves and mesh tooling
+
 Industrial:
 TBD
 Chemicals:
@@ -485,6 +490,11 @@ Fix header
 Sol XP:
 Fix header
 Need current images
+Information very inaccurate
+Check list from brochures
+Info in blogs
+Generator is remote
+Brochure should be there
 
 Beaker Kits
 Fix header
@@ -593,7 +603,7 @@ Add id’s so link to specific words in possible
 
 Video Tutorials:
 Match video and description
-Replace Bob videos - Need new videos first!
+Replace Bob videos
 
 Landing Page
 
@@ -614,6 +624,7 @@ Major landing pages
 [x] Needs CTA
 [ ] Links to relevant products
 [x] Fix broken images
+
 
 Product Pages
 Written as they come up. We have 200+ products.

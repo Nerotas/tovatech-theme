@@ -176,26 +176,13 @@
   <div class="pline-hero-shell">
     <div class="pline-hero-right">
       <div class="pline-hero-visual">
-        {{#if category.image}}
-          {{> components/common/responsive-img
-              image=category.image
-              class="pline-hero-image"
-              fallback_size=theme_settings.zoom_size
-              lazyload=theme_settings.lazyload_mode
-          }}
-        {{else}}
-          <img
-            loading="lazy"
-            decoding="async"
-            src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/p30-se-lid-off.jpg?t=1765398382"
-            alt="Elmasonic P30SE ultrasonic cleaner, lid off, front view"
-            height="800"
-            width="800"
-            title="p30-SE-Lid-Off"
-            srcset="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/p30-se-lid-off.jpg?t=1765398382"
-            sizes="auto, (max-width: 800px) 100vw, 800px"
-          />
-        {{/if}}
+        {{> components/common/responsive-img
+            image=category.image
+            class="pline-hero-image"
+            fallback_size=theme_settings.zoom_size
+            lazyload=theme_settings.lazyload_mode
+            default_image=theme_settings.default_image_product
+        }}
         <div class="pline-hero-badges" aria-label="Elmasonic P highlights">
           <span>Dual frequency 37/80 kHz</span>
           <span>4 ultrasonic modes</span>
