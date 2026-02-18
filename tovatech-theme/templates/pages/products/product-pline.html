@@ -25,7 +25,7 @@ product.shipping_messages}} {{> components/common/alert/alert-info message}}
   <div class="related-product-section" id="tab-related">{{> components/products/tabs}}</div>
 
   <!-- Accordion Container -->
-  <div id="accordion" data-pline="true">
+  <div id="accordion" data-allow-multiple="true" data-pline="true">
     {{assignVar 'plineHasDrain' '1'}}
     {{#each product.custom_fields}}
       {{#if name '===' 'model_label'}}

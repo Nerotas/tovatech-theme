@@ -26,7 +26,7 @@ product.shipping_messages}} {{> components/common/alert/alert-info message}}
   <div class="related-product-section" id="tab-related">{{> components/products/tabs}}</div>
 
   <!-- Accordion Container -->
-  <div id="accordion" data-e-plus-line="true">
+  <div id="accordion" data-allow-multiple="true" data-e-plus-line="true">
     {{assignVar 'eplusHasHeater' '1'}}
     {{assignVar 'eplusHasDrain' '1'}}
     {{#each product.custom_fields}}

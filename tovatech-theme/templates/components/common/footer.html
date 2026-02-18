@@ -1465,10 +1465,17 @@ $(document).ready(function(){
 </script>
 
 <script>
-$("#accordion").accordion({
-  heightStyle: "content",
-  collapsible: true,
-  animate: 200,
+$("#accordion").each(function() {
+  var $accordion = $(this);
+  if ($accordion.attr("data-allow-multiple") === "true") {
+    return;
+  }
+
+  $accordion.accordion({
+    heightStyle: "content",
+    collapsible: true,
+    animate: 200,
+  });
 });
 var pageURL = $(location).attr("href");
 var incStr = pageURL.includes("#product-reviews");
