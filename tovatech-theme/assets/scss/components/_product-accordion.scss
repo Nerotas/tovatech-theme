@@ -10,5 +10,5 @@
 .productAccordion-wrapper .productAccordion-content { padding: 0.5rem 0; }
 
 /* Accessibility helpers */
-.accordion-header[aria-expanded="false"] + .accordion-panel { display: none; }
-.accordion-header[aria-expanded="true"] + .accordion-panel { display: block; }
+.accordion-header:not(.ui-accordion-header)[aria-expanded="false"] + .accordion-panel { display: none; }
+.accordion-header:not(.ui-accordion-header)[aria-expanded="true"] + .accordion-panel { display: block; }

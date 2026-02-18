@@ -1,11 +1,19 @@
 /* Shared accordion behaviour for product pages */
 (function(){
+  function isTopLevelAccordionHeader(node) {
+    if (!node || node.nodeType !== 1) return false;
+    return node.tagName === 'H3' || node.classList.contains('accordion-header');
+  }
+
   function scrollToAccordion(id, event) {
     if (event) event.preventDefault();
     if (!id) return;
     var element = document.getElementById(id);
     if (!element) return;
-    var header = element.querySelector('.accordion-header');
+    var header = element;
+    if (!isTopLevelAccordionHeader(header)) {
+      header = element.querySelector('.accordion-header');
+    }
     if (header) {
       header.focus();
       var top = element.getBoundingClientRect().top + window.pageYOffset - 80;
@@ -17,7 +25,12 @@
   function UltrasonicAccordion(containerId) {
     var root = document.getElementById(containerId);
     if (!root) return;
-    var headers = root.querySelectorAll('h3, .accordion-header');
+    var isJqueryUiAccordion = root.classList.contains('ui-accordion');
+    // Only direct children should act as accordion headers.
+    // This prevents nested card titles (e.g., feature card <h3>) from becoming accordion toggles.
+    var headers = Array.prototype.filter.call(root.children, function(child) {
+      return isTopLevelAccordionHeader(child);
+    });
 
     headers.forEach(function(h){
       h.classList.add('accordion-header');
@@ -26,6 +39,11 @@
       panel.classList.add('accordion-panel');
       var chevron = h.querySelector('svg') || null;
       if (chevron) chevron.classList.add('accordion-chevron');
+
+      // If jQuery UI already owns this accordion, do not bind duplicate toggles.
+      if (isJqueryUiAccordion || h.classList.contains('ui-accordion-header') || panel.classList.contains('ui-accordion-content')) {
+        return;
+      }
 
       // set initial aria
       // Default to open unless explicitly collapsed

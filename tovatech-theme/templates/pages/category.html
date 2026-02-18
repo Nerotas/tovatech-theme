@@ -41,14 +41,13 @@ category:
     }
 
     .uc-subcat-card-img {
+        display: block;
         width: 100%;
         aspect-ratio: 16 / 9;
         border-radius: 8px;
         margin: 0 0 0.75rem;
         background-color: #f3f4f6;
-        background-repeat: no-repeat;
-        background-size: cover;
-        background-position: 50% 50%;
+        object-fit: cover;
     }
 
     .uc-subcat-card-img.placeholder {
@@ -633,7 +632,13 @@ category:
                             {{#each category.subcategories}}
                                 <a class="uc-subcat-card" href="{{url}}">
                                     {{#if image}}
-                                        <div class="uc-subcat-card-img" style="background-image: url('{{getImage image}}');"></div>
+                                        {{> components/common/responsive-img
+                                            image=image
+                                            class="uc-subcat-card-img"
+                                            alt=name
+                                            fallback_size=../theme_settings.zoom_size
+                                            lazyload=../theme_settings.lazyload_mode
+                                        }}
                                     {{else}}
                                         <div class="uc-subcat-card-img placeholder"></div>
                                     {{/if}}
@@ -650,7 +655,13 @@ category:
                         {{#each category.subcategories}}
                             <a class="uc-subcat-card" href="{{url}}">
                                 {{#if image}}
-                                    <div class="uc-subcat-card-img" style="background-image: url('{{getImage image}}');"></div>
+                                    {{> components/common/responsive-img
+                                        image=image
+                                        class="uc-subcat-card-img"
+                                        alt=name
+                                        fallback_size=../theme_settings.zoom_size
+                                        lazyload=../theme_settings.lazyload_mode
+                                    }}
                                 {{else}}
                                     <div class="uc-subcat-card-img placeholder"></div>
                                 {{/if}}
