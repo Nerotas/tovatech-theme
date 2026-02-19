@@ -1,7 +1,7 @@
 # iUltrasonic Website Guide & Feedback
 
 **Created:** February 2, 2026
-**Last Updated:** February 18, 2026
+**Last Updated:** February 19, 2026
 **Source Document:** [Google Doc](https://docs.google.com/document/d/1Wz-zRnW_DN7dgSi0_ESgI89x-bB5GLuuIHk6WrsLwjo/edit?tab=t.0#heading=h.s7kng8uo742w)
 
 > **📝 Instructions:** When adding notes to this document, always include the date and time (e.g., "02/02/26 4:30 PM").
@@ -976,11 +976,13 @@ Gun cleaning kits:
 - ✅ Redesign "Benefits" layout on top categories (current center-aligned presentation is weak/boring)
 - ✅ Remove "Compare" popup behavior
 - ✅ Remove "Add To Cart" popup behavior
+- ✅ Set all channel category default product sort to `featured` (44/44 categories updated in BigCommerce, Applied 02/19/26 11:57 AM)
 
 ### Ultrasonic Cleaners
 - ✅ Align Product line cards, consistent image size (Applied 02/13/26 12:35 PM)
 - ✅ Improve copy presentation/tone where content feels flat (Applied 02/13/26 12:35 PM)
 - ✅ Remove gray overlay under text from hero (Applied 02/13/26 12:35 PM)
+- ✅ Fix broken internal product-line links to channel-valid URLs (Applied 02/19/26 11:51 AM)
 
 
 ### Benchtop
@@ -988,9 +990,13 @@ Gun cleaning kits:
 - ✅ Add/verify line copy: "Elmasonic P - Extremely powerful with advanced process control; dual frequency and variable power."
 - ✅ Add/verify line copy: "Elmasonic Select - Powerful, programmable cleaning and mixing; 11 models from 0.8 to 24 gal."
 - ✅ Add/verify line copy: "Elmasonic Sieve Cleaners - Gentle yet thorough cleaning of sieves and mesh tooling."
+- ✅ Fix broken line-card/accessory links (E Plus, Select, P, xtra TT, Drying Units) to channel-valid category paths (Applied 02/19/26 11:51 AM)
+- ✅ Move approved line copy from lower Benchtop cards into category-level line overview; remove duplicate one-line card descriptions (Applied 02/19/26 12:13 PM)
+- ✅ Replace Benchtop card bullets with each line page’s "Key Features & Benefits" bullets (E Plus, Select, P, Sieve, xtra TT) (Applied 02/19/26 12:23 PM)
 
 ### Industrial
 - [ ] Fix images
+- ✅ Fix broken line-card links (xtra TT, xtra ST, xtra, Shiraclean, SOL XP) and replace dead custom-options link with Contact Us CTA (Applied 02/19/26 11:51 AM)
 
 ### Accessories
 - [ ] Fix images
@@ -1065,9 +1071,16 @@ Gun cleaning kits:
 
 ### L&R
 - [ ] Fix images
+- ✅ Resolve duplicate/default double product-page render on category page (default PDL fallback removed, Applied 02/19/26 12:00 PM)
 
 ### Crest
 - [ ] Fix images
+- ✅ Resolve duplicate/default double product-page render on category page (default PDL fallback removed, Applied 02/19/26 12:00 PM)
+
+### SharperTEK
+- [ ] Fix images
+- [ ] Enforce naming consistency: `SharperTEK` (not `SharperTek`)
+- ✅ Resolve duplicate/default double product-page render on category page (default PDL fallback removed, Applied 02/19/26 12:00 PM)
 
 ### Xtra
 - [ ] Fix images
