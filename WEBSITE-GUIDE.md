@@ -1004,10 +1004,10 @@ Gun cleaning kits:
 ### Kits
 - [ ] *To be documented*
 
-### Chemicals
+### Ultrasonic Cleaning Solutions
 - ✅ Fix header (02/06/26 2:20 PM) (Header present in sandbox collection)
-- ✅ Move Chemicals into top-level category nav/placement (not sub-category)
-- [ ] Consider rename to: **Ultrasonic Cleaning Chemical Solutions**
+- ✅ Move into top-level category nav/placement (not sub-category)
+- ✅ Renamed via BigCommerce API to **Ultrasonic Cleaning Solutions** and updated category URL to `/ultrasonic-cleaners/ultrasonic-cleaning-solutions/` (Applied 02/19/26 12:23 PM)
 
 ### Flammable Solvent Cleaning
 - ✅ Fix header (02/06/26 2:20 PM) (Header present in sandbox collection)
