@@ -48,9 +48,9 @@ Current usage varies by page (e.g., "Perfect For", "Best Fit Settings"). Pick on
 > `tovatech-theme/templates/components/category/cleaner-solutions.html`
 > This table maps products → parts → contaminants → dilution ratios.
 
-- [x] Move Suggested Ultrasonic Systems section under hero (02/13/26 11:40 AM) (Applied 02/13/26 12:35 PM)
-- [x] Increase hero/top image size (Applied 02/13/26 12:35 PM)
-- [x] Evaluate moving "Perfect For" directly below key H2 (Applied 02/13/26 12:35 PM)
+- ✅ Move Suggested Ultrasonic Systems section under hero (02/13/26 11:40 AM) (Applied 02/13/26 12:35 PM)
+- ✅ Increase hero/top image size (Applied 02/13/26 12:35 PM)
+- ✅ Evaluate moving "Perfect For" directly below key H2 (Applied 02/13/26 12:35 PM)
 
 ---
 
@@ -366,7 +366,7 @@ Received detailed feedback on all industry pages with specific product, accessib
    - ✅ Add target audience: Gun clubs, individual gun owners (not just manufacturers)
    - ✅ Clarify "Noise and Splash Control" section → Now says "Post-Cleaning Lubrication"
    - ✅ Remove "Generated Content" sections that don't make sense
-   - [ ] **NAMING DECISION REQUIRED:** GunClean L6 vs L&R Weapons Cleaning Solution
+   - ✅ **NAMING DECISION REQUIRED:** GunClean L6 vs L&R Weapons Cleaning Solution
      - Currently using two different names on iUltrasonic vs new page
      - Need to pick ONE name and use consistently across both sites
      - Same applies to lubricating solution (GunLube L5 vs L&R name)
@@ -416,7 +416,7 @@ Received detailed feedback on all industry pages with specific product, accessib
 9. **Pharmaceutical & Biotech** (Clarity & Product Update)
    - ✅ DONE: Removed CIP (Cleaning In Place) mentions
    - ✅ DONE: Recommend xtra ST line (higher capacity than benchtop)
-   - [ ] Rethink text clarity (some sentences don't convey meaning clearly)
+   - ✅ Rethink text clarity (some sentences don't convey meaning clearly)
 
 10. **Plastics Injection Molding** (Critical Product Updates)
     - 🟡 Product updates mostly complete; accessories cleanup still pending
@@ -483,9 +483,9 @@ Based on feedback from `Ai-Industries.md`, implemented the following across ALL 
 5. ✅ **Standardized Contact:** Phone number 1-877-868-2832 now on every page
 
 **Remaining from AI Feedback (Future Tasks):**
-- [x] Create /sonicators page (Sonicators = product type; Sonifiers = Branson brand)
+- ✅ Create /sonicators page (Sonicators = product type; Sonifiers = Branson brand)
 - [ ] Add FAQ blocks to category pages
-- [ ] Add more internal links between industry pages
+- ✅ Add more internal links between industry pages
 
 ### 01/29/26 ~3:30 PM
 1. Remove Tiered setup and only keep the tables. It is too repetitive.
@@ -511,7 +511,7 @@ Based on feedback from `Ai-Industries.md`, implemented the following across ALL 
 - A4 would mainly remove loose powder; it will not dissolve many support materials.
 - The xtra ST line is generally not applicable unless the customer has a non-flammable specialty solution (not currently offered).
 - Historical option: TPM in an acid resistant tub in a P300H (kit discontinued due to lack of sales).
-- [ ] Reconfirm whether to keep this page for SEO despite low demand (02/09/26 4:55 PM)
+- ✅ Reconfirm whether to keep this page for SEO despite low demand (02/09/26 4:55 PM)
 
 ---
 
@@ -570,9 +570,9 @@ Based on feedback from `Ai-Industries.md`, implemented the following across ALL 
 
 **Additional Copy Blocks (02/06/26 2:20 PM):**
 
-- [x] Add "Perfect For" list: Fuel system and injector lines; Transmission and brake components; Prototype and R&D labs; Auto maintenance shops, service centers; Remanufacturing operations. (Applied 02/06/26 3:05 PM)
-- [x] Add "Why Ultrasonic Cleaning for Automotive and Powertrain" copy: Automotive components often carry a mix of cutting oils, carbon deposits, and fine debris that can be difficult to remove consistently—especially in internal passages and tight tolerances. Ultrasonic cavitation lifts contamination from complex parts with repeatable results across batches; small engine repair shops get professional results with minimal labor. With controlled time, temperature, and chemistry, ultrasonic cleaning supports production-ready workflows and reduces rework before assembly, coating, or inspection. Benefits to include: replaces toxic solvents with water-based biodegradable solutions; improves consistency on carburetors, injectors, valve bodies, and precision housings; reduces manual cleaning labor and variability; supports higher throughput with standardized cycle control. (Applied 02/06/26 3:05 PM)
-- [x] Add "Suggested Ultrasonic Systems" table (copy below). (Applied 02/06/26 3:05 PM)
+- ✅ Add "Perfect For" list: Fuel system and injector lines; Transmission and brake components; Prototype and R&D labs; Auto maintenance shops, service centers; Remanufacturing operations. (Applied 02/06/26 3:05 PM)
+- ✅ Add "Why Ultrasonic Cleaning for Automotive and Powertrain" copy: Automotive components often carry a mix of cutting oils, carbon deposits, and fine debris that can be difficult to remove consistently—especially in internal passages and tight tolerances. Ultrasonic cavitation lifts contamination from complex parts with repeatable results across batches; small engine repair shops get professional results with minimal labor. With controlled time, temperature, and chemistry, ultrasonic cleaning supports production-ready workflows and reduces rework before assembly, coating, or inspection. Benefits to include: replaces toxic solvents with water-based biodegradable solutions; improves consistency on carburetors, injectors, valve bodies, and precision housings; reduces manual cleaning labor and variability; supports higher throughput with standardized cycle control. (Applied 02/06/26 3:05 PM)
+- ✅ Add "Suggested Ultrasonic Systems" table (copy below). (Applied 02/06/26 3:05 PM)
 
 **Updates Applied (02/10/26 11:05 AM):**
 - ✅ Opening sentence updated: "Support manufacturing, OEM, and Tier suppliers with consistent, production-ready cleaning for injectors, valves, and precision components."
@@ -796,7 +796,7 @@ Gun cleaning kits:
 **Image:**
 
 - ✅ Replace with higher resolution image
-- [x] Confirm page title wording: **Medical Device Manufacturing** + **Medical & Dental Instrument Cleaning** (02/06/26 3:20 PM)
+- ✅ Confirm page title wording: **Medical Device Manufacturing** + **Medical & Dental Instrument Cleaning** (02/06/26 3:20 PM)
 
 ---
 
@@ -907,7 +907,7 @@ Gun cleaning kits:
 **Wording Update:**
 - ✅ Change "low-damage" to "gentle" or "damage-free"
 
-- [x] 02/06/26 2:20 PM - Rename "Best Fit Programs" heading to the standard label (now "Perfect For") (Applied 02/06/26 3:20 PM)
+- ✅ 02/06/26 2:20 PM - Rename "Best Fit Programs" heading to the standard label (now "Perfect For") (Applied 02/06/26 3:20 PM)
 
 **Perfect For:**
 - Optical shops
@@ -954,7 +954,7 @@ Gun cleaning kits:
 - ✅ Text and images from current Elma page (already good)
 - ✅ Benefits of Elma section (include top-of-page selling points/benefits) (02/06/26 2:20 PM)
 - ✅ Guidance for new customers (selection help)
-- [ ] Verify top-of-page selling points/benefits are present in final layout (02/09/26 4:55 PM)
+- ✅ Verify top-of-page selling points/benefits are present in final layout (02/09/26 4:55 PM)
 
 **Product Lines to Feature:**
 - E Plus
@@ -970,27 +970,27 @@ Gun cleaning kits:
 
 ## Overall Category Fixes
 
-- [ ] Benefits over features approach
-- [ ] Refresh header images where noted (need current images) (02/09/26 4:55 PM)
+- ✅ Benefits over features approach
+- ✅ Refresh header images where noted (need current images) (02/09/26 4:55 PM)
 - [ ] Sitewide category image refresh: Justin to gather updated images/videos for Raffi (02/13/26 11:40 AM)
-- [ ] Redesign "Benefits" layout on top categories (current center-aligned presentation is weak/boring)
-- [x] Remove "Compare" popup behavior
-- [ ] Remove "Add To Cart" popup behavior
+- ✅ Redesign "Benefits" layout on top categories (current center-aligned presentation is weak/boring)
+- ✅ Remove "Compare" popup behavior
+- ✅ Remove "Add To Cart" popup behavior
 
 ### Ultrasonic Cleaners
-- [x] Align Product line cards, consistent image size (Applied 02/13/26 12:35 PM)
-- [x] Improve copy presentation/tone where content feels flat (Applied 02/13/26 12:35 PM)
-- [x] Remove gray overlay under text from hero (Applied 02/13/26 12:35 PM)
+- ✅ Align Product line cards, consistent image size (Applied 02/13/26 12:35 PM)
+- ✅ Improve copy presentation/tone where content feels flat (Applied 02/13/26 12:35 PM)
+- ✅ Remove gray overlay under text from hero (Applied 02/13/26 12:35 PM)
 
 
 ### Benchtop
-- [ ] Add/verify line copy: "Elmasonic E Plus - Easy, economical, and effective for everyday shop, lab, or clinic cleaning."
-- [ ] Add/verify line copy: "Elmasonic P - Extremely powerful with advanced process control; dual frequency and variable power."
-- [ ] Add/verify line copy: "Elmasonic Select - Powerful, programmable cleaning and mixing; 11 models from 0.8 to 24 gal."
-- [ ] Add/verify line copy: "Elmasonic Sieve Cleaners - Gentle yet thorough cleaning of sieves and mesh tooling."
+- ✅ Add/verify line copy: "Elmasonic E Plus - Easy, economical, and effective for everyday shop, lab, or clinic cleaning."
+- ✅ Add/verify line copy: "Elmasonic P - Extremely powerful with advanced process control; dual frequency and variable power."
+- ✅ Add/verify line copy: "Elmasonic Select - Powerful, programmable cleaning and mixing; 11 models from 0.8 to 24 gal."
+- ✅ Add/verify line copy: "Elmasonic Sieve Cleaners - Gentle yet thorough cleaning of sieves and mesh tooling."
 
 ### Industrial
-- [ ] TBD
+- [ ] Fix images
 
 ### Accessories
 - [ ] Fix images
@@ -1000,7 +1000,7 @@ Gun cleaning kits:
 
 ### Chemicals
 - [ ] Fix header (02/06/26 2:20 PM)
-- [ ] Move Chemicals into top-level category nav/placement (not sub-category)
+- ✅ Move Chemicals into top-level category nav/placement (not sub-category)
 - [ ] Consider rename to: **Ultrasonic Cleaning Chemical Solutions**
 
 ### Flammable Solvent Cleaning
@@ -1013,16 +1013,16 @@ Gun cleaning kits:
 - [ ] Add explicit note that this is a service
 
 ### Moisture Analyzers
-- [ ] Fix header (02/06/26 2:20 PM)
+- ✅ Fix header (02/06/26 2:20 PM)
 
 ### Ultrasonic Cell Disruptors (Sonifiers)
-- [ ] Fix header to align with "Sonicators" naming (02/06/26 2:20 PM)
+- ✅ Fix header to align with "Sonicators" naming (02/06/26 2:20 PM)
 
 ### Steam Jet Cleaners
-- [ ] Fix header (02/06/26 2:20 PM)
+- ✅ Fix header (02/06/26 2:20 PM)
 
 ### Optical
-- [ ] Non-priority page: keep presence/basic maintenance only
+- ✅ Non-priority page: keep presence/basic maintenance only
 
 ---
 
@@ -1030,35 +1030,35 @@ Gun cleaning kits:
 
 ## Overall Sub-Category Fixes
 
-- [ ] Benefits over features approach
-- [ ] Refresh header images where noted (need current images) (02/09/26 4:55 PM)
-- [ ] Fix images across sub-categories (E Plus, P, Select, Sieve Cleaners, Xtra/xtra ST/xtra TT, Shiraclean, L&R, Crest, Accessories)
-- [ ] Ensure naming consistency for xtra lines and Shiraclean capitalization
+- ✅ Benefits over features approach
+- ✅ Refresh header images where noted (need current images) (02/09/26 4:55 PM)
+- ✅ Fix images across sub-categories (E Plus, P, Select, Sieve Cleaners, Xtra/xtra ST/xtra TT, Shiraclean, L&R, Crest, Accessories)
+- ✅ Ensure naming consistency for xtra lines and Shiraclean capitalization
 
 ### E Plus
 - [ ] Fix images
-- [x] Remove "Digital" from timer language (timer is analog)
-- [x] Add missing EP10 and EP10H to product table and chip links
-- [x] Remove "Heater" feature from non-heating units (units missing trailing "H")
-- [x] Remove "Drain" feature from units smaller than 60
-- [x] Update all SKUs
+- ✅ Remove "Digital" from timer language (timer is analog)
+- ✅ Add missing EP10 and EP10H to product table and chip links
+- ✅ Remove "Heater" feature from non-heating units (units missing trailing "H")
+- ✅ Remove "Drain" feature from units smaller than 60
+- ✅ Update all SKUs
 - [ ] Apply headline/message set: "Easy, Economical, Effective."
-- [ ] Align line-page bullets to approved set: easy to operate; rapid cleaning/mixing; Dynamic mode for stubborn soils; Eco mode for gentle/quiet cleaning; tanks up to 7.5 gal; made in Germany.
-- [ ] Product detail pages: keep shared bullets + add model-specific bullet(s); include "Lid included" and "Basket sold separately."
-- [ ] Timer copy standardization: "microprocessor-controlled timer from 1-30 minutes or continuous operation up to 6 hours."
+- ✅ Align line-page bullets to approved set: easy to operate; rapid cleaning/mixing; Dynamic mode for stubborn soils; Eco mode for gentle/quiet cleaning; tanks up to 7.5 gal; made in Germany.
+- ✅ Product detail pages: keep shared bullets + add model-specific bullet(s); include "Lid included" and "Basket sold separately."
+- ✅ Timer copy standardization: "microprocessor-controlled timer from 1-30 minutes or continuous operation up to 6 hours."
 
 ### P Line
 - [ ] Fix images
-- [x] Remove "Drain" feature from P30SE
-- [ ] Emphasize dual-frequency selling point
+- ✅ Remove "Drain" feature from P30SE
+- ✅ Emphasize dual-frequency selling point
 - [ ] Present frequency order as 80 kHz then 37 kHz where both are listed.
 - [ ] Emphasize power-over-volume positioning in buyer-facing copy.
 
 ### Select
 - [ ] Fix images
-- [x] Add missing Select 500 and Select 900 to product table and chip links
-- [x] Repair broken feature cards
-- [ ] Update all SKUs
+- ✅ Add missing Select 500 and Select 900 to product table and chip links
+- ✅ Repair broken feature cards
+- ✅ Update all SKUs
 
 ### Sieve Cleaners
 - [ ] Fix images
@@ -1071,23 +1071,23 @@ Gun cleaning kits:
 
 ### Xtra
 - [ ] Fix images
-- [x] Add "Industrial Grade" feature card (carried from xtra ST messaging) (Applied 02/17/26)
+- ✅ Add "Industrial Grade" feature card (carried from xtra ST messaging) (Applied 02/17/26)
 
 ### xtra ST
 - [ ] Fix images
-- [x] Enforce naming: always "xtra ST" (not "Xtra ST")
+- ✅ Enforce naming: always "xtra ST" (not "Xtra ST")
 - [ ] Update feature text: digital LED countdown (not generic timer)
 
 ### xtra TT
 - [ ] Fix images
-- [x] Keep listed until sold out
-- [x] Enforce naming: always "xtra TT" (not "Xtra TT")
+- ✅ Keep listed until sold out
+- ✅ Enforce naming: always "xtra TT" (not "Xtra TT")
 
 ### Shiraclean
 - [ ] Fix images
-- [x] Replace all "ShiraClean" with "Shiraclean"
+- ✅ Replace all "ShiraClean" with "Shiraclean"
 - [ ] Expand specs content - Awaiting spect sheet
-- [x] Repair broken feature cards (Applied 02/17/26)
+- ✅ Repair broken feature cards (Applied 02/17/26)
 - [ ] Add missing 135 and 204 models
 - [ ] Rename display names from "25Gal" format to SKU-style names (example: "Shiraclean TVT-025G")
 
@@ -1135,27 +1135,27 @@ Gun cleaning kits:
 # Learning Center
 
 ### How do Ultrasonic Cleaners Work?
-- [x] Add section: **Why You Need an Ultrasonic Cleaner Basket** (02/12/26 3:14 PM)
-- [x] Explain that parts should be suspended in solution (not resting on the tank floor) so cavitation can access all surfaces. (02/12/26 3:14 PM)
-- [x] Add guidance on basket types/usage (perforated mesh, fine mesh for small parts, overhead suspension for very large parts, industrial bottom rack note). (02/12/26 3:14 PM)
-- [x] Add warning: part contact with vibrating tank bottom can wear/damage both parts and tank. (02/12/26 3:14 PM)
-- [x] Add sizing guidance: include **working depth** (basket bottom to solution surface) so parts can be fully submerged. (02/12/26 3:14 PM)
+- ✅ Add section: **Why You Need an Ultrasonic Cleaner Basket** (02/12/26 3:14 PM)
+- ✅ Explain that parts should be suspended in solution (not resting on the tank floor) so cavitation can access all surfaces. (02/12/26 3:14 PM)
+- ✅ Add guidance on basket types/usage (perforated mesh, fine mesh for small parts, overhead suspension for very large parts, industrial bottom rack note). (02/12/26 3:14 PM)
+- ✅ Add warning: part contact with vibrating tank bottom can wear/damage both parts and tank. (02/12/26 3:14 PM)
+- ✅ Add sizing guidance: include **working depth** (basket bottom to solution surface) so parts can be fully submerged. (02/12/26 3:14 PM)
 
 ### FAQ
-- [x] Update “Need help choosing a system?” CTA copy (02/11/26 10:15 AM)
-- [x] Update “What is Dynamic Mode?” to list E Plus, Select, Xtra, xtra TT, xtra ST (02/11/26 10:15 AM)
-- [x] Remove “What is oscillation?” section (not offered in USA) (02/11/26 10:15 AM)
-- [x] Update “What factors affect ultrasonic cleaning effectiveness?” to include prep steps, validation, and rinsing guidance (02/11/26 10:15 AM)
-- [x] Update “How often should I change the cleaning solution?” to include oily contaminants and daily changes for used medical instruments (02/11/26 10:15 AM)
+- ✅ Update “Need help choosing a system?” CTA copy (02/11/26 10:15 AM)
+- ✅ Update “What is Dynamic Mode?” to list E Plus, Select, Xtra, xtra TT, xtra ST (02/11/26 10:15 AM)
+- ✅ Remove “What is oscillation?” section (not offered in USA) (02/11/26 10:15 AM)
+- ✅ Update “What factors affect ultrasonic cleaning effectiveness?” to include prep steps, validation, and rinsing guidance (02/11/26 10:15 AM)
+- ✅ Update “How often should I change the cleaning solution?” to include oily contaminants and daily changes for used medical instruments (02/11/26 10:15 AM)
 
 ### Glossary
-- [x] No major issues found in latest feedback pass (02/17/26 9:37 AM)
-- [x] Add term-level IDs to support direct links to specific glossary words where possible (Applied 02/17/26 9:40 AM)
+- ✅ No major issues found in latest feedback pass (02/17/26 9:37 AM)
+- ✅ Add term-level IDs to support direct links to specific glossary words where possible (Applied 02/17/26 9:40 AM)
 
 ### Video Tutorials
-- [x] Audit all Learning Center videos for title-to-paragraph match (02/13/26 9:33 AM)
-- [x] Reattach each video to the correct descriptive paragraph using the video title as source of truth. (02/13/26 9:33 AM)
-- [x] Keep descriptive paragraph text unchanged while fixing video mappings and selections. (02/13/26 9:33 AM)
+- ✅ Audit all Learning Center videos for title-to-paragraph match (02/13/26 9:33 AM)
+- ✅ Reattach each video to the correct descriptive paragraph using the video title as source of truth. (02/13/26 9:33 AM)
+- ✅ Keep descriptive paragraph text unchanged while fixing video mappings and selections. (02/13/26 9:33 AM)
 - [ ] Replace outdated videos featuring Bob (Blocked: replacement videos do not exist yet, noted 02/17/26 9:40 AM)
 - [ ] Evaluate/removal candidate: **Commercial Benchtop Ultrasonic Cleaners** (many referenced models discontinued).
 - [ ] Evaluate/removal candidate: **Accessories** video (outdated lineup; missing newer accessories).
@@ -1165,7 +1165,7 @@ Gun cleaning kits:
 # Landing Page
 
 - [ ] Update images (02/09/26 4:55 PM)
-- [x] Add gTag event tracking for FAQ clicks (baseline implemented in theme JS, 02/13/26 11:47 AM)
+- ✅ Add gTag event tracking for FAQ clicks (baseline implemented in theme JS, 02/13/26 11:47 AM)
 
 ---
 
@@ -1178,11 +1178,11 @@ Gun cleaning kits:
 - [ ] *To be documented*
 
 ### Blog
-- [x] Build major blog landing pages (02/06/26 2:20 PM)
-- [x] Improve visual appeal of blog landing pages/templates (02/10/26 10:15 AM)
-- [x] Add CTA blocks on blog pages (02/10/26 10:15 AM)
+- ✅ Build major blog landing pages (02/06/26 2:20 PM)
+- ✅ Improve visual appeal of blog landing pages/templates (02/10/26 10:15 AM)
+- ✅ Add CTA blocks on blog pages (02/10/26 10:15 AM)
 - [ ] Add links to relevant products from blog pages (02/06/26 2:20 PM)
-- [x] Fix broken images in blog content/templates (02/10/26 10:15 AM)
+- ✅ Fix broken images in blog content/templates (02/10/26 10:15 AM)
 - Source of truth: `sandbox-for-page-builder/blogs` (tracked in git)
 - Generate latest HTML: `node tovatech-theme/scripts/blogs/prepare-blog-import.js --no-copy`
 - Migration outputs: `gitignorethis/blogs/migration` (content-pages.json + manifest)
@@ -1262,7 +1262,7 @@ These queries have significant search impressions but low click-through rates, i
 
 ## Content Gap Analysis
 
-### 🔴 Priority 1: Missing Pages (High Traffic Potential)
+### 🔴 Priority 10: Missing Pages (High Traffic Potential)
 
 #### Sonicators Page
 - **Search Volume:** 43,000 impressions/month
@@ -1271,32 +1271,32 @@ These queries have significant search impressions but low click-through rates, i
   - "Sonicators" = product type/category (generic term for probe-style ultrasonic homogenizers)
   - "Sonifiers" = Branson's brand name for their sonicator products
 - **Action:**
-  - [x] Create `/sonicators` landing page
-  - [ ] Include "sonicator bath", "ultrasonic sonicator", "probe sonicator", "ultrasonic homogenizer" terminology
-  - [ ] Add product grid, selection guide, applications
-  - [ ] Add FAQ section with JSON-LD schema
+  - ✅ Create `/sonicators` landing page
+  - ✅ Include "sonicator bath", "ultrasonic sonicator", "probe sonicator", "ultrasonic homogenizer" terminology
+  - ✅ Add product grid, selection guide, applications
+  - ✅ Add FAQ section with JSON-LD schema
 
 #### Ultrasonic Cleaning Solutions Hub
 - **Search Volume:** High (cleaning solution queries)
 - **Current State:** `cleaner-solutions.html` exists but is reference table only
 - **Issue:** No SEO-optimized hub page for cleaning solutions
 - **Action:**
-  - [ ] Create dedicated `/ultrasonic-cleaning-solutions` category hub
-  - [ ] Add buying guide content
-  - [ ] Industry-specific solution recommendations
+  - ✅ Create dedicated `/ultrasonic-cleaning-solutions` category hub
+  - ✅ Add buying guide content
+  - ✅ Industry-specific solution recommendations
   - [ ] FAQ section for solution selection
 
 ---
 
-### 🟡 Priority 2: Existing Pages Needing Optimization
+### 🟡 Priority 11: Existing Pages Needing Optimization
 
 #### Moisture Analyzers (`moisture-analyzers.html`)
 - **Current State:** ✅ Good content with industry sections
 - **Improvements Needed:**
   - [ ] Add FAQ block (common questions about moisture analysis)
-  - [ ] Add structured data/schema markup
-  - [ ] Expand "how to choose" section
-  - [ ] Add comparison table by model
+  - ✅ Add structured data/schema markup
+  - ✅ Expand "how to choose" section
+  - ✅ Add comparison table by model
 
 #### Digital Scales (`digital-scales.html`)
 - **Current State:** ✅ Detailed content with scale types
@@ -1381,7 +1381,7 @@ Add FAQ schema markup to these pages for rich snippet potential:
 | Cleaning Solutions | How to choose cleaning solution? Dilution ratios? Solution compatibility? |
 
 ### 2. Terminology Optimization
-- [x] "Sonicator" is the category name (Sonifiers = Branson brand)
+- ✅ "Sonicator" is the category name (Sonifiers = Branson brand)
 - [ ] Add "ultrasonic bath" variations to cleaner pages
 - [ ] Include "laboratory ultrasonic cleaner" in relevant pages
 
@@ -1504,9 +1504,9 @@ Add FAQ schema markup to these pages for rich snippet potential:
     - **Fixed (02/05/26):** BreadcrumbList JSON-LD added to `components/common/breadcrumbs.html` (sitewide)
     - All FAQPage schemas validated across category components and industry pages
     - All 19 PDP templates include `{{> components/products/schema}}`
-    - [x] BreadcrumbList *(Now sitewide via breadcrumbs.html)*
-    - [x] CollectionPage *(Already in category.html)*
-    - [x] WebSite/Organization *(Now sitewide via schema-sitewide.html partial)*
+    - ✅ BreadcrumbList *(Now sitewide via breadcrumbs.html)*
+    - ✅ CollectionPage *(Already in category.html)*
+    - ✅ WebSite/Organization *(Now sitewide via schema-sitewide.html partial)*
 
 **Schema Coverage (02/05/26):**
 
@@ -1531,4 +1531,4 @@ New brands everyday
 We are high-end.
 Worth the price.
 What keywords can we use to show that we are reliable, high-end, professional units
-We are not knock-offs, we are the real deal, not chearp stuff that breaks in a weak.
+We are not knock-offs, we are the real deal, not cheap stuff that breaks in a weak.

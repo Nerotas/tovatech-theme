@@ -152,16 +152,59 @@ product.shipping_messages}} {{> components/common/alert/alert-info message}}
       Product Description
     </h3>
     <div>
-      {{assignVar 'hasEpProductDescription' '0'}}
+      {{assignVar 'hasTovatechDescription' '0'}}
+      {{assignVar 'hasTovatechDescriptionParts' '0'}}
       {{#each product.custom_fields}}
-        {{#if name '===' 'ep_product_description'}}
-          {{assignVar 'hasEpProductDescription' '1'}}
-          <div class="ep-product-description-content">
-            {{{value}}}
-          </div>
+        {{#if name '===' 'tovatech_description_01'}}
+          {{assignVar 'hasTovatechDescriptionParts' '1'}}
         {{/if}}
       {{/each}}
-      {{#if (getVar 'hasEpProductDescription') '===' '0'}}
+      {{#if (getVar 'hasTovatechDescriptionParts') '===' '1'}}
+        <div class="ep-product-description-content">
+          {{#each product.custom_fields}}{{#if name '===' 'tovatech_description_01'}}{{{value}}}{{/if}}{{/each}}
+          {{#each product.custom_fields}}{{#if name '===' 'tovatech_description_02'}}{{{value}}}{{/if}}{{/each}}
+          {{#each product.custom_fields}}{{#if name '===' 'tovatech_description_03'}}{{{value}}}{{/if}}{{/each}}
+          {{#each product.custom_fields}}{{#if name '===' 'tovatech_description_04'}}{{{value}}}{{/if}}{{/each}}
+          {{#each product.custom_fields}}{{#if name '===' 'tovatech_description_05'}}{{{value}}}{{/if}}{{/each}}
+          {{#each product.custom_fields}}{{#if name '===' 'tovatech_description_06'}}{{{value}}}{{/if}}{{/each}}
+          {{#each product.custom_fields}}{{#if name '===' 'tovatech_description_07'}}{{{value}}}{{/if}}{{/each}}
+          {{#each product.custom_fields}}{{#if name '===' 'tovatech_description_08'}}{{{value}}}{{/if}}{{/each}}
+          {{#each product.custom_fields}}{{#if name '===' 'tovatech_description_09'}}{{{value}}}{{/if}}{{/each}}
+          {{#each product.custom_fields}}{{#if name '===' 'tovatech_description_10'}}{{{value}}}{{/if}}{{/each}}
+          {{#each product.custom_fields}}{{#if name '===' 'tovatech_description_11'}}{{{value}}}{{/if}}{{/each}}
+          {{#each product.custom_fields}}{{#if name '===' 'tovatech_description_12'}}{{{value}}}{{/if}}{{/each}}
+          {{#each product.custom_fields}}{{#if name '===' 'tovatech_description_13'}}{{{value}}}{{/if}}{{/each}}
+          {{#each product.custom_fields}}{{#if name '===' 'tovatech_description_14'}}{{{value}}}{{/if}}{{/each}}
+          {{#each product.custom_fields}}{{#if name '===' 'tovatech_description_15'}}{{{value}}}{{/if}}{{/each}}
+          {{#each product.custom_fields}}{{#if name '===' 'tovatech_description_16'}}{{{value}}}{{/if}}{{/each}}
+          {{#each product.custom_fields}}{{#if name '===' 'tovatech_description_17'}}{{{value}}}{{/if}}{{/each}}
+          {{#each product.custom_fields}}{{#if name '===' 'tovatech_description_18'}}{{{value}}}{{/if}}{{/each}}
+          {{#each product.custom_fields}}{{#if name '===' 'tovatech_description_19'}}{{{value}}}{{/if}}{{/each}}
+          {{#each product.custom_fields}}{{#if name '===' 'tovatech_description_20'}}{{{value}}}{{/if}}{{/each}}
+        </div>
+        {{assignVar 'hasTovatechDescription' '1'}}
+      {{/if}}
+      {{#if (getVar 'hasTovatechDescription') '===' '0'}}
+        {{#each product.custom_fields}}
+          {{#if name '===' 'tovatech_description'}}
+            {{assignVar 'hasTovatechDescription' '1'}}
+            <div class="ep-product-description-content">
+              {{{value}}}
+            </div>
+          {{/if}}
+        {{/each}}
+      {{/if}}
+      {{#if (getVar 'hasTovatechDescription') '===' '0'}}
+        {{#each product.custom_fields}}
+          {{#if name '===' 'ep_product_description'}}
+            {{assignVar 'hasTovatechDescription' '1'}}
+            <div class="ep-product-description-content">
+              {{{value}}}
+            </div>
+          {{/if}}
+        {{/each}}
+      {{/if}}
+      {{#if (getVar 'hasTovatechDescription') '===' '0'}}
         <div class="ep-product-description-content">
           <p>The 37 kHz Elmasonic E Plus ultrasonic cleaner series includes nine tank sizes with simple, user-friendly operation. The E Plus thoroughly cleans a broad range of parts made of metal, glass, or plastic. Use Dynamic mode for powerful cleaning, to degas fresh cleaning solutions, or to mix, dissolve, and disperse samples. Use Eco mode for gentle cleaning of sensitive parts. Sweep frequency with power tracking assures consistent, uniform cleaning. An economical product for industrial or laboratory applications.</p>
           <p>Choose the easily operated Elmasonic E Plus for fast and thorough cleaning of a wide range of parts and instruments. Dynamic mode combines sweep frequency for uniform cleaning action with bursts of power to remove stubborn contaminants, quickly degas fresh cleaning solutions, or prepare lab samples. Eco mode offers quiet, gentle cleaning at reduced power. This economical product line is manufactured in Germany to the highest quality standards and is backed by a 2-year warranty from your purchase date.</p>
