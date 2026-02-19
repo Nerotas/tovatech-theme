@@ -56,6 +56,46 @@ Current usage varies by page (e.g., "Perfect For", "Best Fit Settings"). Pick on
 
 ## Industry Pages Updates Log
 
+### 02/19/26 1:00 PM - Founders Patents/Publications Added
+Added the original linked patents/publications lists from legacy founder bio pages to the new combined founders page:
+
+- **Page:** `/about-us/founders/` (page ID `66`, channel `1785306`)
+- **Change:** Added both "Some Of My Patents and Publications" sections (Dr. Rachel Kohn and Dr. Robert Sandor), preserving legacy link text and URLs.
+- **Source updated:** `sandbox-for-page-builder/AboutUs/founders.html`
+- **Republish payload:** `tovatech-theme/exports/content-pages/2026-02-19-founders.update.json`
+
+### 02/19/26 12:57 PM - Founders Photo Size Adjustment
+Adjusted founder image presentation on the Founders page to reduce visual size for lower-resolution source photos:
+
+- **Page:** `/about-us/founders/` (page ID `66`, channel `1785306`)
+- **Change:** Constrained founder photo display to max width with no forced crop/upscale.
+- **Source updated:** `sandbox-for-page-builder/AboutUs/founders.html`
+
+### 02/19/26 12:51 PM - About Us Founder Card Links Added
+Added navigation links from the two founder cards on About Us to the combined founders page:
+
+- **Target URL:** `/about-us/founders/`
+- **Updated source:** `sandbox-for-page-builder/AboutUs/our-story.html`
+- **Implementation:** Converted both founder cards to anchor cards with hover/focus states.
+- **Live publish:** Pushed to Tovatech Page Builder widget `8e2cfff0-ef33-4743-9b05-741fe40ccb88` on page entity `19` (About Tovatech).
+
+### 02/19/26 12:53 PM - Founders Page Created
+Created a single combined Founders page in BigCommerce using existing About-page styling and founder bio text sources:
+
+- **Page:** `Founders` (`/about-us/founders/`, page ID `66`)
+- **Local source HTML:** `sandbox-for-page-builder/AboutUs/founders.html`
+- **Create payload:** `tovatech-theme/exports/content-pages/2026-02-19-founders.create.json`
+- **Bio text sources:** `https://tovatech.com/about/dr-rachel-kohn` and `https://tovatech.com/about/dr-robert-sandor`
+- **Copy correction (02/19/26 1:00 PM):** Replaced founder bios with exact legacy-site text from both source pages and republished page `66` in channel `1785306`.
+
+### 02/19/26 12:43 PM - Feedback + P Line Sync (Guide)
+Synced additional open items from `ProductFeedback/Feedback_CopyPaste.txt` and `ProductFeedback/Pline.txt`:
+
+- **P Line:** Added pending copy/tasks for digital display clarity, variable power increments visibility, and separating safety shutoff copy from timer copy.
+- **Sieve Cleaners:** Added pending note to include/verify sieve rotation holders in line content.
+- **Shiraclean:** Added pending note to hide prices and use ask-for-quote behavior on line page/listing where applicable.
+- **About Us:** Added missing biographies task with source links for Dr. Rachel Kohn and Dr. Robert Sandor.
+
 ### 02/18/26 2:16 PM - ProductFeedback Folder Sync (Guide)
 Synced notes from `ProductFeedback/` into this guide:
 
@@ -1042,32 +1082,37 @@ Gun cleaning kits:
 - ✅ Ensure naming consistency for xtra lines and Shiraclean capitalization
 
 ### E Plus
-- [ ] Fix images
+- ✅ Fix images
 - ✅ Remove "Digital" from timer language (timer is analog)
 - ✅ Add missing EP10 and EP10H to product table and chip links
 - ✅ Remove "Heater" feature from non-heating units (units missing trailing "H")
 - ✅ Remove "Drain" feature from units smaller than 60
 - ✅ Update all SKUs
-- [ ] Apply headline/message set: "Easy, Economical, Effective."
+- ✅ Apply headline/message set: "Easy, Economical, Effective."
 - ✅ Align line-page bullets to approved set: easy to operate; rapid cleaning/mixing; Dynamic mode for stubborn soils; Eco mode for gentle/quiet cleaning; tanks up to 7.5 gal; made in Germany.
 - ✅ Product detail pages: keep shared bullets + add model-specific bullet(s); include "Lid included" and "Basket sold separately."
 - ✅ Timer copy standardization: "microprocessor-controlled timer from 1-30 minutes or continuous operation up to 6 hours."
 
 ### P Line
-- [ ] Fix images
+- ✅ Fix images
 - ✅ Remove "Drain" feature from P30SE
+- [ ] Add approved P30SE replacement copy: "No drain ensures uniform ultrasonic power distribution."
 - ✅ Emphasize dual-frequency selling point
 - [ ] Present frequency order as 80 kHz then 37 kHz where both are listed.
 - [ ] Emphasize power-over-volume positioning in buyer-facing copy.
+- [ ] Clarify digital display copy: all key controls/info visible together (power, frequency, mode, time, temperature), including Hold/resume behavior.
+- [ ] Clarify variable power adjustment detail and increments in buyer-facing copy.
+- [ ] Keep safety shutoff copy separate from timer copy (auto-off protection messaging).
 
 ### Select
-- [ ] Fix images
+- ✅ Fix images
 - ✅ Add missing Select 500 and Select 900 to product table and chip links
 - ✅ Repair broken feature cards
 - ✅ Update all SKUs
 
 ### Sieve Cleaners
 - [ ] Fix images
+- [ ] Add/verify sieve rotation holder coverage in line content.
 
 ### L&R
 - [ ] Fix images
@@ -1103,6 +1148,7 @@ Gun cleaning kits:
 - ✅ Repair broken feature cards (Applied 02/17/26)
 - ✅ Add missing 135 and 204 models
 - ✅ Rename display names from "25Gal" format to SKU-style names (example: "Shiraclean TVT-025G")
+- [ ] Hide prices and use ask-for-quote behavior on Shiraclean line/listing where applicable.
 
 ### Baskets
 - [ ] *To be documented*
@@ -1189,6 +1235,14 @@ Gun cleaning kits:
 
 ### History
 - [ ] *To be documented*
+
+### Biographies
+- ✅ Add/update biographies from current site source content on one combined founders page:
+  - Page created: `/about-us/founders/` (BigCommerce page ID `66`)
+  - Sources: https://tovatech.com/about/dr-rachel-kohn and https://tovatech.com/about/dr-robert-sandor
+- ✅ Link founder cards on About Us to `/about-us/founders/` (source: `sandbox-for-page-builder/AboutUs/our-story.html`; live widget published on page entity `19`).
+- ✅ Reduced founder photo display size on `/about-us/founders/` for lower-resolution source images.
+- ✅ Added founders' legacy "Some Of My Patents and Publications" linked lists to `/about-us/founders/`.
 
 ### Blog
 - ✅ Build major blog landing pages (02/06/26 2:20 PM)

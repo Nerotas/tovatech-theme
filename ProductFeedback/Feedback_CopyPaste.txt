@@ -460,15 +460,20 @@ Remove “Add To Cart” popup
 Ultrasonic Cleaners:
 Table-align images.
 Text looks boring?
+Broken links
+Needs blue card format like ultrasonic cleaner lines
 
 Benchtop:
 Elmasonic E Plus- Easy, economical, and effective for everyday shop, lab, or clinic cleaning
 Elmasonic P- Extremely powerful with advanced process control. Dual frequency, variable power.
 Elmasonic Select- Powerful, programmable cleaning and mixing. 11 models, 0.8 to 24 gal.
 Elmasonic Sieve Cleaners- Gentle yet thorough cleaning of sieves and mesh tooling
+Broken links
+Needs blue card format like ultrasonic cleaner lines
 
 Industrial:
-TBD
+Broken links
+Needs blue card format like ultrasonic cleaner lines
 Chemicals:
 Fix header
 Move to top category instead of subcategory
@@ -627,6 +632,12 @@ Contact Us:
 
 History:
 
+
+
+Biographies
+Add bios from current site
+https://tovatech.com/about/dr-rachel-kohn
+https://tovatech.com/about/dr-robert-sandor
 
 
 Blog

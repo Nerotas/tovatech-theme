@@ -121,11 +121,24 @@
   grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
 }
 .founder-card {
+  display: block;
   background: var(--card);
   border: 1px solid var(--line);
   border-radius: 14px;
   padding: 12px;
   text-align: center;
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+.founder-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(27, 40, 51, 0.12);
+  border-color: #d2b79e;
+}
+.founder-card:focus-visible {
+  outline: 3px solid #ffb300;
+  outline-offset: 2px;
 }
 .founder-card img {
   width: 100%;
@@ -255,16 +268,16 @@
       <div class="card">
         <h3>Our Founders</h3>
         <div class="founders-grid">
-          <div class="founder-card">
+          <a class="founder-card" href="/about-us/founders/" aria-label="Read founder biographies for Dr. Rachel Kohn and Dr. Robert Sandor">
             <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/dr-rachel-kohn-tovatech-300x225-square.jpeg" alt="Dr. Rachel Kohn, co-founder of Tovatech">
             <h4>Dr. Rachel Kohn</h4>
             <p>Co-Founder, Ph.D. Chemist</p>
-          </div>
-          <div class="founder-card">
+          </a>
+          <a class="founder-card" href="/about-us/founders/" aria-label="Read founder biographies for Dr. Rachel Kohn and Dr. Robert Sandor">
             <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/dr-robert-sandor-tovatech.jpeg" alt="Dr. Robert Sandor, co-founder of Tovatech">
             <h4>Dr. Robert Sandor</h4>
             <p>Co-Founder, Ph.D. Chemist</p>
-          </div>
+          </a>
         </div>
       </div>
     </div>

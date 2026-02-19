@@ -1,0 +1,279 @@
+<style>
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap");
+
+.founders-page {
+  --ink: #1b2833;
+  --muted: #5a6874;
+  --accent: #c55a2a;
+  --accent-dark: #9d4020;
+  --accent-soft: #f3e7db;
+  --bg: #f6f1e9;
+  --card: #ffffff;
+  --line: #e2d7c6;
+  font-family: "Space Grotesk", "Trebuchet MS", sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+  padding: 24px;
+  border-radius: 24px;
+  box-shadow: 0 10px 30px rgba(27, 40, 51, 0.08);
+}
+
+.founders-page a {
+  color: var(--accent-dark);
+  text-decoration: none;
+}
+
+.founders-page a:hover {
+  text-decoration: underline;
+}
+
+.founders-page h1,
+.founders-page h2,
+.founders-page h3 {
+  font-family: "Source Serif 4", "Times New Roman", serif;
+  margin-top: 0;
+}
+
+.founders-hero {
+  display: grid;
+  gap: 18px;
+  padding: 24px;
+  border-radius: 18px;
+  background: linear-gradient(135deg, #f7efe6 0%, #f2f6f9 45%, #efe8dd 100%);
+  border: 1px solid var(--line);
+  margin-bottom: 20px;
+}
+
+@media (min-width: 900px) {
+  .founders-hero {
+    grid-template-columns: 1.15fr 0.85fr;
+    align-items: center;
+  }
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  font-size: 0.72rem;
+  color: var(--muted);
+  margin: 0 0 10px;
+}
+
+.lead {
+  font-size: 1.05rem;
+  color: var(--muted);
+  margin: 0;
+  line-height: 1.65;
+}
+
+.hero-media {
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: var(--card);
+  box-shadow: 0 10px 18px rgba(27, 40, 51, 0.08);
+}
+
+.hero-media img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.founder-grid {
+  display: grid;
+  gap: 18px;
+}
+
+@media (min-width: 900px) {
+  .founder-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.founder-card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 8px 18px rgba(27, 40, 51, 0.06);
+}
+
+.founder-media {
+  background: #f8fbff;
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  justify-content: center;
+  padding: 12px 12px 8px;
+}
+
+.founder-media img {
+  width: min(100%, 220px);
+  height: auto;
+  aspect-ratio: auto;
+  object-fit: contain;
+  border-radius: 10px;
+  display: block;
+}
+
+.founder-body {
+  padding: 16px 18px 18px;
+}
+
+.founder-role {
+  margin: 0 0 4px;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 0.72rem;
+  color: var(--muted);
+}
+
+.founder-name {
+  margin: 0 0 10px;
+  font-size: 1.45rem;
+}
+
+.founder-body p {
+  margin: 0 0 12px;
+  color: #31465a;
+  line-height: 1.65;
+}
+
+.founder-body p:last-child {
+  margin-bottom: 0;
+}
+
+.founder-list-title {
+  margin: 4px 0 8px;
+  font-size: 1.1rem;
+}
+
+.founder-publications {
+  margin: 0;
+  padding-left: 18px;
+  color: #31465a;
+}
+
+.founder-publications li {
+  margin: 0 0 7px;
+  line-height: 1.45;
+}
+
+.founders-cta {
+  margin-top: 22px;
+  background: #1b2833;
+  color: #f7f2ea;
+  border-radius: 16px;
+  padding: 18px;
+}
+
+.founders-cta h3 {
+  color: #f7f2ea;
+  margin: 0 0 8px;
+}
+
+.founders-cta p {
+  margin: 0 0 12px;
+  color: #f0e6dc;
+}
+
+.founders-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 16px;
+  border-radius: 999px;
+  background: #f4c7a0;
+  color: #1b2833 !important;
+  border: 1px solid #f4c7a0;
+  font-weight: 700;
+  text-decoration: none;
+}
+</style>
+
+<div class="founders-page">
+  <section class="founders-hero">
+    <div>
+      <p class="eyebrow">About Tovatech</p>
+      <h1>Meet Our Founders</h1>
+      <p class="lead">Tovatech was founded by two Ph.D. chemists, Dr. Rachel Kohn and Dr. Robert Sandor. Their combined laboratory and business leadership experience continues to shape our practical, application-first approach to ultrasonic cleaning and laboratory equipment.</p>
+    </div>
+    <div class="hero-media">
+      <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/tovatech_hero_v1.jpeg" alt="Tovatech laboratory and ultrasonic cleaning team" loading="lazy" />
+    </div>
+  </section>
+
+  <section class="founder-grid" aria-label="Founder biographies">
+    <article class="founder-card">
+      <div class="founder-media">
+        <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/dr-rachel-kohn-tovatech-300x225-square.jpeg" alt="Dr. Rachel Kohn, Co-Founder of Tovatech" loading="lazy" />
+      </div>
+      <div class="founder-body">
+        <p class="founder-role">Founder</p>
+        <h2 class="founder-name">Dr. Rachel Kohn</h2>
+        <p>Dr. Rachel Kohn has extensive experience in developing technology-based business opportunities. Prior to founding Tovatech, she successfully built international sales of novel analytical instrumentation for Smiths Detection as a Global Account Manager in the Life Sciences division. Dr. Kohn’s prior positions include Director of Business Development at Photon-X, a telecom component start-up, Project Manager at Cardinal Health, and Business Director at the Medical Device Concept Laboratory, a nonprofit research institution focused on development of biomaterials and implantable medical devices. In addition, Dr. Kohn held various positions at Hoechst Celanese Corporation, including Marketing Manager, Project Team Leader, Business Analyst, and Senior Research Scientist. She has authored 37 patents and publications based on laboratory research in diverse fields such as advanced drug delivery systems, polymer films and membranes, optical disks, and polysaccharides. Dr. Kohn has a B.A. in Chemistry from Barnard College and a Ph.D. in Organic Chemistry from M.I.T.</p>
+        <p>After working as a bench chemist for almost 20 years, Rachel knows lab equipment. She feels the pain of a technician operating with the wrong equipment and enjoys solving problems. “Ultrasonic cleaners and horn sonicators, precision balances from top loaders to microbalances, lab refrigerators and freezers were all common tools in my lab. I’ve had a very broad range of experience in several different fields of science and industry and that helps me understand the problems my customers are facing. Tell me about your challenges in research, development, quality control, manufacturing, or maintenance and I’ll do my best to help.”</p>
+        <h3 class="founder-list-title">Some Of My Patents and Publications</h3>
+        <ul class="founder-publications">
+          <li><a href="https://patents.google.com/patent/US5055116A/en" target="_blank" rel="noopener">Gas separation membranes comprising miscible blends of polyimide polymers</a></li>
+          <li><a href="https://onlinelibrary.wiley.com/doi/abs/10.1002/app.1994.070530520" target="_blank" rel="noopener">Fabrication of composite hollow fibers for air separation</a></li>
+          <li><a href="https://patents.google.com/patent/US4746474A/en" target="_blank" rel="noopener">Ultrathin polyimide polymers films and their preparation</a></li>
+          <li><a href="https://patents.google.com/patent/US4929405A/en" target="_blank" rel="noopener">Ultrathin polyimide polymer flims and their preparation</a></li>
+          <li><a href="https://patents.google.com/patent/US5074891A/en" target="_blank" rel="noopener">Method of gas separation and membranes therefor</a></li>
+          <li><a href="https://patents.google.com/patent/US6455526B1/en" target="_blank" rel="noopener">Biodegradable polymer encapsulated pharmaceutical compositions and method for preparing the same</a></li>
+          <li><a href="https://patents.google.com/patent/US4880699A/en" target="_blank" rel="noopener">Ultrathin polyimide polymer films and their preparation</a></li>
+          <li><a href="https://www.spiedigitallibrary.org/conference-proceedings-of-spie/1078/0000/Accelerated-Aging-Studies-for-Organic-Optical-Data-Storage-Media/10.1117/12.952741.short" target="_blank" rel="noopener">Accelerated aging studies for organic optical data storage media</a></li>
+          <li><a href="https://www.spiedigitallibrary.org/conference-proceedings-of-spie/1248/0000/Naphthalocyanine-chromophores-for-WORM-type-optical-data-storage-media/10.1117/12.19625.short" target="_blank" rel="noopener">Naphthalocyanine chromophores for WORM-type optical data storage media</a></li>
+          <li><a href="https://patents.google.com/patent/US4549907A/en" target="_blank" rel="noopener">Thixotropic aqueous solutions containing a crosslinked polygalactomannan gum</a></li>
+          <li><a href="https://patents.google.com/patent/US4978573A/en" target="_blank" rel="noopener">Ultrathin polyimide polymer films and their preparation</a></li>
+          <li><a href="https://patents.google.com/patent/US4776999A/en" target="_blank" rel="noopener">Ultrathin polyether sulfone polymer films and their preparation</a></li>
+          <li><a href="https://patents.google.com/patent/US5320754A/en" target="_blank" rel="noopener">Pan composite membranes</a></li>
+          <li><a href="https://patents.google.com/patent/US5045440A/en" target="_blank" rel="noopener">Stabilization of optical information storage media by incorporation of nitrogen containing compounds</a></li>
+          <li><a href="https://www.spiedigitallibrary.org/conference-proceedings-of-spie/0695/0000/Dynamic-Laser-Marking-Experiments-On-An-Organic-Optical-Storage-Medium/10.1117/12.936812.short" target="_blank" rel="noopener">Dynamic laser marking experiments on an organic optical storage medium</a></li>
+          <li><a href="https://patents.google.com/patent/US5614309A/en" target="_blank" rel="noopener">Coated polypropylene or polyethylene useful for membranes</a></li>
+          <li><a href="http://www.techni-tool.com/site/ARTICLE_LIBRARY/Elma-Tovatech%20-%20Tips%20on%20Ultrasonic%20Rinsing%20Systems.pdf" target="_blank" rel="noopener">Tips on Ultrasonic Rinsing Systems</a></li>
+          <li><a href="http://www.techni-tool.com/Elma-How-to-Use-an-Ultrasonic-Cleaner-to-Restore-Electronics-and-PCBs" target="_blank" rel="noopener">How to Use an Ultrasonic Cleaner to Restore Electronics and PCBs</a></li>
+          <li><a href="https://news.thomasnet.com/fullstory/ultrasonic-cleaner-offers-2-frequencies-and-4-modes-of-cleaning-832347" target="_blank" rel="noopener">Ultrasonic Cleaner offers 2 frequencies and 4 modes of cleaning</a></li>
+          <li><a href="https://www.labmanager.com/lab-product/2011/11/analytical-balances-precision-weighing-for-static-dynamic-applications-#.XiYxlFNKh25" target="_blank" rel="noopener">Analytical Balances</a></li>
+          <li><a href="https://www.labbulletin.com/articles/Choose-Manual-Auto-Defrost-Cold-Storage-Units-Lab" target="_blank" rel="noopener">How to Choose Manual or Auto-Defrost Cold Storage Units for the Lab</a></li>
+          <li><a href="https://www.medicaldesignbriefs.com/component/content/article/mdb/features/articles/27319?m=1718&amp;start=1" target="_blank" rel="noopener">Understanding Proper Cleaning Procedures for Medical Device PCBs</a></li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="founder-card">
+      <div class="founder-media">
+        <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/dr-robert-sandor-tovatech.jpeg" alt="Dr. Robert Sandor, Co-Founder of Tovatech" loading="lazy" />
+      </div>
+      <div class="founder-body">
+        <p class="founder-role">Founder</p>
+        <h2 class="founder-name">Dr. Robert Sandor</h2>
+        <p>Dr. Bob Sandor has over 25 years of experience managing high tech businesses. He has led the start up and growth of 5 technology companies. Dr. Sandor has marketed a broad range of technical products, including analytical instrumentation for pharmaceutical and semiconductor manufacturing, plastic sheet for construction and automotive applications, and general laboratory supplies. He has a track record of successfully commercializing leading-edge technology in the US market. As the VP/GM of Smiths Detection Life Sciences, he led the division in the commercialization of the paradigm-shifting IONSCAN LS. The IONSCAN LS is an in-house developed instrument for pharmaceutical QC analysis that achieved sales of $3MM USD in its third year of operation. As VP at ECI Technology, Dr. Sandor was responsible for marketing and global distribution of an analytical equipment product line serving the semiconductor industry. Dr. Sandor was also GM of Markson Labsales, a direct mail/catalog distributor of analytical laboratory equipment with annual sales of $3.5MM. He began his career at Hoechst Celanese Corporation, where he led the CRF-Cut Resistant Fibers business team and established the North American subsidiary of Hostaglas Plastic Sheet Products. Dr. Sandor has authored over 40 patents and technical publications. Dr. Sandor has a B.S. in Chemistry from The University of Rochester and a Ph.D. in Inorganic Chemistry from Brandeis University.</p>
+        <h3 class="founder-list-title">Some Of My Patents and Publications</h3>
+        <ul class="founder-publications">
+          <li><a href="https://patents.google.com/patent/US6025061A/en" target="_blank" rel="noopener">Sheets formed from polyesters including isosorbide</a></li>
+          <li><a href="https://pubs.acs.org/doi/pdf/10.1021/ic00312a024" target="_blank" rel="noopener">Synthesis and structural characterization of three new trinuclear Group VI clusters</a></li>
+          <li><a href="https://patents.google.com/patent/US5597649A/en" target="_blank" rel="noopener">Composite yarns having high cut resistance for severe service</a></li>
+          <li><a href="https://patents.google.com/patent/US5851668A/en" target="_blank" rel="noopener">Cut-resistant fiber containing a hard filler</a></li>
+          <li><a href="https://patents.google.com/patent/US5976998A/en" target="_blank" rel="noopener">Cut resistant non-woven fabrics</a></li>
+          <li><a href="https://scripts.iucr.org/cgi-bin/paper?S0108270191000239" target="_blank" rel="noopener">Structure of the second polymorph of niobium pentachloride</a></li>
+          <li><a href="https://journals.sagepub.com/doi/abs/10.1177/152483999000200103" target="_blank" rel="noopener">PBI (Polybenzimidazole): Synthesis, properties and applications</a></li>
+          <li><a href="https://scripts.iucr.org/cgi-bin/paper?hh0288" target="_blank" rel="noopener">Structural characterization of WCl6. S8</a></li>
+          <li><a href="https://patents.google.com/patent/US6210798B1/en" target="_blank" rel="noopener">Cut-resistant gloves</a></li>
+          <li><a href="https://www.sciencedirect.com/science/article/pii/S0022459600986869" target="_blank" rel="noopener">Structure and γ-ray-induced solid-state polymerization of sodium propynoate: Influence of bilayer formation on solid-state reactivity</a></li>
+          <li><a href="https://journals.sagepub.com/doi/pdf/10.1088/0954-0083/3/3/001" target="_blank" rel="noopener">Polybenzimidazole prepreg: improved elevated temperature properties with autoclave processability</a></li>
+          <li><a href="https://pubs.acs.org/doi/pdf/10.1021/ja00188a031" target="_blank" rel="noopener">An oxygen-centered tetranuclear titanium compound Ti4O (S2) 4Cl6</a></li>
+          <li><a href="https://pubs.acs.org/doi/pdf/10.1021/ic00311a048" target="_blank" rel="noopener">Synthesis and structural characterization of a new polymorph of tungsten (VI) sulfide tetrachloride, WSCl4</a></li>
+          <li><a href="https://www.osti.gov/biblio/5328655" target="_blank" rel="noopener">Polybenzimidazole (PBI) as a matrix resin precursor for carbon/carbon composites</a></li>
+          <li><a href="https://patents.google.com/patent/US5066697A/en" target="_blank" rel="noopener">Polybenzimidazole solutions</a></li>
+        </ul>
+      </div>
+    </article>
+  </section>
+
+  <section class="founders-cta">
+    <h3>Talk with our team</h3>
+    <p>Tell us what you need to clean or measure. We will recommend the right equipment, accessories, and process approach.</p>
+    <a class="founders-btn" href="/contact-us/">Contact Us</a>
+  </section>
+</div>
