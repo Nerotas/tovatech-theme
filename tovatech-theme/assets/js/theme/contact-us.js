@@ -5,7 +5,36 @@ import { announceInputErrorMessage } from "./common/utils/form-utils";
 
 export default class ContactUs extends PageManager {
   onReady() {
+    this.prefillQuoteContext();
     this.registerContactFormValidation();
+  }
+
+  readQueryParam(params, key) {
+    return String(params.get(key) || "")
+      .replace(/\s+/g, " ")
+      .trim();
+  }
+
+  prefillQuoteContext() {
+    if (typeof window === "undefined" || typeof URLSearchParams === "undefined") return;
+
+    const params = new URLSearchParams(window.location.search);
+    const quoteProductSku = this.readQueryParam(params, "quote_product_sku");
+    const quoteProductName = this.readQueryParam(params, "quote_product_name");
+    if (!quoteProductName && !quoteProductSku) return;
+
+    const textarea = document.querySelector(
+      'form[data-contact-form] textarea[name="contact_question"]'
+    );
+    if (!textarea || textarea.value.trim()) return;
+
+    const productLabel = quoteProductName || quoteProductSku || "this product";
+    const skuLine = quoteProductSku ? `\n\nSKU: ${quoteProductSku}` : "";
+
+    textarea.value = `Hi Tovatech team,
+
+I'm interested in a quote for ${productLabel}. Could you please share pricing, lead time, and the recommended setup for my application?
+${skuLine}`;
   }
 
   registerContactFormValidation() {

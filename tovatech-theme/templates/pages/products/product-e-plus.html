@@ -152,70 +152,21 @@ product.shipping_messages}} {{> components/common/alert/alert-info message}}
       Product Description
     </h3>
     <div>
-      {{assignVar 'hasTovatechDescription' '0'}}
-      {{assignVar 'hasTovatechDescriptionParts' '0'}}
-      {{#each product.custom_fields}}
-        {{#if name '===' 'tovatech_description_01'}}
-          {{assignVar 'hasTovatechDescriptionParts' '1'}}
+      <div
+        id="ep-tovatech-description"
+        class="ep-product-description-content"
+        data-metafield-namespace="tovatech"
+        data-metafield-key="description_html"
+      >
+        <p>The 37 kHz Elmasonic E Plus ultrasonic cleaner series includes nine tank sizes with simple, user-friendly operation. The E Plus thoroughly cleans a broad range of parts made of metal, glass, or plastic. Use Dynamic mode for powerful cleaning, to degas fresh cleaning solutions, or to mix, dissolve, and disperse samples. Use Eco mode for gentle cleaning of sensitive parts. Sweep frequency with power tracking assures consistent, uniform cleaning. An economical product for industrial or laboratory applications.</p>
+        <p>Choose the easily operated Elmasonic E Plus for fast and thorough cleaning of a wide range of parts and instruments. Dynamic mode combines sweep frequency for uniform cleaning action with bursts of power to remove stubborn contaminants, quickly degas fresh cleaning solutions, or prepare lab samples. Eco mode offers quiet, gentle cleaning at reduced power. This economical product line is manufactured in Germany to the highest quality standards and is backed by a 2-year warranty from your purchase date.</p>
+        {{#if (getVar 'eplusHasHeater') '===' '1'}}
+          <p>Easy to use: set the timer and heater knobs and press the start key to begin cleaning. The Elmasonic E Plus is surprisingly quiet during operation.</p>
+        {{else}}
+          <p>Easy to use: set the timer knob and press the start key to begin cleaning. The Elmasonic E Plus is surprisingly quiet during operation.</p>
         {{/if}}
-      {{/each}}
-      {{#if (getVar 'hasTovatechDescriptionParts') '===' '1'}}
-        <div class="ep-product-description-content">
-          {{#each product.custom_fields}}{{#if name '===' 'tovatech_description_01'}}{{{value}}}{{/if}}{{/each}}
-          {{#each product.custom_fields}}{{#if name '===' 'tovatech_description_02'}}{{{value}}}{{/if}}{{/each}}
-          {{#each product.custom_fields}}{{#if name '===' 'tovatech_description_03'}}{{{value}}}{{/if}}{{/each}}
-          {{#each product.custom_fields}}{{#if name '===' 'tovatech_description_04'}}{{{value}}}{{/if}}{{/each}}
-          {{#each product.custom_fields}}{{#if name '===' 'tovatech_description_05'}}{{{value}}}{{/if}}{{/each}}
-          {{#each product.custom_fields}}{{#if name '===' 'tovatech_description_06'}}{{{value}}}{{/if}}{{/each}}
-          {{#each product.custom_fields}}{{#if name '===' 'tovatech_description_07'}}{{{value}}}{{/if}}{{/each}}
-          {{#each product.custom_fields}}{{#if name '===' 'tovatech_description_08'}}{{{value}}}{{/if}}{{/each}}
-          {{#each product.custom_fields}}{{#if name '===' 'tovatech_description_09'}}{{{value}}}{{/if}}{{/each}}
-          {{#each product.custom_fields}}{{#if name '===' 'tovatech_description_10'}}{{{value}}}{{/if}}{{/each}}
-          {{#each product.custom_fields}}{{#if name '===' 'tovatech_description_11'}}{{{value}}}{{/if}}{{/each}}
-          {{#each product.custom_fields}}{{#if name '===' 'tovatech_description_12'}}{{{value}}}{{/if}}{{/each}}
-          {{#each product.custom_fields}}{{#if name '===' 'tovatech_description_13'}}{{{value}}}{{/if}}{{/each}}
-          {{#each product.custom_fields}}{{#if name '===' 'tovatech_description_14'}}{{{value}}}{{/if}}{{/each}}
-          {{#each product.custom_fields}}{{#if name '===' 'tovatech_description_15'}}{{{value}}}{{/if}}{{/each}}
-          {{#each product.custom_fields}}{{#if name '===' 'tovatech_description_16'}}{{{value}}}{{/if}}{{/each}}
-          {{#each product.custom_fields}}{{#if name '===' 'tovatech_description_17'}}{{{value}}}{{/if}}{{/each}}
-          {{#each product.custom_fields}}{{#if name '===' 'tovatech_description_18'}}{{{value}}}{{/if}}{{/each}}
-          {{#each product.custom_fields}}{{#if name '===' 'tovatech_description_19'}}{{{value}}}{{/if}}{{/each}}
-          {{#each product.custom_fields}}{{#if name '===' 'tovatech_description_20'}}{{{value}}}{{/if}}{{/each}}
-        </div>
-        {{assignVar 'hasTovatechDescription' '1'}}
-      {{/if}}
-      {{#if (getVar 'hasTovatechDescription') '===' '0'}}
-        {{#each product.custom_fields}}
-          {{#if name '===' 'tovatech_description'}}
-            {{assignVar 'hasTovatechDescription' '1'}}
-            <div class="ep-product-description-content">
-              {{{value}}}
-            </div>
-          {{/if}}
-        {{/each}}
-      {{/if}}
-      {{#if (getVar 'hasTovatechDescription') '===' '0'}}
-        {{#each product.custom_fields}}
-          {{#if name '===' 'ep_product_description'}}
-            {{assignVar 'hasTovatechDescription' '1'}}
-            <div class="ep-product-description-content">
-              {{{value}}}
-            </div>
-          {{/if}}
-        {{/each}}
-      {{/if}}
-      {{#if (getVar 'hasTovatechDescription') '===' '0'}}
-        <div class="ep-product-description-content">
-          <p>The 37 kHz Elmasonic E Plus ultrasonic cleaner series includes nine tank sizes with simple, user-friendly operation. The E Plus thoroughly cleans a broad range of parts made of metal, glass, or plastic. Use Dynamic mode for powerful cleaning, to degas fresh cleaning solutions, or to mix, dissolve, and disperse samples. Use Eco mode for gentle cleaning of sensitive parts. Sweep frequency with power tracking assures consistent, uniform cleaning. An economical product for industrial or laboratory applications.</p>
-          <p>Choose the easily operated Elmasonic E Plus for fast and thorough cleaning of a wide range of parts and instruments. Dynamic mode combines sweep frequency for uniform cleaning action with bursts of power to remove stubborn contaminants, quickly degas fresh cleaning solutions, or prepare lab samples. Eco mode offers quiet, gentle cleaning at reduced power. This economical product line is manufactured in Germany to the highest quality standards and is backed by a 2-year warranty from your purchase date.</p>
-          {{#if (getVar 'eplusHasHeater') '===' '1'}}
-            <p>Easy to use: set the timer and heater knobs and press the start key to begin cleaning. The Elmasonic E Plus is surprisingly quiet during operation.</p>
-          {{else}}
-            <p>Easy to use: set the timer knob and press the start key to begin cleaning. The Elmasonic E Plus is surprisingly quiet during operation.</p>
-          {{/if}}
-          <p>The microprocessor-controlled generator maintains constant ultrasonic power, sensing and adjusting for light or heavy loads in the tank. Digital operation with power tracking ensures reproducible performance from run to run.</p>
-        </div>
-      {{/if}}
+        <p>The microprocessor-controlled generator maintains constant ultrasonic power, sensing and adjusting for light or heavy loads in the tank. Digital operation with power tracking ensures reproducible performance from run to run.</p>
+      </div>
     </div>
 
     <!-- Section 3: Product Specifications -->
@@ -275,6 +226,133 @@ product.shipping_messages}} {{> components/common/alert/alert-info message}}
 {{#if (getVar 'hasDocs') '===' '1'}}
   {{> components/products/downloads-resources}}
 {{/if}}
+    <script nonce="{{nonce}}">
+      (function () {
+        function getProductId(context) {
+          var fromContext = Number(context && context.productId);
+          if (Number.isFinite(fromContext) && fromContext > 0) {
+            return fromContext;
+          }
+
+          var productIdInput = document.querySelector('input[name="product_id"]');
+          if (!productIdInput) {
+            return 0;
+          }
+
+          var fromInput = Number(productIdInput.value);
+          return Number.isFinite(fromInput) && fromInput > 0 ? fromInput : 0;
+        }
+
+        function readMetafieldFromPluralResponse(payload) {
+          var edges =
+            payload &&
+            payload.data &&
+            payload.data.site &&
+            payload.data.site.product &&
+            payload.data.site.product.metafields &&
+            payload.data.site.product.metafields.edges;
+          if (!Array.isArray(edges) || edges.length === 0) {
+            return "";
+          }
+
+          var value = edges[0] && edges[0].node && edges[0].node.value;
+          return typeof value === "string" ? value : "";
+        }
+
+        function readMetafieldFromSingularResponse(payload) {
+          var metafield =
+            payload &&
+            payload.data &&
+            payload.data.site &&
+            payload.data.site.product &&
+            payload.data.site.product.metafield;
+          var value = metafield && metafield.value;
+          return typeof value === "string" ? value : "";
+        }
+
+        async function runStorefrontQuery(token, query, variables) {
+          var response = await fetch("/graphql", {
+            method: "POST",
+            headers: {
+              "Content-Type": "application/json",
+              Authorization: "Bearer " + token,
+            },
+            credentials: "same-origin",
+            body: JSON.stringify({
+              query: query,
+              variables: variables,
+            }),
+          });
+
+          if (!response.ok) {
+            return null;
+          }
+
+          return response.json();
+        }
+
+        async function fetchTovatechDescription(productId, token, namespace, key) {
+          var pluralQuery =
+            "query getProductMetafields($productId: Int!, $namespace: String!, $keys: [String!]) {" +
+            " site { product(entityId: $productId) { metafields(namespace: $namespace, keys: $keys, first: 1) { edges { node { key value } } } } }" +
+            "}";
+          var pluralPayload = await runStorefrontQuery(token, pluralQuery, {
+            productId: productId,
+            namespace: namespace,
+            keys: [key],
+          });
+          var pluralValue = readMetafieldFromPluralResponse(pluralPayload);
+          if (pluralValue.trim()) {
+            return pluralValue;
+          }
+
+          var singularQuery =
+            "query getProductMetafield($productId: Int!, $namespace: String!, $key: String!) {" +
+            " site { product(entityId: $productId) { metafield(namespace: $namespace, key: $key) { key value } } }" +
+            "}";
+          var singularPayload = await runStorefrontQuery(token, singularQuery, {
+            productId: productId,
+            namespace: namespace,
+            key: key,
+          });
+          var singularValue = readMetafieldFromSingularResponse(singularPayload);
+          return singularValue.trim() ? singularValue : "";
+        }
+
+        async function initMetafieldDescription() {
+          var target = document.getElementById("ep-tovatech-description");
+          if (!target) {
+            return;
+          }
+
+          var context = window.jsContext || {};
+          var token = context.graphQLToken;
+          var productId = getProductId(context);
+          var namespace = target.getAttribute("data-metafield-namespace") || "tovatech";
+          var key = target.getAttribute("data-metafield-key") || "description_html";
+
+          if (!token || !productId) {
+            return;
+          }
+
+          try {
+            var metafieldValue = await fetchTovatechDescription(productId, token, namespace, key);
+            if (metafieldValue) {
+              target.innerHTML = metafieldValue;
+              target.setAttribute("data-description-source", "metafield");
+            }
+          } catch (err) {
+            // Keep server-rendered fallback content if storefront GraphQL fails.
+          }
+        }
+
+        if (document.readyState === "loading") {
+          document.addEventListener("DOMContentLoaded", initMetafieldDescription);
+        } else {
+          initMetafieldDescription();
+        }
+      })();
+    </script>
     </div>
   </div>
 

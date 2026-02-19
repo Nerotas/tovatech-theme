@@ -518,6 +518,7 @@ Remove “Drain” feature from units less than 60
 All SKUs need to be updated
 Timer
 Select the cleaning time on the microprocessor-controlled timer from 1-30 minutes.  Or set the unit for continuous operation up to 6 hours. In this mode you can stop the cleaning manually.
+Major blocker: Limited to 250 chars for description. Splitting into 17 parts is not a solution. We might need to hard code it. Possible to use a JSON and map it with a BC theme?
 P:
 Fix images
 Remove “Drain” feature from P30SE

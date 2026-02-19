@@ -56,6 +56,122 @@ Current usage varies by page (e.g., "Perfect For", "Best Fit Settings"). Pick on
 
 ## Industry Pages Updates Log
 
+### 02/19/26 2:34 PM - Ultrasonic Cleaning Solutions Hero Switched to CDN Image Banner
+Updated the Ultrasonic Cleaning Solutions category hero header to use the provided chemistry image instead of a flat gradient so it aligns visually with other category headers.
+
+- **Updated source file:** `sandbox-for-page-builder/category-hero-headers/ultrasonic-cleaning-solutions.html`
+- **File alignment:** Renamed from `chemicals.html` to match the updated category naming/slug.
+- **Change:** Replaced gradient-only hero background with image banner:
+  - `https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/chemistry-elc-n10-s10-s20-a10-a20sf-a25.jpg?t=1771533127`
+  - Kept a dark overlay gradient for text legibility.
+- **Copy alignment:** Updated hero H1 to `Ultrasonic Cleaning Solutions` (from `Ultrasonic Cleaner Solutions`) to match the category rename.
+- **Live publish:** Pushed to widget `7dbeaa8f-29b7-481e-8fbb-5f0db505bb02` via `sync-category-header-widgets.js` (`--push --apply`).
+
+### 02/19/26 2:30 PM - E Plus Full Metafield Rollout + Legacy Field Cleanup
+Completed full rollout of single-field Tovatech product descriptions for the entire E Plus line.
+
+- **Scope:** All 12 E Plus SKUs in category `Elmasonic E Plus` (channel `1785306`).
+- **Metafield upsert:** Populated `tovatech.description_html` (`permission_set=read_and_sf_access`) for all 12 E Plus products.
+- **Legacy field removal:** Deleted all `tovatech_description` + `tovatech_description_*` custom fields from those products.
+- **Delete totals:** 216 custom fields removed (18 per product x 12 products).
+- **Verification:** All 12 SKUs now return:
+  - `metafield=yes` for `tovatech.description_html`
+  - `legacy_fields=0` for `tovatech_description*`
+- **Scripts used/added:**
+  - `scripts/updates/upsert-metafields-by-sku.js`
+  - `scripts/updates/delete-custom-fields-by-sku-prefix.js`
+  - Payload file generated and applied: `exports/products-2026-02-19-eplus-descriptions.metafields.upsert.json`
+
+### 02/19/26 2:31 PM - E Plus Template Simplified (Metafield-Only Description Path)
+Removed legacy E Plus custom-field branching from PDP description rendering after the E Plus line migration.
+
+- **Updated file:** `templates/pages/products/product-e-plus.html`
+- **Removed:** `tovatech_description`, `tovatech_description_01...20`, and `ep_product_description` conditional rendering logic.
+- **Current behavior:** Single description container (`#ep-tovatech-description`) is populated from metafield `tovatech.description_html` via storefront GraphQL; generic static fallback text remains in markup if metafield is unavailable.
+- **Result:** E Plus PDP description path is now metafield-first and no longer coupled to legacy custom fields.
+
+### 02/19/26 2:16 PM - E Plus EP10 Description Pilot (Single-Field via Metafield)
+Completed a pilot for EP10 to support rich Tovatech-only PDP description content in a single editable field without splitting into many custom fields.
+
+- **Theme update:** `templates/pages/product.html` now injects `graphQLToken` for product pages.
+- **E Plus rendering update:** `templates/pages/products/product-e-plus.html` now prioritizes a single source (`tovatech` metafield `description_html`) and keeps legacy split custom fields only as fallback.
+- **API script added:** `scripts/updates/upsert-metafields-by-sku.js` (channel guard enforced for Tovatech channel `1785306`).
+- **Pilot payload:** `exports/products-2026-02-19-ep10-tovatech-description.metafields.upsert.json`.
+- **EP10 result:** Created metafield `tovatech.description_html` on SKU `111 8880-101` (EP10) with full rich HTML description.
+- **Constraint confirmed:** BigCommerce product custom field values are limited to 250 characters, so a full single-field rich description is not viable as a custom field; metafields are the correct path.
+
+### 02/19/26 - Contact Form Prefill Simplified (Removed Internal Tracking Lines)
+Refined quote-prefill content so internal metadata is no longer written into the customer-facing message body.
+
+- **Updated file:** `assets/js/theme/contact-us.js`
+- **Removed from textarea prefill:** Product ID, product path, source, and tracking reference lines.
+- **Kept in textarea prefill:** Friendly quote request text + optional SKU line.
+- **Note:** Attribution still exists via URL params and quote CTA tracking; it is just no longer shown to customers in the form text.
+
+### 02/19/26 - Contact Form Quote Prefill Copy Made Human-Friendly
+Updated quote-prefill messaging on Contact Us to be customer-friendly while preserving attribution metadata.
+
+- **Updated file:** `assets/js/theme/contact-us.js`
+- **Before:** Robotic "Quote request details" block with raw field labels.
+- **After:** Friendly opening request ("Hi Tovatech team...") plus a concise "Reference details for your team" bullet list.
+- **Attribution retained:** Product name/SKU/ID/page + source/tracking reference are still captured in the prefilled message.
+
+### 02/19/26 - Hidden-Price Label Removed From Product Tiles
+Removed the visible `Price available by quote`/hidden-price text from product card and list tile layouts so quote-only products show no price text placeholder.
+
+- **Card tiles:** `components/products/card.html` no longer renders hidden-price label text in quote-only state.
+- **List tiles:** `components/products/list-item.html` no longer renders hidden-price label text in quote-only state.
+- **Result:** Price area remains blank for quote-only products (while quote CTA behavior remains where enabled).
+
+### 02/19/26 - Related/Similar Carousel Cleanup (No Body Quote Button)
+Removed the extra card-body quote CTA from product carousels used on PDP tabs so no stray button appears under Related/Similar items.
+
+- **Card behavior update:** `components/products/card.html` now supports `hide_body_quote_cta=true` to suppress the card-body quote button while keeping quote price text.
+- **Carousel passthrough:** `components/products/carousel.html` passes `hide_body_quote_cta` through to card partials.
+- **Applied to PDP tabs:** `components/products/tabs.html` now sets `hide_body_quote_cta=true` for both **Related Products** and **Customers Also Viewed** carousels.
+- **Applied to legacy related list partial:** `components/products/related.html` also sets `hide_body_quote_cta=true`.
+
+### 02/19/26 - Quote CTA Placement Update (PDP)
+Adjusted quote CTA placement for quote-only/non-purchasable products so the button appears directly under SKU on PDPs.
+
+- **Placement:** Added inline `Get a Quote` CTA right below SKU in:
+  - `components/products/product-view.html`
+  - `components/products/product-views/shira-clean-product-view.html`
+- **Button styling:** Uses `button button--primary` so it inherits store theme colors.
+- **Duplicate prevention:** `components/products/add-to-cart.html` now supports `quote_cta_inline=true` to suppress the duplicate quote button in the add-to-cart block when inline CTA is rendered.
+
+### 02/19/26 - Quote CTA Fallback Added for Non-Purchasable Products
+Fixed a gap where products set to native BC non-purchasable (`can_purchase=false`) did not always show a quote CTA.
+
+- **PDP CTA behavior:** `components/products/add-to-cart.html` now shows **Get a Quote** when either `product.is_price_hidden=true` **or** `product.can_purchase=false`.
+- **Category/Search/List behavior:** Later updated on **02/19/26 2:42 PM** to remove quote CTAs from listing tiles entirely (PDP quote CTA retained).
+- **Cart protection:** Non-purchasable/no-price products do not expose purchase actions.
+
+### 02/19/26 1:20 PM - Hidden-Price Quote CTA + Attribution Added (Theme)
+Implemented theme-level default quote behavior for products with hidden prices:
+
+- **PDP:** `components/products/add-to-cart.html` now shows **Get a Quote** when `product.is_price_hidden=true` (instead of purchase CTA).
+- **Category/Search cards:** Initial quote CTA behavior was later revised on **02/19/26 2:42 PM** to show no tile-level quote button.
+- **List view:** Initial quote CTA behavior was later revised on **02/19/26 2:42 PM** to show no tile-level quote button.
+- **Tracking on click:** Added `assets/js/theme/global/quote-click-tracking.js` and wired in `assets/js/theme/global.js` (fires `gtag` event `quote_cta_click`, or `dataLayer` fallback).
+- **Lead attribution on Contact Us:** Updated `assets/js/theme/contact-us.js` to prefill the message from query params (`quote_source`, `quote_product_id`, `quote_product_sku`, `quote_product_path`, `utm_content`).
+- **Link tagging:** Quote links include UTM + quote context params so source/product attribution persists to form submission.
+
+### 02/19/26 2:42 PM - Quote CTA Scope Tightened (PDP Only)
+Removed quote CTA rendering from product listing tiles to prevent hidden/incorrect card-level quote buttons on normal priced products.
+
+- **Updated files:** `components/products/card.html`, `components/products/list-item.html`
+- **Tile behavior now:** If `is_price_hidden=true`, tile price area stays blank and no quote button renders.
+- **PDP behavior unchanged:** Quote CTA remains directly under SKU, with add-to-cart fallback logic for hidden-price/non-purchasable products.
+
+### 02/19/26 1:12 PM - Shiraclean Native No-Purchase + Hidden Price Applied
+Applied native BigCommerce purchasability and price-hiding settings to all Shiraclean SKUs by matching the manually configured `TVT-110G` settings:
+
+- **Applied settings:** `availability=disabled`, `is_price_hidden=true`, `price_hidden_label="Contact us at (908) 965-8677"`
+- **SKUs updated:** `TVT-025G`, `TVT-033G`, `TVT-045G`, `TVT-086G`, `TVU-135`, `TVU-204`
+- **Reference baseline:** `TVT-110G` (already set manually before batch apply)
+- **Note:** Native BC setting is now in place; theme-level "Get a Quote" CTA + source attribution was completed at 02/19/26 1:20 PM.
+
 ### 02/19/26 1:00 PM - Founders Patents/Publications Added
 Added the original linked patents/publications lists from legacy founder bio pages to the new combined founders page:
 
@@ -1148,7 +1264,13 @@ Gun cleaning kits:
 - ✅ Repair broken feature cards (Applied 02/17/26)
 - ✅ Add missing 135 and 204 models
 - ✅ Rename display names from "25Gal" format to SKU-style names (example: "Shiraclean TVT-025G")
-- [ ] Hide prices and use ask-for-quote behavior on Shiraclean line/listing where applicable.
+- ✅ Hide prices and disable online purchasing natively in BC for Shiraclean SKUs (matched to TVT-110G settings on 02/19/26 1:12 PM).
+- ✅ Add theme-level "Get a Quote" CTA behavior and contact attribution tracking for hidden-price products (initially line/listing/PDP on 02/19/26 1:20 PM; later constrained to PDP-only CTA on 02/19/26 2:42 PM).
+- ✅ Add non-purchasable fallback so quote CTA appears when `can_purchase=false` (PDP behavior). (02/19/26)
+- ✅ Move PDP quote CTA directly under SKU and keep primary/store-color styling. (02/19/26)
+- ✅ Remove card-body quote CTA from Related/Similar carousels to avoid extra button below carousel items. (02/19/26)
+- ✅ Remove `Price available by quote` text from product card/list tiles so quote-only products keep a blank price area. (02/19/26)
+- ✅ Remove tile-level quote CTA from category/search/list cards; keep quote CTA on PDP only. (02/19/26 2:42 PM)
 
 ### Baskets
 - [ ] *To be documented*

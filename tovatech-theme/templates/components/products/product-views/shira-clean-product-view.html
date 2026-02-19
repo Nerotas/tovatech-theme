@@ -81,6 +81,43 @@
                     <dd class="productView-info-value" data-product-sku>{{product.sku}}</dd>
                   </div>
                 {{/if}}
+                {{#if product.is_price_hidden}}
+                  <div class="line-item-details line-item-details--quote">
+                    <dd class="productView-info-value">
+                        <a
+                            class="button button--primary productView-quoteButton"
+                            href="/contact-us/?utm_source=onsite&amp;utm_medium=quote_cta&amp;utm_campaign=hidden_price_quote&amp;utm_content=pdp-sku-{{product.id}}&amp;quote_source=pdp_sku&amp;quote_product_id={{product.id}}&amp;quote_product_sku={{product.sku}}&amp;quote_product_path={{product.url}}"
+                            data-quote-cta
+                            data-quote-source="pdp_sku"
+                            data-quote-product-id="{{product.id}}"
+                            data-quote-product-sku="{{product.sku}}"
+                            data-quote-product-name="{{product.title}}"
+                            data-quote-product-path="{{product.url}}"
+                        >
+                            Get a Quote
+                        </a>
+                    </dd>
+                  </div>
+                {{else}}
+                    {{#unless product.can_purchase}}
+                      <div class="line-item-details line-item-details--quote">
+                        <dd class="productView-info-value">
+                            <a
+                                class="button button--primary productView-quoteButton"
+                                href="/contact-us/?utm_source=onsite&amp;utm_medium=quote_cta&amp;utm_campaign=hidden_price_quote&amp;utm_content=pdp-sku-{{product.id}}&amp;quote_source=pdp_sku&amp;quote_product_id={{product.id}}&amp;quote_product_sku={{product.sku}}&amp;quote_product_path={{product.url}}"
+                                data-quote-cta
+                                data-quote-source="pdp_sku"
+                                data-quote-product-id="{{product.id}}"
+                                data-quote-product-sku="{{product.sku}}"
+                                data-quote-product-name="{{product.title}}"
+                                data-quote-product-path="{{product.url}}"
+                            >
+                                Get a Quote
+                            </a>
+                        </dd>
+                      </div>
+                    {{/unless}}
+                {{/if}}
                 {{#if product.upc}}
                 <div class="line-item-details upc">
                     <dt class="productView-info-name">{{lang 'products.upc'}}</dt>
@@ -256,7 +293,7 @@
                         <span data-product-stock>{{product.stock_level}}</span>
                     </label>
                 </div>
-                {{> components/products/add-to-cart with_wallet_buttons=true}}
+                {{> components/products/add-to-cart with_wallet_buttons=true quote_cta_inline=true}}
                 {{#if product.out_of_stock}}
                     {{#if product.out_of_stock_message}}
                         {{> components/common/alert/alert-error product.out_of_stock_message}}

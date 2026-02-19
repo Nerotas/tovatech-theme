@@ -15,16 +15,16 @@
 {{#if product.related_products}}
     <div role="tabpanel" aria-hidden="false" class="tab-content has-jsContent is-active" id="tab-related">
         {{#if settings.data_tag_enabled}}
-            {{> components/products/carousel products=product.related_products columns=6 list="Related Products"}}
+            {{> components/products/carousel products=product.related_products columns=6 list="Related Products" hide_body_quote_cta=true}}
         {{else}}
-            {{> components/products/carousel products=product.related_products columns=6}}
+            {{> components/products/carousel products=product.related_products columns=6 hide_body_quote_cta=true}}
         {{/if}}
     </div>
 {{/if}}
 
 {{#if product.similar_by_views}}
     <div role="tabpanel" aria-hidden="{{#if product.related_products}}true{{else}}false{{/if}}" class="tab-content has-jsContent{{#unless product.related_products}} is-active{{/unless}}" id="tab-similar">
-            {{> components/products/carousel settings=../settings products=product.similar_by_views columns=6 list="Customers Also Viewed"}}
+            {{> components/products/carousel settings=../settings products=product.similar_by_views columns=6 list="Customers Also Viewed" hide_body_quote_cta=true}}
 
     </div>
 {{/if}}
