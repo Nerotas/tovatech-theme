@@ -1,2 +1,22 @@
+For P30SE:
+No drain ensures uniform ultrasonic power distribution
+
 80hz second to 37hz in order
 Power over volume
+
+
+
+Convenient Digital Display
+
+All important info displayed all at once. P line offers total control over the ultrasonic process. You can select ultrasonic power, ultrasonic frequency, ultrasonic mode, time, and temperature. You can even pause a process with the Hold button, remove your samples temporarily, and resume the ultrasonic process when ready.
+
+NEEDS: Adjustable and visible
+
+Variable Power
+The ultrasonic power is fully adjustable allowing you to set the intensity of the ultrasonic cleaning process to suit the durability of the surface to be cleaned. Power regulation enables cleaning without etching, scratching, marking, or otherwise damaging fragile instruments.
+NEEDS: All levels, and increments
+
+						SAFETY FEATURES
+For safety purposes the unit will turn off automatically after 12 hours of continuous operation or if the temperature reaches 90°C. These safety shut-off features prevent damage to the items in the tank as well as to the ultrasonic equipment.
+
+NEEDS: Separate from timer.

@@ -524,6 +524,7 @@ Feature cards broken
 All SKUs need to be updated
 Sieve Cleaners:
 Fix images
+Sieve rotation holders
 Xtra:
 Fix images
 Add “Industrial Grade” feature card from “xtra ST” line
@@ -545,6 +546,7 @@ Expand specs
 Feature cards are broken
 Missing the 135 & 204
 Change names from “25Gal” to SKU name like “Shiraclean TVT-025G”
+Hide prices, ask for quote option
 L&R:
 Fix images
 Crest:
@@ -556,6 +558,15 @@ Acid Tubs
 Fix header
 Lids
 Fix header
+
+SharperTek
+SharperTEK vs SharperTek
+Double product page? Issue with default PDL
+
+L&R
+Double product page? Issue with default PDL
+Crest
+Double product page? Issue with default PDL
 Kits:
 Learning Center
 

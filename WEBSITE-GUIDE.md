@@ -999,12 +999,12 @@ Gun cleaning kits:
 - [ ] *To be documented*
 
 ### Chemicals
-- [ ] Fix header (02/06/26 2:20 PM)
+- ✅ Fix header (02/06/26 2:20 PM) (Header present in sandbox collection)
 - ✅ Move Chemicals into top-level category nav/placement (not sub-category)
 - [ ] Consider rename to: **Ultrasonic Cleaning Chemical Solutions**
 
 ### Flammable Solvent Cleaning
-- [ ] Fix header (02/06/26 2:20 PM)
+- ✅ Fix header (02/06/26 2:20 PM) (Header present in sandbox collection)
 
 ### Digital Scales
 - [ ] Add products to page/category listing
@@ -1086,10 +1086,10 @@ Gun cleaning kits:
 ### Shiraclean
 - [ ] Fix images
 - ✅ Replace all "ShiraClean" with "Shiraclean"
-- [ ] Expand specs content - Awaiting spect sheet
+- [ ] Expand specs content - Awaiting spec sheet (TVU-135/TVU-204 tank volume + inside dimensions added from legacy page on 02/19/26)
 - ✅ Repair broken feature cards (Applied 02/17/26)
-- [ ] Add missing 135 and 204 models
-- [ ] Rename display names from "25Gal" format to SKU-style names (example: "Shiraclean TVT-025G")
+- ✅ Add missing 135 and 204 models
+- ✅ Rename display names from "25Gal" format to SKU-style names (example: "Shiraclean TVT-025G")
 
 ### Baskets
 - [ ] *To be documented*
@@ -1104,13 +1104,13 @@ Gun cleaning kits:
 - [ ] *To be documented*
 
 ### Acid Tubs
-- [ ] Fix header (02/06/26 2:20 PM)
+- ✅ Fix header (02/06/26 2:20 PM) (Header present in sandbox collection)
 
 ### Beakers
 - [ ] *To be documented*
 
 ### Lids
-- [ ] Fix header (02/06/26 2:20 PM)
+- ✅ Fix header (02/06/26 2:20 PM) (Header present in sandbox collection)
 
 ### Gun Cleaning Kits
 - [ ] *To be documented*
@@ -1125,10 +1125,10 @@ Gun cleaning kits:
 - [ ] Ensure brochure link/resource is available on-page.
 
 ### Beaker Kits
-- [ ] Fix header (02/06/26 2:20 PM)
+- ✅ Fix header (02/06/26 2:20 PM) (Header present in sandbox collection)
 
 ### Elmasolvex
-- [ ] Fix header (02/06/26 2:20 PM)
+- ✅ Fix header (02/06/26 2:20 PM) (Header present in sandbox collection)
 
 ---
 

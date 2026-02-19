@@ -36,13 +36,15 @@ function mapProductData(sourceProduct) {
 // Assign product to channel
 async function assignProductToChannel(productId, channelId) {
   try {
-    const channelAssignment = {
-      channel_id: channelId,
-      availability: "available",
-    };
+    const channelAssignment = [
+      {
+        product_id: productId,
+        channel_id: channelId,
+      },
+    ];
     await apiRequest(
       "PUT",
-      `/v3/catalog/products/${productId}/channel-assignments/${channelId}`,
+      `/v3/catalog/products/channel-assignments`,
       channelAssignment
     );
     return true;
