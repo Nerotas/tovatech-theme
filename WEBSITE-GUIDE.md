@@ -1,7 +1,7 @@
 # iUltrasonic Website Guide & Feedback
 
 **Created:** February 2, 2026
-**Last Updated:** February 19, 2026
+**Last Updated:** February 20, 2026
 **Source Document:** [Google Doc](https://docs.google.com/document/d/1Wz-zRnW_DN7dgSi0_ESgI89x-bB5GLuuIHk6WrsLwjo/edit?tab=t.0#heading=h.s7kng8uo742w)
 
 > **📝 Instructions:** When adding notes to this document, always include the date and time (e.g., "02/02/26 4:30 PM").
@@ -55,6 +55,28 @@ Current usage varies by page (e.g., "Perfect For", "Best Fit Settings"). Pick on
 ---
 
 ## Industry Pages Updates Log
+
+### 02/20/26 9:40 AM - About Us "Our Story" Expanded From Feedback Copy
+Expanded the About Us page `Our Story` section using the latest approved long-form company background text.
+
+- **Source file updated:** `sandbox-for-page-builder/AboutUs/our-story.html`
+- **Scope of copy update:** Replaced short two-paragraph story block with expanded content covering founding background, technical expertise, premium product positioning, and industry expansion.
+- **Founders retained in copy:** Dr. Rachel Kohn and Dr. Robert Sandor (founded July 2005).
+- **Guide sync:** Logged to keep About Us history/biography direction aligned with the current approved narrative.
+
+### 02/19/26 3:40 PM - Accessories Feedback Sync + Brochure Gap Report
+Synced the latest accessory-specific notes from `ProductFeedback/Feedback_CopyPaste.txt` and completed a brochure-vs-export SKU gap audit.
+
+- **Feedback captured:**
+  - Need accessories videos from: https://tovatech.com/ultrasonic-cleaners/accessories
+  - Add missing accessories by comparing current catalog vs brochure.
+- **Comparison sources:**
+  - Brochure: `gitignorethis/productData/Accessories/Elmasonic_Accessories_2026.pdf` (pricing tables on pages 54-57)
+  - Product export: `tovatech-theme/exports/products-2026-02-19.csv`
+- **Generated outputs:**
+  - `tovatech-theme/exports/accessories-brochure-2026.rows.csv` (79 brochure rows parsed)
+  - `tovatech-theme/exports/accessories-brochure-2026.missing-from-products-export.csv` (42 items missing from product export)
+- **Action state:** Gap list generated and ready for accessory upsert/import planning.
 
 ### 02/19/26 2:34 PM - Ultrasonic Cleaning Solutions Hero Switched to CDN Image Banner
 Updated the Ultrasonic Cleaning Solutions category hero header to use the provided chemistry image instead of a flat gradient so it aligns visually with other category headers.
@@ -1156,6 +1178,8 @@ Gun cleaning kits:
 
 ### Accessories
 - [ ] Fix images
+- [ ] Add/replace accessories videos with current assets from https://tovatech.com/ultrasonic-cleaners/accessories
+- [ ] Add missing brochure accessories using `tovatech-theme/exports/accessories-brochure-2026.missing-from-products-export.csv` (42 items flagged on 02/19/26 3:40 PM)
 
 ### Kits
 - [ ] *To be documented*
@@ -1356,7 +1380,9 @@ Gun cleaning kits:
 - [ ] *To be documented*
 
 ### History
-- [ ] *To be documented*
+- ✅ Expanded `Our Story` narrative on About Us with approved long-form company history (02/20/26 9:40 AM).
+  - Source: `sandbox-for-page-builder/AboutUs/our-story.html`
+  - Coverage: founding (July 2005), founders' lab experience, premium equipment focus, and expansion from chemistry/pharma into broader industrial sectors.
 
 ### Biographies
 - ✅ Add/update biographies from current site source content on one combined founders page:

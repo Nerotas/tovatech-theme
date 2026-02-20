@@ -478,6 +478,10 @@ Chemicals:
 Fix header
 Move to top category instead of subcategory
 Consider renaming to “Ultrasonic Cleaning Chemical Solutions”
+Accessories:
+Need videos from https://tovatech.com/ultrasonic-cleaners/accessories
+Add missing accessories. Compare the current catalog to the brochure.
+
 Flammable Solvent Cleaning:
 Fix header
 Digital Scales:
@@ -506,6 +510,7 @@ Fix header
 
 Elmasolvex
 Fix header
+We only sale Elmasolvex VA, need to update page/category/etc
 
 Optical:
 Non-priority page. Doesn’t need much, just to exist.

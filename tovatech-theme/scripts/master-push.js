@@ -4,6 +4,7 @@ const path = require("path");
 const { spawnSync } = require("child_process");
 
 const scriptsDir = __dirname;
+const repoRoot = path.resolve(__dirname, "../..");
 
 const TASKS = {
   home: {
@@ -15,6 +16,19 @@ const TASKS = {
     label: "Category headers",
     script: path.join(scriptsDir, "sync-category-header-widgets.js"),
     args: ["--headers"],
+  },
+  about: {
+    label: "About Us widget",
+    script: path.join(scriptsDir, "sync-category-header-widgets.js"),
+    args: [
+      "--template-file",
+      "pages/page",
+      "--widget-uuid",
+      "8e2cfff0-ef33-4743-9b05-741fe40ccb88",
+      "--file",
+      path.join(repoRoot, "sandbox-for-page-builder/AboutUs/our-story.html"),
+      "--push",
+    ],
   },
   industries: {
     label: "Industries pages",
@@ -30,7 +44,7 @@ const TASKS = {
 
 const defaults = {
   dryRun: true,
-  sections: new Set(["home", "headers", "industries", "learning"]),
+  sections: new Set(["home", "headers", "about", "industries", "learning"]),
 };
 
 function parseArgs() {

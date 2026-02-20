@@ -8,8 +8,67 @@ const {
 
 const CHANNEL_ID = 1785306;
 
+function parseCategoryIds(rawCategories) {
+  if (!rawCategories) return [];
+
+  const values = Array.isArray(rawCategories)
+    ? rawCategories
+    : String(rawCategories)
+        .split(/[;,|]/)
+        .map((v) => v.trim())
+        .filter(Boolean);
+
+  const ids = values
+    .map((v) => Number(v))
+    .filter((n) => Number.isFinite(n) && n > 0)
+    .map((n) => Math.floor(n));
+
+  return Array.from(new Set(ids));
+}
+
+function normalizeCustomFieldEntry(entry) {
+  if (!entry || typeof entry !== "object") return null;
+  const name = String(entry.name || "").trim();
+  const valueRaw = entry.value;
+  if (!name || valueRaw === undefined || valueRaw === null) return null;
+  const value = String(valueRaw).trim();
+  if (!value) return null;
+  return { name, value: value.slice(0, 250) };
+}
+
+function buildCustomFields(sourceProduct) {
+  const customFields = [];
+
+  if (Array.isArray(sourceProduct.custom_fields)) {
+    for (const entry of sourceProduct.custom_fields) {
+      const normalized = normalizeCustomFieldEntry(entry);
+      if (normalized) customFields.push(normalized);
+    }
+  }
+
+  const fitsModels =
+    typeof sourceProduct.fits_models === "string"
+      ? sourceProduct.fits_models.trim()
+      : "";
+  if (fitsModels) {
+    const fitsField = { name: "fits_models", value: fitsModels.slice(0, 250) };
+    const existingIndex = customFields.findIndex(
+      (field) => String(field.name || "").toLowerCase() === "fits_models"
+    );
+    if (existingIndex >= 0) {
+      customFields[existingIndex] = fitsField;
+    } else {
+      customFields.push(fitsField);
+    }
+  }
+
+  return customFields;
+}
+
 // Map solxp-upload.json fields to BigCommerce API fields
 function mapProductData(sourceProduct) {
+  const categoryIds = parseCategoryIds(sourceProduct.categories);
+  const customFields = buildCustomFields(sourceProduct);
   const bcProduct = {
     // Required fields
     name: sourceProduct.name,
@@ -28,6 +87,8 @@ function mapProductData(sourceProduct) {
     ...(sourceProduct.width && { width: parseFloat(sourceProduct.width) }),
     ...(sourceProduct.height && { height: parseFloat(sourceProduct.height) }),
     ...(sourceProduct.depth && { depth: parseFloat(sourceProduct.depth) }),
+    ...(categoryIds.length ? { categories: categoryIds } : {}),
+    ...(customFields.length ? { custom_fields: customFields } : {}),
   };
 
   return bcProduct;
