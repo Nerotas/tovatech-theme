@@ -5,6 +5,8 @@
 **Source Document:** [Google Doc](https://docs.google.com/document/d/1Wz-zRnW_DN7dgSi0_ESgI89x-bB5GLuuIHk6WrsLwjo/edit?tab=t.0#heading=h.s7kng8uo742w)
 
 > **📝 Instructions:** When adding notes to this document, always include the date and time (e.g., "02/02/26 4:30 PM").
+>
+> **🗂️ Scope Note (02/20/26 10:59 AM):** Industrial page work is now tracked separately in `WEBSITE-GUIDE-Industrial.md` with feedback source `ProductFeedback/Industrial.txt`. Treat Industrial as complete in this main guide unless a new task explicitly reopens it.
 
 ---
 
@@ -55,6 +57,23 @@ Current usage varies by page (e.g., "Perfect For", "Best Fit Settings"). Pick on
 ---
 
 ## Industry Pages Updates Log
+
+### 02/20/26 10:59 AM - Industrial Tracking Split Out
+Industrial feedback and implementation tracking were moved to a dedicated guide/file pair.
+
+- **Guide file:** `WEBSITE-GUIDE-Industrial.md`
+- **Feedback source:** `ProductFeedback/Industrial.txt`
+- **Status in main guide:** Industrial is considered complete; future Industrial changes should be logged in the dedicated Industrial guide.
+
+### 02/20/26 10:55 AM - Voice + Pricing Positioning Sync (Elma-Forward, Brand-Balanced)
+Captured approved positioning for premium-vs-value merchandising and copy tone so the storefront can lead with Elma without suppressing other brands.
+
+- **Strategic direction:** Elma should be prominently featured because it is the highest-revenue and highest-quality partner.
+- **Commercial guardrail:** Do not dismiss price-first buyers; keep credible value alternatives visible when they can meet requirements.
+- **Pricing guardrail:** Reduce sticker shock by pairing premium pricing with outcome/value framing (durability, repeatability, support, warranty, and lower rework/downtime).
+- **Merchandising pattern:** Use Good / Better / Best where useful, with Elma as quality-first default for mission-critical workflows.
+- **Copy tone rule:** No "cheap/knock-off" phrasing in public copy; steer with professional language and application-fit guidance.
+- **Reference update:** `OurVoice.md` now includes a dedicated `Pricing and Recommendation Strategy` section and approved steering language.
 
 ### 02/20/26 9:40 AM - About Us "Our Story" Expanded From Feedback Copy
 Expanded the About Us page `Our Story` section using the latest approved long-form company background text.
@@ -1739,11 +1758,6 @@ Add FAQ schema markup to these pages for rich snippet potential:
 
 ---
 
-_Last updated: February 2, 2026 5:00 PM_
+_Last updated: February 20, 2026 10:59 AM CST_
 
-What makes us special?
-New brands everyday
-We are high-end.
-Worth the price.
-What keywords can we use to show that we are reliable, high-end, professional units
-We are not knock-offs, we are the real deal, not cheap stuff that breaks in a weak.
+Legacy brainstorming lines removed. Use `OurVoice.md` as the source of truth for brand voice, pricing-positioning language, and recommendation policy.
