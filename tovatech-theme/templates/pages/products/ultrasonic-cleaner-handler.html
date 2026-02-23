@@ -424,13 +424,21 @@
                     {{#contains product.category 'Ultrasonic Cleaners/Industrial/Elmasonic xtra ST'}}
                         {{> pages/products/product-xtra-st}}
                     {{else}}
-                        {{#contains product.category 'Ultrasonic Cleaners/Industrial/Elmasonic Xtra'}}
-                            {{> pages/products/product-xtra}}
+                        {{#contains product.category 'Ultrasonic Cleaners/Elma/Elmasonic xtra ST'}}
+                            {{> pages/products/product-xtra-st}}
                         {{else}}
-                            {{#contains product.category 'Ultrasonic Cleaners/Industrial/Shiraclean'}}
-                                {{> pages/products/product-shira-clean}}
+                            {{#contains product.category 'Elmasonic xtra ST'}}
+                                {{> pages/products/product-xtra-st}}
                             {{else}}
-                                {{> pages/products/default-product}}
+                                {{#contains product.category 'Ultrasonic Cleaners/Industrial/Elmasonic Xtra'}}
+                                    {{> pages/products/product-xtra}}
+                                {{else}}
+                                    {{#contains product.category 'Ultrasonic Cleaners/Industrial/Shiraclean'}}
+                                        {{> pages/products/product-shira-clean}}
+                                    {{else}}
+                                        {{> pages/products/default-product}}
+                                    {{/contains}}
+                                {{/contains}}
                             {{/contains}}
                         {{/contains}}
                     {{/contains}}
