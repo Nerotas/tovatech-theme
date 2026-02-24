@@ -19,11 +19,11 @@ Total pages ranked: 67
 | 8 | `/l-r/` | 74 | 60 | 14 | new-only | - | no_faq_schema |
 | 9 | `/sharpertek/` | 74 | 60 | 14 | no-live-match | - | no_faq_schema |
 | 10 | `/tovatech/` | 74 | 60 | 14 | new-only | - | no_faq_schema |
-| 11 | `/learning-center/` | 77 | 60 | 17 | exact | - | no_faq_schema |
-| 12 | `/learning-center/glossary/` | 77 | 60 | 17 | mapped | `/learning-center/ultrasonic-cleaner-copy/` | no_faq_schema |
-| 13 | `/learning-center/how-do-ultrasonic-cleaners-work/` | 77 | 60 | 17 | mapped | - | no_faq_schema |
-| 14 | `/learning-center/video-tutorials/` | 77 | 60 | 17 | mapped | `/learning-center/ultrasonic-cleaner/` | no_faq_schema |
-| 15 | `/precision-machining-and-tooling/` | 79 | 50 | 29 | new-only | - | title_len=31; meta_len=114 |
+| 11 | `/learning-center/glossary/` | 77 | 60 | 17 | mapped | `/learning-center/ultrasonic-cleaner-copy/` | no_faq_schema |
+| 12 | `/learning-center/how-do-ultrasonic-cleaners-work/` | 77 | 60 | 17 | mapped | - | no_faq_schema |
+| 13 | `/learning-center/video-tutorials/` | 77 | 60 | 17 | mapped | `/learning-center/ultrasonic-cleaner/` | no_faq_schema |
+| 14 | `/precision-machining-and-tooling/` | 79 | 50 | 29 | new-only | - | title_len=31; meta_len=114 |
+| 15 | `/learning-center/` | 80 | 60 | 20 | exact | - | no_faq_schema |
 | 16 | `/automotive-industry/` | 81 | 55 | 26 | new-only | - | title_len=10 |
 | 17 | `/electronics-industry/` | 81 | 55 | 26 | new-only | - | title_len=11 |
 | 18 | `/industrial-mro/` | 81 | 55 | 26 | new-only | - | title_len=16 |

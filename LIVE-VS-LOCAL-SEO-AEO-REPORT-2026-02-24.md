@@ -60,9 +60,9 @@ New site: `http://localhost:3000`
 - Improved: **35**
 - Neutral: **6**
 - Regressed: **0**
-- Avg total score: new site **91.1** vs live **74.1** (delta **17.0**)
+- Avg total score: new site **91.2** vs live **74.1** (delta **17.1**)
 - Avg SEO score: new site **59.5** vs live **58.0** (delta **1.5**)
-- Avg AEO score: new site **31.6** vs live **16.1** (delta **15.5**)
+- Avg AEO score: new site **31.7** vs live **16.1** (delta **15.6**)
 
 ## Structured Data Snapshot (Compared Set)
 - Pages with JSON-LD: new site **41** vs live **41**
@@ -84,7 +84,7 @@ New site: `http://localhost:3000`
 | `/ultrasonic-cleaners/accessories/` | 100 | 82 | 18 | Improved |
 | `/blog/` | 85 | 69 | 16 | Improved |
 | `/ultrasonic-cleaners/` | 100 | 88 | 12 | Improved |
-| `/learning-center/` | 77 | 69 | 8 | Improved |
+| `/learning-center/` | 80 | 69 | 11 | Improved |
 | `/moisture-analyzers/` | 85 | 80 | 5 | Neutral |
 
 ## Top Improved Paths

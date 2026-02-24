@@ -10,7 +10,7 @@ Targets Met: **5/6 (83.3%)**
 ## Gate Targets
 | Metric | Target | Measured | Status |
 |---|---|---|---|
-| T0 Average New-Site Score | avg local total score >= 80.0 | avg 91.1 | **On Target** |
+| T0 Average New-Site Score | avg local total score >= 80.0 | avg 91.2 | **On Target** |
 | G1 Exact-Path SEO Average Delta | new-site exact avg SEO >= live +1.0 | delta 2.22 | **On Target** |
 | G2 Meta Description Compliance | exact-path 100% in 120-160 and overall >= 95% | exact 100.0%, overall 92.7% | **Below Target** |
 | G3 H1 Compliance | single H1 >= 98% overall and 100% on money pages | overall 100.0%, money-page 100%=yes | **On Target** |
