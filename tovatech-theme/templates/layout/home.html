@@ -7,54 +7,170 @@
         {{{ head.config }}}
         {{#block "head"}} {{/block}}
 
-                <script type="application/ld+json" nonce="{{nonce}}">
+        <script type="application/ld+json" nonce="{{nonce}}">
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "Organization",
+              "@id": "{{settings.secure_base_url}}/#organization",
+              "name": "Tovatech",
+              "url": "{{settings.secure_base_url}}/",
+              "telephone": "+1-908-965-8677"{{#if settings.store_logo.image}},
+              "logo": {
+                "@type": "ImageObject",
+                "@id": "{{settings.secure_base_url}}/#logo",
+                "url": "{{getImage settings.store_logo.image 'logo_size'}}"
+              }{{/if}}
+            },
+            {
+              "@type": "WebSite",
+              "@id": "{{settings.secure_base_url}}/#website",
+              "url": "{{settings.secure_base_url}}/",
+              "name": "Tovatech",
+              "description": "Ultrasonic Cleaners and Lab Equipment",
+              "publisher": {
+                "@id": "{{settings.secure_base_url}}/#organization"
+              },
+              "inLanguage": "en-US",
+              "potentialAction": [
                 {
-                    "@context": "https://schema.org",
-                    "@graph": [
-                        {
-                            "@type": "Organization",
-                            "@id": "{{settings.secure_base_url}}/#organization",
-                            "name": "Tovatech",
-                            "url": "{{settings.secure_base_url}}/",
-                            "telephone": "+1-908-965-8677"{{#if settings.store_logo.image}},
-                            "logo": {
-                                "@type": "ImageObject",
-                                "@id": "{{settings.secure_base_url}}/#logo",
-                                "url": "{{getImage settings.store_logo.image 'logo_size'}}"
-                            }{{/if}}
-                        },
-                        {
-                            "@type": "WebSite",
-                            "@id": "{{settings.secure_base_url}}/#website",
-                            "url": "{{settings.secure_base_url}}/",
-                            "name": "Tovatech",
-                            "description": "Ultrasonic Cleaners and Lab Equipment",
-                            "publisher": { "@id": "{{settings.secure_base_url}}/#organization" },
-                            "inLanguage": "en-US",
-                            "potentialAction": [
-                                {
-                                    "@type": "SearchAction",
-                                    "target": {
-                                        "@type": "EntryPoint",
-                                        "urlTemplate": "{{settings.secure_base_url}}/search.php?search_query={search_term_string}"
-                                    },
-                                    "query-input": "required name=search_term_string"
-                                }
-                            ]
-                        },
-                        {
-                            "@type": "WebPage",
-                            "@id": "{{settings.secure_base_url}}/#webpage",
-                            "url": "{{settings.secure_base_url}}/",
-                            "name": "Ultrasonic Cleaners and lab equipment | Tovatech",
-                            "description": "Explore our broad selection of the best ultrasonic cleaners for medical, manufacturing, aerospace, automotive, and laboratory industries.",
-                            "isPartOf": { "@id": "{{settings.secure_base_url}}/#website" },
-                            "about": { "@id": "{{settings.secure_base_url}}/#organization" },
-                            "inLanguage": "en-US"
-                        }
-                    ]
+                  "@type": "SearchAction",
+                  "target": {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "{{settings.secure_base_url}}/search.php?search_query={search_term_string}"
+                  },
+                  "query-input": "required name=search_term_string"
                 }
-                </script>
+              ]
+            },
+            {
+              "@type": "WebPage",
+              "@id": "{{settings.secure_base_url}}/#webpage",
+              "url": "{{settings.secure_base_url}}/",
+              "name": "Ultrasonic Cleaners and lab equipment | Tovatech",
+              "description": "Explore our broad selection of the best ultrasonic cleaners for medical, manufacturing, aerospace, automotive, and laboratory industries.",
+              "isPartOf": {
+                "@id": "{{settings.secure_base_url}}/#website"
+              },
+              "about": {
+                "@id": "{{settings.secure_base_url}}/#organization"
+              },
+              "inLanguage": "en-US"
+            },
+            {
+              "@type": "CollectionPage",
+              "@id": "{{settings.secure_base_url}}/#homepage-collection",
+              "url": "{{settings.secure_base_url}}/",
+              "name": "Ultrasonic cleaner product lines and equipment categories",
+              "isPartOf": {
+                "@id": "{{settings.secure_base_url}}/#website"
+              },
+              "about": {
+                "@id": "{{settings.secure_base_url}}/#organization"
+              },
+              "mainEntity": {
+                "@id": "{{settings.secure_base_url}}/#homepage-itemlist"
+              },
+              "inLanguage": "en-US"
+            },
+            {
+              "@type": "ItemList",
+              "@id": "{{settings.secure_base_url}}/#homepage-itemlist",
+              "name": "Featured product lines",
+              "numberOfItems": 8,
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Ultrasonic Cleaners",
+                  "url": "{{settings.secure_base_url}}/ultrasonic-cleaners/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Benchtop Ultrasonic Cleaners",
+                  "url": "{{settings.secure_base_url}}/ultrasonic-cleaners/benchtop/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "Industrial Ultrasonic Cleaners",
+                  "url": "{{settings.secure_base_url}}/ultrasonic-cleaners/industrial/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 4,
+                  "name": "Ultrasonic Cleaner Accessories",
+                  "url": "{{settings.secure_base_url}}/ultrasonic-cleaners/accessories/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 5,
+                  "name": "Flammable Solvent Cleaning",
+                  "url": "{{settings.secure_base_url}}/cleaning-with-flammable-solvents/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 6,
+                  "name": "Digital Scales",
+                  "url": "{{settings.secure_base_url}}/digital-scales/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 7,
+                  "name": "Steam Jet Cleaners",
+                  "url": "{{settings.secure_base_url}}/steam-jet-cleaners/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 8,
+                  "name": "Shiraclean Parts Washers",
+                  "url": "{{settings.secure_base_url}}/shiraclean/"
+                }
+              ]
+            },
+            {
+              "@type": "FAQPage",
+              "@id": "{{settings.secure_base_url}}/#homepage-faq",
+              "mainEntity": [
+                {
+                  "@type": "Question",
+                  "name": "What industries does Tovatech support?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Tovatech supports laboratory, medical device, aerospace, automotive, electronics, and industrial cleaning programs with application-specific ultrasonic and lab equipment."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How do I choose the right ultrasonic cleaner?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "We match tank size, chemistry compatibility, throughput, and part geometry to your process so you can select a system that fits your workflow and cleaning standard."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Do you offer technical guidance before purchase?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Yes. Our team helps qualify models, accessories, and process steps before you buy, reducing implementation risk and helping you deploy faster."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Can Tovatech support complete cleaning workflows?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Yes. We support complete workflows with cleaners, accessories, drying options, and process recommendations aligned to production and quality requirements."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+        </script>
 
         <link href="{{ head.favicon }}" rel="shortcut icon">
         <meta name="viewport" content="width=device-width, initial-scale=1">

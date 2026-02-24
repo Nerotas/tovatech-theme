@@ -15,17 +15,10 @@
     </a>
 
   <div class="logo-user-section container">
-    {{#if page_type '===' 'default'}}
-        <h1 class="header-logo header-logo--{{theme_settings.logo-position}}">
-            {{> components/common/store-logo}}
-        </h1>
-        {{> components/common/navigation}}
-    {{else}}
-        <div class="header-logo header-logo--{{theme_settings.logo-position}}">
-            {{> components/common/store-logo}}
-        </div>
-        {{> components/common/navigation}}
-    {{/if}}
+      <div class="header-logo header-logo--{{theme_settings.logo-position}}">
+          {{> components/common/store-logo}}
+      </div>
+      {{> components/common/navigation}}
   </div>
     <div id="menu-wrapper">
         <div class="navPages-container" id="menu" data-menu>

@@ -31,11 +31,11 @@ New site: `http://localhost:3000`
 - Low-confidence mapped rows (< 0.50): **10**
 
 ## Headline Result
-- Improved: **26**
-- Neutral: **10**
-- Regressed: **1**
-- Avg total score: new site **86.0** vs live **75.6** (delta **10.4**)
-- Avg SEO score: new site **54.3** vs live **58.4** (delta **-4.1**)
+- Improved: **28**
+- Neutral: **9**
+- Regressed: **0**
+- Avg total score: new site **89.5** vs live **75.6** (delta **13.9**)
+- Avg SEO score: new site **57.8** vs live **58.4** (delta **-0.6**)
 - Avg AEO score: new site **31.8** vs live **17.2** (delta **14.5**)
 
 ## Structured Data Snapshot (Compared Set)
@@ -53,41 +53,41 @@ New site: `http://localhost:3000`
 |---|---:|---:|---:|---|
 | `/ultrasonic-cleaners/industrial/` | 96 | 69 | 27 | Improved |
 | `/ultrasonic-cleaners/benchtop/` | 96 | 76 | 20 | Improved |
-| `/digital-scales/` | 95 | 82 | 13 | Improved |
-| `/ultrasonic-cleaners/accessories/` | 91 | 82 | 9 | Improved |
+| `/digital-scales/` | 100 | 82 | 18 | Improved |
+| `/ultrasonic-cleaners/accessories/` | 96 | 82 | 14 | Improved |
 | `/ultrasonic-cleaners/` | 96 | 88 | 8 | Improved |
+| `/learning-center/` | 72 | 69 | 3 | Neutral |
+| `/moisture-analyzers/` | 81 | 80 | 1 | Neutral |
 | `/` | 73 | 74 | -1 | Neutral |
-| `/learning-center/` | 67 | 69 | -2 | Neutral |
-| `/moisture-analyzers/` | 76 | 80 | -4 | Neutral |
 
 ## Top Improved Paths
 | New Site Path | Matched Live Path | Match Type | Match Score | New Site | Live | Delta |
 |---|---|---|---:|---:|---:|---:|
+| `/ultrasonic-cleaners/kits/` | `/ultrasonic-cleaners/ultrasonic-cleaning-using-flammable-solvents-beaker-kits/` | mapped | 0.54 | 100 | 69 | 31 |
 | `/cleaning-with-flammable-solvents/` | `/ultrasonic-cleaners/cleaning-with-flammable-solvents/` | mapped | 1 | 90 | 63 | 27 |
 | `/ultrasonic-cleaners/industrial/` | `/ultrasonic-cleaners/industrial/` | exact | 1 | 96 | 69 | 27 |
-| `/ultrasonic-cleaners/kits/` | `/ultrasonic-cleaners/ultrasonic-cleaning-using-flammable-solvents-beaker-kits/` | mapped | 0.54 | 95 | 69 | 26 |
+| `/steam-jet-cleaners/` | `/ultrasonic-cleaners/elmasteam-steam-jet-cleaners/` | mapped | 0.557 | 96 | 72 | 24 |
+| `/ultrasonic-cleaners/accessories/drying-units/` | `/ultrasonic-cleaners/elmadry-td-drying-units/` | mapped | 0.74 | 96 | 74 | 22 |
 | `/ultrasonic-cleaners/benchtop/` | `/ultrasonic-cleaners/benchtop/` | exact | 1 | 96 | 76 | 20 |
-| `/steam-jet-cleaners/` | `/ultrasonic-cleaners/elmasteam-steam-jet-cleaners/` | mapped | 0.557 | 91 | 72 | 19 |
-| `/ultrasonic-cleaners/accessories/drying-units/` | `/ultrasonic-cleaners/elmadry-td-drying-units/` | mapped | 0.74 | 91 | 74 | 17 |
-| `/ultrasonic-cleaners/industrial/shiraclean/` | `/ultrasonic-cleaners/shiraclean/` | mapped | 1 | 89 | 74 | 15 |
-| `/digital-scales/` | `/digital-scales/` | exact | 1 | 95 | 82 | 13 |
-| `/ultrasonic-cleaners/benchtop/elmasonic-sieve-cleaners/` | `/ultrasonic-cleaners/ultrasonic-sieve-cleaning/` | mapped | 0.6 | 80 | 68 | 12 |
-| `/ultrasonic-cleaners/benchtop/elmasonic-e-plus/` | `/ultrasonic-cleaners/elmasonic-e-plus-line-cleaners/` | mapped | 1 | 80 | 69 | 11 |
+| `/ultrasonic-cleaners/industrial/shiraclean/` | `/ultrasonic-cleaners/shiraclean/` | mapped | 1 | 94 | 74 | 20 |
+| `/digital-scales/` | `/digital-scales/` | exact | 1 | 100 | 82 | 18 |
+| `/ultrasonic-cleaners/benchtop/elmasonic-sieve-cleaners/` | `/ultrasonic-cleaners/ultrasonic-sieve-cleaning/` | mapped | 0.6 | 85 | 68 | 17 |
+| `/ultrasonic-cleaners/benchtop/elmasonic-e-plus/` | `/ultrasonic-cleaners/elmasonic-e-plus-line-cleaners/` | mapped | 1 | 85 | 69 | 16 |
+| `/ultrasonic-cleaners/accessories/` | `/ultrasonic-cleaners/accessories/` | exact | 1 | 96 | 82 | 14 |
+| `/ultrasonic-cleaners/accessories/lids/` | `/ultrasonic-cleaners/accessories/` | mapped | 0.6 | 96 | 82 | 14 |
+| `/ultrasonic-cleaners/accessories/mats/` | `/ultrasonic-cleaners/accessories/` | mapped | 0.6 | 96 | 82 | 14 |
+| `/ultrasonic-cleaners/accessories/other/` | `/ultrasonic-cleaners/accessories/` | mapped | 0.6 | 96 | 82 | 14 |
 | `/ultrasonic-cleaners/benchtop/elmasonic-p/` | `/ultrasonic-cleaners/elmasonic-p-line-cleaners/` | mapped | 0.84 | 85 | 74 | 11 |
 | `/ultrasonic-cleaners/benchtop/elmasonic-select/` | `/ultrasonic-cleaners/elmasonic-select-ultrasonic-cleaner/` | mapped | 1 | 85 | 74 | 11 |
 | `/ultrasonic-cleaners/benchtop/elmasonic-xtra-tt/` | `/ultrasonic-cleaners/elma-xtra-tt/` | mapped | 1 | 85 | 74 | 11 |
-| `/ultrasonic-cleaners/accessories/` | `/ultrasonic-cleaners/accessories/` | exact | 1 | 91 | 82 | 9 |
-| `/ultrasonic-cleaners/accessories/lids/` | `/ultrasonic-cleaners/accessories/` | mapped | 0.6 | 91 | 82 | 9 |
-| `/ultrasonic-cleaners/accessories/mats/` | `/ultrasonic-cleaners/accessories/` | mapped | 0.6 | 91 | 82 | 9 |
-| `/ultrasonic-cleaners/accessories/other/` | `/ultrasonic-cleaners/accessories/` | mapped | 0.6 | 91 | 82 | 9 |
+| `/ultrasonic-cleaners/benchtop/elmasonic-xtra/` | `/ultrasonic-cleaners/elma-xtra/` | mapped | 0.883 | 85 | 74 | 11 |
+| `/ultrasonic-cleaners/industrial/elmasonic-xtra-st/` | `/ultrasonic-cleaners/xtra-st-ulrasonic-cleaners/` | mapped | 0.6 | 85 | 74 | 11 |
 | `/ultrasonic-cleaners/` | `/ultrasonic-cleaners/` | exact | 1 | 96 | 88 | 8 |
 
 Low-confidence mapped improvements (score < 0.50) were excluded from the table: **8**.
 
 ## Regressed Paths (Review)
-| New Site Path | Matched Live Path | Match Type | Match Score | New Site | Live | Delta |
-|---|---|---|---:|---:|---:|---:|
-| `/learning-center/how-do-ultrasonic-cleaners-work/` | `/ultrasonic-cleaners/how-do-ultrasonic-cleaners-work/` | mapped | 1 | 67 | 77 | -10 |
+- No meaningful regressions in this run.
 
 ## Unmatched New-Site Paths
 - `/about-us/`

@@ -23,6 +23,10 @@ const {
   getAllCategories,
   getAllContentPages,
   getAllPages,
+  getCategoryTreeIdForChannel,
+  getCategoryTreeCategories,
+  getCategoryById,
+  apiRequest,
   updateCategory,
   updateContentPage,
   updatePage,
@@ -160,6 +164,34 @@ function buildLookupMap(items, urlExtractor) {
   return m;
 }
 
+async function getAllBrands(limit = 250) {
+  let page = 1;
+  const items = [];
+  while (true) {
+    const resp = await apiRequest("GET", `/v3/catalog/brands?page=${page}&limit=${limit}`);
+    const chunk = resp && resp.data ? resp.data : [];
+    if (!chunk.length) break;
+    items.push(...chunk);
+    if (chunk.length < limit) break;
+    page += 1;
+  }
+  return items;
+}
+
+function flattenTreeNodes(nodes) {
+  const out = [];
+  (function walk(list) {
+    if (!Array.isArray(list)) return;
+    for (const node of list) {
+      if (node && typeof node === "object") out.push(node);
+      if (node && Array.isArray(node.children) && node.children.length) {
+        walk(node.children);
+      }
+    }
+  })(nodes);
+  return out;
+}
+
 function loadPathMapping(csvPath) {
   if (!csvPath || !fs.existsSync(csvPath)) return new Map();
   const rows = parseCsv(fs.readFileSync(csvPath, "utf8"));
@@ -214,10 +246,53 @@ async function main() {
     getAllContentPages(),
     getAllPages(),
   ]);
+  const brands = await getAllBrands();
+
+  // Load channel-tree categories (with nested children) to resolve channel-specific URLs.
+  const channelIdRaw = process.env.BC_CHANNEL_ID;
+  const channelId = Number(channelIdRaw);
+  let channelTreeUrlMap = new Map();
+  if (Number.isFinite(channelId)) {
+    const treeId = await getCategoryTreeIdForChannel(channelId);
+    const treeNodes = await getCategoryTreeCategories(treeId);
+    const flatTree = flattenTreeNodes(treeNodes);
+    const treeIds = [...new Set(flatTree.map((n) => Number(n.id)).filter((id) => Number.isFinite(id)))];
+
+    const idToCategory = new Map();
+    await asyncPool(8, treeIds, async (id) => {
+      try {
+        const cat = await getCategoryById(id);
+        if (cat) idToCategory.set(Number(id), cat);
+      } catch (err) {
+        // Ignore missing categories; fallback lookup maps may still resolve.
+      }
+      return null;
+    });
+
+    channelTreeUrlMap = new Map();
+    for (const node of flatTree) {
+      const nPath = normalizePath(node && node.url);
+      if (!nPath) continue;
+      const idNum = Number(node.id);
+      const full = idToCategory.get(idNum);
+      const entry = {
+        id: idNum,
+        name: (full && full.name) || node.name || "",
+        current_meta_live: String((full && full.meta_description) || "").trim(),
+      };
+      if (!channelTreeUrlMap.has(nPath)) channelTreeUrlMap.set(nPath, []);
+      channelTreeUrlMap.get(nPath).push(entry);
+    }
+
+    console.log(
+      `Loaded channel tree ${treeId} for channel ${channelId}: ${flatTree.length} nodes, ${channelTreeUrlMap.size} URL paths.`,
+    );
+  }
 
   const categoryMap = buildLookupMap(categories, (c) => c && c.custom_url && c.custom_url.url);
   const contentMap = buildLookupMap(contentPages, (p) => p && p.url);
   const legacyMap = buildLookupMap(legacyPages, (p) => p && p.url);
+  const brandMap = buildLookupMap(brands, (b) => b && b.custom_url && b.custom_url.url);
 
   const work = unique.map((row) => {
     const candidatePaths = [row.path];
@@ -225,10 +300,24 @@ async function main() {
     if (mapped && mapped !== row.path) candidatePaths.push(mapped);
 
     for (const candidatePath of candidatePaths) {
+      const treeCats = channelTreeUrlMap.get(candidatePath) || [];
       const cat = categoryMap.get(candidatePath) || [];
       const cpage = contentMap.get(candidatePath) || [];
       const lpage = legacyMap.get(candidatePath) || [];
+      const bpage = brandMap.get(candidatePath) || [];
 
+      if (treeCats.length) {
+        const target = treeCats[0];
+        return {
+          ...row,
+          matched_path: candidatePath,
+          matched_by: candidatePath === row.path ? "direct_channel_tree" : "fallback_live_path_channel_tree",
+          entity_type: "category",
+          id: Number(target.id),
+          name: target.name || "",
+          current_meta_live: String(target.current_meta_live || "").trim(),
+        };
+      }
       if (cat.length) {
         const target = cat[0];
         return {
@@ -260,6 +349,18 @@ async function main() {
           matched_path: candidatePath,
           matched_by: candidatePath === row.path ? "direct" : "fallback_live_path",
           entity_type: "page_v2",
+          id: Number(target.id),
+          name: target.name || "",
+          current_meta_live: String(target.meta_description || "").trim(),
+        };
+      }
+      if (bpage.length) {
+        const target = bpage[0];
+        return {
+          ...row,
+          matched_path: candidatePath,
+          matched_by: candidatePath === row.path ? "direct" : "fallback_live_path",
+          entity_type: "brand",
           id: Number(target.id),
           name: target.name || "",
           current_meta_live: String(target.meta_description || "").trim(),
@@ -308,6 +409,10 @@ async function main() {
         await updateContentPage(item.id, { meta_description: item.proposed_meta });
       } else if (item.entity_type === "page_v2") {
         await updatePage(item.id, { meta_description: item.proposed_meta });
+      } else if (item.entity_type === "brand") {
+        await apiRequest("PUT", `/v3/catalog/brands/${item.id}`, {
+          meta_description: item.proposed_meta,
+        });
       } else {
         throw new Error(`Unsupported entity type: ${item.entity_type}`);
       }
