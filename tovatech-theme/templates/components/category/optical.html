@@ -1,7 +1,7 @@
 <style>
 	.acc-shell {max-width: 1200px; margin: 0 auto; padding: 0 1.5rem 3rem; color: #1f2933;}
 	.acc-hero {background: linear-gradient(135deg, #0f3b68 0%, #0f766e 100%); color: #fff; padding: 3rem 1.5rem; text-align: center; border-radius: 10px; margin: 0 0 2rem;}
-	.acc-hero h1 {margin: 0 0 0.75rem; font-size: 2.4rem; line-height: 1.1;}
+	.acc-hero h2 {margin: 0 0 0.75rem; font-size: 2.4rem; line-height: 1.1;}
 	.acc-hero p {margin: 0; font-size: 1.05rem; opacity: 0.95;}
 	.acc-section {margin: 0 0 2.5rem;}
 	.acc-section h2 {font-size: 1.8rem; margin: 0 0 1rem; color: #0f3b68; text-align: center;}
@@ -18,13 +18,21 @@
 	.acc-faq p {margin: 0 0 0.75rem; color: #425466; line-height: 1.55;}
 	.optics-shell {max-width: 1100px; margin: 0 auto; background: #fff; border-radius: 12px; box-shadow: 0 2px 16px rgba(0,0,0,0.07); padding: 2rem;}
 	.optics-header {text-align: center; margin-bottom: 2rem;}
-	.optics-header h1 {font-size: 2.2rem; color: #0f3b68; margin-bottom: 0.5rem;}
+	.optics-header h2 {font-size: 2.2rem; color: #0f3b68; margin-bottom: 0.5rem;}
 	.optics-grid {display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1.25rem; margin: 2rem 0;}
 	.optics-card {background: #f7fafd; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.07); padding: 1.4rem; text-align: center; transition: box-shadow 0.2s, transform 0.2s;}
 	.optics-card:hover {transform: translateY(-2px); box-shadow: 0 6px 14px rgba(0,0,0,0.09);}
 	.optics-card img {max-width: 170px; margin: 1rem auto; display: block; border-radius: 6px; box-shadow: 0 1px 6px rgba(0,0,0,0.08);}
 	.optics-card h3 {color: #0f766e; font-size: 1.15rem; margin-bottom: 0.5rem;}
 	.optics-card p {font-size: 0.98rem; color: #4a5568;}
+	.optics-card-cta {display: inline-block; margin-top: 0.75rem; font-weight: 700; color: #0f3b68; text-decoration: none;}
+	.optics-card-cta:hover,
+	.optics-card-cta:focus {text-decoration: underline;}
+	.optics-fit-grid {display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 0.9rem; margin-top: 1rem;}
+	.optics-fit-link {display: block; background: #eef6ff; border: 1px solid #d7e7fb; border-radius: 10px; padding: 1rem; text-decoration: none; color: #0f3b68; font-weight: 700; line-height: 1.4;}
+	.optics-fit-link small {display: block; margin-top: 0.35rem; color: #425466; font-weight: 400;}
+	.optics-fit-link:hover,
+	.optics-fit-link:focus {background: #e2f0ff; border-color: #bcd8f6;}
 	.optics-footer {text-align: center; margin-top: 2rem; font-size: 1rem; color: #4a5568;}
 	.optics-cta {font-weight: 700; color: #0f3b68;}
 	@media (max-width: 900px) {
@@ -32,7 +40,7 @@
 		.optics-grid {grid-template-columns: 1fr; gap: 1rem;}
 	}
 	@media (max-width: 640px) {
-		.acc-hero h1 {font-size: 2rem;}
+		.acc-hero h2 {font-size: 2rem;}
 		.acc-card, .optics-card {padding: 1rem;}
 	}
 </style>
@@ -48,16 +56,27 @@ document.addEventListener('DOMContentLoaded', function() {
 
 <section class="optics-shell">
 	<header class="optics-header">
-		<h1>Microscopes &amp; Refractometers</h1>
+		<h2>Microscopes &amp; Refractometers</h2>
 		<img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/logo-tovatech-portrait-v2.png" alt="Tovatech Logo" style="max-width:180px; margin:1rem 0;" />
 		<p>Tovatech offers Kern microscopes and refractometers for research, quality control, and teaching labs across pharmaceuticals, food, metalworking, and manufacturing.</p>
-		<p class="optics-cta">For expert guidance, call <a href="tel:908-402-7179">(908) 402-7179</a> or <a href="#">chat with an expert</a>. We will help you pinpoint the right instrument in minutes.</p>
+		<p class="optics-cta">For expert guidance, call <a href="tel:908-402-7179">(908) 402-7179</a> or <a href="/contact-us/" onclick="if(window.olark){olark('api.box.expand'); return false;}">chat with an expert</a>. We will help you pinpoint the right instrument in minutes.</p>
 	</header>
 
 	<section class="acc-section">
 		<div class="acc-hero">
-			<h1 style="color:#ffffff">Optics built for clarity and confidence</h1>
+			<h2 style="color:#ffffff">Optics built for clarity and confidence</h2>
 			<p>From compound to stereo microscopes and maintenance-free digital refractometers, Kern delivers durable optics, LED and halogen illumination, and ergonomic controls that keep your team productive.</p>
+		</div>
+	</section>
+
+	<section class="acc-section">
+		<h2>Pick Your Use Case and Get a Recommendation</h2>
+		<p class="acc-lead">Choose the closest workflow below and our team will recommend the right microscope or refractometer configuration for your application.</p>
+		<div class="optics-fit-grid">
+			<a class="optics-fit-link" href="/contact-us/?optics=routine-lab-imaging">Routine lab imaging<small>Share sample type and magnification range for a best-fit compound setup.</small></a>
+			<a class="optics-fit-link" href="/contact-us/?optics=inspection-assembly">Inspection and assembly<small>Get guidance on stereo microscope options for handling and QA workflows.</small></a>
+			<a class="optics-fit-link" href="/contact-us/?optics=advanced-contrast">Advanced contrast and materials work<small>Discuss phase, fluorescence, and polarization requirements with our team.</small></a>
+			<a class="optics-fit-link" href="/contact-us/?optics=refractometer-testing">Liquid concentration testing<small>Get a refractometer recommendation based on sample type and measurement range.</small></a>
 		</div>
 	</section>
 
@@ -72,7 +91,8 @@ document.addEventListener('DOMContentLoaded', function() {
 					<li>Achromatic and plan objectives</li>
 					<li>Optional binocular/trinocular heads</li>
 				</ul>
-			</article>
+					<a class="optics-card-cta" href="/contact-us/?optics=compound-microscope">Request compound microscope options</a>
+				</article>
 			<article class="optics-card">
 				<h3>Stereo Microscopes</h3>
 				<p>3-D surface observation with wide working distance for assembly, inspection, and education.</p>
@@ -81,7 +101,8 @@ document.addEventListener('DOMContentLoaded', function() {
 					<li>Robust stands for larger parts</li>
 					<li>LED illumination to reduce heat</li>
 				</ul>
-			</article>
+					<a class="optics-card-cta" href="/contact-us/?optics=stereo-microscope">Request stereo microscope options</a>
+				</article>
 			<article class="optics-card">
 				<h3>Specialized Microscopes</h3>
 				<p>Purpose-built configurations for advanced contrast and material analysis.</p>
@@ -90,15 +111,18 @@ document.addEventListener('DOMContentLoaded', function() {
 					<li>Fluorescence for tagged structures</li>
 					<li>Polarization and metallurgical for anisotropic or reflective surfaces</li>
 				</ul>
-			</article>
+					<a class="optics-card-cta" href="/contact-us/?optics=specialized-microscope">Request specialized microscope options</a>
+				</article>
 			<article class="optics-card">
 				<h3>Inverted Microscopes</h3>
 				<p>View live cultures in flasks and plates without disturbing samples, with ergonomic controls for long sessions.</p>
-			</article>
+					<a class="optics-card-cta" href="/contact-us/?optics=inverted-microscope">Request inverted microscope options</a>
+				</article>
 			<article class="optics-card">
 				<h3>Microscope Cameras</h3>
 				<p>C-mount, eyepiece, and tablet cameras for documentation, training, and remote collaboration.</p>
-			</article>
+					<a class="optics-card-cta" href="/contact-us/?optics=microscope-camera">Request microscope camera options</a>
+				</article>
 			<article class="optics-card">
 				<h3>Digital Refractometers</h3>
 				<p>Maintenance-free hand-held units with automatic temperature compensation and IP65 protection.</p>
@@ -107,7 +131,8 @@ document.addEventListener('DOMContentLoaded', function() {
 					<li>Easy-to-read display and simple calibration</li>
 					<li>Includes prism cover, pipette, storage case, AAA battery</li>
 				</ul>
-			</article>
+					<a class="optics-card-cta" href="/contact-us/?optics=digital-refractometer">Request digital refractometer options</a>
+				</article>
 		</div>
 	</section>
 
@@ -152,6 +177,7 @@ document.addEventListener('DOMContentLoaded', function() {
 	{
 		"@context": "https://schema.org",
 		"@type": "FAQPage",
+		"@id": "{{settings.secure_base_url}}{{category.url}}#faq",
 		"mainEntity": [
 			{
 				"@type": "Question",
@@ -184,6 +210,6 @@ document.addEventListener('DOMContentLoaded', function() {
 	<footer class="optics-footer">
 		<img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/kern-logo.png" alt="Kern Scientific Logo" style="max-width:160px; margin:1rem 0;" />
 		<p>Let us match you with the right Kern instrument for your application and budget.</p>
-		<p class="optics-cta">Call <a href="tel:908-402-7179">(908) 402-7179</a> or <a href="#">chat with an expert</a> to get recommendations now.</p>
+		<p class="optics-cta">Call <a href="tel:908-402-7179">(908) 402-7179</a> or <a href="/contact-us/" onclick="if(window.olark){olark('api.box.expand'); return false;}">chat with an expert</a> to get recommendations now.</p>
 	</footer>
 </section>

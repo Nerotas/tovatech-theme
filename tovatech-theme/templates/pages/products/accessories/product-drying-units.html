@@ -100,7 +100,7 @@
       {{#if product.description}}
         {{{product.description}}}
       {{else}}
-        <p>See the product details above for the full description and specifications.</p>
+        <p>This drying unit is built for fast, repeatable post-clean drying in lab and production workflows. <a href="/contact-us/">Contact us</a> and we will help you size the right unit for your basket dimensions and throughput.</p>
       {{/if}}
     </div>
 
@@ -143,6 +143,7 @@
   {
     "@context": "https://schema.org",
     "@type": "FAQPage",
+    "@id": "{{settings.secure_base_url}}{{product.url}}#faq",
     "mainEntity": [
       {
         "@type": "Question",

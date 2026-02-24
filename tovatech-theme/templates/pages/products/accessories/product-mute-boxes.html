@@ -100,7 +100,7 @@
       {{#if product.description}}
         {{{product.description}}}
       {{else}}
-        <p>See the product details above for the full description and specifications.</p>
+        <p>This mutebox is designed for teams that need quieter ultrasonic cleaning without sacrificing process consistency. <a href="/contact-us/">Contact us</a> to confirm fit for your cleaner model and workflow before ordering.</p>
       {{/if}}
     </div>
 
@@ -156,6 +156,7 @@
   {
     "@context": "https://schema.org",
     "@type": "FAQPage",
+    "@id": "{{settings.secure_base_url}}{{product.url}}#faq",
     "mainEntity": [
       {
         "@type": "Question",

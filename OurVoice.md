@@ -1,5 +1,8 @@
 # Tovatech Voice Guide
 
+## Primary Objective
+We are an ecommerce store. Every page, content block, and recommendation exists to help buyers find, evaluate, and purchase the right product. Informational and educational content supports that goal—it builds confidence and reduces friction—but it must always lead toward a purchase decision. Never lose sight of conversion.
+
 ## Brand Positioning
 - Primary audience: industrial shops, MRO teams, production operations, and technical buyers.
 - Secondary audience: laboratories, QA/QC teams, and R&D groups.
