@@ -15,11 +15,11 @@ New site: `http://localhost:3000`
 
 ## Coverage
 - New-site paths discovered: **320**
-- Candidate new-site HTML paths: **67**
-- Compared pages (new site + matched live): **40**
+- Candidate new-site HTML paths: **68**
+- Compared pages (new site + matched live): **41**
 - Exact path matches: **9**
-- Mapped URL matches: **31**
-- Manual mapped comparisons: **7**
+- Mapped URL matches: **32**
+- Manual mapped comparisons: **8**
 - Similarity mapped comparisons: **24**
 - Unmatched new-site pages: **27**
 - Expected unmatched new-only pages: **17**
@@ -27,7 +27,7 @@ New site: `http://localhost:3000`
 
 ## Confidence Bands
 - High confidence: **9 exact-path comparisons**.
-- Medium confidence: **7 mapped comparisons** using curated path mappings.
+- Medium confidence: **8 mapped comparisons** using curated path mappings.
 - Medium confidence: **24 mapped comparisons** using slug/token similarity.
 - Low confidence: unmatched new-site paths are listed but not force-matched to unrelated live URLs.
 
@@ -52,20 +52,20 @@ New site: `http://localhost:3000`
 - `/tovatech/`
 
 ## Mapping Quality
-- High-confidence mapped rows (score >= 0.80): **15**
+- High-confidence mapped rows (score >= 0.80): **16**
 - Medium-confidence mapped rows (0.50 - 0.79): **8**
 - Low-confidence mapped rows (< 0.50): **8**
 
 ## Headline Result
-- Improved: **35**
+- Improved: **36**
 - Neutral: **5**
 - Regressed: **0**
-- Avg total score: new site **91.8** vs live **74.3** (delta **17.5**)
-- Avg SEO score: new site **59.8** vs live **58.0** (delta **1.8**)
-- Avg AEO score: new site **32.1** vs live **16.3** (delta **15.8**)
+- Avg total score: new site **91.5** vs live **74.1** (delta **17.3**)
+- Avg SEO score: new site **59.8** vs live **58.0** (delta **1.7**)
+- Avg AEO score: new site **31.7** vs live **16.1** (delta **15.6**)
 
 ## Structured Data Snapshot (Compared Set)
-- Pages with JSON-LD: new site **40** vs live **40**
+- Pages with JSON-LD: new site **41** vs live **41**
 - Pages with FAQPage schema: new site **25** vs live **1**
 
 ## Landing Page Snapshot
