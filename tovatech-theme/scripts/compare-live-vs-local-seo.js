@@ -26,6 +26,39 @@ const DEFAULTS = {
   outMd: "../../LIVE-VS-LOCAL-SEO-AEO-REPORT-2026-02-24.md",
 };
 
+const MANUAL_LIVE_PATH_MAP = {
+  "/flammable-solvent-cleaning/sol-xp/":
+    "/ultrasonic-cleaners/tovatech-sol-xp-series-explosion-proof-ultrasonic-cleaner/",
+  "/flammable-solvent-cleaning/elmasolvex/":
+    "/ultrasonic-cleaners/elmasolvex-va-explosion-proof-tabletop-ultrasonic-cleaner/",
+  "/learning-center/glossary/": "/learning-center/ultrasonic-cleaner-copy/",
+  "/learning-center/ultrasonic-cleaners-faq/": "/ultrasonic-cleaners/faqs/",
+  "/learning-center/video-tutorials/": "/learning-center/ultrasonic-cleaner/",
+  "/clearance-units/": "/discount-ultrasonic-cleaners/",
+  "/contact-us/": "/contact/",
+  "/elmasonic/": "/ultrasonic-cleaners/about-elma-ultrasonic/",
+};
+
+const EXPECTED_NEW_ONLY_PATHS = new Set([
+  "/industries/",
+  "/aerospace/",
+  "/automotive-industry/",
+  "/electronics-industry/",
+  "/firearms-industry/",
+  "/industrial-mro/",
+  "/laboratory-industry/",
+  "/medical-device-manufacturing-industry/",
+  "/medical-instrument-cleaning/",
+  "/optics-industry/",
+  "/pharmaceutical-and-biotech/",
+  "/plastics-injection-molding-industry/",
+  "/precision-machining-and-tooling/",
+  "/tovatech/",
+  "/crest/",
+  "/l-r/",
+  "/sonicator/",
+]);
+
 const TOKEN_STOPWORDS = new Set([
   "the",
   "and",
@@ -128,6 +161,12 @@ function normalizePath(rawPath) {
     p += "/";
   }
   return p;
+}
+
+function getManualLivePath(localPath) {
+  const normalizedLocal = normalizePath(localPath);
+  const mapped = MANUAL_LIVE_PATH_MAP[normalizedLocal];
+  return mapped ? normalizePath(mapped) : "";
 }
 
 function isLikelyMediaOrAsset(p) {
@@ -667,6 +706,8 @@ function buildMdReport({
   }
 
   const mappedRows = comparedRows.filter((r) => r.match_type === "mapped");
+  const manualMappedCount = comparedRows.filter((r) => r.mapping_source === "manual").length;
+  const heuristicMappedCount = comparedRows.filter((r) => r.mapping_source === "heuristic").length;
   const exactRows = comparedRows
     .filter((r) => r.match_type === "exact")
     .sort((a, b) => Number(b.delta_total_score) - Number(a.delta_total_score));
@@ -675,6 +716,11 @@ function buildMdReport({
     (r) => Number(r.match_score) >= 0.5 && Number(r.match_score) < 0.8,
   ).length;
   const mappedLow = mappedRows.filter((r) => Number(r.match_score) < 0.5).length;
+  const expectedNewOnlyUnmatched = unmatchedRows
+    .map((r) => normalizePath(r.path))
+    .filter((p) => EXPECTED_NEW_ONLY_PATHS.has(p))
+    .sort();
+  const expectedNewOnlyUnmatchedUnique = [...new Set(expectedNewOnlyUnmatched)];
 
   const lines = [];
   lines.push("# Live vs New Site SEO/AEO/AI Comparison Report");
@@ -688,7 +734,11 @@ function buildMdReport({
     `- Crawled new-site links from \`/\` + sitemap seeds up to depth ${opts.maxDepth} with max ${opts.maxPages} discovered paths.`,
   );
   lines.push("- For each new-site page, checked exact path on live site first.");
+  lines.push(
+    `- Applied curated manual path mappings for known URL migrations (${Object.keys(MANUAL_LIVE_PATH_MAP).length} mappings configured).`,
+  );
   lines.push("- If exact path was unavailable, matched to live sitemap URL by slug/token similarity (scored). ");
+  lines.push("- Some pages are intentionally new on the new site and may remain unmatched against live.");
   lines.push("- Scoring: SEO (title/meta/h1/canonical/indexability/content/schema) + AEO/AI extractability (FAQ/schema/QA readiness).");
   lines.push("- Classification: `Improved` >= +8, `Regressed` <= -8 total score delta.");
   lines.push("");
@@ -698,14 +748,26 @@ function buildMdReport({
   lines.push(`- Compared pages (new site + matched live): **${comparedRows.length}**`);
   lines.push(`- Exact path matches: **${exactMatchCount}**`);
   lines.push(`- Mapped URL matches: **${mappedMatchCount}**`);
+  lines.push(`- Manual mapped comparisons: **${manualMappedCount}**`);
+  lines.push(`- Similarity mapped comparisons: **${heuristicMappedCount}**`);
   lines.push(`- Unmatched new-site pages: **${unmatchedRows.length}**`);
+  lines.push(`- Expected unmatched new-only pages: **${expectedNewOnlyUnmatchedUnique.length}**`);
   lines.push(`- Fetch/analyze errors: **${errors}**`);
   lines.push("");
   lines.push("## Confidence Bands");
   lines.push(`- High confidence: **${exactMatchCount} exact-path comparisons**.`);
-  lines.push(`- Medium confidence: **${mappedMatchCount} mapped comparisons** using slug/token similarity.`);
+  lines.push(`- Medium confidence: **${manualMappedCount} mapped comparisons** using curated path mappings.`);
+  lines.push(
+    `- Medium confidence: **${heuristicMappedCount} mapped comparisons** using slug/token similarity.`,
+  );
   lines.push("- Low confidence: unmatched new-site paths are listed but not force-matched to unrelated live URLs.");
   lines.push("");
+  if (expectedNewOnlyUnmatchedUnique.length) {
+    lines.push("## Expected New-Only Pages");
+    lines.push("- These paths are expected to be unmatched because they do not exist on the live site.");
+    for (const p of expectedNewOnlyUnmatchedUnique) lines.push(`- \`${p}\``);
+    lines.push("");
+  }
   lines.push("## Mapping Quality");
   lines.push(`- High-confidence mapped rows (score >= 0.80): **${mappedHigh}**`);
   lines.push(`- Medium-confidence mapped rows (0.50 - 0.79): **${mappedMedium}**`);
@@ -865,6 +927,7 @@ async function main() {
     let matchScore = 0;
     let liveMatchedPath = "";
     let liveResp = null;
+    let mappingSource = "none";
 
     const liveExactIsHtml =
       liveExactResp.status >= 200 && liveExactResp.status < 300 && /<html/i.test(liveExactResp.html);
@@ -874,25 +937,44 @@ async function main() {
       matchScore = 1;
       liveMatchedPath = localPath;
       liveResp = liveExactResp;
+      mappingSource = "exact";
     } else {
-      let match = null;
-      if (liveSitemapSet.has(localPath)) {
-        match = { path: localPath, score: 0.95 };
-      } else {
-        match = findBestLiveMatch(localPath, liveEntries, opts.minMatchScore);
+      const manualLivePath = getManualLivePath(localPath);
+      if (manualLivePath) {
+        const manualLiveUrl = `${LIVE_ORIGIN}${manualLivePath}`;
+        const manualResp = await fetchCached(manualLiveUrl);
+        const manualIsHtml =
+          manualResp.status >= 200 && manualResp.status < 300 && /<html/i.test(manualResp.html);
+        if (manualIsHtml) {
+          matchType = "mapped";
+          matchScore = 1;
+          liveMatchedPath = manualLivePath;
+          liveResp = manualResp;
+          mappingSource = "manual";
+        }
       }
 
-      if (match) {
-        const candidateLiveUrl = `${LIVE_ORIGIN}${match.path}`;
-        const candidateResp = await fetchCached(candidateLiveUrl);
-        const candidateIsHtml =
-          candidateResp.status >= 200 && candidateResp.status < 300 && /<html/i.test(candidateResp.html);
+      if (!liveResp) {
+        let match = null;
+        if (liveSitemapSet.has(localPath)) {
+          match = { path: localPath, score: 0.95 };
+        } else {
+          match = findBestLiveMatch(localPath, liveEntries, opts.minMatchScore);
+        }
 
-        if (candidateIsHtml) {
-          matchType = "mapped";
-          matchScore = match.score;
-          liveMatchedPath = match.path;
-          liveResp = candidateResp;
+        if (match) {
+          const candidateLiveUrl = `${LIVE_ORIGIN}${match.path}`;
+          const candidateResp = await fetchCached(candidateLiveUrl);
+          const candidateIsHtml =
+            candidateResp.status >= 200 && candidateResp.status < 300 && /<html/i.test(candidateResp.html);
+
+          if (candidateIsHtml) {
+            matchType = "mapped";
+            matchScore = match.score;
+            liveMatchedPath = match.path;
+            liveResp = candidateResp;
+            mappingSource = "heuristic";
+          }
         }
       }
     }
@@ -910,6 +992,7 @@ async function main() {
       live_matched_status: liveResp ? liveResp.status : "",
       match_type: matchType,
       match_score: matchScore ? Number(matchScore.toFixed(3)) : "",
+      mapping_source: mappingSource,
       local_metrics: localMetrics,
       live_metrics: liveMetrics,
     };
@@ -927,6 +1010,7 @@ async function main() {
       path: r.path,
       match_type: r.match_type,
       match_score: r.match_score,
+      mapping_source: r.mapping_source,
       live_matched_path: r.live_matched_path,
       local_status: r.local_status,
       live_exact_status: r.live_exact_status,
