@@ -9,23 +9,23 @@ Total pages ranked: 71
 ## Bottom 20
 | Rank | Path | Total | SEO | AEO | Key Issues |
 |---|---|---:|---:|---:|---|
-| 1 | `/contact-us/` | 59 | 45 | 14 | title_len=10; meta_len=0; no_faq_schema |
-| 2 | `/about-us/` | 64 | 50 | 14 | title_len=14; meta_len=32; no_faq_schema |
-| 3 | `/about-us/founders/` | 64 | 50 | 14 | title_len=19; meta_len=164; no_faq_schema |
-| 4 | `/clearance-units/` | 64 | 50 | 14 | title_len=15; meta_len=83; no_faq_schema |
-| 5 | `/l-r/` | 69 | 55 | 14 | meta_len=115; no_faq_schema |
-| 6 | `/tovatech/` | 69 | 55 | 14 | meta_len=100; no_faq_schema |
-| 7 | `/learning-center/glossary/` | 72 | 55 | 17 | title_len=71; no_faq_schema |
-| 8 | `/crest/` | 74 | 60 | 14 | no_faq_schema |
-| 9 | `/elmasonic/` | 74 | 60 | 14 | no_faq_schema |
-| 10 | `/optics-industry/` | 76 | 50 | 26 | title_len=6; meta_len=117 |
-| 11 | `/pharmaceutical-and-biotech/` | 76 | 50 | 26 | title_len=26; meta_len=101 |
-| 12 | `/plastics-injection-molding-industry/` | 76 | 50 | 26 | title_len=26; meta_len=94 |
-| 13 | `/learning-center/` | 77 | 60 | 17 | no_faq_schema |
-| 14 | `/learning-center/how-do-ultrasonic-cleaners-work/` | 77 | 60 | 17 | no_faq_schema |
-| 15 | `/learning-center/video-tutorials/` | 77 | 60 | 17 | no_faq_schema |
-| 16 | `/refrigerators/vaccine-storage/` | 77 | 55 | 22 | meta_len=103; no_faq_schema |
-| 17 | `/ultrasonic-cleaners/benchtop/crest-powersonic/` | 77 | 55 | 22 | meta_len=115; no_faq_schema |
-| 18 | `/ultrasonic-cleaners/benchtop/sharpertek/` | 77 | 55 | 22 | meta_len=119; no_faq_schema |
-| 19 | `/aerospace/` | 79 | 50 | 29 | title_len=9; meta_len=174 |
-| 20 | `/firearms-industry/` | 79 | 50 | 29 | title_len=8; meta_len=49 |
+| 1 | `/about-us/` | 74 | 60 | 14 | no_faq_schema |
+| 2 | `/about-us/founders/` | 74 | 60 | 14 | no_faq_schema |
+| 3 | `/clearance-units/` | 74 | 60 | 14 | no_faq_schema |
+| 4 | `/contact-us/` | 74 | 60 | 14 | no_faq_schema |
+| 5 | `/crest/` | 74 | 60 | 14 | no_faq_schema |
+| 6 | `/elmasonic/` | 74 | 60 | 14 | no_faq_schema |
+| 7 | `/l-r/` | 74 | 60 | 14 | no_faq_schema |
+| 8 | `/tovatech/` | 74 | 60 | 14 | no_faq_schema |
+| 9 | `/learning-center/` | 77 | 60 | 17 | no_faq_schema |
+| 10 | `/learning-center/glossary/` | 77 | 60 | 17 | no_faq_schema |
+| 11 | `/learning-center/how-do-ultrasonic-cleaners-work/` | 77 | 60 | 17 | no_faq_schema |
+| 12 | `/learning-center/video-tutorials/` | 77 | 60 | 17 | no_faq_schema |
+| 13 | `/precision-machining-and-tooling/` | 79 | 50 | 29 | title_len=31; meta_len=114 |
+| 14 | `/automotive-industry/` | 81 | 55 | 26 | title_len=10 |
+| 15 | `/electronics-industry/` | 81 | 55 | 26 | title_len=11 |
+| 16 | `/industrial-mro/` | 81 | 55 | 26 | title_len=16 |
+| 17 | `/learning-center/ultrasonic-cleaners-faq/` | 82 | 50 | 32 | title_len=23; meta_len=53 |
+| 18 | `/refrigerators/lab-freezers/` | 82 | 60 | 22 | no_faq_schema |
+| 19 | `/refrigerators/lab-refrigerators/` | 82 | 60 | 22 | no_faq_schema |
+| 20 | `/refrigerators/specialty-refrigerator-products/` | 82 | 60 | 22 | no_faq_schema |

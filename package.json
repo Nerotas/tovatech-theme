@@ -9,9 +9,10 @@
   },
   "scripts": {
     "prepare": "husky",
+    "seo:require-local": "node tovatech-theme/scripts/require-local-site-live.js",
     "seo:compare": "node tovatech-theme/scripts/compare-live-vs-local-seo.js",
     "seo:gate": "node tovatech-theme/scripts/generate-findability-gate-report.js",
     "seo:lowest": "node tovatech-theme/scripts/export-lowest-scored-pages.js",
-    "seo:grade": "npm run seo:compare && npm run seo:gate && npm run seo:lowest"
+    "seo:grade": "npm run seo:require-local && npm run seo:compare && npm run seo:gate && npm run seo:lowest"
   }
 }

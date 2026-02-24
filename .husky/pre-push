@@ -1,0 +1,9 @@
+if [ "$SKIP_SEO_GRADE" = "1" ]; then
+  echo "SKIP_SEO_GRADE=1 set; skipping SEO grading."
+  exit 0
+fi
+
+echo "Running SEO grading pipeline (pre-push)..."
+npm run seo:grade
+
+node -e "const fs=require('fs');const p='tovatech-theme/exports/live-vs-local-seo-aeo-comparison-2026-02-24.csv';if(!fs.existsSync(p))process.exit(1);const lines=fs.readFileSync(p,'utf8').trim().split(/\r?\n/);if(lines.length<=1){console.error('SEO grade guard: comparison CSV has no data rows.');process.exit(1);}const header=lines[0].split(',');const statusIdx=header.indexOf('status');if(statusIdx<0){console.error('SEO grade guard: status column missing.');process.exit(1);}let compared=0;for(const line of lines.slice(1)){const cols=[];let cur='',q=false;for(let i=0;i<line.length;i++){const ch=line[i];if(ch==='\"'){if(q&&line[i+1]==='\"'){cur+='\"';i++;}else q=!q;}else if(ch===','&&!q){cols.push(cur);cur='';}else cur+=ch;}cols.push(cur);if((cols[statusIdx]||'')!=='Unmatched')compared++;}if(compared===0){console.error('SEO grade guard: compared pages is 0; refusing push.');process.exit(1);}console.log('SEO grade guard: compared pages',compared);"

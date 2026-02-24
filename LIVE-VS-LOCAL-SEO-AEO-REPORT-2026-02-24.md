@@ -34,9 +34,9 @@ New site: `http://localhost:3000`
 - Improved: **31**
 - Neutral: **7**
 - Regressed: **0**
-- Avg total score: new site **92.1** vs live **75.4** (delta **16.7**)
+- Avg total score: new site **92.2** vs live **75.4** (delta **16.8**)
 - Avg SEO score: new site **60.0** vs live **58.3** (delta **1.7**)
-- Avg AEO score: new site **32.1** vs live **17.1** (delta **15.0**)
+- Avg AEO score: new site **32.2** vs live **17.1** (delta **15.1**)
 
 ## Structured Data Snapshot (Compared Set)
 - Pages with JSON-LD: new site **38** vs live **38**
@@ -45,15 +45,15 @@ New site: `http://localhost:3000`
 ## Landing Page Snapshot
 | Path | New Site | Live | Delta | Match Type |
 |---|---:|---:|---:|---|
-| `/` | 97 | 74 | 23 | exact |
+| `/` | 100 | 74 | 26 | exact |
 | `/ultrasonic-cleaners/` | 100 | 88 | 12 | exact |
 
 ## Exact-Path Snapshot (High Confidence)
 | Path | New Site | Live | Delta | Status |
 |---|---:|---:|---:|---|
 | `/ultrasonic-cleaners/industrial/` | 100 | 69 | 31 | Improved |
+| `/` | 100 | 74 | 26 | Improved |
 | `/ultrasonic-cleaners/benchtop/` | 100 | 76 | 24 | Improved |
-| `/` | 97 | 74 | 23 | Improved |
 | `/digital-scales/` | 100 | 82 | 18 | Improved |
 | `/ultrasonic-cleaners/accessories/` | 100 | 82 | 18 | Improved |
 | `/blog/` | 85 | 69 | 16 | Improved |
@@ -68,9 +68,9 @@ New site: `http://localhost:3000`
 | `/ultrasonic-cleaners/industrial/` | `/ultrasonic-cleaners/industrial/` | exact | 1 | 100 | 69 | 31 |
 | `/ultrasonic-cleaners/kits/` | `/ultrasonic-cleaners/ultrasonic-cleaning-using-flammable-solvents-beaker-kits/` | mapped | 0.54 | 100 | 69 | 31 |
 | `/steam-jet-cleaners/` | `/ultrasonic-cleaners/elmasteam-steam-jet-cleaners/` | mapped | 0.557 | 100 | 72 | 28 |
+| `/` | `/` | exact | 1 | 100 | 74 | 26 |
 | `/ultrasonic-cleaners/accessories/drying-units/` | `/ultrasonic-cleaners/elmadry-td-drying-units/` | mapped | 0.74 | 100 | 74 | 26 |
 | `/ultrasonic-cleaners/benchtop/` | `/ultrasonic-cleaners/benchtop/` | exact | 1 | 100 | 76 | 24 |
-| `/` | `/` | exact | 1 | 97 | 74 | 23 |
 | `/ultrasonic-cleaners/industrial/shiraclean/` | `/ultrasonic-cleaners/shiraclean/` | mapped | 1 | 94 | 74 | 20 |
 | `/digital-scales/` | `/digital-scales/` | exact | 1 | 100 | 82 | 18 |
 | `/ultrasonic-cleaners/accessories/` | `/ultrasonic-cleaners/accessories/` | exact | 1 | 100 | 82 | 18 |

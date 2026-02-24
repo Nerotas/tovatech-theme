@@ -1,7 +1,0 @@
-if [ "$SKIP_SEO_GRADE" = "1" ]; then
-  echo "SKIP_SEO_GRADE=1 set; skipping SEO grading."
-  exit 0
-fi
-
-echo "Running SEO grading pipeline..."
-npm run seo:grade
