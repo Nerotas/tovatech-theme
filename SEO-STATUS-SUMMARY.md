@@ -53,26 +53,9 @@ Content follows the voice guide (confident, practical, technically clear, outcom
 
 ## 2. What Needs Attention
 
-### P1 — Duplicate H1 Tags (10 files)
+### ~~P1 — Duplicate H1 Tags~~ ✅ Resolved
 
-**Impact:** Crawlers see two `<h1>` elements on these pages, which dilutes heading signals.
-
-The base category template already renders `<h1>{{category.name}}</h1>`. These 10 component files add a second `<h1>`:
-
-| File | Line | Content |
-|---|---|---|
-| `components/category/industrial.html` | 2 | `<h1>Industrial Ultrasonic Solutions</h1>` |
-| `components/category/accessories/others.html` | 32 | `<h1>Other Accessories</h1>` |
-| `components/category/accessories/lids.html` | 32 | `<h1>Ultrasonic Cleaner Lids</h1>` |
-| `components/category/accessories/baskets-pins.html` | 32 | `<h1>Baskets, Pins, and Positioning</h1>` |
-| `components/category/accessories/mats.html` | 32 | `<h1>Tank Mats & Cushions</h1>` |
-| `components/category/accessories/acid-tubs.html` | 32 | `<h1>Acid-Resistant Tubs</h1>` |
-| `components/category/accessories/beakers-and-supports.html` | 32 | `<h1>Beaker Holders & Supports</h1>` |
-| `components/category/accessories/drying-units.html` | 32 | `<h1>Drying Units</h1>` |
-| `components/category/accessories/beakers.html` | 32 | `<h1>Beakers for Ultrasonic Cleaning</h1>` |
-| `components/category/accessories/mute-boxes.html` | 40 | `<h1>Mute Boxes</h1>` |
-
-**Fix:** Change these from `<h1>` to `<h2>`. Quick, mechanical change.
+All 10 previously-flagged component files have been addressed. Nine accessory hero blocks are wrapped in `{{!-- --}}` Handlebars comments (the hero H1 is provided by the sandbox/page-builder instead), and the `industrial.html` partial include is commented out in `category.html`. Each page now renders exactly one `<h1>` from the base category template.
 
 ### P2 — Missing FAQPage Schema (9 template files)
 
@@ -132,7 +115,7 @@ No `<link rel="canonical">` tags were found in any template. BigCommerce likely 
 | Area | Pages | FAQPage | `@id` | Dup H1 | Overall |
 |---|---|---|---|---|---|
 | Core category components | 19 | 19/19 ✅ | 19/19 ✅ | 0 issues | **A** |
-| Accessory subcategory components | 9 | 9/9 ✅ | 9/9 ✅ | 9 dup H1s ⚠️ | **B** |
+| Accessory subcategory components | 9 | 9/9 ✅ | 9/9 ✅ | 0 issues ✅ | **A** |
 | Accessory PDPs | 7 | 5/7 ⚠️ | 5/5 ✅ | N/A | **B** |
 | Elmasonic line pages | 7 | 0/7 ❌ | N/A | 0 issues | **C** |
 | Kits subcategory pages | 3 | 3/3 ✅ | 3/3 ✅ | 0 issues | **A** |
@@ -147,7 +130,7 @@ No `<link rel="canonical">` tags were found in any template. BigCommerce likely 
 
 | Dimension | Rating | Notes |
 |---|---|---|
-| **Traditional SEO** (headings, meta, crawlability, internal links) | **A−** | Strong. 10 duplicate H1s are the main gap. |
+| **Traditional SEO** (headings, meta, crawlability, internal links) | **A** | Strong. Heading hierarchy clean — one H1 per page. |
 | **Structured Data** (JSON-LD completeness and validity) | **B+** | 38 files with schema. 9 FAQPage gaps + 16 missing `@id`. |
 | **Answer Engine Optimization** (FAQ extractability for Google AI, ChatGPT, Perplexity) | **B** | 32 pages ready. 9 category pages and 2 PDPs are not AEO-ready. |
 | **AI Parseability** (clean HTML, semantic structure, minimal style noise) | **B+** | Generally clean. Steam-jet-dryers has heavy inline styling. |
@@ -158,14 +141,13 @@ No `<link rel="canonical">` tags were found in any template. BigCommerce likely 
 
 ## 5. Recommended Next Actions (Priority Order)
 
-1. **Fix 10 duplicate H1 tags** → Change `<h1>` to `<h2>` in the 10 files listed above. ~15 minutes of work. Immediate SEO benefit.
-2. **Add FAQPage schema to 7 Elmasonic pages** → Requires writing FAQ Q&A content for each product line. Moderate effort, significant AEO gain.
-3. **Add FAQPage to acid-tubs and baskets PDPs** → Copy pattern from existing accessory PDPs. ~30 minutes.
-4. **Add `@id` to 16 industry sandbox FAQPage blocks** → Mechanical change, but requires hard-coded URLs since these aren't Handlebars templates.
-5. **Scope the "Industry-best" claim** → One-line editorial change.
-6. **Fix remaining `href="#"`** → One-line change on ultrasonic-cleaners.html line 953.
-7. **Verify canonical tags on rendered pages** → Check in browser dev tools or Search Console.
-8. **Add OG/Twitter tags to base layout** → When social channels go live.
+1. **Add FAQPage schema to 7 Elmasonic pages** → Requires writing FAQ Q&A content for each product line. Moderate effort, significant AEO gain.
+2. **Add FAQPage to acid-tubs and baskets PDPs** → Copy pattern from existing accessory PDPs. ~30 minutes.
+3. **Add `@id` to 16 industry sandbox FAQPage blocks** → Mechanical change, but requires hard-coded URLs since these aren't Handlebars templates.
+4. **Scope the "Industry-best" claim** → One-line editorial change.
+5. **Fix remaining `href="#"`** → One-line change on ultrasonic-cleaners.html line 953.
+6. **Verify canonical tags on rendered pages** → Check in browser dev tools or Search Console.
+7. **Add OG/Twitter tags to base layout** → When social channels go live.
 
 ---
 

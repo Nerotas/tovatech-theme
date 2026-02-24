@@ -21,9 +21,9 @@ The new BigCommerce site is **significantly stronger for SEO and AEO** than the 
 | Meta descriptions | Generic/vague | Specific, keyword-rich | **New** |
 | Social metadata (OG/Twitter) | Full coverage | Missing | **Live** |
 | Internal linking density | Medium | High (industry CTAs, product choosers) | **New** |
-| Duplicate H1 risk | 0 (WP renders 1 H1) | 10 files have duplicate H1s | **Live** |
+| Duplicate H1 risk | 0 (WP renders 1 H1) | 0 — resolved ✅ | **Tie** |
 
-**Bottom line:** The migration will improve organic search visibility substantially. Two items need attention before launch: fix the 10 duplicate H1s and add OG/Twitter tags to the base layout.
+**Bottom line:** The migration will improve organic search visibility substantially. One item needs attention before launch: add OG/Twitter tags to the base layout.
 
 ---
 
@@ -41,7 +41,7 @@ The new BigCommerce site is **significantly stronger for SEO and AEO** than the 
 | **FAQPage Schema** | No | No |
 | **Content Depth** | ~3,500 tokens | ~7,500 tokens |
 
-**Analysis:** The new homepage has a stronger meta description (targets industry keywords instead of "almost 20 years") and substantially more content. However, it has a duplicate H1 and no OG tags. The live site's title uses `&amp;` encoding which renders correctly but is less clean.
+**Analysis:** The new homepage has a stronger meta description (targets industry keywords instead of "almost 20 years") and substantially more content. It is missing OG tags. The live site's title uses `&amp;` encoding which renders correctly but is less clean.
 
 **New site advantage:** Meta description now targets buyer-intent keywords (medical, manufacturing, aerospace, automotive, laboratory). The live site's meta description is brand-focused instead of search-focused.
 
@@ -342,11 +342,11 @@ The new site has **none of this** in the base layout. When someone shares a link
 
 **Priority:** P2 — Should be added to the `<head>` partial before launch, regardless of whether social channels are active. Many B2B buyers share product links in internal Slack channels and emails.
 
-### 2. Clean Single H1 Per Page
+### 2. Clean Single H1 Per Page ✅
 
-The live site (WordPress) renders exactly 1 `<h1>` per page. The new site has **10 category component files** that render a second `<h1>`, creating duplicate H1 issues on those pages.
+The live site (WordPress) renders exactly 1 `<h1>` per page. The new site now also renders exactly 1 `<h1>` per page — all accessory hero blocks are commented out (the sandbox/page-builder provides the hero H1 instead), and the `industrial.html` partial is not rendered.
 
-**Priority:** P1 — Mechanical fix: change `<h1>` to `<h2>` in the 10 affected component files.
+**Status:** Resolved.
 
 ### 3. XML Sitemap
 
@@ -405,7 +405,7 @@ The new site has conversion-oriented product choosers and recommendation pathway
 |---|---|
 | URL changes during migration could lose existing rankings | Ensure 301 redirects from all old WordPress URLs to new BigCommerce URLs |
 | Temporary ranking fluctuations post-migration | Normal; typically recovers within 2-4 weeks with proper redirects |
-| Duplicate H1s on 10 pages | Fix before launch — change `<h1>` to `<h2>` in affected component files |
+| ~~Duplicate H1s on 10 pages~~ | ✅ Resolved — all component hero H1s commented out |
 | Missing OG tags | Add before launch — affects link sharing in B2B channels |
 
 ---
@@ -414,7 +414,7 @@ The new site has conversion-oriented product choosers and recommendation pathway
 
 | # | Task | Priority | Effort |
 |---|---|---|---|
-| 1 | Fix 10 duplicate H1 tags (change `<h1>` to `<h2>` in component files) | P1 | 15 min |
+| 1 | ~~Fix 10 duplicate H1 tags~~ | ✅ Done | — |
 | 2 | Add OG/Twitter meta tags to base layout `<head>` | P2 | 30 min |
 | 3 | Set up 301 redirects for all old WordPress URLs → new BigCommerce URLs | P1 | 1-2 hours |
 | 4 | Verify XML sitemap generation on BigCommerce | P1 | 10 min |
@@ -436,7 +436,7 @@ The new BigCommerce site represents a **major upgrade** over the current WordPre
 - **Stronger title tags and meta descriptions** targeting actual buyer search behavior
 - **Industry-specific content sections** creating new keyword entry points
 
-The site needs two fixes before launch: correcting 10 duplicate headings (~15 minutes) and adding social sharing metadata (~30 minutes). A URL redirect plan from old WordPress URLs to new BigCommerce URLs is critical to preserving existing rankings.
+The site needs one fix before launch: adding social sharing metadata (~30 minutes). A URL redirect plan from old WordPress URLs to new BigCommerce URLs is critical to preserving existing rankings. Duplicate heading issues have been resolved.
 
 **Expected outcome:** Measurably higher organic traffic within 4-8 weeks of launch, with new SERP features (FAQ rich results, product panels) that the current site cannot access.
 
