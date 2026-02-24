@@ -385,9 +385,25 @@ async function main() {
   lines.push("");
   lines.push("## Scoring System (Quick)");
   lines.push("- Per-page total score = `SEO score + AEO score`.");
+  lines.push("- Current weighting is `SEO max 60` + `AEO max 40` (total max 100).");
   lines.push("- `SEO score` covers title/meta length, single H1, canonical, indexability, content depth, internal links, and structured data presence.");
   lines.push("- `AEO score` covers answer-extractability signals such as FAQ schema, Collection/Product/ItemList schema, visible FAQ/QA patterns, and heading structure.");
   lines.push("- Report averages are calculated from the compared page set in the input CSV.");
+  lines.push("");
+  lines.push("## Methodology Defense");
+  lines.push("- This is an **internal composite KPI**, not an official Google/Bing ranking score.");
+  lines.push(
+    "- There is no single widely accepted industry score for SEO+AEO; most tools use proprietary models. Our method is intentionally transparent and repeatable.",
+  );
+  lines.push("- The underlying signals are widely accepted best practices from search-engine guidance and schema standards (indexability, canonicalization, metadata, headings, internal linking, structured data, answer clarity).");
+  lines.push("- Why this is defensible for decision-making: **Transparent** (signals and thresholds are visible in code and output).");
+  lines.push("- Why this is defensible for decision-making: **Deterministic** (same input gives same score for consistent before/after comparisons).");
+  lines.push("- Why this is defensible for decision-making: **Actionable** (each point maps to concrete page-level fixes).");
+  lines.push("- Why this is defensible for decision-making: **Business-aligned** (combines crawlability fundamentals with AI answer extractability).");
+  lines.push("- Known limits (important to state):");
+  lines.push("- Known limits: It does not predict exact organic ranking positions.");
+  lines.push("- Known limits: It does not model backlink authority, competitor strength, or query-level intent shifts.");
+  lines.push("- Known limits: It is a pre-launch quality proxy and should be paired with post-launch GSC/analytics outcomes.");
   lines.push("");
   lines.push("## Coverage");
   lines.push(`- Compared pages: ${compared.length}`);

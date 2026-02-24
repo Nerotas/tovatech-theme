@@ -19,9 +19,23 @@ Targets Met: **6/6 (100.0%)**
 
 ## Scoring System (Quick)
 - Per-page total score = `SEO score + AEO score`.
+- Current weighting is `SEO max 60` + `AEO max 40` (total max 100).
 - `SEO score` covers title/meta length, single H1, canonical, indexability, content depth, internal links, and structured data presence.
 - `AEO score` covers answer-extractability signals such as FAQ schema, Collection/Product/ItemList schema, visible FAQ/QA patterns, and heading structure.
 - Report averages are calculated from the compared page set in the input CSV.
+
+## Methodology Defense
+- This is an **internal composite KPI**, not an official Google/Bing ranking score.
+- There is no single widely accepted industry score for SEO+AEO; most tools use proprietary models. Our method is intentionally transparent and repeatable.
+- The underlying signals are widely accepted best practices from search-engine guidance and schema standards (indexability, canonicalization, metadata, headings, internal linking, structured data, answer clarity).
+- Why this is defensible for decision-making: **Transparent** (signals and thresholds are visible in code and output).
+- Why this is defensible for decision-making: **Deterministic** (same input gives same score for consistent before/after comparisons).
+- Why this is defensible for decision-making: **Actionable** (each point maps to concrete page-level fixes).
+- Why this is defensible for decision-making: **Business-aligned** (combines crawlability fundamentals with AI answer extractability).
+- Known limits (important to state):
+- Known limits: It does not predict exact organic ranking positions.
+- Known limits: It does not model backlink authority, competitor strength, or query-level intent shifts.
+- Known limits: It is a pre-launch quality proxy and should be paired with post-launch GSC/analytics outcomes.
 
 ## Coverage
 - Compared pages: 38
