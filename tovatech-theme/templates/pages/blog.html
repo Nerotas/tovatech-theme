@@ -5,6 +5,37 @@ blog:
         pages: 3
         summary: 200
 ---
+{{#partial "head"}}
+<script type="application/ld+json" nonce="{{nonce}}">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": ["WebPage", "CollectionPage"],
+      "@id": "{{settings.secure_base_url}}{{blog.url}}#webpage",
+      "url": "{{settings.secure_base_url}}{{blog.url}}",
+      "name": "{{head.title}} | Ultrasonic Cleaning Guides and Lab Tips",
+      "description": "Browse Tovatech blog articles on ultrasonic cleaning, lab equipment selection, process tips, and maintenance guidance for industrial and laboratory teams.",
+      "isPartOf": { "@id": "{{settings.secure_base_url}}/#website" },
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "{{settings.secure_base_url}}{{blog.url}}#itemlist",
+      "itemListElement": [
+        {{#each blog.posts}}
+        {{#if @first}}
+        { "@type": "ListItem", "position": {{add @index 1}}, "name": "{{title}}", "url": "{{../settings.secure_base_url}}{{url}}" }
+        {{else}}
+        ,{ "@type": "ListItem", "position": {{add @index 1}}, "name": "{{title}}", "url": "{{../settings.secure_base_url}}{{url}}" }
+        {{/if}}
+        {{/each}}
+      ]
+    }
+  ]
+}
+</script>
+{{/partial}}
 {{#partial "page"}}
 
 <style>

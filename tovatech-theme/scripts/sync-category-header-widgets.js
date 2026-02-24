@@ -2,7 +2,13 @@
 
 const fs = require("fs");
 const path = require("path");
-const { apiRequest, getAllCategories, getCategoryById } = require("./bc-service");
+const {
+  apiRequest,
+  getAllCategories,
+  getCategoryById,
+  getCategoryTreeIdForChannel,
+  getCategoryTreeCategories,
+} = require("./bc-service");
 
 const repoRoot = path.resolve(__dirname, "../..");
 
@@ -24,9 +30,24 @@ const HOME_WIDGETS = [
 // Some legacy/renamed category routes do not resolve cleanly via catalog category URL lookup.
 // Pin these header files to known category-page widget UUIDs so batch sync stays deterministic.
 const CATEGORY_HEADER_WIDGET_OVERRIDES = {
-  "beaker-kits": "594215a4-3cbb-4d98-ad74-48c347cd69c4",
-  "cleaning-with-flammable-solvents": "f4cc876a-f66f-4ac0-935c-31eea016551b",
-  "elmasolvex": "a05b89fa-409d-4d61-b8c4-314db2ceb118",
+  "beaker-kits": { widgetUuid: "594215a4-3cbb-4d98-ad74-48c347cd69c4" },
+  "cleaning-with-flammable-solvents": { widgetUuid: "f4cc876a-f66f-4ac0-935c-31eea016551b" },
+  "elmasolvex": { widgetUuid: "a05b89fa-409d-4d61-b8c4-314db2ceb118" },
+  // The active channel renders this page via a custom category template.
+  "ultrasonic-cleaners": {
+    widgetUuid: "c8132cf2-656a-423b-977f-c5b652ce0d17",
+    templateFile: "pages/custom/category/ultrasonic-cleaners",
+    categoryUrl: "/ultrasonic-cleaners/",
+  },
+  // These headers are represented by legacy standalone HTML widgets that are
+  // not reliably discoverable from slug-based category URL matching.
+  // Pinning widget UUIDs keeps batch sync deterministic.
+  "lids": { widgetUuid: "df11066e-59d9-42d9-ba98-7095dcb74591" },
+  "moisture-analyzers": { widgetUuid: "2bcad3af-5376-46a3-99c8-0a8b17320bf5" },
+  "solid-pans-and-tubs": { widgetUuid: "656c5c82-c1b6-4695-8dde-91c1316209a8" },
+  "sonicator": { widgetUuid: "c85f3f45-08e7-4886-9466-40d0d5706f38" },
+  "steam-jet-cleaners": { widgetUuid: "d65500fb-0b4c-44a2-8c8a-1b37fc20942e" },
+  "ultrasonic-cleaning-solutions": { widgetUuid: "7dbeaa8f-29b7-481e-8fbb-5f0db505bb02" },
 };
 
 const defaults = {
@@ -231,11 +252,54 @@ function ensureDir(dir) {
   fs.mkdirSync(dir, { recursive: true });
 }
 
+function listHtmlFilesRecursive(baseDir) {
+  const out = [];
+  (function walk(dir) {
+    const entries = fs.readdirSync(dir, { withFileTypes: true });
+    for (const entry of entries) {
+      const fullPath = path.join(dir, entry.name);
+      if (entry.isDirectory()) {
+        walk(fullPath);
+        continue;
+      }
+      if (entry.isFile() && entry.name.toLowerCase().endsWith(".html")) {
+        out.push(path.relative(baseDir, fullPath).replace(/\\/g, "/"));
+      }
+    }
+  })(baseDir);
+  return out.sort();
+}
+
+function findCategoryIdInTree(nodes, normalizedUrl) {
+  let found = null;
+  (function walk(list) {
+    if (!Array.isArray(list) || found) return;
+    for (const node of list) {
+      const nodeUrlRaw = node && node.url ? (node.url.path || node.url) : null;
+      const nodeUrl = normalizeUrl(nodeUrlRaw);
+      if (nodeUrl && nodeUrl === normalizedUrl) {
+        found = Number(node.id);
+        return;
+      }
+      if (node && Array.isArray(node.children) && node.children.length) {
+        walk(node.children);
+      }
+      if (found) return;
+    }
+  })(nodes);
+  return Number.isFinite(found) && found > 0 ? found : null;
+}
+
 async function resolveCategoryId(opts) {
   if (Number.isFinite(opts.categoryId) && opts.categoryId > 0) return opts.categoryId;
   if (!opts.categoryUrl) throw new Error("Provide --category-url or --category-id.");
 
   const normalized = normalizeUrl(opts.categoryUrl);
+  if (Array.isArray(opts._channelTreeNodes) && opts._channelTreeNodes.length) {
+    const treeMatchId = findCategoryIdInTree(opts._channelTreeNodes, normalized);
+    if (treeMatchId) return treeMatchId;
+  }
+
   const categories = opts._categories || (await getAllCategories());
   const match = categories.find((c) => {
     const url = c.url || (c.custom_url ? c.custom_url.url : null);
@@ -462,38 +526,61 @@ async function runHeadersBatch(opts) {
     return;
   }
 
-  const files = fs.readdirSync(opts.headersDir).filter((file) => file.toLowerCase().endsWith(".html"));
+  const files = listHtmlFilesRecursive(opts.headersDir);
   if (!files.length) {
     console.log(`No header files found in ${opts.headersDir}`);
     return;
   }
 
   const categories = await getAllCategories();
+  let channelTreeNodes = null;
+  try {
+    const channelId = Number(process.env.BC_CHANNEL_ID || 0);
+    if (Number.isFinite(channelId) && channelId > 0) {
+      const treeId = await getCategoryTreeIdForChannel(channelId);
+      channelTreeNodes = await getCategoryTreeCategories(treeId);
+    }
+  } catch (err) {
+    // Fall back to global catalog category matching when channel tree lookup fails.
+  }
+
   const results = [];
   const placementsCache = new Map();
   const widgetCache = new Map();
 
   for (const file of files) {
+    const relNoExt = file.replace(/\.html$/i, "");
     const slug = path.basename(file, path.extname(file));
-    const widgetOverride = CATEGORY_HEADER_WIDGET_OVERRIDES[slug] || null;
+    const rawOverride = CATEGORY_HEADER_WIDGET_OVERRIDES[slug] || null;
+    const override = typeof rawOverride === "string" ? { widgetUuid: rawOverride } : rawOverride;
+    const widgetOverride = override && override.widgetUuid ? override.widgetUuid : null;
+    const templateFile = override && override.templateFile ? override.templateFile : opts.templateFile;
+    const categoryUrl =
+      override && Object.prototype.hasOwnProperty.call(override, "categoryUrl")
+        ? override.categoryUrl
+        : widgetOverride
+          ? null
+          : `/${relNoExt}/`;
     const entryOpts = {
       ...opts,
-      categoryUrl: widgetOverride ? null : `/${slug}/`,
+      templateFile,
+      categoryUrl,
       categoryId: null,
       widgetUuid: widgetOverride,
       file: path.join(opts.headersDir, file),
       matchFile: null,
       mode: "push",
       _categories: categories,
+      _channelTreeNodes: channelTreeNodes,
       _placementsCache: placementsCache,
       _widgetCache: widgetCache,
     };
 
     try {
       const res = await runSingle(entryOpts, { silent: true });
-      results.push({ label: `header:${slug}`, ...res });
+      results.push({ label: `header:${relNoExt}`, ...res });
     } catch (err) {
-      results.push({ label: `header:${slug}`, status: "error", error: err.message });
+      results.push({ label: `header:${relNoExt}`, status: "error", error: err.message });
     }
   }
 

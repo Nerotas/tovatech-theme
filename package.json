@@ -3,5 +3,15 @@
     "canvas": "^3.2.0",
     "csv-parse": "^5.6.0",
     "pdfkit": "^0.15.0"
+  },
+  "devDependencies": {
+    "husky": "^9.1.7"
+  },
+  "scripts": {
+    "prepare": "husky",
+    "seo:compare": "node tovatech-theme/scripts/compare-live-vs-local-seo.js",
+    "seo:gate": "node tovatech-theme/scripts/generate-findability-gate-report.js",
+    "seo:lowest": "node tovatech-theme/scripts/export-lowest-scored-pages.js",
+    "seo:grade": "npm run seo:compare && npm run seo:gate && npm run seo:lowest"
   }
 }

@@ -8,7 +8,7 @@
         {{#unless theme_settings.hide_content_navigation}}
             {{#each pages}}
                  <li class="navPages-item">
-                     <a class="navPages-action" href="{{url}}">{{name}}</a>
+                     <a class="navPages-action" href="{{#contains url '/pages.php'}}/{{else}}{{url}}{{/contains}}">{{name}}</a>
                  </li>
              {{/each}}
         {{/unless}}

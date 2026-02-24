@@ -4,7 +4,7 @@
         <ul class="amp-footer-list">
             {{#each pages}}
             <li>
-                <a href="{{url}}">{{name}}</a>
+                <a href="{{#contains url '/pages.php'}}/{{else}}{{url}}{{/contains}}">{{name}}</a>
             </li>
             {{/each}}
             <li>

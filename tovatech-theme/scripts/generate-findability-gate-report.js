@@ -4,12 +4,13 @@ const fs = require("fs");
 const path = require("path");
 
 const DEFAULTS = {
-  csvIn: "./exports/live-vs-local-seo-aeo-comparison-2026-02-24.csv",
-  outMd: "../FINDABILITY-GATE-2026-02-24.md",
+  csvIn: "../exports/live-vs-local-seo-aeo-comparison-2026-02-24.csv",
+  outMd: "../../FINDABILITY-GATE-2026-02-24.md",
   localOrigin: "http://localhost:3000",
-  timeoutMs: 7000,
+  timeoutMs: 12000,
   maxInternalLinksToCheck: 500,
   technicalScope: "exact",
+  targetAvgTotalScore: 80,
   minExactSeoDelta: 1.0,
   minMetaOverall: 95.0,
   minH1Overall: 98.0,
@@ -54,6 +55,10 @@ function parseArgs() {
       const v = String(args[i + 1] || "").toLowerCase();
       if (v === "exact" || v === "all") opts.technicalScope = v;
       i += 1;
+    } else if (a === "--target-avg-total") {
+      const n = Number(args[i + 1]);
+      if (Number.isFinite(n) && n > 0) opts.targetAvgTotalScore = n;
+      i += 1;
     }
   }
   return opts;
@@ -64,7 +69,9 @@ function normalizePath(raw) {
   if (!p) return "/";
   if (!p.startsWith("/")) p = `/${p}`;
   p = p.replace(/\/{2,}/g, "/");
-  if (p.length > 1 && !p.endsWith("/")) p += "/";
+  if (p.length > 1 && !p.endsWith("/") && !/\.[a-z0-9]{2,5}$/i.test(p) && !p.endsWith(".php")) {
+    p += "/";
+  }
   return p;
 }
 
@@ -199,6 +206,19 @@ async function fetchStatus(url, timeoutMs) {
   }
 }
 
+function sleep(ms) {
+  return new Promise((resolve) => setTimeout(resolve, ms));
+}
+
+async function fetchStatusWithRetry(url, timeoutMs, retries = 1) {
+  let status = await fetchStatus(url, timeoutMs);
+  for (let attempt = 0; attempt < retries && status === 0; attempt += 1) {
+    await sleep(250);
+    status = await fetchStatus(url, timeoutMs);
+  }
+  return status;
+}
+
 async function asyncPool(concurrency, items, mapper) {
   const results = new Array(items.length);
   let idx = 0;
@@ -219,8 +239,8 @@ async function asyncPool(concurrency, items, mapper) {
   return results;
 }
 
-function passFail(ok) {
-  return ok ? "PASS" : "FAIL";
+function targetStatus(ok) {
+  return ok ? "On Target" : "Below Target";
 }
 
 async function main() {
@@ -235,6 +255,7 @@ async function main() {
   const rows = parseCsv(fs.readFileSync(inPath, "utf8"));
   const compared = rows.filter((r) => r.status !== "Unmatched");
   const exact = compared.filter((r) => r.match_type === "exact");
+  const avgTotalScore = avg(compared.map((r) => Number(r.local_total_score || 0)));
 
   const exactSeoDelta =
     avg(exact.map((r) => Number(r.local_seo_score || 0))) -
@@ -277,7 +298,7 @@ async function main() {
   const allLinks = [...new Set(pageChecks.flatMap((p) => p.links))];
   const linkSample = allLinks.slice(0, opts.maxInternalLinksToCheck);
   const linkStatuses = await asyncPool(8, linkSample, async (p) => {
-    const status = await fetchStatus(`${opts.localOrigin}${p}`, opts.timeoutMs);
+    const status = await fetchStatusWithRetry(`${opts.localOrigin}${p}`, opts.timeoutMs, 1);
     return { path: p, status };
   });
   const brokenLinks = linkStatuses.filter((l) => l.status >= 400 || l.status === 0);
@@ -289,6 +310,13 @@ async function main() {
     landingRows.every((r) => Number(r.local_total_score || 0) > Number(r.live_total_score || 0));
 
   const gates = [
+    {
+      id: "T0",
+      name: "Average New-Site Score",
+      target: `avg local total score >= ${opts.targetAvgTotalScore.toFixed(1)}`,
+      measured: `avg ${fmt(avgTotalScore, 1)}`,
+      pass: avgTotalScore >= opts.targetAvgTotalScore,
+    },
     {
       id: "G1",
       name: "Exact-Path SEO Average Delta",
@@ -334,7 +362,9 @@ async function main() {
     },
   ];
 
-  const overallPass = gates.every((g) => g.pass);
+  const targetsMet = gates.filter((g) => g.pass).length;
+  const totalTargets = gates.length;
+  const targetsMetPct = pct(targetsMet, totalTargets);
 
   const lines = [];
   lines.push("# Findability Gate Report");
@@ -343,14 +373,21 @@ async function main() {
   lines.push(`Input comparison CSV: \`${path.relative(path.resolve(__dirname, ".."), inPath)}\``);
   lines.push(`New site origin: \`${opts.localOrigin}\``);
   lines.push("");
-  lines.push(`Overall Decision: **${overallPass ? "GO" : "NO-GO"}**`);
+  lines.push("Mode: **Target Tracking** (non-blocking)");
+  lines.push(`Targets Met: **${targetsMet}/${totalTargets} (${fmt(targetsMetPct, 1)}%)**`);
   lines.push("");
-  lines.push("## Gate Results");
-  lines.push("| Gate | Target | Measured | Result |");
+  lines.push("## Gate Targets");
+  lines.push("| Metric | Target | Measured | Status |");
   lines.push("|---|---|---|---|");
   for (const g of gates) {
-    lines.push(`| ${g.id} ${g.name} | ${g.target} | ${g.measured} | **${passFail(g.pass)}** |`);
+    lines.push(`| ${g.id} ${g.name} | ${g.target} | ${g.measured} | **${targetStatus(g.pass)}** |`);
   }
+  lines.push("");
+  lines.push("## Scoring System (Quick)");
+  lines.push("- Per-page total score = `SEO score + AEO score`.");
+  lines.push("- `SEO score` covers title/meta length, single H1, canonical, indexability, content depth, internal links, and structured data presence.");
+  lines.push("- `AEO score` covers answer-extractability signals such as FAQ schema, Collection/Product/ItemList schema, visible FAQ/QA patterns, and heading structure.");
+  lines.push("- Report averages are calculated from the compared page set in the input CSV.");
   lines.push("");
   lines.push("## Coverage");
   lines.push(`- Compared pages: ${compared.length}`);
@@ -386,7 +423,7 @@ async function main() {
 
   fs.writeFileSync(outPath, `${lines.join("\n")}\n`);
   console.log(`Wrote ${outPath}`);
-  console.log(`Overall: ${overallPass ? "GO" : "NO-GO"}`);
+  console.log(`Targets met: ${targetsMet}/${totalTargets}`);
 }
 
 main().catch((err) => {

@@ -1,9 +1,9 @@
 <div class="nav-page-list">
 {{#if children}}
 {{#contains url '/blog'}}
-<a class="navPages-action navPages-action-depth-max has-subMenu is-root topLevel" href="/blog/tag/tovatech">
+<a class="navPages-action navPages-action-depth-max has-subMenu is-root topLevel" href="/blog/">
 {{else}}
-<a class="navPages-action navPages-action-depth-max has-subMenu is-root topLevel" href="{{url}}">
+<a class="navPages-action navPages-action-depth-max has-subMenu is-root topLevel" href="{{#contains url '/pages.php'}}/{{else}}{{url}}{{/contains}}">
 {{/contains}}
     {{name}} <i class="fa fa-chevron-down main-nav desktop-only" aria-hidden="true"></i>
     <i class="icon navPages-action-moreIcon fixed-dropdown mobile-only" aria-hidden="true"><svg><use xlink:href="#icon-chevron-down" /></svg></i>
@@ -17,7 +17,7 @@
                     {{#contains url '/blog'}}
                     <a
                         class="navPage-subMenu-action navPages-action has-subMenu"
-                        href="/blog/tag/tovatech"
+                        href="/blog/"
                         data-collapsible="navPages-{{id}}"
                         data-collapsible-disabled-breakpoint="medium"
                         data-collapsible-disabled-state="open"
@@ -27,7 +27,7 @@
                     {{else}}
                     <a
                         class="navPage-subMenu-action navPages-action has-subMenu"
-                        href="{{url}}"
+                        href="{{#contains url '/pages.php'}}/{{else}}{{url}}{{/contains}}"
                         data-collapsible="navPages-{{id}}"
                         data-collapsible-disabled-breakpoint="medium"
                         data-collapsible-disabled-state="open"
@@ -39,18 +39,18 @@
                         {{#each children}}
                         <li class="navPage-childList-item">
                             {{#contains url '/blog'}}
-                            <a class="navPage-childList-action navPages-action" href="/blog/tag/tovatech">{{name}}</a>
+                            <a class="navPage-childList-action navPages-action" href="/blog/">{{name}}</a>
                             {{else}}
-                            <a class="navPage-childList-action navPages-action" href="{{url}}">{{name}}</a>
+                            <a class="navPage-childList-action navPages-action" href="{{#contains url '/pages.php'}}/{{else}}{{url}}{{/contains}}">{{name}}</a>
                             {{/contains}}
                         </li>
                         {{/each}}
                     </ul>
                 {{else}}
                     {{#contains url '/blog'}}
-                    <a class="navPage-subMenu-action navPages-action" href="/blog/tag/tovatech">{{name}}</a>
+                    <a class="navPage-subMenu-action navPages-action" href="/blog/">{{name}}</a>
                     {{else}}
-                    <a class="navPage-subMenu-action navPages-action" href="{{url}}">{{name}}</a>
+                    <a class="navPage-subMenu-action navPages-action" href="{{#contains url '/pages.php'}}/{{else}}{{url}}{{/contains}}">{{name}}</a>
                     {{/contains}}
                 {{/if}}
             </li>
@@ -59,9 +59,9 @@
 </div>
 {{else}}
 {{#contains url '/blog'}}
-<a class="navPages-action" href="/blog/tag/tovatech">{{name}}</a>
+<a class="navPages-action" href="/blog/">{{name}}</a>
 {{else}}
-<a class="navPages-action" href="{{url}}">{{name}}</a>
+<a class="navPages-action" href="{{#contains url '/pages.php'}}/{{else}}{{url}}{{/contains}}">{{name}}</a>
 {{/contains}}
 {{/if}}
 <div class="clear"></div>

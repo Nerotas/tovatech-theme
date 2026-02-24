@@ -197,7 +197,68 @@
         <nav class="navBar navBar--sub">
             <ul class="navBar-section account-navigation">
                 {{#each page.sub_pages}}
-                    <li class="navBar-item"><a class="navBar-action" href="{{url}}">{{title}}</a></li>
+                    <li class="navBar-item">
+                        {{#contains url '/pages.php'}}
+                            {{#contains title 'About Tovatech'}}<a class="navBar-action" href="/about-us/">{{title}}</a>
+                            {{else}}
+                                {{#contains title 'Founders'}}<a class="navBar-action" href="/about-us/founders/">{{title}}</a>
+                                {{else}}
+                                    {{#contains title 'Contact Us'}}<a class="navBar-action" href="/contact-us/">{{title}}</a>
+                                    {{else}}
+                                        {{#contains title 'Industries'}}<a class="navBar-action" href="/industries/">{{title}}</a>
+                                        {{else}}
+                                            {{#contains title 'How Do Ultrasonic Cleaners Work'}}<a class="navBar-action" href="/learning-center/how-do-ultrasonic-cleaners-work/">{{title}}</a>
+                                            {{else}}
+                                                {{#contains title 'Ultrasonic cleaners FAQ'}}<a class="navBar-action" href="/learning-center/ultrasonic-cleaners-faq/">{{title}}</a>
+                                                {{else}}
+                                                    {{#contains title 'Aerospace'}}<a class="navBar-action" href="/aerospace/">{{title}}</a>
+                                                    {{else}}
+                                                        {{#contains title 'Automotive'}}<a class="navBar-action" href="/automotive-industry/">{{title}}</a>
+                                                        {{else}}
+                                                            {{#contains title 'Electronics'}}<a class="navBar-action" href="/electronics-industry/">{{title}}</a>
+                                                            {{else}}
+                                                                {{#contains title 'Firearms'}}<a class="navBar-action" href="/firearms-industry/">{{title}}</a>
+                                                                {{else}}
+                                                                    {{#contains title 'Industrial & MRO'}}<a class="navBar-action" href="/industrial-mro/">{{title}}</a>
+                                                                    {{else}}
+                                                                        {{#contains title 'Laboratory'}}<a class="navBar-action" href="/laboratory-industry/">{{title}}</a>
+                                                                        {{else}}
+                                                                            {{#contains title 'Medical Device Manufacturing'}}<a class="navBar-action" href="/medical-device-manufacturing-industry/">{{title}}</a>
+                                                                            {{else}}
+                                                                                {{#contains title 'Medical & Dental Instrument Cleaning'}}<a class="navBar-action" href="/medical-instrument-cleaning/">{{title}}</a>
+                                                                                {{else}}
+                                                                                    {{#contains title 'Optics'}}<a class="navBar-action" href="/optics-industry/">{{title}}</a>
+                                                                                    {{else}}
+                                                                                        {{#contains title 'Pharmaceutical and Biotech'}}<a class="navBar-action" href="/pharmaceutical-and-biotech/">{{title}}</a>
+                                                                                        {{else}}
+                                                                                            {{#contains title 'Plastics Injection Molding'}}<a class="navBar-action" href="/plastics-injection-molding-industry/">{{title}}</a>
+                                                                                            {{else}}
+                                                                                                {{#contains title 'Precision Machining and Tooling'}}<a class="navBar-action" href="/precision-machining-and-tooling/">{{title}}</a>
+                                                                                                {{else}}<a class="navBar-action" href="/">{{title}}</a>
+                                                                                                {{/contains}}
+                                                                                            {{/contains}}
+                                                                                        {{/contains}}
+                                                                                    {{/contains}}
+                                                                                {{/contains}}
+                                                                            {{/contains}}
+                                                                        {{/contains}}
+                                                                    {{/contains}}
+                                                                {{/contains}}
+                                                            {{/contains}}
+                                                        {{/contains}}
+                                                    {{/contains}}
+                                                {{/contains}}
+                                            {{/contains}}
+                                        {{/contains}}
+                                    {{/contains}}
+                                {{/contains}}
+                            {{/contains}}
+                        {{else}}
+                            {{#contains url '/medical-instruments-reprocessing/'}}<a class="navBar-action" href="/medical-instrument-cleaning/">{{title}}</a>
+                            {{else}}<a class="navBar-action" href="{{url}}">{{title}}</a>
+                            {{/contains}}
+                        {{/contains}}
+                    </li>
                 {{/each}}
             </ul>
         </nav>
@@ -218,7 +279,7 @@
                     <section class="tova-contact-hero">
                         <div>
                             <p class="tova-contact-eyebrow">Contact Tovatech</p>
-                            <h1>Tell us about your cleaning challenge</h1>
+                            <h2>Tell us about your cleaning challenge</h2>
                             <p class="tova-contact-lead">Our specialists help you match the right ultrasonic system, baskets, and chemistry for your parts, soils, and throughput.</p>
                             <p class="tova-contact-hint">Use the form below and we will follow up with recommendations tailored to your process.</p>
                             <div class="tova-contact-chips">
