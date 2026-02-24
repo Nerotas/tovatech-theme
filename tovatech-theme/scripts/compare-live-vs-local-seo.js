@@ -182,6 +182,7 @@ function shouldSkipPath(pathname) {
     "/wp-content/",
     "/wp-includes/",
     "/cdn-cgi/",
+    "/refrigerators/",
     "/xmlrpc.php",
     "/wp-json/",
   ];

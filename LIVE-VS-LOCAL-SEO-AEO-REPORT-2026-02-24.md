@@ -15,12 +15,12 @@ New site: `http://localhost:3000`
 
 ## Coverage
 - New-site paths discovered: **320**
-- Candidate new-site HTML paths: **72**
-- Compared pages (new site + matched live): **45**
+- Candidate new-site HTML paths: **68**
+- Compared pages (new site + matched live): **41**
 - Exact path matches: **9**
-- Mapped URL matches: **36**
+- Mapped URL matches: **32**
 - Manual mapped comparisons: **8**
-- Similarity mapped comparisons: **28**
+- Similarity mapped comparisons: **24**
 - Unmatched new-site pages: **27**
 - Expected unmatched new-only pages: **17**
 - Fetch/analyze errors: **0**
@@ -28,7 +28,7 @@ New site: `http://localhost:3000`
 ## Confidence Bands
 - High confidence: **9 exact-path comparisons**.
 - Medium confidence: **8 mapped comparisons** using curated path mappings.
-- Medium confidence: **28 mapped comparisons** using slug/token similarity.
+- Medium confidence: **24 mapped comparisons** using slug/token similarity.
 - Low confidence: unmatched new-site paths are listed but not force-matched to unrelated live URLs.
 
 ## Expected New-Only Pages
@@ -52,20 +52,20 @@ New site: `http://localhost:3000`
 - `/tovatech/`
 
 ## Mapping Quality
-- High-confidence mapped rows (score >= 0.80): **18**
-- Medium-confidence mapped rows (0.50 - 0.79): **9**
-- Low-confidence mapped rows (< 0.50): **9**
+- High-confidence mapped rows (score >= 0.80): **16**
+- Medium-confidence mapped rows (0.50 - 0.79): **8**
+- Low-confidence mapped rows (< 0.50): **8**
 
 ## Headline Result
 - Improved: **35**
-- Neutral: **10**
+- Neutral: **6**
 - Regressed: **0**
-- Avg total score: new site **90.3** vs live **74.6** (delta **15.7**)
-- Avg SEO score: new site **59.6** vs live **58.1** (delta **1.5**)
-- Avg AEO score: new site **30.8** vs live **16.5** (delta **14.3**)
+- Avg total score: new site **91.1** vs live **74.1** (delta **17.0**)
+- Avg SEO score: new site **59.5** vs live **58.0** (delta **1.5**)
+- Avg AEO score: new site **31.6** vs live **16.1** (delta **15.5**)
 
 ## Structured Data Snapshot (Compared Set)
-- Pages with JSON-LD: new site **45** vs live **45**
+- Pages with JSON-LD: new site **41** vs live **41**
 - Pages with FAQPage schema: new site **25** vs live **1**
 
 ## Landing Page Snapshot
@@ -121,6 +121,7 @@ Low-confidence mapped improvements (score < 0.50) were excluded from the table: 
 - `/about-us/founders/`
 - `/aerospace/`
 - `/automotive-industry/`
+- `/branson/`
 - `/crest/`
 - `/electronics-industry/`
 - `/firearms-industry/`
@@ -135,8 +136,7 @@ Low-confidence mapped improvements (score < 0.50) were excluded from the table: 
 - `/pharmaceutical-and-biotech/`
 - `/plastics-injection-molding-industry/`
 - `/precision-machining-and-tooling/`
-- `/refrigerators/specialty-refrigerator-products/`
-- `/refrigerators/vaccine-storage/`
+- `/sharpertek/`
 - `/sitemap.php`
 - `/sonicator/`
 - `/tovatech/`

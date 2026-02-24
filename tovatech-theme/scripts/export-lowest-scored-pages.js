@@ -11,6 +11,39 @@ const DEFAULTS = {
   includeUtility: false,
 };
 
+const NEW_SITE_TO_LIVE_PATH_MAP = {
+  "/flammable-solvent-cleaning/sol-xp/":
+    "/ultrasonic-cleaners/tovatech-sol-xp-series-explosion-proof-ultrasonic-cleaner/",
+  "/flammable-solvent-cleaning/elmasolvex/":
+    "/ultrasonic-cleaners/elmasolvex-va-explosion-proof-tabletop-ultrasonic-cleaner/",
+  "/learning-center/glossary/": "/learning-center/ultrasonic-cleaner-copy/",
+  "/learning-center/ultrasonic-cleaners-faq/": "/ultrasonic-cleaners/faqs/",
+  "/learning-center/video-tutorials/": "/learning-center/ultrasonic-cleaner/",
+  "/clearance-units/": "/discount-ultrasonic-cleaners/",
+  "/contact-us/": "/contact/",
+  "/elmasonic/": "/ultrasonic-cleaners/about-elma-ultrasonic/",
+};
+
+const EXPECTED_NEW_ONLY_PATHS = new Set([
+  "/industries/",
+  "/aerospace/",
+  "/automotive-industry/",
+  "/electronics-industry/",
+  "/firearms-industry/",
+  "/industrial-mro/",
+  "/laboratory-industry/",
+  "/medical-device-manufacturing-industry/",
+  "/medical-instrument-cleaning/",
+  "/optics-industry/",
+  "/pharmaceutical-and-biotech/",
+  "/plastics-injection-molding-industry/",
+  "/precision-machining-and-tooling/",
+  "/tovatech/",
+  "/crest/",
+  "/l-r/",
+  "/sonicator/",
+]);
+
 function parseArgs() {
   const args = process.argv.slice(2);
   const opts = { ...DEFAULTS };
@@ -88,6 +121,15 @@ function isUtilityPath(p) {
   return p === "/sitemap.php";
 }
 
+function normalizePath(rawPath) {
+  if (!rawPath) return "/";
+  let p = String(rawPath).trim();
+  if (!p.startsWith("/")) p = `/${p}`;
+  p = p.replace(/\/{2,}/g, "/");
+  if (p.length > 1 && !p.endsWith("/")) p += "/";
+  return p;
+}
+
 function buildIssues(row) {
   const issues = [];
   const titleLen = Number(row.local_title_len || 0);
@@ -106,6 +148,18 @@ function buildIssues(row) {
   return issues.join("; ");
 }
 
+function getComparisonContext(row) {
+  const matchType = String(row.match_type || "");
+  if (matchType === "exact") return "exact";
+  if (matchType === "mapped") return "mapped";
+  if (EXPECTED_NEW_ONLY_PATHS.has(normalizePath(row.path))) return "new-only";
+  return "no-live-match";
+}
+
+function getLiveEquivalentPath(pathName) {
+  return NEW_SITE_TO_LIVE_PATH_MAP[normalizePath(pathName)] || "";
+}
+
 function writeCsv(outPath, rows) {
   const headers = [
     "path",
@@ -113,6 +167,8 @@ function writeCsv(outPath, rows) {
     "local_seo_score",
     "local_aeo_score",
     "match_type",
+    "comparison_context",
+    "live_equivalent_path",
     "delta_total_score",
     "local_title_len",
     "local_meta_desc_len",
@@ -132,6 +188,8 @@ function writeCsv(outPath, rows) {
 
 function writeMd(outPath, rows, limit, sourcePath, includeUtility) {
   const top = rows.slice(0, limit);
+  const expectedNewOnly = rows.filter((r) => r.comparison_context === "new-only");
+  const noLiveMatch = rows.filter((r) => r.comparison_context === "no-live-match");
   const lines = [];
   lines.push("# Lowest Scored Pages (New Site)");
   lines.push("");
@@ -146,13 +204,38 @@ function writeMd(outPath, rows, limit, sourcePath, includeUtility) {
   lines.push(`Total pages ranked: ${rows.length}`);
   lines.push("");
   lines.push(`## Bottom ${Math.min(limit, rows.length)}`);
-  lines.push("| Rank | Path | Total | SEO | AEO | Key Issues |");
-  lines.push("|---|---|---:|---:|---:|---|");
+  lines.push("| Rank | Path | Total | SEO | AEO | Comparison | Live Equivalent | Key Issues |");
+  lines.push("|---|---|---:|---:|---:|---|---|---|");
   top.forEach((row, idx) => {
+    const liveEquivalent = row.live_equivalent_path ? `\`${row.live_equivalent_path}\`` : "-";
     lines.push(
-      `| ${idx + 1} | \`${row.path}\` | ${row.local_total_score} | ${row.local_seo_score} | ${row.local_aeo_score} | ${row.issues || "none"} |`,
+      `| ${idx + 1} | \`${row.path}\` | ${row.local_total_score} | ${row.local_seo_score} | ${row.local_aeo_score} | ${row.comparison_context} | ${liveEquivalent} | ${row.issues || "none"} |`,
     );
   });
+  lines.push("");
+  lines.push("## Context Legend");
+  lines.push("- `exact`: Same path exists on live site.");
+  lines.push("- `mapped`: Compared to a mapped or similarity-matched live URL.");
+  lines.push("- `new-only`: Intentionally new page with no live equivalent.");
+  lines.push("- `no-live-match`: No live match and not currently marked as expected new-only.");
+  lines.push("");
+  lines.push("## Expected New-Only Paths In Ranked Set");
+  if (!expectedNewOnly.length) {
+    lines.push("- None.");
+  } else {
+    for (const row of expectedNewOnly) {
+      lines.push(`- \`${row.path}\` (score ${row.local_total_score})`);
+    }
+  }
+  lines.push("");
+  lines.push("## Unmatched Paths To Review");
+  if (!noLiveMatch.length) {
+    lines.push("- None.");
+  } else {
+    for (const row of noLiveMatch) {
+      lines.push(`- \`${row.path}\` (score ${row.local_total_score})`);
+    }
+  }
   fs.writeFileSync(outPath, `${lines.join("\n")}\n`);
 }
 
@@ -175,6 +258,8 @@ function main() {
       local_seo_score: Number(r.local_seo_score || 0),
       local_aeo_score: Number(r.local_aeo_score || 0),
       match_type: r.match_type,
+      comparison_context: getComparisonContext(r),
+      live_equivalent_path: getLiveEquivalentPath(r.path),
       delta_total_score: r.delta_total_score,
       local_title_len: Number(r.local_title_len || 0),
       local_meta_desc_len: Number(r.local_meta_desc_len || 0),
