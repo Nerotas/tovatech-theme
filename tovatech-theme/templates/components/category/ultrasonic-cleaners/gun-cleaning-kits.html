@@ -1,9 +1,5 @@
 <style>
   .kit-shell {max-width: 1200px; margin: 0 auto; padding: 0 1.5rem 3rem; color: #1f2933;}
-  .kit-hero {background: linear-gradient(135deg, #0f172a 0%, #1d4ed8 100%); color: #fff; padding: 2.75rem 1.75rem; border-radius: 12px; margin: 0 0 2.5rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.5rem; align-items: center; box-shadow: 0 8px 24px rgba(0,0,0,0.12);}
-  .kit-hero h1 {margin: 0 0 0.5rem; font-size: 2.4rem; line-height: 1.1; color: #fff}
-  .kit-hero p {margin: 0 0 1rem; font-size: 1.05rem; opacity: 0.95;}
-  .kit-hero img {width: 100%; max-width: 320px; justify-self: center; border-radius: 10px; background: #fff; padding: 0.4rem; box-shadow: 0 8px 18px rgba(0,0,0,0.2);}
   .kit-section {margin: 0 0 2.5rem;}
   .kit-section h2 {text-align: center; font-size: 1.9rem; margin: 0 0 0.75rem; color: #0f172a;}
   .kit-lead {text-align: center; max-width: 900px; margin: 0 auto 1.5rem; line-height: 1.65; color: #334155;}
@@ -21,21 +17,11 @@
   .kit-resources li {border: 1px solid #e2e8f0; border-radius: 10px; padding: 0.9rem 1rem; background: #f8fafc;}
   .kit-resources a {text-decoration: none; color: #0f172a; font-weight: 600;}
   @media (max-width: 640px) {
-    .kit-hero {padding: 2.25rem 1.25rem; text-align: center;}
-    .kit-hero h1 {font-size: 2rem;}
     .kit-card img {height: 150px;}
   }
 </style>
 
 <div class="kit-shell">
-  {{!-- <div class="kit-hero">
-    <div>
-      <h1>Ultrasonic Gun Cleaning Kits</h1>
-      <p>Complete firearm cleaning and lubricating systems for benches, armories, and pro shops. Ultrasonic cavitation reaches tight channels and small parts with less scrubbing.</p>
-    </div>
-    <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/products/393/images/872/lr-gun-cleaning-kit__91683.1741545892.386.513.png?c=1" alt="Ultrasonic gun cleaning kit">
-  </div> --}}
-
   <section class="kit-section">
     <h2>Why ultrasonic for firearms</h2>
     <p class="kit-lead">Ultrasonic cleaning removes carbon, powder residue, and hardened lubricants from areas that are difficult to reach by hand.</p>
@@ -126,6 +112,45 @@
       <li><a href="/contact-us/">Talk to an ultrasonic specialist</a></li>
     </ul>
   </section>
+
+  <section class="kit-section" aria-label="Gun cleaning kits frequently asked questions">
+    <h2>Frequently Asked Questions</h2>
+    <div class="kit-grid">
+      <div class="kit-card">
+        <h3>What firearm parts are best suited for ultrasonic cleaning kits?</h3>
+        <p>Slides, barrels, bolts, and other metal parts with tight channels are ideal candidates because cavitation reaches areas that are difficult to scrub by hand.</p>
+      </div>
+      <div class="kit-card">
+        <h3>Do gun cleaning kits include both cleaning and lubrication steps?</h3>
+        <p>Yes. The recommended workflow includes ultrasonic cleaning first, followed by lubrication so parts leave the process clean and protected.</p>
+      </div>
+    </div>
+  </section>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What firearm parts are best suited for ultrasonic cleaning kits?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Slides, barrels, bolts, and other metal parts with tight channels are ideal candidates because cavitation reaches areas that are difficult to scrub by hand."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do gun cleaning kits include both cleaning and lubrication steps?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. The recommended workflow includes ultrasonic cleaning first, followed by lubrication so parts leave the process clean and protected."
+        }
+      }
+    ]
+  }
+  </script>
 
   {{> components/category/cta-section bgColor="#1d4ed8" heading="Need help picking a gun cleaning kit?" description="Tell us the firearm types and throughput you need. We will match the right kit." ctaText="Get advice" ctaLink="/contact-us/"}}
 </div>

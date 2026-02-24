@@ -133,6 +133,51 @@
       font-weight: 600;
       margin-top: auto;
     }
+    .tova-industries-intro {
+      margin-top: 24px;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 18px;
+      box-shadow: 0 10px 18px rgba(27, 40, 51, 0.08);
+    }
+    .tova-industries-intro h2 {
+      font-family: "Source Serif 4", "Times New Roman", serif;
+      margin: 0 0 10px;
+      font-size: 1.4rem;
+    }
+    .tova-industries-intro p {
+      margin: 0;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+    .tova-industries-faq {
+      margin-top: 24px;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 18px;
+      box-shadow: 0 10px 18px rgba(27, 40, 51, 0.08);
+    }
+    .tova-industries-faq h2 {
+      font-family: "Source Serif 4", "Times New Roman", serif;
+      margin: 0 0 12px;
+      font-size: 1.4rem;
+    }
+    .tova-industries-faq-item + .tova-industries-faq-item {
+      margin-top: 12px;
+      padding-top: 12px;
+      border-top: 1px solid var(--line);
+    }
+    .tova-industries-faq-item strong {
+      display: block;
+      margin-bottom: 6px;
+    }
+    .tova-industries-faq-item p {
+      margin: 0;
+      color: var(--muted);
+      line-height: 1.6;
+    }
   </style>
 
   <section class="tova-industries-hero">
@@ -148,7 +193,12 @@
     </div>
   </section>
 
-    <section class="tova-industries-grid" aria-label="Industries we serve">
+  <section class="tova-industries-intro" aria-label="Industries overview">
+    <h2>Industries We Serve</h2>
+    <p>Tovatech supports laboratory, medical, and industrial teams that need repeatable ultrasonic cleaning performance. Use the industry pages below to quickly match your application to recommended systems, cleaning chemistry, and accessories. If your parts, soils, or throughput are unique, our applications team can help you build a practical process around your requirements.</p>
+  </section>
+
+  <section class="tova-industries-grid" aria-label="Industries we serve">
     <a class="tova-industries-tile" href="/aerospace/">
       <div class="tova-industries-media">
         <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/aerospace-parts-clean-bench-.jpg" alt="Aircraft engine parts after ultrasonic cleaning">
@@ -246,4 +296,87 @@
       <span class="tova-industries-link">View industry &rarr;</span>
     </a>
   </section>
+
+  <section class="tova-industries-faq" aria-label="Industries FAQ">
+    <h2>Frequently Asked Questions</h2>
+    <div class="tova-industries-faq-item">
+      <strong>How do I choose the right industry page to start with?</strong>
+      <p>Start with the page that best matches your primary parts and soils. If your process spans multiple applications, use the closest match and contact us to confirm the right cleaner, basket, and chemistry setup.</p>
+    </div>
+    <div class="tova-industries-faq-item">
+      <strong>What information should I share to get a recommendation?</strong>
+      <p>Provide part dimensions, materials, soils, required throughput, and any chemistry or finish constraints. That information lets us recommend a cleaner size, ultrasonic mode, and accessory package that fits your process.</p>
+    </div>
+    <div class="tova-industries-faq-item">
+      <strong>Do you support both laboratory and production cleaning workflows?</strong>
+      <p>Yes. We support laboratory protocols, maintenance workflows, and production cleaning applications, and we can help match equipment and chemistry to your operating environment.</p>
+    </div>
+  </section>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Industries We Serve",
+    "url": "https://tovatech.com/industries/",
+    "description": "Industry-specific ultrasonic cleaning guidance for laboratory, medical, manufacturing, and industrial workflows."
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "name": "Industries We Serve",
+    "itemListOrder": "https://schema.org/ItemListOrderAscending",
+    "numberOfItems": 12,
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Aerospace", "url": "https://tovatech.com/aerospace/" },
+      { "@type": "ListItem", "position": 2, "name": "Automotive", "url": "https://tovatech.com/automotive-industry/" },
+      { "@type": "ListItem", "position": 3, "name": "Electronics", "url": "https://tovatech.com/electronics-industry/" },
+      { "@type": "ListItem", "position": 4, "name": "Firearms", "url": "https://tovatech.com/firearms-industry/" },
+      { "@type": "ListItem", "position": 5, "name": "Industrial and MRO", "url": "https://tovatech.com/industrial-mro/" },
+      { "@type": "ListItem", "position": 6, "name": "Laboratory", "url": "https://tovatech.com/laboratory-industry/" },
+      { "@type": "ListItem", "position": 7, "name": "Medical Device Manufacturing", "url": "https://tovatech.com/medical-device-manufacturing-industry/" },
+      { "@type": "ListItem", "position": 8, "name": "Medical Instrument Cleaning", "url": "https://tovatech.com/medical-instrument-cleaning/" },
+      { "@type": "ListItem", "position": 9, "name": "Optics", "url": "https://tovatech.com/optics-industry/" },
+      { "@type": "ListItem", "position": 10, "name": "Pharmaceutical and Biotech", "url": "https://tovatech.com/pharmaceutical-and-biotech/" },
+      { "@type": "ListItem", "position": 11, "name": "Plastics Injection Molding", "url": "https://tovatech.com/plastics-injection-molding-industry/" },
+      { "@type": "ListItem", "position": 12, "name": "Precision Machining and Tooling", "url": "https://tovatech.com/precision-machining-and-tooling/" }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How do I choose the right industry page to start with?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Start with the page that best matches your primary parts and soils. If your process spans multiple applications, use the closest match and contact us to confirm the right cleaner, basket, and chemistry setup."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What information should I share to get a recommendation?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Provide part dimensions, materials, soils, required throughput, and any chemistry or finish constraints. That information lets us recommend a cleaner size, ultrasonic mode, and accessory package that fits your process."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do you support both laboratory and production cleaning workflows?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. We support laboratory protocols, maintenance workflows, and production cleaning applications, and we can help match equipment and chemistry to your operating environment."
+        }
+      }
+    ]
+  }
+  </script>
 </div>

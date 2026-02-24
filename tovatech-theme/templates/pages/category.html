@@ -569,9 +569,12 @@ category:
           "@type": "BreadcrumbList",
           "@id": "{{settings.secure_base_url}}{{category.url}}#breadcrumb",
           "itemListElement": [
-            { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{settings.secure_base_url}}/" }
             {{#each breadcrumbs}}
-            ,{ "@type": "ListItem", "position": {{add @index 2}}, "name": "{{name}}", "item": "{{../settings.secure_base_url}}{{url}}" }
+            {{#if @first}}
+            { "@type": "ListItem", "position": {{add @index 1}}, "name": "{{name}}", "item": "{{../settings.secure_base_url}}{{url}}" }
+            {{else}}
+            ,{ "@type": "ListItem", "position": {{add @index 1}}, "name": "{{name}}", "item": "{{../settings.secure_base_url}}{{url}}" }
+            {{/if}}
             {{/each}}
           ]
         },

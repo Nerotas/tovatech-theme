@@ -21,6 +21,14 @@ const HOME_WIDGETS = [
   },
 ];
 
+// Some legacy/renamed category routes do not resolve cleanly via catalog category URL lookup.
+// Pin these header files to known category-page widget UUIDs so batch sync stays deterministic.
+const CATEGORY_HEADER_WIDGET_OVERRIDES = {
+  "beaker-kits": "594215a4-3cbb-4d98-ad74-48c347cd69c4",
+  "cleaning-with-flammable-solvents": "f4cc876a-f66f-4ac0-935c-31eea016551b",
+  "elmasolvex": "a05b89fa-409d-4d61-b8c4-314db2ceb118",
+};
+
 const defaults = {
   headersDir: path.resolve(repoRoot, "sandbox-for-page-builder/category-hero-headers"),
   templateFile: "pages/category",
@@ -467,11 +475,12 @@ async function runHeadersBatch(opts) {
 
   for (const file of files) {
     const slug = path.basename(file, path.extname(file));
+    const widgetOverride = CATEGORY_HEADER_WIDGET_OVERRIDES[slug] || null;
     const entryOpts = {
       ...opts,
-      categoryUrl: `/${slug}/`,
+      categoryUrl: widgetOverride ? null : `/${slug}/`,
       categoryId: null,
-      widgetUuid: null,
+      widgetUuid: widgetOverride,
       file: path.join(opts.headersDir, file),
       matchFile: null,
       mode: "push",

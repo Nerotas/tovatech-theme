@@ -1,211 +1,36 @@
 <style>
-/* Hero Banner */
 .uc-hero-banner {
-	display: flex;
-	align-items: center;
-	justify-content: space-between;
-	gap: 2rem;
-	background: linear-gradient(135deg, #0b4d7a 0%, #1a365d 100%);
-	padding: 3rem 2.5rem;
-	border-radius: 16px;
-	margin: 1.5rem 0 2.5rem;
-	min-height: 320px;
-	box-shadow: 0 8px 32px rgba(11, 77, 122, 0.25);
+    position: relative;
+    margin: 0 0 2rem;
+    padding: 2.75rem 1.5rem;
+    color: #0f172a;
+    background: linear-gradient(135deg, rgba(247, 250, 252, 0.9), rgba(226, 232, 240, 0.92)), url("https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/web-banner-elmasonic-xtra-1600x500px-neutral.jpg?t=1765903695") center/cover no-repeat;
+    border-radius: 12px;
+    overflow: hidden;
 }
-.uc-hero-content {
-	flex: 1;
-	max-width: 560px;
-}
-.uc-hero-banner h1 {
-	color: #fff;
-	font-size: 2.4rem;
-	margin: 0 0 1rem;
-	line-height: 1.2;
-}
-.uc-hero-banner p {
-	color: rgba(255, 255, 255, 0.92);
-	font-size: 1.1rem;
-	line-height: 1.6;
-	margin: 0 0 1.5rem;
-}
-.uc-hero-cta {
-	display: flex;
-	gap: 0.75rem;
-	flex-wrap: wrap;
-}
-.uc-hero-btn {
-	display: inline-block;
-	background: #fff;
-	color: #0b4d7a;
-	font-weight: 600;
-	padding: 0.85rem 1.5rem;
-	border-radius: 999px;
-	text-decoration: none;
-	font-size: 0.95rem;
-	transition: background 0.2s, transform 0.2s, box-shadow 0.2s;
-	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
-}
-.uc-hero-btn:hover {
-	background: #f0f7ff;
-	transform: translateY(-2px);
-	box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
-}
-.uc-hero-btn.secondary {
-	background: transparent;
-	color: #fff;
-	border: 2px solid rgba(255, 255, 255, 0.7);
-}
-.uc-hero-btn.secondary:hover {
-	background: rgba(255, 255, 255, 0.1);
-	border-color: #fff;
-}
-.uc-hero-image {
-	flex-shrink: 0;
-}
-.uc-hero-image img {
-	max-width: 380px;
-	height: auto;
-	border-radius: 12px;
-	box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
-}
-@media (max-width: 900px) {
-	.uc-hero-banner {
-		flex-direction: column;
-		text-align: center;
-		padding: 2rem 1.5rem;
-	}
-	.uc-hero-content { max-width: 100%; }
-	.uc-hero-cta { justify-content: center; }
-	.uc-hero-image img { max-width: 100%; }
-}
-@media (max-width: 480px) {
-	.uc-hero-banner h1 { font-size: 1.8rem; }
-	.uc-hero-banner p { font-size: 1rem; }
-	.uc-hero-btn { width: 100%; text-align: center; }
-}
-
-.uc-hero { margin: 2rem 0; text-align: center; }
-.uc-hero h2 { margin-bottom: 0.5rem; }
-.uc-hero ul { list-style: disc; margin: 1rem auto; padding-left: 1.5rem; max-width: 720px; text-align: left; }
-.uc-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; margin: 2rem 0; }
-.uc-tile { padding: 1.25rem; border: 1px solid #e2e2e2; border-radius: 8px; background: #fafafa; text-align: left; text-decoration: none; color: inherit; }
-.uc-tile h3 { margin: 0 0 0.5rem; }
-.uc-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; }
-.uc-card { border: 1px solid #e2e2e2; border-radius: 8px; overflow: hidden; text-decoration: none; color: inherit; background: #fff; display: flex; flex-direction: column; height: 100%; }
-.uc-card img { width: 100%; height: auto; object-fit: cover; }
-.uc-card-thumb { height: 120px; background: linear-gradient(135deg, #f1f5f9, #e4ecf5); color: #0b4d7a; display: flex; align-items: center; justify-content: center; font-weight: 700; letter-spacing: 0.02em; text-transform: uppercase; font-size: 0.9rem; }
-.uc-card-body { padding: 1rem; display: flex; flex-direction: column; gap: 0.5rem; }
-.uc-resources { margin: 3rem 0; }
-.uc-resources ul { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 0.75rem; }
-.uc-resources li { border: 1px solid #e2e2e2; border-radius: 8px; padding: 0.75rem 1rem; background: #fafafa; }
-.uc-feature-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; margin: 2rem 0; }
-.uc-feature-card { border: 1px solid #e2e2e2; border-radius: 8px; padding: 1rem 1.25rem; background: #fff; display: flex; flex-direction: column; gap: 0.35rem; }
-.uc-feature-card h4 { margin: 0; }
-.uc-feature-card h5 { margin: 0; font-size: 0.95rem; color: #0b4d7a; }
-.uc-feature-card ul { margin: 0.35rem 0 0; padding-left: 1.1rem; }
-.uc-uses { margin: 2.5rem 0; }
-.uc-uses h3 { margin-bottom: 0.75rem; }
-.uc-uses .uc-card img { height: 160px; object-fit: cover; }
-.uc-uses .uc-grid p { margin: 0; }
-.uc-faq { margin: 2.5rem 0; }
-.uc-faq details { border: 1px solid #e2e2e2; border-radius: 8px; padding: 0.75rem 1rem; background: #fafafa; }
-.uc-faq summary { font-weight: 600; cursor: pointer; }
-.uc-faq p { margin: 0.5rem 0 0; }
-.uc-faq-note { margin: 0 0 0.75rem; color: #555; font-size: 0.95rem; }
-.uc-cta { margin: 3rem 0; padding: 1.5rem; border: 1px solid #e2e2e2; border-radius: 10px; background: linear-gradient(135deg, #f7fbff, #eef3f9); text-align: center; }
-.uc-cta h3 { margin: 0 0 0.35rem; }
-.uc-cta p { margin: 0 0 1rem; }
-.uc-cta .uc-cta-button { display: inline-flex; align-items: center; justify-content: center; gap: 0.35rem; padding: 0.75rem 1.25rem; border-radius: 999px; background: #0b4d7a; color: #fff; text-decoration: none; font-weight: 700; border: 1px solid #08385b; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12); }
-.uc-cta .uc-cta-button:hover { background: #095f94; border-color: #095f94; }
-@media (max-width: 640px) { .uc-hero ul { padding-left: 1rem; } }
-.acc-section { margin: 2.5rem 0; }
-.acc-section h2 { font-size: 1.8rem; margin: 0 0 1rem; color: #1a365d; text-align: center; }
-.acc-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; }
-.acc-card { background: #f8f9fb; border: 1px solid #e3e8ef; border-radius: 8px; padding: 1.25rem; box-shadow: 0 4px 10px rgba(0, 0, 0, 0.04); }
-.acc-card h3 { margin: 0 0 0.5rem; font-size: 1.05rem; color: #1a365d; }
-.acc-card p { margin: 0; line-height: 1.55; color: #425466; font-size: 0.95rem; }
-.acc-faq { margin-top: 2rem; }
-.bt-hero {
-	display: flex;
-	align-items: center;
-	justify-content: space-between;
-	background: url('https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/Elmasonic_Select_Hero_v1.jpg') center/cover no-repeat;
-	padding: 3rem 2rem;
-	border-radius: 18px;
-	margin: 2.5rem 0 2rem;
-	min-height: 340px;
-	box-shadow: 0 4px 24px rgba(0,0,0,0.10);
-}
-.bt-hero > div {
-	max-width: 540px;
-	color: #fff;
-	background: rgba(0,0,0,0.38);
-	padding: 2rem 2.5rem 2rem 2rem;
-	border-radius: 12px;
-	box-shadow: 0 2px 8px rgba(0,0,0,0.10);
-}
-.bt-hero h1 {
-	color: #fff;
-	font-size: 2.2rem;
-	margin-bottom: 0.7rem;
-}
-.bt-hero p {
-	color: #fff;
-	font-size: 1.15rem;
-	margin-bottom: 1.5rem;
-}
-.bt-cta-row {
-	display: flex;
-	gap: 1rem;
-	flex-wrap: wrap;
-}
-.bt-btn {
-	display: inline-block;
-	background: #0b4d7a;
-	color: #fff;
-	font-weight: 600;
-	padding: 0.75rem 1.5rem;
-	border-radius: 999px;
-	text-decoration: none;
-	font-size: 1rem;
-	transition: background 0.2s, color 0.2s;
-	border: none;
-	box-shadow: 0 2px 8px rgba(0,0,0,0.10);
-}
-.bt-btn.secondary {
-	background: #fff;
-	color: #0b4d7a;
-	border: 2px solid #0b4d7a;
-}
-.bt-btn:hover {
-	background: #095f94;
-	color: #fff;
-}
-.bt-btn.secondary:hover {
-	background: #eaf3fa;
-	color: #0b4d7a;
-}
-.bt-hero img {
-	max-width: 160px;
-	height: auto;
-	margin-left: 2.5rem;
-	border-radius: 12px;
-	background: #fff;
-	box-shadow: 0 2px 8px rgba(0,0,0,0.10);
-}
-@media (max-width: 900px) {
-	.bt-hero { flex-direction: column; align-items: flex-start; }
-	.bt-hero img { margin: 2rem 0 0 0; }
+.uc-hero-inner { max-width: 1080px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; align-items: center; }
+.uc-hero-text h2 { margin: 0 0 0.25rem; font-size: 2rem; }
+.uc-hero-text h3 { margin: 0 0 0.75rem; font-weight: 600; color: #0b4d7a; }
+.uc-hero-list { margin: 0; padding-left: 1.25rem; display: grid; gap: 0.35rem; }
+@media (max-width: 640px) {
+    .uc-hero-banner { padding: 2rem 1.25rem; }
+    .uc-hero-text h2 { font-size: 1.6rem; }
 }
 </style>
 
-<section class="bt-hero">
-	<div>
-		<h1>Benchtop Ultrasonic Cleaners</h1>
-		<p>Compact tanks with Sweep, Pulse, Dynamic, and Eco modes for lab, service, and light production cleaning. Choose the right Elma model, get it fast, and back it with the Elma 2-year warranty.</p>
-		<div class="bt-cta-row">
-			<a class="bt-btn" href="/contact-us/">Message an ultrasonic specialist</a>
-			<a class="bt-btn secondary" href="tel:908-402-7258">Call (908) 402-7258</a>
-		</div>
-	</div>
+<section class="uc-hero-banner">
+    <div class="uc-hero-inner">
+        <div class="uc-hero-text">
+            <h2>Ultrasonic Cleaners from Tovatech</h2>
+            <h3>Great prices and expert service</h3>
+            <ul class="uc-hero-list">
+                <li>German design and engineering</li>
+                <li>Full line of benchtop and floor-mount ultrasonic cleaners</li>
+                <li>Expert PhD advice available</li>
+                <li>More than 4,500 happy customers nationwide</li>
+                <li>Products in stock in TX, USA for fast delivery</li>
+                <li>2-year product warranty and technical support</li>
+            </ul>
+        </div>
+    </div>
 </section>
