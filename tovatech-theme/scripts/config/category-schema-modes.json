@@ -1,0 +1,29 @@
+{
+  "default_mode": "purchasable",
+  "modes": {
+    "quote_only": [
+      {
+        "id": 130,
+        "name": "SOL XP",
+        "url": "/flammable-solvent-cleaning/sol-xp/"
+      },
+      {
+        "id": 87,
+        "name": "Optical",
+        "url": "/optical/"
+      },
+      {
+        "id": 86,
+        "name": "Digital Scales",
+        "url": "/digital-scales/"
+      },
+      {
+        "id": 90,
+        "name": "HPLC Flow Meters",
+        "url": "/hplc-flow-meters/",
+        "note": "Service-focused category; quote/contact path only."
+      }
+    ],
+    "informational_only": []
+  }
+}
