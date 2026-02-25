@@ -22,6 +22,8 @@ const DEFAULTS = {
   concurrency: 6,
   timeoutMs: 20000,
   maxPosts: null,
+  failOnRegression: false,
+  failOnLowerOverall: false,
   outJson: path.resolve(exportsDir, `blog-live-vs-local-comparison-${today}.json`),
   outCsv: path.resolve(exportsDir, `blog-live-vs-local-comparison-${today}.csv`),
   outMd: path.resolve(repoRoot, `reports/BLOG-LIVE-VS-LOCAL-REPORT-${today}.md`),
@@ -95,6 +97,10 @@ function parseArgs() {
       const raw = Number(args[i + 1]);
       if (Number.isFinite(raw) && raw > 0) opts.maxPosts = Math.floor(raw);
       i += 1;
+    } else if (arg === "--fail-on-regression") {
+      opts.failOnRegression = true;
+    } else if (arg === "--fail-on-lower-overall") {
+      opts.failOnLowerOverall = true;
     } else if (arg === "--out-json") {
       opts.outJson = path.resolve(process.cwd(), args[i + 1]);
       i += 1;
@@ -1172,13 +1178,29 @@ async function main() {
   const comparable = rows.filter((row) => row.local_render_ok === "yes" && row.live_render_ok === "yes");
   const improved = comparable.filter((row) => row.comparison_status === "Improved").length;
   const regressed = comparable.filter((row) => row.comparison_status === "Regressed").length;
+  const lowerOverallCount = comparable.filter((row) => Number(row.delta_overall_score) < 0).length;
 
   console.log("Blog comparison complete.");
   console.log(`Comparable slugs: ${comparable.length}/${rows.length}`);
   console.log(`Improved: ${improved}, Regressed: ${regressed}`);
+  console.log(`Local lower overall than live: ${lowerOverallCount}`);
   console.log(`JSON: ${opts.outJson}`);
   console.log(`CSV: ${opts.outCsv}`);
   console.log(`Report: ${opts.outMd}`);
+
+  if (opts.failOnRegression && regressed > 0) {
+    console.error(
+      `Failing due to --fail-on-regression: found ${regressed} blog slug(s) with delta <= -${DELTA_THRESHOLD}.`,
+    );
+    process.exit(2);
+  }
+
+  if (opts.failOnLowerOverall && lowerOverallCount > 0) {
+    console.error(
+      `Failing due to --fail-on-lower-overall: found ${lowerOverallCount} blog slug(s) where local overall < live overall.`,
+    );
+    process.exit(3);
+  }
 }
 
 main().catch((err) => {

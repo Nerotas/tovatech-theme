@@ -103,6 +103,13 @@ node scripts/blogs/compare-live-vs-local-blogs.js --no-tag-filter
 node scripts/blogs/compare-live-vs-local-blogs.js --local-origin http://localhost:3000 --live-origin https://tovatech.com
 node scripts/blogs/compare-live-vs-local-blogs.js --live-origin https://tovatech-1785306.mybigcommerce.com --live-cookie "SHOP_SESSION_TOKEN=...; STORESUITE_CP_TOKEN=..."
 node scripts/blogs/compare-live-vs-local-blogs.js --max-posts 25
+node scripts/blogs/compare-live-vs-local-blogs.js --fail-on-regression
+node scripts/blogs/compare-live-vs-local-blogs.js --fail-on-lower-overall
+
+# STG (recommended via env var, avoids shell history with raw cookies)
+export STG_COOKIE='SHOP_SESSION_TOKEN=...; __HOST-SHOP_SESSION_TOKEN=...; STORESUITE_CP_TOKEN=...'
+npm run blog:compare:stg
+npm run blog:compare:stg:gate
 ```
 
 ### generate-pages-seo.js

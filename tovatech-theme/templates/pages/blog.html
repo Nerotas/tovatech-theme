@@ -14,20 +14,48 @@ blog:
       "@type": ["WebPage", "CollectionPage"],
       "@id": "{{settings.secure_base_url}}{{blog.url}}#webpage",
       "url": "{{settings.secure_base_url}}{{blog.url}}",
-      "name": "{{head.title}} | Ultrasonic Cleaning Guides and Lab Tips",
+      "name": {{{JSONstringify head.title}}},
       "description": "Browse Tovatech blog articles on ultrasonic cleaning, lab equipment selection, process tips, and maintenance guidance for industrial and laboratory teams.",
       "isPartOf": { "@id": "{{settings.secure_base_url}}/#website" },
+      "mainEntity": { "@id": "{{settings.secure_base_url}}{{blog.url}}#blog" },
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "Blog",
+      "@id": "{{settings.secure_base_url}}{{blog.url}}#blog",
+      "url": "{{settings.secure_base_url}}{{blog.url}}",
+      "name": {{{JSONstringify blog.name}}},
+      "publisher": { "@id": "{{settings.secure_base_url}}/#organization" },
       "inLanguage": "en-US"
     },
     {
       "@type": "ItemList",
       "@id": "{{settings.secure_base_url}}{{blog.url}}#itemlist",
+      "itemListOrder": "https://schema.org/ItemListOrderDescending",
       "itemListElement": [
         {{#each blog.posts}}
         {{#if @first}}
-        { "@type": "ListItem", "position": {{add @index 1}}, "name": "{{title}}", "url": "{{../settings.secure_base_url}}{{url}}" }
+        {
+          "@type": "ListItem",
+          "position": {{add @index 1}},
+          "item": {
+            "@type": "BlogPosting",
+            "@id": "{{../settings.secure_base_url}}{{url}}#blogposting",
+            "url": "{{../settings.secure_base_url}}{{url}}",
+            "headline": {{{JSONstringify title}}}
+          }
+        }
         {{else}}
-        ,{ "@type": "ListItem", "position": {{add @index 1}}, "name": "{{title}}", "url": "{{../settings.secure_base_url}}{{url}}" }
+        ,{
+          "@type": "ListItem",
+          "position": {{add @index 1}},
+          "item": {
+            "@type": "BlogPosting",
+            "@id": "{{../settings.secure_base_url}}{{url}}#blogposting",
+            "url": "{{../settings.secure_base_url}}{{url}}",
+            "headline": {{{JSONstringify title}}}
+          }
+        }
         {{/if}}
         {{/each}}
       ]

@@ -17,6 +17,9 @@
     "blog:grade": "node tovatech-theme/scripts/blogs/grade-blog-posts.js --tag tovatech",
     "blog:grade:all": "node tovatech-theme/scripts/blogs/grade-blog-posts.js --no-tag-filter",
     "blog:compare": "node tovatech-theme/scripts/blogs/compare-live-vs-local-blogs.js --tag tovatech",
-    "blog:compare:all": "node tovatech-theme/scripts/blogs/compare-live-vs-local-blogs.js --no-tag-filter"
+    "blog:compare:all": "node tovatech-theme/scripts/blogs/compare-live-vs-local-blogs.js --no-tag-filter",
+    "blog:compare:gate": "node tovatech-theme/scripts/blogs/compare-live-vs-local-blogs.js --tag tovatech --fail-on-regression",
+    "blog:compare:stg": "node tovatech-theme/scripts/blogs/compare-live-vs-local-blogs.js --tag tovatech --live-origin https://tovatech-1785306.mybigcommerce.com --live-cookie \"$STG_COOKIE\"",
+    "blog:compare:stg:gate": "node tovatech-theme/scripts/blogs/compare-live-vs-local-blogs.js --tag tovatech --live-origin https://tovatech-1785306.mybigcommerce.com --live-cookie \"$STG_COOKIE\" --fail-on-regression"
   }
 }
