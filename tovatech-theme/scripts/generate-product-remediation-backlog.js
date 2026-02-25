@@ -15,7 +15,8 @@ function parseArgs() {
   const opts = {
     in: "",
     outCsv: `../exports/product-channel-remediation-backlog-${date}.csv`,
-    outMd: `../../PRODUCT-CHANNEL-REMEDIATION-PLAN-${date}.md`,
+    outMd: `../../reports/PRODUCT-CHANNEL-REMEDIATION-PLAN-${date}.md`,
+    expected404: "./config/expected-404-products.json",
   };
   const args = process.argv.slice(2);
   for (let i = 0; i < args.length; i += 1) {
@@ -28,6 +29,9 @@ function parseArgs() {
       i += 1;
     } else if (a === "--out-md") {
       opts.outMd = args[i + 1] || opts.outMd;
+      i += 1;
+    } else if (a === "--expected-404") {
+      opts.expected404 = args[i + 1] || opts.expected404;
       i += 1;
     }
   }
@@ -50,10 +54,93 @@ function csvEscape(v) {
   return s;
 }
 
-function classify(row) {
+function normalizePath(rawPath) {
+  if (!rawPath) return "/";
+  let p = String(rawPath).trim();
+  if (!p.startsWith("/")) p = `/${p}`;
+  p = p.replace(/\/{2,}/g, "/");
+  if (p.length > 1 && !p.endsWith("/")) p += "/";
+  return p;
+}
+
+function normalizeSku(rawSku) {
+  return String(rawSku || "").trim();
+}
+
+function loadExpected404List(configPath) {
+  if (!configPath || !fs.existsSync(configPath)) {
+    return { skuSet: new Set(), pathSet: new Set(), byKey: new Map() };
+  }
+
+  const parsed = JSON.parse(fs.readFileSync(configPath, "utf8"));
+  const list = [];
+
+  if (Array.isArray(parsed)) {
+    for (const item of parsed) list.push(item);
+  } else if (parsed && typeof parsed === "object") {
+    if (Array.isArray(parsed.products)) {
+      for (const item of parsed.products) list.push(item);
+    }
+    if (Array.isArray(parsed.skus)) {
+      for (const sku of parsed.skus) list.push({ sku });
+    }
+    if (Array.isArray(parsed.paths)) {
+      for (const pathValue of parsed.paths) list.push({ path: pathValue });
+    }
+  }
+
+  const skuSet = new Set();
+  const pathSet = new Set();
+  const byKey = new Map();
+
+  for (const item of list) {
+    if (!item || typeof item !== "object") continue;
+    const sku = normalizeSku(item.sku);
+    const pathValue = normalizePath(item.path || item.url_path || item.urlPath || "");
+    const reason = String(item.reason || "Retired product: keep 404 response.").trim();
+
+    const keys = [];
+    if (sku) {
+      skuSet.add(sku);
+      keys.push(`sku:${sku}`);
+    }
+    if (pathValue && pathValue !== "/") {
+      pathSet.add(pathValue);
+      keys.push(`path:${pathValue}`);
+    }
+    for (const key of keys) byKey.set(key, reason);
+  }
+
+  return { skuSet, pathSet, byKey };
+}
+
+function classify(row, expected404Lookup) {
   const tags = [];
   const actions = [];
   let priority = "P3";
+  const sku = normalizeSku(row.sku);
+  const pathValue = normalizePath(row.url_path);
+  const isExpected404 =
+    Number(row.http_status) !== 200 &&
+    (
+      expected404Lookup.skuSet.has(sku) ||
+      expected404Lookup.pathSet.has(pathValue)
+    );
+
+  if (isExpected404) {
+    const reason =
+      expected404Lookup.byKey.get(`sku:${sku}`) ||
+      expected404Lookup.byKey.get(`path:${pathValue}`) ||
+      "Retired product: keep 404 response.";
+    return {
+      priority: "P3",
+      expected_404: true,
+      expected_404_reason: reason,
+      issue_tags: "expected-404-retired-product",
+      recommended_action:
+        "No restore needed. Keep 404. Ensure URL is removed from channel listings, internal links, and sitemap.",
+    };
+  }
 
   if (Number(row.http_status) !== 200) {
     priority = "P0";
@@ -107,6 +194,8 @@ function classify(row) {
 
   return {
     priority,
+    expected_404: false,
+    expected_404_reason: "",
     issue_tags: tags.join("|"),
     recommended_action: actions.join(" "),
   };
@@ -117,6 +206,7 @@ function main() {
   const scriptDir = __dirname;
   const repoRoot = path.resolve(scriptDir, "..", "..");
   const exportsDir = path.resolve(scriptDir, "../exports");
+  const expected404Path = path.resolve(scriptDir, opts.expected404);
 
   const inPath = opts.in ? path.resolve(scriptDir, opts.in) : latestAuditJson(exportsDir);
   if (!inPath || !fs.existsSync(inPath)) {
@@ -126,10 +216,13 @@ function main() {
   const parsed = JSON.parse(fs.readFileSync(inPath, "utf8"));
   const rows = Array.isArray(parsed.rows) ? parsed.rows : [];
   if (!rows.length) throw new Error(`No rows in ${inPath}`);
+  const expected404Lookup = loadExpected404List(expected404Path);
 
-  const backlog = rows
-    .map((r) => ({ ...r, ...classify(r) }))
-    .filter((r) => r.issue_tags !== "no-issue")
+  const classifiedRows = rows.map((r) => ({ ...r, ...classify(r, expected404Lookup) }));
+  const expected404Rows = classifiedRows.filter((r) => r.expected_404 === true);
+
+  const backlog = classifiedRows
+    .filter((r) => r.issue_tags !== "no-issue" && r.expected_404 !== true)
     .sort((a, b) => {
       const order = { P0: 0, P1: 1, P2: 2, P3: 3 };
       const d = (order[a.priority] ?? 9) - (order[b.priority] ?? 9);
@@ -207,6 +300,9 @@ function main() {
   lines.push("## Prioritized Summary");
   lines.push(`- Products audited: **${total}**`);
   lines.push(`- Products needing remediation: **${withIssues}**`);
+  lines.push(
+    `- Expected 404 retirements (excluded from remediation): **${expected404Rows.length}**`,
+  );
   lines.push(`- P0 (broken pages): **${p0.length}**`);
   lines.push(`- P1 (meta description length): **${p1.length}**`);
   lines.push(`- P2 (title length + schema linkage): **${p2.length}**`);
@@ -230,6 +326,19 @@ function main() {
     }
   }
   lines.push("");
+  lines.push("## Expected 404 Retired Products (No Restore Needed)");
+  if (!expected404Rows.length) {
+    lines.push("- None.");
+  } else {
+    lines.push("| SKU | Path | HTTP | Reason |");
+    lines.push("|---|---|---:|---|");
+    for (const r of expected404Rows) {
+      lines.push(
+        `| \`${r.sku}\` | \`${r.url_path}\` | ${r.http_status} | ${r.expected_404_reason} |`,
+      );
+    }
+  }
+  lines.push("");
   lines.push("## P1 Remediation Batch Rules");
   lines.push("- Rewrite meta descriptions to 120-160 characters.");
   lines.push("- Include model identifier + use-case + one differentiator.");
@@ -246,10 +355,11 @@ function main() {
   );
   lines.push("");
   lines.push("## Execution Sequence");
-  lines.push("1. Fix P0 broken paths.");
-  lines.push("2. Apply P1 meta description rewrites in bulk.");
-  lines.push("3. Apply P2 title rewrites in bulk.");
-  lines.push("4. Rerun channel product audit and confirm pass-rate lift.");
+  lines.push("1. Keep expected retired URLs at 404 and remove them from channel listings/sitemaps.");
+  lines.push("2. Fix any remaining P0 broken paths.");
+  lines.push("3. Apply P1 meta description rewrites in bulk.");
+  lines.push("4. Apply P2 title rewrites in bulk.");
+  lines.push("5. Rerun channel product audit and confirm pass-rate lift.");
 
   fs.writeFileSync(outMdPath, `${lines.join("\n")}\n`);
 

@@ -5,22 +5,26 @@ Source audit: `tovatech-theme/exports/product-channel-audit-2026-02-25.json`
 
 ## Prioritized Summary
 - Products audited: **234**
-- Products needing remediation: **216**
-- P0 (broken pages): **2**
+- Products needing remediation: **214**
+- Expected 404 retirements (excluded from remediation): **2**
+- P0 (broken pages): **0**
 - P1 (meta description length): **166**
 - P2 (title length + schema linkage): **48**
 
 ## Issue Mix
-- Title too long (>65): **153**
+- Title too long (>65): **152**
 - Title too short (<35): **1**
-- Meta too long (>160): **88**
-- Meta too short (<120): **80**
+- Meta too long (>160): **87**
+- Meta too short (<120): **79**
 
 ## P0 Fix First
-| SKU | Path | HTTP | Required Action |
+- None.
+
+## Expected 404 Retired Products (No Restore Needed)
+| SKU | Path | HTTP | Reason |
 |---|---|---:|---|
-| `100 9030` | `/stainless-steel-basket-for-elmasonic-s450h/` | 404 | Restore product URL (200) and ensure canonical + Product/Offer schema render. |
-| `100 7156` | `/elma-ultrasonic-cleaner-s180h/` | 404 | Restore product URL (200) and ensure canonical + Product/Offer schema render. |
+| `100 9030` | `/stainless-steel-basket-for-elmasonic-s450h/` | 404 | Retired legacy product; URL should remain inaccessible. |
+| `100 7156` | `/elma-ultrasonic-cleaner-s180h/` | 404 | Retired legacy product; URL should remain inaccessible. |
 
 ## P1 Remediation Batch Rules
 - Rewrite meta descriptions to 120-160 characters.
@@ -36,7 +40,8 @@ Source audit: `tovatech-theme/exports/product-channel-audit-2026-02-25.json`
 - Backlog CSV: `tovatech-theme/exports/product-channel-remediation-backlog-2026-02-25.csv`
 
 ## Execution Sequence
-1. Fix P0 broken paths.
-2. Apply P1 meta description rewrites in bulk.
-3. Apply P2 title rewrites in bulk.
-4. Rerun channel product audit and confirm pass-rate lift.
+1. Keep expected retired URLs at 404 and remove them from channel listings/sitemaps.
+2. Fix any remaining P0 broken paths.
+3. Apply P1 meta description rewrites in bulk.
+4. Apply P2 title rewrites in bulk.
+5. Rerun channel product audit and confirm pass-rate lift.
