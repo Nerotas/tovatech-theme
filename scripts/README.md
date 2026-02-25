@@ -2,6 +2,19 @@
 
 This directory contains utility scripts for interacting with the BigCommerce API.
 
+## Directory Layout
+
+- `scripts/bc-service.js` shared BigCommerce API helper used by most scripts
+- `scripts/seo/` SEO/AEO audits, comparisons, and gate reports
+- `scripts/blogs/` blog export, sync, compare, and grading workflows
+- `scripts/categories/` category exports and category/page widget sync scripts
+- `scripts/pages/` content/page CRUD and SEO upsert utilities
+- `scripts/products/` product exports and remediation/audit scripts
+- `scripts/media/` media download/scan/image processing helpers
+- `scripts/updates/` bulk update/apply scripts for catalog content
+- `scripts/automation/` orchestration scripts (multi-step pushes)
+- `scripts/config/` configuration JSON consumed by scripts
+
 ## Setup
 
 1. Copy `.env.example` to `.env` in the repo root (or `tovatech-theme/.env`)
@@ -64,17 +77,17 @@ node scripts/bc-service.js patch-category 127 '{"page_title": "New Title"}'
 Check BigCommerce pages for missing SEO fields (page title, meta title, meta description).
 
 ```bash
-node scripts/check-pages-seo.js
-node scripts/check-pages-seo.js --out ./exports/pages-missing-seo.json
-node scripts/check-pages-seo.js --include-hidden
-node scripts/check-pages-seo.js --require-page-title
-node scripts/check-pages-seo.js --types page,raw
-node scripts/check-pages-seo.js --include-non-page
-node scripts/check-pages-seo.js --source v3
-node scripts/check-pages-seo.js --source v2
-node scripts/check-pages-seo.js --channel 1785306
-node scripts/check-pages-seo.js --all --include-body
-node scripts/check-pages-seo.js --fail-on-missing
+node scripts/seo/check-pages-seo.js
+node scripts/seo/check-pages-seo.js --out ./exports/pages-missing-seo.json
+node scripts/seo/check-pages-seo.js --include-hidden
+node scripts/seo/check-pages-seo.js --require-page-title
+node scripts/seo/check-pages-seo.js --types page,raw
+node scripts/seo/check-pages-seo.js --include-non-page
+node scripts/seo/check-pages-seo.js --source v3
+node scripts/seo/check-pages-seo.js --source v2
+node scripts/seo/check-pages-seo.js --channel 1785306
+node scripts/seo/check-pages-seo.js --all --include-body
+node scripts/seo/check-pages-seo.js --fail-on-missing
 ```
 
 ### blogs/grade-blog-posts.js
@@ -154,10 +167,10 @@ node scripts/blogs/compare-wp-vs-local-blogs.js --fail-on-mismatch
 Generate suggested `meta_title` and `meta_description` for pages missing SEO fields.
 
 ```bash
-node scripts/generate-pages-seo.js
-node scripts/generate-pages-seo.js --in ./exports/page_seo.json --out ./exports/page_seo.upsert.json
-node scripts/generate-pages-seo.js --channel 1785306
-node scripts/generate-pages-seo.js --include-hidden
+node scripts/pages/generate-pages-seo.js
+node scripts/pages/generate-pages-seo.js --in ./exports/page_seo.json --out ./exports/page_seo.upsert.json
+node scripts/pages/generate-pages-seo.js --channel 1785306
+node scripts/pages/generate-pages-seo.js --include-hidden
 ```
 
 ### upsert-pages-seo.js
@@ -165,8 +178,8 @@ node scripts/generate-pages-seo.js --include-hidden
 Apply generated SEO fields to v3 content pages.
 
 ```bash
-node scripts/upsert-pages-seo.js --dry-run
-node scripts/upsert-pages-seo.js --in ./exports/page_seo.upsert.json
+node scripts/pages/upsert-pages-seo.js --dry-run
+node scripts/pages/upsert-pages-seo.js --in ./exports/page_seo.upsert.json
 ```
 
 ### pages-cli.js
@@ -174,11 +187,11 @@ node scripts/upsert-pages-seo.js --in ./exports/page_seo.upsert.json
 Basic CRUD for BigCommerce pages via API (v2 pages endpoint).
 
 ```bash
-node scripts/pages-cli.js list
-node scripts/pages-cli.js get 123
-node scripts/pages-cli.js create ./exports/page-create.json
-node scripts/pages-cli.js update 123 ./exports/page-update.json
-node scripts/pages-cli.js delete 123
+node scripts/pages/pages-cli.js list
+node scripts/pages/pages-cli.js get 123
+node scripts/pages/pages-cli.js create ./exports/page-create.json
+node scripts/pages/pages-cli.js update 123 ./exports/page-update.json
+node scripts/pages/pages-cli.js delete 123
 ```
 
 ### content-pages-cli.js
@@ -186,11 +199,11 @@ node scripts/pages-cli.js delete 123
 CRUD for BigCommerce v3 content pages (Page Builder pages).
 
 ```bash
-node scripts/content-pages-cli.js list
-node scripts/content-pages-cli.js get 34
-node scripts/content-pages-cli.js create ./exports/content-page-create.json
-node scripts/content-pages-cli.js update 34 ./exports/content-page-update.json
-node scripts/content-pages-cli.js delete 34
+node scripts/pages/content-pages-cli.js list
+node scripts/pages/content-pages-cli.js get 34
+node scripts/pages/content-pages-cli.js create ./exports/content-page-create.json
+node scripts/pages/content-pages-cli.js update 34 ./exports/content-page-update.json
+node scripts/pages/content-pages-cli.js delete 34
 ```
 
 ## Security
