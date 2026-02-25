@@ -38,7 +38,7 @@ Contents:
 5. `productsById`: lookup map for accessory rendering and summary pricing
 
 Source used:
-1. `tovatech-theme/exports/products-2026-02-23.json`
+1. `exports/products-2026-02-23.json`
 
 ### 2) Sandbox page markup
 File: `sandbox-for-page-builder/kit-builder/kit-builder.html`
