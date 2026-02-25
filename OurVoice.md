@@ -25,6 +25,40 @@ We are an ecommerce store. Every page, content block, and recommendation exists 
 - Professional and direct
 - Consultative, not pushy
 - Focused on outcomes, not hype
+- Peer-to-peer with trade professionals, not consumer-blog voice
+
+## Trade-Professional Voice Standard
+Trade professionals are expert readers in their domain. They quickly reject content that sounds generic, over-simplified, or written by someone without practical context.
+
+Write as a knowledgeable peer:
+- Show practical decision logic.
+- Mention workflow and time implications.
+- Use product and process specificity.
+- Flag edge cases where common advice fails.
+
+### Avoid vs Use Instead
+| Avoid | Use Instead |
+| --- | --- |
+| "Your rusty screwdriver can still be saved!" | "Surface rust on sockets is usually recoverable. This is the fastest shop-floor method we use." |
+| "Gather these common household items..." | "For volume work, a chemical bath is significantly faster than hand-scrubbing each tool." |
+| "This easy method works for everyone!" | "For impact tools, skip soaking. Moisture inside the mechanism creates more failures than the rust." |
+| Vague product mentions | Name professional products and grades (for example: Kroil, PB Blaster, Evapo-Rust, LPS-3, CRC 3-36). |
+| Generic safety disclaimers | Provide operation-specific safety guidance (PPE, ventilation, neutralization, disposal for commercial settings). |
+
+## E-E-A-T Signals for Trade Audiences
+- Author credentials: byline from a mechanic, technician, tradesperson, or technical writer with explicit SME consultation.
+- First-person test evidence: include controlled comparisons and measured outcomes when possible.
+- Trade-source citations: cite relevant authorities and standards bodies (for example OSHA, ASE, NALFA, manufacturer service docs, safety data sheets).
+- Product specificity: include SKU/part number, grade, concentration, pack size, and purchase-channel context.
+- Currency signal: include a `Last Updated` date and refresh product/process references when specs, formulas, or compliance guidance change.
+
+## Publication Gate (Required Before Publish)
+- Does the page sound like a peer advisor, not a lifestyle blog?
+- Are claims supported by test data, specs, or authoritative references?
+- Are named products, SKUs, and usage conditions specific enough to execute?
+- Does the safety guidance match the actual commercial context?
+- Does the page clearly move the buyer toward a product decision?
+- Is the page date-stamped with `Last Updated`?
 
 ## Style Rules
 - Lead with user outcomes: throughput, consistency, reduced rework, and durability.
