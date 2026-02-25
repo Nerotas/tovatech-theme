@@ -1,7 +1,7 @@
 # Lowest Scored Pages (New Site)
 
 Date: 2026-02-24
-Source: `../exports/live-vs-local-seo-aeo-comparison-2026-02-24.csv`
+Source: `../../exports/live-vs-local-seo-aeo-comparison-2026-02-24.csv`
 Scope: local/new-site pages with `local_status=200`, ranked by `local_total_score` ascending (utility paths excluded).
 
 Total pages ranked: 67
