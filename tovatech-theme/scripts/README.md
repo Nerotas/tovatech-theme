@@ -77,6 +77,34 @@ node scripts/check-pages-seo.js --all --include-body
 node scripts/check-pages-seo.js --fail-on-missing
 ```
 
+### blogs/grade-blog-posts.js
+
+Comprehensive blog grading pipeline for SEO, AEO, schema, and readability.
+
+```bash
+node scripts/blogs/grade-blog-posts.js
+node scripts/blogs/grade-blog-posts.js --tag tovatech
+node scripts/blogs/grade-blog-posts.js --no-tag-filter
+node scripts/blogs/grade-blog-posts.js --origin http://localhost:3000
+node scripts/blogs/grade-blog-posts.js --max-posts 25
+node scripts/blogs/grade-blog-posts.js --include-unpublished
+node scripts/blogs/grade-blog-posts.js --origin https://tovatech-1785306.mybigcommerce.com --cookie "SHOP_SESSION_TOKEN=...; STORESUITE_CP_TOKEN=..."
+node scripts/blogs/grade-blog-posts.js --out-md ../../reports/BLOG-GRADING-REPORT.md
+```
+
+### blogs/compare-live-vs-local-blogs.js
+
+Read-only technical comparison of blog slugs across local and live (same-path comparisons only). This does not write or modify blog content.
+
+```bash
+node scripts/blogs/compare-live-vs-local-blogs.js
+node scripts/blogs/compare-live-vs-local-blogs.js --tag tovatech
+node scripts/blogs/compare-live-vs-local-blogs.js --no-tag-filter
+node scripts/blogs/compare-live-vs-local-blogs.js --local-origin http://localhost:3000 --live-origin https://tovatech.com
+node scripts/blogs/compare-live-vs-local-blogs.js --live-origin https://tovatech-1785306.mybigcommerce.com --live-cookie "SHOP_SESSION_TOKEN=...; STORESUITE_CP_TOKEN=..."
+node scripts/blogs/compare-live-vs-local-blogs.js --max-posts 25
+```
+
 ### generate-pages-seo.js
 
 Generate suggested `meta_title` and `meta_description` for pages missing SEO fields.

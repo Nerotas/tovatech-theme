@@ -13,6 +13,10 @@
     "seo:compare": "node tovatech-theme/scripts/compare-live-vs-local-seo.js",
     "seo:gate": "node tovatech-theme/scripts/generate-findability-gate-report.js",
     "seo:lowest": "node tovatech-theme/scripts/export-lowest-scored-pages.js",
-    "seo:grade": "npm run seo:require-local && npm run seo:compare && npm run seo:gate && npm run seo:lowest"
+    "seo:grade": "npm run seo:require-local && npm run seo:compare && npm run seo:gate && npm run seo:lowest",
+    "blog:grade": "node tovatech-theme/scripts/blogs/grade-blog-posts.js --tag tovatech",
+    "blog:grade:all": "node tovatech-theme/scripts/blogs/grade-blog-posts.js --no-tag-filter",
+    "blog:compare": "node tovatech-theme/scripts/blogs/compare-live-vs-local-blogs.js --tag tovatech",
+    "blog:compare:all": "node tovatech-theme/scripts/blogs/compare-live-vs-local-blogs.js --no-tag-filter"
   }
 }

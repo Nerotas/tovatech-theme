@@ -1,3 +1,34 @@
+{{#partial "head"}}
+<script type="application/ld+json" nonce="{{nonce}}">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "@id": "{{settings.secure_base_url}}{{blog.post.url}}#blogposting",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "{{settings.secure_base_url}}{{blog.post.url}}"
+  },
+  "headline": {{{JSONstringify blog.post.title}}},
+  "description": {{{JSONstringify (default head.meta_description (default (sanitize blog.post.summary) blog.post.title))}}},
+  "datePublished": {{{JSONstringify (default blog.post.date_published "")}}},
+  "dateModified": {{{JSONstringify (default blog.post.date_modified (default blog.post.date_published ""))}}},
+  "author": {
+    "@type": "Person",
+    "name": {{{JSONstringify (default blog.post.author settings.store_name)}}}
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": {{{JSONstringify settings.store_name}}},
+    "logo": {
+      "@type": "ImageObject",
+      "url": "{{getImage settings.store_logo.image 'logo_size'}}"
+    }
+  },
+  "image": "{{getImage blog.post.thumbnail 'blog_size' (getImage settings.store_logo.image 'logo_size')}}"
+}
+</script>
+{{/partial}}
+
 {{#partial "page"}}
 
 <style>
@@ -135,7 +166,7 @@
 <div class="blog-post-container blog-post-page">
   {{> components/common/breadcrumbs breadcrumbs=breadcrumbs}}
   {{#any blog.post.tags name="tovatech"}}
-    {{> components/blog/post-post post=blog.post show_tags=true}}
+    {{> components/blog/post-post post=blog.post show_tags=true use_h1=true}}
     {{> components/blog/blog-cta}}
   {{else}}
     <p class="blog-post-body">This blog post is not available in this channel.</p>
