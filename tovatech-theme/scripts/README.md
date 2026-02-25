@@ -112,6 +112,43 @@ npm run blog:compare:stg
 npm run blog:compare:stg:gate
 ```
 
+### blogs/sync-wp-blog-repository.js
+
+Fetch legacy WordPress blog posts via REST API and export them to a local HTML repository for migration/parity work.
+
+```bash
+node scripts/blogs/sync-wp-blog-repository.js --replace --out-dir ../sandbox-for-page-builder/blogs
+node scripts/blogs/sync-wp-blog-repository.js --wp-origin https://tovatech.com --replace
+node scripts/blogs/sync-wp-blog-repository.js --max-posts 20
+node scripts/blogs/sync-wp-blog-repository.js --out-json ../../reports/wp-blog-export-manifest.json --out-csv ../../reports/wp-blog-export-manifest.csv
+```
+
+### blogs/sync-wp-manifest-to-bc-blogs.js
+
+Enforce 1:1 WordPress-to-BigCommerce blog parity for URL and body content using the WP export manifest and local HTML files.
+By default this is a dry run and only acts on posts tagged `tovatech` (excluding `iultrasonic`).
+
+```bash
+node scripts/blogs/sync-wp-manifest-to-bc-blogs.js
+node scripts/blogs/sync-wp-manifest-to-bc-blogs.js --apply
+node scripts/blogs/sync-wp-manifest-to-bc-blogs.js --manifest ../../tovatech-theme/exports/wp-blog-export-manifest-2026-02-25.json
+node scripts/blogs/sync-wp-manifest-to-bc-blogs.js --include-tag tovatech --exclude-tag iultrasonic
+node scripts/blogs/sync-wp-manifest-to-bc-blogs.js --include-untagged
+```
+
+### blogs/compare-wp-vs-local-blogs.js
+
+Compare WordPress blog body content against localhost blog pages on the same `/blog/...` paths. This is parity checking only (no content rewrites).
+
+```bash
+node scripts/blogs/compare-wp-vs-local-blogs.js
+node scripts/blogs/compare-wp-vs-local-blogs.js --local-origin http://localhost:3000
+node scripts/blogs/compare-wp-vs-local-blogs.js --threshold 0.98
+node scripts/blogs/compare-wp-vs-local-blogs.js --max-posts 25
+node scripts/blogs/compare-wp-vs-local-blogs.js --local-cookie "SHOP_SESSION_TOKEN=...; STORESUITE_CP_TOKEN=..."
+node scripts/blogs/compare-wp-vs-local-blogs.js --fail-on-mismatch
+```
+
 ### generate-pages-seo.js
 
 Generate suggested `meta_title` and `meta_description` for pages missing SEO fields.

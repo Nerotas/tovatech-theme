@@ -7,18 +7,18 @@ Target origin: `http://localhost:3000`
 - Posts fetched from API: **137**
 - Posts with resolvable path: **137**
 - Published filter: **enabled**
-- Tag filter: **enabled (`tovatech`)**
-- Blog posts graded: **80**
-- Rendered successfully (HTTP 200): **80**
-- Noindex pages: **0**
-- Avg overall score: **81.7**
-- Avg SEO score: **92.1**
-- Avg AEO score: **59.9**
-- Avg schema score: **90.0**
-- Avg readability score: **79.9**
+- Tag filter: **disabled**
+- Blog posts graded: **119**
+- Rendered successfully (HTTP 200): **118**
+- Noindex pages: **38**
+- Avg overall score: **74.7**
+- Avg SEO score: **84.5**
+- Avg AEO score: **53.2**
+- Avg schema score: **78.1**
+- Avg readability score: **82.3**
 
 ## Priority Buckets
-- P0: **0**
+- P0: **39**
 - P1: **1**
 - P2: **25**
 - P3: **54**
@@ -26,45 +26,54 @@ Target origin: `http://localhost:3000`
 ## Grade Distribution
 - A: **2**
 - B: **52**
-- C: **25**
-- D: **1**
-- F: **0**
+- C: **26**
+- D: **26**
+- F: **13**
 
 ## Most Common Issues
-- low_aeo_readiness: **20**
-- low_readability: **16**
-- low_image_alt_coverage: **16**
-- low_internal_linking: **6**
+- low_aeo_readiness: **59**
+- missing_h1: **39**
+- missing_article_schema: **39**
+- noindex: **38**
+- low_internal_linking: **34**
+- low_image_alt_coverage: **24**
+- low_readability: **18**
 - thin_content: **1**
+- render_status_0: **1**
+- missing_title: **1**
+- missing_meta_description: **1**
+- missing_canonical: **1**
+- missing_social_tags: **1**
+- missing_jsonld: **1**
 
 ## Lowest-Scoring Posts
 | ID | Title | Path | Priority | Overall | SEO | AEO | Schema | Readability | Top Issues |
 |---:|---|---|---|---:|---:|---:|---:|---:|---|
-| 143 | We Want You to Sparkle and Shine! | `/blog/26231/ultrasonic-cleaner-blogs/we-want-you-to-sparkle-and-shine/` | P1 | 67 | 76 | 32 | 90 | 67 | thin_content|low_internal_linking|low_image_alt_coverage|low_aeo_readiness |
-| 95 | Introducing the Elmasonic Select Ultrasonic Cleaner Line | `/blog/28412/ultrasonic-cleaner-blogs/introducing-elmasonic-select/` | P2 | 70 | 83 | 60 | 90 | 22 | low_readability |
-| 54 | Case Study: Solvent Ultrasonic Cleaning Helps Porvair Filtration | `/blog/28122/ultrasonic-cleaner-blogs/solvent-ultrasonic-cleaning-helps-porvair-filtration-meet-customer-specs/` | P2 | 71 | 82 | 52 | 90 | 48 | low_image_alt_coverage|low_readability|low_aeo_readiness |
-| 146 | Why Digital Crane Scale Maintenance is Important for Optimal Performance and Sa… | `/blog/25682/digital-scales/how-to-maintain-a-digital-crane-scale/` | P2 | 73 | 83 | 50 | 90 | 58 | low_internal_linking|low_readability|low_aeo_readiness |
-| 96 | Lab Applications for Ultrasonic Cleaning Equipment | `/blog/10933/ultrasonic-cleaner-blogs/lab-apps-for-ultrasonic-cleaning-equipment/` | P2 | 75 | 87 | 54 | 90 | 58 | low_readability|low_aeo_readiness |
-| 63 | Elmasonic E Plus Line of Elma Ultrasonic Cleaners Available | `/blog/25954/ultrasonic-cleaner-blogs/e-plus-elma-ultrasonic-cleaner/` | P2 | 75 | 87 | 60 | 90 | 50 | low_readability |
-| 127 | Ultrasonic Cleaning System Meets VW's Fuel Injector Cleaning Specs | `/blog/29283/ultrasonic-cleaner-blogs/ultrasonic-cleaning-fuel-injector-cleaning/` | P2 | 76 | 82 | 52 | 90 | 78 | low_aeo_readiness |
-| 53 | Boosting Efficiency with a Digital Platform Scale: The Versatile Solution for M… | `/blog/4477/digital-scales/digital-platform-scale-performs-multiple-functions/` | P2 | 76 | 86 | 60 | 90 | 58 | low_readability |
-| 140 | Using Ultrasonic Cleaners to Remove 3D Printed Mold Supports | `/blog/21904/ultrasonic-cleaner-blogs/sonic-cleaning-removes-3d-printing-mold-support/` | P2 | 77 | 86 | 60 | 90 | 62 |  |
-| 65 | Ensure Quality and Consistency with Moisture Analysis for Liquids | `/blog/2396/moisture-analyzers/how-to-use-a-moisture-analyzer-for-liquids/` | P2 | 77 | 85 | 60 | 90 | 65 |  |
-| 87 | How to Select the Right Parts Washers for Your Needs | `/blog/26257/ultrasonic-cleaner-blogs/how-to-select-parts-washers/` | P2 | 77 | 94 | 44 | 90 | 73 | low_internal_linking|low_aeo_readiness |
-| 75 | How Ultrasonic Cleaning Works for Industry and Labs | `/blog/27929/ultrasonic-cleaner-blogs/how-ultrasonic-cleaning-works/` | P2 | 77 | 93 | 56 | 90 | 50 | low_readability|low_aeo_readiness |
-| 138 | Using Moisture Analysis to Optimize Product Quality and Processes | `/blog/56/moisture-analyzers/get-the-most-from-your-moisture-analyzer/` | P2 | 77 | 89 | 60 | 90 | 54 | low_readability |
-| 98 | Laboratory Sonicator Guide: Applications, Benefits, and Equipment Selection | `/blog/1504/ultrasonic-cleaner-blogs/sonicator-baths-sample-prep-pharma-research/` | P2 | 78 | 89 | 70 | 90 | 45 | low_readability |
-| 102 | Optimizing Weighing with Robust Industrial Platform Scales | `/blog/22523/digital-scales/industrial-platform-scale-with-bluetooth-interface/` | P2 | 78 | 93 | 56 | 90 | 58 | low_readability|low_aeo_readiness |
-| 86 | How to Select the Best Ultrasonic Cleaning Solution | `/blog/25879/ultrasonic-cleaner-blogs/selecting-ultrasonic-cleaning-solutions/` | P2 | 78 | 93 | 46 | 90 | 73 | low_aeo_readiness |
-| 132 | Ultrasonic Gun Cleaning Tank for Firearms | `/blog/25925/ultrasonic-cleaner-blogs/maintain-firearms-ultrasonic-cleaner/` | P2 | 78 | 86 | 48 | 90 | 92 | low_internal_linking|low_image_alt_coverage|low_aeo_readiness |
-| 57 | Choosing the Right Industrial Ultrasonic Cleaner Features and Options | `/blog/26568/ultrasonic-cleaner-blogs/how-to-specify-an-industrial-ultrasonic-cleaner/` | P2 | 78 | 92 | 60 | 90 | 55 | low_readability |
-| 111 | Selecting a Large Ultrasonic Cleaner for Large-Scale Cleaning | `/blog/28097/ultrasonic-cleaner-blogs/large-ultrasonic-cleaners/` | P2 | 78 | 93 | 56 | 90 | 58 | low_readability|low_aeo_readiness |
-| 71 | How Moisture Analyzers Ensure Efficient and Clean Burning Wood Pellets | `/blog/1509/moisture-analyzers/use-a-moisture-analyzer-for-wood-pellet-quality-control/` | P2 | 79 | 86 | 60 | 90 | 73 |  |
-| 56 | Choosing the Perfect Digital Bench Scale | `/blog/20690/digital-scales/how-to-select-a-digital-bench-scale/` | P2 | 79 | 90 | 56 | 90 | 74 | low_aeo_readiness |
-| 116 | Streamline Inventory Management with a Counting Scale | `/blog/2070/lab-scale/using-counting-scale-systems-for-large-quantities/` | P2 | 79 | 94 | 60 | 90 | 58 | low_readability |
-| 100 | Moisture Analyzer Drying Process for Quality Control | `/blog/21822/moisture-balance/selecting-a-moisture-analyzer-drying-process/` | P2 | 79 | 94 | 60 | 90 | 58 | low_readability |
-| 139 | Using OK-Sonic Bath Monitors for Medical Ultrasonic Cleaner Performance Validat… | `/blog/2296/ultrasonic-cleaner-blogs/validate-performance-of-an-ultrasonic-cleaner/` | P2 | 79 | 81 | 62 | 90 | 85 | low_image_alt_coverage |
-| 64 | Ensure Hygiene with a Veterinary Ultrasonic Cleaner | `/blog/2318/ultrasonic-cleaner-blogs/an-ultrasonic-cleaner-in-the-animal-hospital/` | P2 | 79 | 93 | 64 | 90 | 54 | low_readability |
+| 32 | How to Restore Vintage Hardware | `/blog/how-to-restore-vintage-hardware/` | P0 | 33 | 29 | 34 | 0 | 95 | render_status_0|missing_title|missing_meta_description|missing_canonical|missing_h1|missing_social_… |
+| 24 | Introducing the Elmasonic Select Line: Programmable Cleaning, Five Ultrasonic M… | `/blog/introducing-the-elmasonic-select-line-programmable-cleaning-five-ultrasonic-modes-/` | P0 | 44 | 52 | 34 | 55 | 26 | noindex|missing_h1|missing_article_schema|low_internal_linking|low_image_alt_coverage|low_readabili… |
+| 23 | Cleaning a Lawnmower Carburetor Made Easy with Ultrasonic Cleaning | `/blog/cleaning-a-lawnmower-carburetor-made-easy-with-ultrasonic-cleaning/` | P0 | 53 | 59 | 38 | 55 | 58 | noindex|missing_h1|missing_article_schema|low_internal_linking|low_readability|low_aeo_readiness |
+| 18 | Ultrasonic Cleaning Solution Selection Tips | `/blog/ultrasonic-cleaning-solution-selection-tips/` | P0 | 55 | 62 | 38 | 55 | 65 | noindex|missing_h1|missing_article_schema|low_internal_linking|low_image_alt_coverage|low_aeo_readi… |
+| 6 | Cleaning Fuel Injectors with Ultrasonic Cleaners Quickly and Thoroughly | `/blog/cleaning-fuel-injectors-with-ultrasonic-cleaners-quickly-and-thoroughly/` | P0 | 56 | 58 | 38 | 55 | 85 | noindex|missing_h1|missing_article_schema|low_internal_linking|low_aeo_readiness |
+| 40 | Versatile Applications of Ultrasonic Cleaning Technology | `/blog/where-to-use-ultrasonic-cleaning-technology/` | P0 | 56 | 70 | 34 | 55 | 61 | noindex|missing_h1|missing_article_schema|low_internal_linking|low_aeo_readiness |
+| 42 | The Value of Ultrasonic Cleaning Laboratory Equipment | `/blog/ultrasonic-cleaning-laboratory-instruments/` | P0 | 57 | 74 | 34 | 55 | 61 | noindex|missing_h1|missing_article_schema|low_internal_linking|low_aeo_readiness |
+| 44 | How to Clean Surfaces Prior to Anodizing Aluminum | `/blog/how-to-clean-surfaces-prior-to-anodizing-aluminum/` | P0 | 58 | 67 | 38 | 55 | 78 | noindex|missing_h1|missing_article_schema|low_internal_linking|low_image_alt_coverage|low_aeo_readi… |
+| 39 | ​Ultrasonic Cleaning Tattoo Parlor Instruments | `/blog/ultrasonic-cleaning-tattoo-parlor-instruments/` | P0 | 58 | 67 | 38 | 55 | 78 | noindex|missing_h1|missing_article_schema|low_internal_linking|low_image_alt_coverage|low_aeo_readi… |
+| 31 | Why your Beauty Salon Needs an Ultrasonic Cleaner | `/blog/why-your-beauty-salon-needs-an-ultrasonic-cleaner/` | P0 | 58 | 67 | 38 | 55 | 78 | noindex|missing_h1|missing_article_schema|low_internal_linking|low_image_alt_coverage|low_aeo_readi… |
+| 8 | Ultrasonic Cleaner Rust Removal from Tools and Other Parts with an Ultrasonic C… | `/blog/ultrasonic-cleaner-rust-removal-from-tools-and-other-parts-with-an-ultrasonic-cleaner/` | P0 | 59 | 54 | 44 | 55 | 100 | noindex|missing_h1|missing_article_schema|low_internal_linking|low_image_alt_coverage|low_aeo_readi… |
+| 15 | Ultrasonic Cleaning Best Practices:  7 Steps to Satisfactory Results  | `/blog/ultrasonic-cleaning-best-practices-7-steps-to-satisfactory-results-/` | P0 | 59 | 66 | 30 | 55 | 100 | noindex|missing_h1|missing_article_schema|low_internal_linking|low_aeo_readiness |
+| 11 | Use an Ultrasonic Record Cleaner to Restore Old Vinyl | `/blog/use-an-ultrasonic-record-cleaner-to-restore-old-vinyl/` | P0 | 59 | 66 | 38 | 55 | 83 | noindex|missing_h1|missing_article_schema|low_internal_linking|low_aeo_readiness |
+| 43 | Sing “Goodbye Old Paint” with Ultrasonic Paint Stripping | `/blog/sing-goodbye-old-paint-with-ultrasonic-paint-stripping/` | P0 | 60 | 63 | 38 | 55 | 100 | noindex|missing_h1|missing_article_schema|low_internal_linking|low_image_alt_coverage|low_aeo_readi… |
+| 9 | Ultrasonic Carb Cleaners: Easy, Fast, Thorough, Eco-Friendly | `/blog/ultrasonic-carb-cleaners-easy-fast-thorough-ecofriendly/` | P0 | 60 | 71 | 30 | 55 | 92 | noindex|missing_h1|missing_article_schema|low_internal_linking|low_aeo_readiness |
+| 27 | Ultrasonic Cleaners for Hobbyists and Collectors | `/blog/ultrasonic-cleaners-for-hobbyists-and-collectors/` | P0 | 60 | 74 | 38 | 55 | 75 | noindex|missing_h1|missing_article_schema|low_internal_linking|low_aeo_readiness |
+| 38 | ​Ultrasonic Cleaners for Small Businesses | `/blog/ultrasonic-cleaners-for-small-businesses/` | P0 | 60 | 72 | 42 | 55 | 73 | noindex|missing_h1|missing_article_schema|low_aeo_readiness |
+| 41 | Extending Ultrasonic Cleaning Solution Performance | `/blog/extending-ultrasonic-cleaning-solution-performance/` | P0 | 61 | 78 | 42 | 55 | 65 | noindex|missing_h1|missing_article_schema|low_aeo_readiness |
+| 7 | How to Run Performance Checks on your Ultrasonic Cleaner  | `/blog/how-to-run-performance-checks-on-your-ultrasonic-cleaner-/` | P0 | 61 | 70 | 30 | 55 | 100 | noindex|missing_h1|missing_article_schema|low_internal_linking|low_aeo_readiness |
+| 26 | An Explosion Proof Ultrasonic Cleaner Buyer's Guide | `/blog/an-explosion-proof-ultrasonic-cleaner-buyers-guide/` | P0 | 62 | 70 | 44 | 55 | 85 | noindex|missing_h1|missing_article_schema|low_internal_linking|low_aeo_readiness |
+| 28 | How to Clean Decorative Brass Hardware | `/blog/how-to-clean-decorative-brass-hardware/` | P0 | 62 | 67 | 38 | 55 | 100 | noindex|missing_h1|missing_article_schema|low_internal_linking|low_aeo_readiness |
+| 37 | How to Sonic Clean Dental Instruments | `/blog/how-to-sonic-clean-dental-instruments/` | P0 | 62 | 70 | 38 | 55 | 92 | noindex|missing_h1|missing_article_schema|low_internal_linking|low_aeo_readiness |
+| 19 | Ultrasonic Gun Cleaning Systems | `/blog/ultrasonic-gun-cleaning-systems/` | P0 | 62 | 74 | 38 | 55 | 85 | noindex|missing_h1|missing_article_schema|low_internal_linking|low_aeo_readiness |
+| 2 | Your Ultrasonic Parts Cleaner Check List | `/blog/your-ultrasonic-parts-cleaner-check-list/` | P0 | 62 | 70 | 38 | 55 | 92 | noindex|missing_h1|missing_article_schema|low_internal_linking|low_aeo_readiness |
+| 36 | How to Clean PDAs, Smart Phones and Other Mobile Devices | `/blog/how-to-clean-pdas-smart-phones-and-other-mobile-devices/` | P0 | 63 | 70 | 38 | 55 | 100 | noindex|missing_h1|missing_article_schema|low_internal_linking|low_aeo_readiness |
 
 ## Strongest Posts
 | ID | Title | Path | Overall | SEO | AEO | Schema | Readability |

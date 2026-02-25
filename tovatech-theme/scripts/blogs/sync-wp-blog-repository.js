@@ -111,15 +111,6 @@ function sanitizeFileBase(value) {
   return (cleaned || "blog_post").slice(0, 90);
 }
 
-function escapeHtml(text) {
-  return String(text || "")
-    .replace(/&/g, "&amp;")
-    .replace(/</g, "&lt;")
-    .replace(/>/g, "&gt;")
-    .replace(/"/g, "&quot;")
-    .replace(/'/g, "&#39;");
-}
-
 function csvEscape(value) {
   const text = value == null ? "" : String(value);
   if (/[",\n]/.test(text)) return `"${text.replace(/"/g, '""')}"`;
@@ -275,10 +266,10 @@ async function main() {
     const fileName = resolveUniqueFilename(fileBase, post.id, usedNames, opts.outDir);
     const filePath = path.join(opts.outDir, fileName);
 
-    const wrappedHtml = `<h1>${escapeHtml(post.title || post.slug || `Post ${post.id}`)}</h1>\n\n${post.bodyHtml}\n`;
-    fs.writeFileSync(filePath, wrappedHtml, "utf8");
+    const sourceHtml = `${post.bodyHtml}\n`;
+    fs.writeFileSync(filePath, sourceHtml, "utf8");
 
-    const text = stripHtml(wrappedHtml).toLowerCase();
+    const text = stripHtml(sourceHtml).toLowerCase();
     return {
       id: post.id,
       title: post.title,

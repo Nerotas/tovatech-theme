@@ -20,6 +20,11 @@
     "blog:compare:all": "node tovatech-theme/scripts/blogs/compare-live-vs-local-blogs.js --no-tag-filter",
     "blog:compare:gate": "node tovatech-theme/scripts/blogs/compare-live-vs-local-blogs.js --tag tovatech --fail-on-regression",
     "blog:compare:stg": "node tovatech-theme/scripts/blogs/compare-live-vs-local-blogs.js --tag tovatech --live-origin https://tovatech-1785306.mybigcommerce.com --live-cookie \"$STG_COOKIE\"",
-    "blog:compare:stg:gate": "node tovatech-theme/scripts/blogs/compare-live-vs-local-blogs.js --tag tovatech --live-origin https://tovatech-1785306.mybigcommerce.com --live-cookie \"$STG_COOKIE\" --fail-on-regression"
+    "blog:compare:stg:gate": "node tovatech-theme/scripts/blogs/compare-live-vs-local-blogs.js --tag tovatech --live-origin https://tovatech-1785306.mybigcommerce.com --live-cookie \"$STG_COOKIE\" --fail-on-regression",
+    "blog:sync:wp": "node tovatech-theme/scripts/blogs/sync-wp-blog-repository.js --replace --out-dir sandbox-for-page-builder/blogs",
+    "blog:sync:wp:bc": "node tovatech-theme/scripts/blogs/sync-wp-manifest-to-bc-blogs.js",
+    "blog:sync:wp:bc:apply": "node tovatech-theme/scripts/blogs/sync-wp-manifest-to-bc-blogs.js --apply",
+    "blog:compare:wp": "node tovatech-theme/scripts/blogs/compare-wp-vs-local-blogs.js",
+    "blog:compare:wp:gate": "node tovatech-theme/scripts/blogs/compare-wp-vs-local-blogs.js --fail-on-mismatch"
   }
 }

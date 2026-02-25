@@ -178,7 +178,6 @@ function extractLocalBlogBodyHtml(html) {
   const source = String(html || "");
 
   const blogPostBlock = extractDivBlockByClass(source, "blog-post", [
-    '<ul class="tags"',
     '<section class="blog-cta"',
     "</article>",
     '<div id="modal"',
