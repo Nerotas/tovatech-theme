@@ -6,7 +6,7 @@ const path = require("path");
 const DEFAULTS = {
   in: "../exports/live-vs-local-seo-aeo-comparison-2026-02-24.csv",
   outCsv: "../exports/lowest-scored-pages-2026-02-24.csv",
-  outMd: "../../LOWEST-SCORED-PAGES-2026-02-24.md",
+  outMd: "../../reports/LOWEST-SCORED-PAGES-2026-02-24.md",
   limit: 20,
   includeUtility: false,
 };
@@ -236,6 +236,7 @@ function writeMd(outPath, rows, limit, sourcePath, includeUtility) {
       lines.push(`- \`${row.path}\` (score ${row.local_total_score})`);
     }
   }
+  fs.mkdirSync(path.dirname(outPath), { recursive: true });
   fs.writeFileSync(outPath, `${lines.join("\n")}\n`);
 }
 

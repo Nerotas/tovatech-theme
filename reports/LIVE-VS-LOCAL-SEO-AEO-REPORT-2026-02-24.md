@@ -147,7 +147,7 @@ Low-confidence mapped improvements (score < 0.50) were excluded from the table: 
 
 ## Artifacts
 - CSV: `tovatech-theme/exports/live-vs-local-seo-aeo-comparison-2026-02-24.csv`
-- Report: `LIVE-VS-LOCAL-SEO-AEO-REPORT-2026-02-24.md`
+- Report: `reports/LIVE-VS-LOCAL-SEO-AEO-REPORT-2026-02-24.md`
 
 ## Notes
 - This is a rendered HTML comparison, not an organic rank report.

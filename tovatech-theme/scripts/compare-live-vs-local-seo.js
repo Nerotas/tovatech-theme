@@ -23,7 +23,7 @@ const DEFAULTS = {
   concurrency: 4,
   minMatchScore: 0.24,
   outCsv: "../exports/live-vs-local-seo-aeo-comparison-2026-02-24.csv",
-  outMd: "../../LIVE-VS-LOCAL-SEO-AEO-REPORT-2026-02-24.md",
+  outMd: "../../reports/LIVE-VS-LOCAL-SEO-AEO-REPORT-2026-02-24.md",
 };
 
 const MANUAL_LIVE_PATH_MAP = {
@@ -1057,6 +1057,7 @@ async function main() {
   const mappedMatchCount = comparedRows.filter((r) => r.match_type === "mapped").length;
 
   fs.mkdirSync(path.dirname(csvPath), { recursive: true });
+  fs.mkdirSync(path.dirname(mdPath), { recursive: true });
   fs.writeFileSync(csvPath, toCsv(rows));
 
   const md = buildMdReport({

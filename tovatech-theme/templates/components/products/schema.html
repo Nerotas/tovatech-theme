@@ -1,7 +1,15 @@
 <script type="application/ld+json" nonce="{{nonce}}">
+    {{#if product.sku}}
+    {{assignVar 'schemaProductKey' (encodeURI product.sku)}}
+    {{else}}
+    {{assignVar 'schemaProductKey' product.id}}
+    {{/if}}
+    {{assignVar 'schemaProductId' (concat (concat settings.secure_base_url product.url) (concat '#product-' (getVar 'schemaProductKey')))}}
+    {{assignVar 'schemaOfferId' (concat (concat settings.secure_base_url product.url) (concat '#offer-' (getVar 'schemaProductKey')))}}
     {
         "@context": "https://schema.org/",
         "@type": "Product",
+        "@id": "{{getVar 'schemaProductId'}}",
         "name": {{{JSONstringify product.title}}},
         {{#if product.sku}}"sku": "{{product.sku}}",{{/if}}
         {{#if product.mpn}}"mpn": "{{product.mpn}}",{{/if}}
@@ -44,6 +52,7 @@
         ],
         {{/and}}
         "offers": {
+            "@id": "{{getVar 'schemaOfferId'}}",
             {{#if product.price.price_range}}
             "@type": "AggregateOffer",
             "lowPrice": "{{#if product.price.price_range.min.with_tax}}{{product.price.price_range.min.with_tax.value}}{{else}}{{product.price.price_range.min.without_tax.value}}{{/if}}",
@@ -56,6 +65,7 @@
             "itemCondition" : "https://schema.org/{{#if product.condition}}{{product.condition}}{{else}}New{{/if}}Condition",
             "availability" : "https://schema.org/{{#if product.pre_order}}PreOrder{{else if product.out_of_stock}}OutOfStock{{else if product.can_purchase '===' false}}OutOfStock{{else}}InStock{{/if}}",
             "url" : "{{settings.secure_base_url}}{{product.url}}",
+            "itemOffered": { "@id": "{{getVar 'schemaProductId'}}" },
             "priceValidUntil": "{{moment (moment add='31536000000') 'YYYY-MM-DD' }}"
         }
     }

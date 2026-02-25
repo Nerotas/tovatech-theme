@@ -5,7 +5,7 @@ const path = require("path");
 
 const DEFAULTS = {
   csvIn: "../exports/live-vs-local-seo-aeo-comparison-2026-02-24.csv",
-  outMd: "../../FINDABILITY-GATE-2026-02-24.md",
+  outMd: "../../reports/FINDABILITY-GATE-2026-02-24.md",
   localOrigin: "http://localhost:3000",
   timeoutMs: 12000,
   maxInternalLinksToCheck: 500,
@@ -437,6 +437,7 @@ async function main() {
     lines.push("");
   }
 
+  fs.mkdirSync(path.dirname(outPath), { recursive: true });
   fs.writeFileSync(outPath, `${lines.join("\n")}\n`);
   console.log(`Wrote ${outPath}`);
   console.log(`Targets met: ${targetsMet}/${totalTargets}`);
