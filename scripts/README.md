@@ -90,6 +90,68 @@ node scripts/seo/check-pages-seo.js --all --include-body
 node scripts/seo/check-pages-seo.js --fail-on-missing
 ```
 
+### seo/build-redirect-map.js
+
+Builds migration redirect artifacts in prep mode only (no API writes):
+- `exports/url-redirect-map-<date>.csv`
+- `exports/url-retired-410-<date>.csv`
+- `reports/REDIRECT-COVERAGE-<date>.md`
+- `exports/url-redirect-coverage-<date>.json`
+
+Policy implemented:
+- Redirects generated for changed slugs only
+- No forced catch-all redirects
+- No-replacement pages remain in retired 404/410 list
+
+```bash
+node scripts/seo/build-redirect-map.js
+node scripts/seo/build-redirect-map.js --new-origin http://localhost:3000
+node scripts/seo/build-redirect-map.js --min-match-score 0.5
+node scripts/seo/build-redirect-map.js --out-redirect-csv ./exports/url-redirect-map-custom.csv
+```
+
+### seo/validate-redirect-map.js
+
+Validates generated redirect CSV for loops/chains/conflicts and verifies destination 200 responses.
+
+```bash
+node scripts/seo/validate-redirect-map.js
+node scripts/seo/validate-redirect-map.js --new-origin http://localhost:3000
+node scripts/seo/validate-redirect-map.js --skip-destination-check
+node scripts/seo/validate-redirect-map.js --fail-on-error
+```
+
+### seo/generate-launch-gate-report.js
+
+Produces the hard launch gate decision report:
+- `reports/LAUNCH-GATE-<date>.md`
+- `exports/launch-gate-<date>.json`
+
+Checks:
+- redirect coverage
+- redirect loops/chains
+- broken internal links
+- money-page noindex/canonical checks
+- blog slug/WP parity checks
+
+```bash
+node scripts/seo/generate-launch-gate-report.js --local-origin http://localhost:3000 --fail-on-gate
+```
+
+### seo/run-launch-gate.js
+
+Orchestrates the full prep pipeline (still prep-only, no redirect apply):
+- baseline compare/gate commands
+- redirect map build + validation
+- link crawl check
+- launch gate report generation
+
+```bash
+node scripts/seo/run-launch-gate.js
+node scripts/seo/run-launch-gate.js --skip-baseline
+node scripts/seo/run-launch-gate.js --local-origin http://localhost:3000
+```
+
 ### blogs/grade-blog-posts.js
 
 Comprehensive blog grading pipeline for SEO, AEO, schema, and readability.
