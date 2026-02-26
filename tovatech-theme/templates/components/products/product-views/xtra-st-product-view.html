@@ -1,4 +1,4 @@
-{{!-- Xtra ST Line Product View Partial --}}
+{{!-- xtra ST Line Product View Partial --}}
 {{> components/common/breadcrumbs breadcrumbs=breadcrumbs}}
 <div class="productView" {{#if settings.data_tag_enabled}} data-event-type="product" data-entity-id="{{product.id}}" data-name="{{product.title}}" data-product-category="{{#each product.category}}{{#if @last}}{{this}}{{else}}{{this}}, {{/if}}{{/each}}" data-product-brand="{{product.brand.name}}" data-product-price="{{#if product.price.with_tax}}{{product.price.with_tax.value}}{{else}}{{product.price.without_tax.value}}{{/if}}" data-product-variant="single-product-option"{{/if}}>
 {{#each product.reviews.messages}}
@@ -270,13 +270,15 @@
                     <li>Adjustable timer (1-30 min or continuous)</li>
                     <li>Temperature control (30°C to 80°C)</li>
                     <li>Drain with stainless steel ball valve</li>
+                    <li>Basket sold separately</li>
+                    <li>Lift-off lid included, insulated hinged lid sold separately</li>
                     <li>Made in Germany - UL, CSA, ISO9001, ISO13485 certified</li>
                     <li>3-year warranty</li>
                 </ul>
             </div>
 
 
-    <h3 id="models-heading">Xtra ST Models:</h3>
+    <h3 id="models-heading">xtra ST Models:</h3>
     <div class="pline-button-group" role="navigation" aria-labelledby="models-heading">
         <a href="/elma-ultrasonic-cleaner-xtra-st-300h/" aria-label="Navigate to ST300H product page">ST300H</a>
         <a href="/elma-ultrasonic-cleaner-xtra-st-500h/" aria-label="Navigate to ST500H product page">ST500H</a>

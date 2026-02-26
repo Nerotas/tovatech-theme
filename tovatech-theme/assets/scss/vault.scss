@@ -2298,6 +2298,19 @@ body.product .alertBox {
   padding-bottom: 10px;
 }
 
+.line-item-details--quote {
+  padding-top: 2px;
+}
+
+.line-item-details--quote dd.productView-info-value {
+  display: block;
+  width: 100%;
+}
+
+.productView-quoteButton {
+  display: inline-block;
+}
+
 .productView-price {
   font-weight: 700;
   font-size: 22px;

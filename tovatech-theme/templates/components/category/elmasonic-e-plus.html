@@ -1,23 +1,201 @@
 <h2>Elmasonic E Plus: Versatile Benchtop Cleaning</h2>
-<div class="hero">
-  <div class="hero-row" style="align-items:center; justify-content:center; text-align:center;">
-    <div class="col" style="text-align:center;">
-      <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/elmasonic-easyplus-group-front.jpg?t=1765903219" alt="Elmasonic Easy Plus Group" loading="lazy" />
+<style>
+  .eplus-hero {
+    margin: 18px 0 24px;
+    padding: clamp(16px, 2vw, 28px);
+    border: 1px solid #d7e3f5;
+    border-radius: 16px;
+    background: linear-gradient(135deg, #f7fbff 0%, #eef5ff 45%, #f8f9fb 100%);
+    box-shadow: 0 12px 26px rgba(2, 51, 115, 0.08);
+  }
+
+  .eplus-hero-shell {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: stretch;
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .eplus-hero-features {
+    border: 1px solid #dce5f1;
+    border-radius: 14px;
+    background: #ffffff;
+    padding: 18px 20px;
+    box-shadow: 0 6px 14px rgba(2, 51, 115, 0.08);
+  }
+
+  .eplus-hero-features h3 {
+    margin: 0 0 10px;
+    color: #0f376f;
+    font-size: 1.35rem;
+    line-height: 1.25;
+  }
+
+  .eplus-feature-list {
+    margin: 0;
+    padding-left: 1.1rem;
+  }
+
+  .eplus-feature-list li {
+    margin-bottom: 0.45rem;
+  }
+
+  .eplus-hero-right {
+    flex: 1 1 54%;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    min-width: 280px;
+  }
+
+  .eplus-hero-visual {
+    border: 1px solid #dce5f1;
+    border-radius: 14px;
+    background: #ffffff;
+    padding: 14px;
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.85);
+  }
+
+  .eplus-hero-visual img {
+    display: block;
+    width: 100%;
+    max-width: 740px;
+    margin: 0 auto;
+  }
+
+  .eplus-hero-badges {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 12px;
+  }
+
+  .eplus-hero-badges span {
+    display: inline-block;
+    padding: 6px 10px;
+    border-radius: 999px;
+    border: 1px solid #cad9ef;
+    background: #ecf2fb;
+    color: #173f73;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.2;
+  }
+
+  .eplus-hero-copy {
+    flex: 1 1 42%;
+    min-width: 280px;
+    border: 1px solid #dce5f1;
+    border-radius: 14px;
+    background: #ffffff;
+    padding: 18px 20px;
+    box-shadow: 0 6px 14px rgba(2, 51, 115, 0.08);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 12px;
+  }
+
+  .eplus-copy-media {
+    border: 1px solid #dce5f1;
+    border-radius: 10px;
+    padding: 8px;
+    background: #f8fbff;
+  }
+
+  .eplus-copy-media img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+  }
+
+  .eplus-kicker {
+    margin: 0 0 6px;
+    color: #2a5b97;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  .eplus-question {
+    margin: 0;
+    color: #0f376f;
+    font-size: 1rem;
+    line-height: 1.4;
+  }
+
+  .eplus-hero-summary {
+    margin: 0;
+    color: #334155;
+    line-height: 1.62;
+  }
+
+  .eplus-section {
+    margin: 0 0 22px;
+    padding: 16px 18px;
+    border: 1px solid #dce5f1;
+    border-radius: 14px;
+    background: linear-gradient(145deg, #dce9fb 0%, #edf4ff 42%, #ffffff 100%);
+    box-shadow: 0 12px 26px rgba(2, 51, 115, 0.12);
+  }
+  @media (max-width: 880px) {
+    .eplus-hero-features h3 {
+      font-size: 1.2rem;
+    }
+  }
+</style>
+
+<div class="hero eplus-hero">
+  <div class="eplus-hero-shell">
+    <div class="eplus-hero-right">
+      <div class="eplus-hero-visual">
+        {{#if category.image}}
+          {{> components/common/responsive-img
+              image=category.image
+              class="eplus-hero-image"
+              fallback_size=theme_settings.zoom_size
+              lazyload=theme_settings.lazyload_mode
+          }}
+        {{else}}
+          <img
+            src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/elmasonic-easyplus-group-front.jpg?t=1765903219"
+            alt="Elmasonic Easy Plus Group"
+            loading="lazy"
+          />
+        {{/if}}
+        <div class="eplus-hero-badges" aria-label="Elmasonic E Plus highlights">
+          <span>9 tank sizes</span>
+          <span>37 kHz operation</span>
+          <span>Made in Germany</span>
+          <span>2-year warranty</span>
+        </div>
+      </div>
+      <div class="eplus-hero-features">
+        <h3>Key Features &amp; Benefits</h3>
+        <ul class="eplus-feature-list">
+<li>Easy to operate</li>
+<li>Rapid, thorough cleaning and mixing</li>
+<li>Powerful Dynamic mode removes stubborn contaminants</li>
+<li>Quiet, gentle, energy-saving in Eco mode</li>
+<li>Tanks up to 7.5 gallon capacity</li>
+<li>Made in Germany</li>
+        </ul>
+      </div>
     </div>
-    <div class="col" style="text-align:center;">
-      <p><strong>Key Features</strong></p>
-      <ul style="text-align:left; display:inline-block; margin:0 auto; padding-left:1.2rem;">
-        <li>Dynamic mode combines sweep + pulse for uniform, powerful cleaning</li>
-        <li>Power tracking maintains output across light or heavy loads</li>
-        <li>Timer from 1–30 minutes or continuous; gentle Eco mode</li>
-        <li>Heat range 30°C–80°C (EP10/20/30 models are unheated)</li>
-        <li>Rear drain on EP60H and larger models for easy emptying</li>
-      </ul>
-    </div>
-  </div>
-  <div class="hero-row" style="justify-content:center; text-align:center;">
-    <div class="col" style="max-width:900px; margin:0 auto;">
-      <p>Choose the easily operated Elmasonic E Plus for fast and thorough cleaning of a wide range of parts and instruments. Dynamic mode combines sweep frequency for uniform cleaning action with burst of power to remove stubborn contaminants, quickly degas fresh cleaning solutions, or prepare lab samples. Eco mode offers quiet gentle cleaning at reduced power. This economical product line is manufactured in Germany to the highest quality standards and is backed by a 2-year warranty from your purchase date.</p>
+    <div class="eplus-hero-copy">
+      <div class="eplus-copy-media">
+        <a href="/elma-ultrasonic-cleaner-ep300h/" aria-label="View Elma EP300H Ultrasonic Cleaner">
+          <img class="eplus-copy-product-image" src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/elmasonic-easy-300h-ultrasound.jpg?t=1771429408" alt="Elma EP300H Ultrasonic Cleaner" loading="lazy" />
+        </a>
+      </div>
+      <p class="eplus-kicker">Elmasonic E Plus</p>
+      <h3 class="eplus-question">What is Elmasonic E Plus?</h3>
+      <p class="eplus-hero-summary">Choose the easily operated Elmasonic E Plus for fast and thorough cleaning of a wide range of parts and instruments. Dynamic mode combines sweep frequency for uniform cleaning action with burst of power to remove stubborn contaminants, quickly degas fresh cleaning solutions, or prepare lab samples. Eco mode offers quiet gentle cleaning at reduced power. This economical product line is manufactured in Germany to the highest quality standards and is backed by a 2-year warranty from your purchase date.</p>
     </div>
   </div>
 </div>
@@ -25,6 +203,7 @@
     <h3 id="product-line-description">
       Product Line Description
     </h3>
+<div class="eplus-section">
     <div>
       <div class="info-box-container">
         <div class="info-box">
@@ -43,7 +222,7 @@
         </div>
         <div class="info-box">
           <span class="material-icons" aria-hidden="true">timer</span>
-          <h3>Digital Timer</h3>
+          <h3>Timer</h3>
           <p>
             Select the cleaning time from 1-30 minutes. Or set the unit for continuous operation. In this mode you can stop the cleaning manually.
           </p>
@@ -71,41 +250,163 @@
         </div>
       </div>
     </div>
-
-
-<h3 id="elmasonic-e-plus-models">Elmasonic E Plus Models</h3>
-<div class="table-container">
-  <table>
-    <thead>
-      <tr><th>Model</th><th>Tank Volume (gal)</th><th>Internal Dimensions (L x W x H in.)</th></tr>
-    </thead>
-    <tbody>
-      <tr><td><a href="/elma-ep20-ultrasonic-cleaner/">EP20</a></td><td>0.5</td><td>5.9 x 5.4 x 3.9</td></tr>
-      <tr><td><a href="/elma-ultrasonic-cleaner-ep20h/">EP20H</a></td><td>0.5</td><td>5.9 x 5.4 x 3.9</td></tr>
-      <tr><td><a href="/elma-ep30-ultrasonic-cleaner/">EP30</a></td><td>0.75</td><td>9.4 x 5.4 x 3.9</td></tr>
-      <tr><td><a href="/elma-ultrasonic-cleaner-ep30h/">EP30H</a></td><td>0.75</td><td>9.4 x 5.4 x 3.9</td></tr>
-      <tr><td><a href="/elma-ultrasonic-cleaner-ep40h/">EP40H</a></td><td>1.0</td><td>9.4 x 5.4 x 5.9</td></tr>
-      <tr><td><a href="/elma-ultrasonic-cleaner-ep60h/">EP60H</a></td><td>1.5</td><td>11.8 x 5.9 x 5.9</td></tr>
-      <tr><td><a href="/elma-ultrasonic-cleaner-ep100h/">EP100H</a></td><td>2.5</td><td>11.8 x 9.4 x 5.9</td></tr>
-      <tr><td><a href="/elma-ultrasonic-cleaner-ep120h/">EP120H</a></td><td>3.5</td><td>11.8 x 9.4 x 7.9</td></tr>
-      <tr><td><a href="/elma-ultrasonic-cleaner-ep180h/">EP180H</a></td><td>5.0</td><td>12.9 x 11.8 x 7.9</td></tr>
-      <tr><td><a href="/elma-ultrasonic-cleaner-ep300h/">EP300H</a></td><td>7.5</td><td>19.9 x 11.8 x 7.9</td></tr>
-    </tbody>
-  </table>
 </div>
 
-<h3 id="downloads">Downloads & Resources</h3>
-<div class="info-box-container">
-  <div class="info-box">
-    <span class="material-icons" aria-hidden="true">menu_book</span>
-    <h3>User Manual</h3>
-    <p>Operating instructions, maintenance guidance, and troubleshooting.</p>
-    <a class="fl-button" href="https://store-ladgb845w3.mybigcommerce.com/content/EPlus/specifications_elmasonic_e_plus_easy.pdf" target="_blank" rel="noopener"><p class="fl-button-text">Download Manual</p></a>
-  </div>
-  <div class="info-box">
-    <span class="material-icons" aria-hidden="true">description</span>
-    <h3>Product Brochure</h3>
-    <p>Overview of features, benefits, and application examples.</p>
-    <a class="fl-button" href="https://store-ladgb845w3.mybigcommerce.com/content/EPlus/ElmasonicEPlusBrochure.pdf" target="_blank" rel="noopener"><p class="fl-button-text">Download Brochure</p></a>
+  <h3 id="elmasonic-e-plus-models">Elmasonic E Plus Models</h3>
+<div class="eplus-section">
+  <div class="table-container">
+    <table>
+      <thead>
+        <tr><th>Model</th><th>Tank Volume (gal)</th><th>Internal Dimensions (L x W x H in.)</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><a href="/elma-ultrasonic-cleaner-ep10/">EP10</a></td><td>0.25</td><td>7.5 x 3.3 x 2.4</td></tr>
+        <tr><td><a href="/elma-ultrasonic-cleaner-ep10h/">EP10H</a></td><td>0.25</td><td>7.5 x 3.3 x 2.4</td></tr>
+        <tr><td><a href="/elma-ep20-ultrasonic-cleaner/">EP20</a></td><td>0.5</td><td>5.9 x 5.4 x 3.9</td></tr>
+        <tr><td><a href="/elma-ultrasonic-cleaner-ep20h/">EP20H</a></td><td>0.5</td><td>5.9 x 5.4 x 3.9</td></tr>
+        <tr><td><a href="/elma-ep30-ultrasonic-cleaner/">EP30</a></td><td>0.75</td><td>9.4 x 5.4 x 3.9</td></tr>
+        <tr><td><a href="/elma-ultrasonic-cleaner-ep30h/">EP30H</a></td><td>0.75</td><td>9.4 x 5.4 x 3.9</td></tr>
+        <tr><td><a href="/elma-ultrasonic-cleaner-ep40h/">EP40H</a></td><td>1.0</td><td>9.4 x 5.4 x 5.9</td></tr>
+        <tr><td><a href="/elma-ultrasonic-cleaner-ep60h/">EP60H</a></td><td>1.5</td><td>11.8 x 5.9 x 5.9</td></tr>
+        <tr><td><a href="/elma-ultrasonic-cleaner-ep100h/">EP100H</a></td><td>2.5</td><td>11.8 x 9.4 x 5.9</td></tr>
+        <tr><td><a href="/elma-ultrasonic-cleaner-ep120h/">EP120H</a></td><td>3.5</td><td>11.8 x 9.4 x 7.9</td></tr>
+        <tr><td><a href="/elma-ultrasonic-cleaner-ep180h/">EP180H</a></td><td>5.0</td><td>12.9 x 11.8 x 7.9</td></tr>
+        <tr><td><a href="/elma-ultrasonic-cleaner-ep300h/">EP300H</a></td><td>7.5</td><td>19.9 x 11.8 x 7.9</td></tr>
+      </tbody>
+    </table>
+</div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProductGroup",
+  "@id": "{{settings.secure_base_url}}/ultrasonic-cleaners/benchtop/elmasonic-e-plus/#productgroup",
+  "name": "Elmasonic E Plus",
+  "url": "{{settings.secure_base_url}}/ultrasonic-cleaners/benchtop/elmasonic-e-plus/",
+  "brand": { "@type": "Brand", "name": "Elma" },
+  "description": "Elmasonic E Plus benchtop ultrasonic cleaner line with 37 kHz cleaning, Dynamic and Eco modes, and multiple tank sizes.",
+  "offers": {
+    "@type": "Offer",
+    "url": "{{settings.secure_base_url}}/ultrasonic-cleaners/benchtop/elmasonic-e-plus/",
+    "priceCurrency": "USD",
+    "seller": { "@type": "Organization", "name": "Tovatech" }
+  },
+  "hasVariant": [
+    {
+      "@type": "Product",
+      "@id": "{{settings.secure_base_url}}/elma-ultrasonic-cleaner-ep10/#product",
+      "name": "Elmasonic E Plus EP10",
+      "sku": "EP10",
+      "url": "{{settings.secure_base_url}}/elma-ultrasonic-cleaner-ep10/",
+      "offers": { "@type": "Offer", "url": "{{settings.secure_base_url}}/elma-ultrasonic-cleaner-ep10/", "priceCurrency": "USD", "seller": { "@type": "Organization", "name": "Tovatech" } }
+    },
+    {
+      "@type": "Product",
+      "@id": "{{settings.secure_base_url}}/elma-ultrasonic-cleaner-ep10h/#product",
+      "name": "Elmasonic E Plus EP10H",
+      "sku": "EP10H",
+      "url": "{{settings.secure_base_url}}/elma-ultrasonic-cleaner-ep10h/",
+      "offers": { "@type": "Offer", "url": "{{settings.secure_base_url}}/elma-ultrasonic-cleaner-ep10h/", "priceCurrency": "USD", "seller": { "@type": "Organization", "name": "Tovatech" } }
+    },
+    {
+      "@type": "Product",
+      "@id": "{{settings.secure_base_url}}/elma-ep20-ultrasonic-cleaner/#product",
+      "name": "Elmasonic E Plus EP20",
+      "sku": "EP20",
+      "url": "{{settings.secure_base_url}}/elma-ep20-ultrasonic-cleaner/",
+      "offers": { "@type": "Offer", "url": "{{settings.secure_base_url}}/elma-ep20-ultrasonic-cleaner/", "priceCurrency": "USD", "seller": { "@type": "Organization", "name": "Tovatech" } }
+    },
+    {
+      "@type": "Product",
+      "@id": "{{settings.secure_base_url}}/elma-ultrasonic-cleaner-ep20h/#product",
+      "name": "Elmasonic E Plus EP20H",
+      "sku": "EP20H",
+      "url": "{{settings.secure_base_url}}/elma-ultrasonic-cleaner-ep20h/",
+      "offers": { "@type": "Offer", "url": "{{settings.secure_base_url}}/elma-ultrasonic-cleaner-ep20h/", "priceCurrency": "USD", "seller": { "@type": "Organization", "name": "Tovatech" } }
+    },
+    {
+      "@type": "Product",
+      "@id": "{{settings.secure_base_url}}/elma-ep30-ultrasonic-cleaner/#product",
+      "name": "Elmasonic E Plus EP30",
+      "sku": "EP30",
+      "url": "{{settings.secure_base_url}}/elma-ep30-ultrasonic-cleaner/",
+      "offers": { "@type": "Offer", "url": "{{settings.secure_base_url}}/elma-ep30-ultrasonic-cleaner/", "priceCurrency": "USD", "seller": { "@type": "Organization", "name": "Tovatech" } }
+    },
+    {
+      "@type": "Product",
+      "@id": "{{settings.secure_base_url}}/elma-ultrasonic-cleaner-ep30h/#product",
+      "name": "Elmasonic E Plus EP30H",
+      "sku": "EP30H",
+      "url": "{{settings.secure_base_url}}/elma-ultrasonic-cleaner-ep30h/",
+      "offers": { "@type": "Offer", "url": "{{settings.secure_base_url}}/elma-ultrasonic-cleaner-ep30h/", "priceCurrency": "USD", "seller": { "@type": "Organization", "name": "Tovatech" } }
+    },
+    {
+      "@type": "Product",
+      "@id": "{{settings.secure_base_url}}/elma-ultrasonic-cleaner-ep40h/#product",
+      "name": "Elmasonic E Plus EP40H",
+      "sku": "EP40H",
+      "url": "{{settings.secure_base_url}}/elma-ultrasonic-cleaner-ep40h/",
+      "offers": { "@type": "Offer", "url": "{{settings.secure_base_url}}/elma-ultrasonic-cleaner-ep40h/", "priceCurrency": "USD", "seller": { "@type": "Organization", "name": "Tovatech" } }
+    },
+    {
+      "@type": "Product",
+      "@id": "{{settings.secure_base_url}}/elma-ultrasonic-cleaner-ep60h/#product",
+      "name": "Elmasonic E Plus EP60H",
+      "sku": "EP60H",
+      "url": "{{settings.secure_base_url}}/elma-ultrasonic-cleaner-ep60h/",
+      "offers": { "@type": "Offer", "url": "{{settings.secure_base_url}}/elma-ultrasonic-cleaner-ep60h/", "priceCurrency": "USD", "seller": { "@type": "Organization", "name": "Tovatech" } }
+    },
+    {
+      "@type": "Product",
+      "@id": "{{settings.secure_base_url}}/elma-ultrasonic-cleaner-ep100h/#product",
+      "name": "Elmasonic E Plus EP100H",
+      "sku": "EP100H",
+      "url": "{{settings.secure_base_url}}/elma-ultrasonic-cleaner-ep100h/",
+      "offers": { "@type": "Offer", "url": "{{settings.secure_base_url}}/elma-ultrasonic-cleaner-ep100h/", "priceCurrency": "USD", "seller": { "@type": "Organization", "name": "Tovatech" } }
+    },
+    {
+      "@type": "Product",
+      "@id": "{{settings.secure_base_url}}/elma-ultrasonic-cleaner-ep120h/#product",
+      "name": "Elmasonic E Plus EP120H",
+      "sku": "EP120H",
+      "url": "{{settings.secure_base_url}}/elma-ultrasonic-cleaner-ep120h/",
+      "offers": { "@type": "Offer", "url": "{{settings.secure_base_url}}/elma-ultrasonic-cleaner-ep120h/", "priceCurrency": "USD", "seller": { "@type": "Organization", "name": "Tovatech" } }
+    },
+    {
+      "@type": "Product",
+      "@id": "{{settings.secure_base_url}}/elma-ultrasonic-cleaner-ep180h/#product",
+      "name": "Elmasonic E Plus EP180H",
+      "sku": "EP180H",
+      "url": "{{settings.secure_base_url}}/elma-ultrasonic-cleaner-ep180h/",
+      "offers": { "@type": "Offer", "url": "{{settings.secure_base_url}}/elma-ultrasonic-cleaner-ep180h/", "priceCurrency": "USD", "seller": { "@type": "Organization", "name": "Tovatech" } }
+    },
+    {
+      "@type": "Product",
+      "@id": "{{settings.secure_base_url}}/elma-ultrasonic-cleaner-ep300h/#product",
+      "name": "Elmasonic E Plus EP300H",
+      "sku": "EP300H",
+      "url": "{{settings.secure_base_url}}/elma-ultrasonic-cleaner-ep300h/",
+      "offers": { "@type": "Offer", "url": "{{settings.secure_base_url}}/elma-ultrasonic-cleaner-ep300h/", "priceCurrency": "USD", "seller": { "@type": "Organization", "name": "Tovatech" } }
+    }
+  ]
+}
+</script>
+
+  <h3 id="downloads">Downloads & Resources</h3>
+<div class="eplus-section">
+  <div class="info-box-container">
+    <div class="info-box">
+      <span class="material-icons" aria-hidden="true">menu_book</span>
+      <h3>User Manual</h3>
+      <p>Operating instructions, maintenance guidance, and troubleshooting.</p>
+      <a class="fl-button" href="https://store-ladgb845w3.mybigcommerce.com/content/EPlus/specifications_elmasonic_e_plus_easy.pdf" target="_blank" rel="noopener"><p class="fl-button-text">Download Manual</p></a>
+    </div>
+    <div class="info-box">
+      <span class="material-icons" aria-hidden="true">description</span>
+      <h3>Product Brochure</h3>
+      <p>Overview of features, benefits, and application examples.</p>
+      <a class="fl-button" href="https://store-ladgb845w3.mybigcommerce.com/content/EPlus/ElmasonicEPlusBrochure.pdf" target="_blank" rel="noopener"><p class="fl-button-text">Download Brochure</p></a>
+    </div>
   </div>
 </div>

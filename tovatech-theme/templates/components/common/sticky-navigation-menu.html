@@ -51,9 +51,9 @@
             {{#each pages}}
                  <li class="navPages-item navPages-item-page pages">
                      {{#contains url '/blog'}}
-                     <a class="navPages-action{{#if name '==' ../page.title}} activePage{{/if}}" href="/blog/tag/tovatech">{{name}}</a>
+                     <a class="navPages-action{{#if name '==' ../page.title}} activePage{{/if}}" href="/blog/">{{name}}</a>
                      {{else}}
-                     <a class="navPages-action{{#if name '==' ../page.title}} activePage{{/if}}" href="{{url}}">{{name}}</a>
+                     <a class="navPages-action{{#if name '==' ../page.title}} activePage{{/if}}" href="{{#contains url '/pages.php'}}/{{else}}{{url}}{{/contains}}">{{name}}</a>
                      {{/contains}}
                  </li>
              {{/each}}

@@ -1,0 +1,77 @@
+{{!--
+  Fallback social tags for environments where head.meta_tags omits Open Graph/Twitter tags.
+  Keep these deterministic across local, STG, and production.
+--}}
+{{assignVar "socialTitle" head.title}}
+{{assignVar "socialDescription" "Ultrasonic cleaners and lab equipment from Tovatech."}}
+{{assignVar "socialUrl" urls.home}}
+
+{{#if product.url}}
+    {{assignVar "socialUrl" product.url}}
+{{else if category.url}}
+    {{assignVar "socialUrl" category.url}}
+{{else if post.url}}
+    {{assignVar "socialUrl" post.url}}
+{{else if page_type '===' 'blog'}}
+    {{#if blog.url}}
+        {{assignVar "socialUrl" blog.url}}
+    {{/if}}
+{{else if brand.url}}
+    {{assignVar "socialUrl" brand.url}}
+{{else if page.url}}
+    {{assignVar "socialUrl" page.url}}
+{{else if urls.current}}
+    {{assignVar "socialUrl" urls.current}}
+{{/if}}
+
+{{#if blog.meta_description}}
+    {{assignVar "socialDescription" (sanitize blog.meta_description)}}
+{{else if product.meta_description}}
+    {{assignVar "socialDescription" (sanitize product.meta_description)}}
+{{else if category.description}}
+    {{assignVar "socialDescription" (sanitize category.description)}}
+{{else if post.summary}}
+    {{assignVar "socialDescription" (sanitize post.summary)}}
+{{else if blog.description}}
+    {{assignVar "socialDescription" (sanitize blog.description)}}
+{{else if page.meta_description}}
+    {{assignVar "socialDescription" (sanitize page.meta_description)}}
+{{/if}}
+
+{{#if page_type '!==' 'product'}}
+    <meta property="og:locale" content="en_US">
+    {{#if page_type '===' 'blog_post'}}
+        <meta property="og:type" content="article">
+    {{else}}
+        <meta property="og:type" content="website">
+    {{/if}}
+    <meta property="og:title" content="{{getVar 'socialTitle'}}">
+    <meta property="og:description" content="{{getVar 'socialDescription'}}">
+    <meta property="og:site_name" content="{{settings.store_name}}">
+    {{#if settings.secure_base_url}}
+        <meta property="og:url" content="{{settings.secure_base_url}}{{getVar 'socialUrl'}}">
+    {{else}}
+        <meta property="og:url" content="{{getVar 'socialUrl'}}">
+    {{/if}}
+
+    {{#if category.image}}
+        <meta property="og:image" content="{{getImage category.image 'zoom_size'}}">
+    {{else if post.thumbnail}}
+        <meta property="og:image" content="{{getImage post.thumbnail 'blog_size'}}">
+    {{else if settings.store_logo.image}}
+        <meta property="og:image" content="{{getImage settings.store_logo.image 'logo_size'}}">
+    {{/if}}
+{{/if}}
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{getVar 'socialTitle'}}">
+<meta name="twitter:description" content="{{getVar 'socialDescription'}}">
+{{#if product.main_image}}
+    <meta name="twitter:image" content="{{getImage product.main_image 'zoom_size' (cdn theme_settings.default_image_product)}}">
+{{else if category.image}}
+    <meta name="twitter:image" content="{{getImage category.image 'zoom_size'}}">
+{{else if post.thumbnail}}
+    <meta name="twitter:image" content="{{getImage post.thumbnail 'blog_size'}}">
+{{else if settings.store_logo.image}}
+    <meta name="twitter:image" content="{{getImage settings.store_logo.image 'logo_size'}}">
+{{/if}}

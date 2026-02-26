@@ -1,21 +1,196 @@
-<h2>Elmasonic Xtra ST: Dual-Frequency Industrial Tanks</h2>
-<div class="hero">
-  <div class="hero-row" style="align-items:center; justify-content:center; text-align:center;">
-    <div class="col" style="text-align:center;">
-      <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/header-elma-xtra-st-v3.jpg?t=1765903696" alt="Elmasonic ST line" loading="lazy" />
+<h2>Elmasonic xtra ST: Dual-Frequency Industrial Tanks</h2>
+<style>
+  .xtrast-hero {
+    margin: 18px 0 24px;
+    padding: clamp(16px, 2vw, 28px);
+    border: 1px solid #d7e3f5;
+    border-radius: 16px;
+    background: linear-gradient(135deg, #f7fbff 0%, #eef5ff 45%, #f8f9fb 100%);
+    box-shadow: 0 12px 26px rgba(2, 51, 115, 0.08);
+  }
+
+  .xtrast-hero-shell {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: stretch;
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .xtrast-hero-features {
+    border: 1px solid #dce5f1;
+    border-radius: 14px;
+    background: #ffffff;
+    padding: 18px 20px;
+    box-shadow: 0 6px 14px rgba(2, 51, 115, 0.08);
+  }
+
+  .xtrast-hero-features h3 {
+    margin: 0 0 10px;
+    color: #0f376f;
+    font-size: 1.35rem;
+    line-height: 1.25;
+  }
+
+  .xtrast-feature-list {
+    margin: 0;
+    padding-left: 1.1rem;
+  }
+
+  .xtrast-feature-list li {
+    margin-bottom: 0.45rem;
+  }
+
+  .xtrast-hero-right {
+    flex: 1 1 54%;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    min-width: 280px;
+  }
+
+  .xtrast-hero-visual {
+    border: 1px solid #dce5f1;
+    border-radius: 14px;
+    background: #ffffff;
+    padding: 14px;
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.85);
+  }
+
+  .xtrast-hero-visual img {
+    display: block;
+    width: 100%;
+    max-width: 740px;
+    margin: 0 auto;
+  }
+
+  .xtrast-hero-badges {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 12px;
+  }
+
+  .xtrast-hero-badges span {
+    display: inline-block;
+    padding: 6px 10px;
+    border-radius: 999px;
+    border: 1px solid #cad9ef;
+    background: #ecf2fb;
+    color: #173f73;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.2;
+  }
+
+  .xtrast-hero-copy {
+    flex: 1 1 42%;
+    min-width: 280px;
+    border: 1px solid #dce5f1;
+    border-radius: 14px;
+    background: #ffffff;
+    padding: 18px 20px;
+    box-shadow: 0 6px 14px rgba(2, 51, 115, 0.08);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 12px;
+  }
+
+  .xtrast-copy-media {
+    border: 1px solid #dce5f1;
+    border-radius: 10px;
+    padding: 8px;
+    background: #f8fbff;
+  }
+
+  .xtrast-copy-media img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+  }
+
+  .xtrast-kicker {
+    margin: 0 0 6px;
+    color: #2a5b97;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  .xtrast-question {
+    margin: 0;
+    color: #0f376f;
+    font-size: 1rem;
+    line-height: 1.4;
+  }
+
+  .xtrast-summary {
+    margin: 0;
+    color: #334155;
+    line-height: 1.62;
+  }
+
+  .xtrast-section {
+    margin: 0 0 22px;
+    padding: 16px 18px;
+    border: 1px solid #dce5f1;
+    border-radius: 14px;
+    background: linear-gradient(145deg, #dce9fb 0%, #edf4ff 42%, #ffffff 100%);
+    box-shadow: 0 12px 26px rgba(2, 51, 115, 0.12);
+  }
+  @media (max-width: 880px) {
+    .xtrast-hero-features h3 {
+      font-size: 1.2rem;
+    }
+  }
+</style>
+
+<div class="hero xtrast-hero">
+  <div class="xtrast-hero-shell">
+    <div class="xtrast-hero-right">
+      <div class="xtrast-hero-visual">
+        {{#if category.image}}
+          {{> components/common/responsive-img
+              image=category.image
+              class="xtrast-hero-image"
+              fallback_size=theme_settings.zoom_size
+              lazyload=theme_settings.lazyload_mode
+          }}
+        {{else}}
+          <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/header-elma-xtra-st-v3.jpg?t=1765903696" alt="Elmasonic ST line" loading="lazy" />
+        {{/if}}
+        <div class="xtrast-hero-badges" aria-label="Elmasonic xtra ST highlights">
+          <span>Dual frequency 25/45 kHz</span>
+          <span>Sweep + Pulse + Dynamic</span>
+          <span>Wheel-mounted mobility</span>
+          <span>12-hour safety shutoff</span>
+        </div>
+      </div>
+      <div class="xtrast-hero-features">
+        <h3>Key Features &amp; Benefits</h3>
+        <ul class="xtrast-feature-list">
+          <li>Dual frequency 25 / 45 kHz for coarse and fine cleaning</li>
+          <li>Sweep, Pulse, and Dynamic modes for consistent, intensive results</li>
+          <li>Timer 1–30 minutes or continuous; heat 30°C–80°C with auto start</li>
+          <li>Industrial-grade stainless construction, wheel-mounted for mobility</li>
+          <li>Safety shutoff at 90°C or 12 hours continuous operation</li>
+        </ul>
+      </div>
     </div>
-    <div class="col" style="text-align:center;">
-      <p><strong>Key Features</strong></p>
-      <ul>
-        <li>Dual frequency 25 / 45 kHz for coarse and fine cleaning</li>
-        <li>Sweep, Pulse, and Dynamic modes for consistent, intensive results</li>
-        <li>Timer 1–30 minutes or continuous; heat 30°C–80°C with auto start</li>
-        <li>Industrial-grade stainless construction, wheel-mounted for mobility</li>
-        <li>Safety shutoff at 90°C or 12 hours continuous operation</li>
-      </ul>
-    </div>
-    <div class="col" style="text-align:center;">
-      <p>The Xtra ST line brings production-ready performance with dual-frequency flexibility for everything from tough polishing pastes to fine-detail cleaning. Designed for continuous use with fast serviceability.</p>
+    <div class="xtrast-hero-copy">
+      <div class="xtrast-copy-media">
+        <a href="/elma-ultrasonic-cleaner-xtra-st-2500h/" aria-label="View Elma xtra ST 2500H Ultrasonic Cleaner">
+          <img class="xtrast-copy-product-image" src="https://cdn11.bigcommerce.com/s-ladgb845w3/products/237/images/766/Xtra-ST-2500H-Oblique-Lid__23982__49562.1730653295.386.513.jpg?c=1" alt="Elma xtra ST 2500H Ultrasonic Cleaner" loading="lazy" />
+        </a>
+      </div>
+      <p class="xtrast-kicker">Elmasonic xtra ST</p>
+      <h3 class="xtrast-question">What is Elmasonic xtra ST?</h3>
+      <p class="xtrast-summary">The xtra ST line brings production-ready performance with dual-frequency flexibility for everything from tough polishing pastes to fine-detail cleaning. Designed for continuous use with fast serviceability.</p>
     </div>
   </div>
 </div>
@@ -23,6 +198,7 @@
 <h3 id="product-line-description">
   Product Line Description
 </h3>
+<div class="xtrast-section">
 <div>
   <div class="info-box-container">
     <div class="info-box">
@@ -72,37 +248,42 @@
     </div>
   </div>
 </div>
-
-<h3 id="elmasonic-xtra-st-models">Elmasonic Xtra ST Models</h3>
-<div class="table-container">
-  <table>
-    <thead>
-      <tr><th>Model</th><th>Tank Volume (gal)</th><th>Internal Dimensions (L x W x H in.)</th></tr>
-    </thead>
-    <tbody>
-      <tr><td><a href="/elma-ultrasonic-cleaner-xtra-st-300h/">ST300H</a></td><td>7.9</td><td>11.8 x 11.8 x 11.8</td></tr>
-      <tr><td><a href="/elma-ultrasonic-cleaner-xtra-st-500h/">ST500H</a></td><td>13.2</td><td>11.8 x 11.8 x 19.7</td></tr>
-      <tr><td><a href="/elma-ultrasonic-cleaner-xtra-st-600h/">ST600H</a></td><td>15.3</td><td>19.7 x 13 x 13.8</td></tr>
-      <tr><td><a href="/elma-ultrasonic-cleaner-xtra-st-800h/">ST800H</a></td><td>21.9</td><td>19.7 x 13 x 19.7</td></tr>
-      <tr><td><a href="/elma-ultrasonic-cleaner-xtra-st-1400h/">ST1400H</a></td><td>33.3</td><td>23.6 x 23.6 x 13.8</td></tr>
-      <tr><td><a href="/elma-ultrasonic-cleaner-xtra-st-1600h/">ST1600H</a></td><td>42.8</td><td>23.6 x 23.6 x 17.7</td></tr>
-      <tr><td><a href="/elma-ultrasonic-cleaner-xtra-st-2500h/">ST2500H</a></td><td>67.4</td><td>29.5 x 25.6 x 20.5</td></tr>
-    </tbody>
-  </table>
 </div>
 
-<h3 id="downloads">Downloads & Resources</h3>
-<div class="info-box-container">
-  <div class="info-box">
-    <span class="material-icons" aria-hidden="true">menu_book</span>
-    <h3>User Manual</h3>
-    <p>Operating instructions, maintenance guidance, and troubleshooting.</p>
-    <a class="fl-button" href="https://store-ladgb845w3.mybigcommerce.com/content/x_trast/Manual_Elmasonic_xtra_ST.pdf" target="_blank" rel="noopener"><p class="fl-button-text">Download Manual</p></a>
+  <h3 id="elmasonic-xtra-st-models">Elmasonic xtra ST Models</h3>
+<div class="xtrast-section">
+  <div class="table-container">
+    <table>
+      <thead>
+        <tr><th>Model</th><th>Tank Volume (gal)</th><th>Internal Dimensions (L x W x H in.)</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><a href="/elma-ultrasonic-cleaner-xtra-st-300h/">ST300H</a></td><td>7.9</td><td>11.8 x 11.8 x 11.8</td></tr>
+        <tr><td><a href="/elma-ultrasonic-cleaner-xtra-st-500h/">ST500H</a></td><td>13.2</td><td>11.8 x 11.8 x 19.7</td></tr>
+        <tr><td><a href="/elma-ultrasonic-cleaner-xtra-st-600h/">ST600H</a></td><td>15.3</td><td>19.7 x 13.0 x 13.8</td></tr>
+        <tr><td><a href="/elma-ultrasonic-cleaner-xtra-st-800h/">ST800H</a></td><td>21.9</td><td>19.7 x 13.0 x 19.7</td></tr>
+        <tr><td><a href="/elma-ultrasonic-cleaner-xtra-st-1400h/">ST1400H</a></td><td>33.3</td><td>23.6 x 23.6 x 13.8</td></tr>
+        <tr><td><a href="/elma-ultrasonic-cleaner-xtra-st-1600h/">ST1600H</a></td><td>42.8</td><td>23.6 x 23.6 x 17.7</td></tr>
+        <tr><td><a href="/elma-ultrasonic-cleaner-xtra-st-2500h/">ST2500H</a></td><td>67.4</td><td>29.5 x 25.6 x 20.5</td></tr>
+      </tbody>
+    </table>
   </div>
-  <div class="info-box">
-    <span class="material-icons" aria-hidden="true">description</span>
-    <h3>Product Brochure</h3>
-    <p>Overview of features, benefits, and accessories for the Xtra ST line.</p>
-    <a class="fl-button" href="https://store-ladgb845w3.mybigcommerce.com/content/x_trast/brochure_elmasonic_xtra_st_with_peripherals_2024.pdf" target="_blank" rel="noopener"><p class="fl-button-text">Download Brochure</p></a>
+</div>
+
+  <h3 id="downloads">Downloads & Resources</h3>
+<div class="xtrast-section">
+  <div class="info-box-container">
+    <div class="info-box">
+      <span class="material-icons" aria-hidden="true">menu_book</span>
+      <h3>User Manual</h3>
+      <p>Operating instructions, maintenance guidance, and troubleshooting.</p>
+      <a class="fl-button" href="https://store-ladgb845w3.mybigcommerce.com/content/x_trast/Manual_Elmasonic_xtra_ST.pdf" target="_blank" rel="noopener"><p class="fl-button-text">Download Manual</p></a>
+    </div>
+    <div class="info-box">
+      <span class="material-icons" aria-hidden="true">description</span>
+      <h3>Product Brochure</h3>
+      <p>Overview of features, benefits, and accessories for the xtra ST line.</p>
+      <a class="fl-button" href="https://store-ladgb845w3.mybigcommerce.com/content/x_trast/brochure_elmasonic_xtra_st_with_peripherals_2024.pdf" target="_blank" rel="noopener"><p class="fl-button-text">Download Brochure</p></a>
+    </div>
   </div>
 </div>

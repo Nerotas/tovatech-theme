@@ -1,0 +1,3267 @@
+{
+  "generatedAt": "2026-02-23T22:22:52.130Z",
+  "source": "exports/products-2026-02-23.json",
+  "curatedSolutionFamilies": [
+    "Elma Lab Clean N10",
+    "Elma tec clean A4",
+    "Elma tec clean S1",
+    "Tovatech NTB-100"
+  ],
+  "cleaners": [
+    {
+      "id": 383,
+      "name": "Elma  P30SE Digital Ultrasonic Cleaner",
+      "sku": "104 8321",
+      "url": "/elma-digital-ultrasonic-cleaner-p30se/",
+      "price": 1876,
+      "tankVolumeGal": 0.75,
+      "tankSize": "30",
+      "relatedProductIds": [
+        246,
+        350,
+        302
+      ]
+    },
+    {
+      "id": 221,
+      "name": "Elma EP10 Ultrasonic Cleaner",
+      "sku": "111 8880-101",
+      "url": "/elma-ultrasonic-cleaner-ep10/",
+      "price": 622,
+      "tankVolumeGal": 0.25,
+      "tankSize": "10",
+      "relatedProductIds": [
+        127,
+        286,
+        287,
+        293,
+        297,
+        298,
+        299,
+        300,
+        348,
+        385,
+        415
+      ]
+    },
+    {
+      "id": 227,
+      "name": "Elma EP100H Ultrasonic Cleaner",
+      "sku": "111 8895-101",
+      "url": "/elma-ultrasonic-cleaner-ep100h/",
+      "price": 1937,
+      "tankVolumeGal": 2.5,
+      "tankSize": "100",
+      "relatedProductIds": [
+        134,
+        286,
+        287,
+        293,
+        296,
+        297,
+        298,
+        299,
+        300,
+        303,
+        354,
+        385,
+        415
+      ]
+    },
+    {
+      "id": 222,
+      "name": "Elma EP10H Ultrasonic Cleaner",
+      "sku": "111 8882-101",
+      "url": "/elma-ultrasonic-cleaner-ep10h/",
+      "price": 750,
+      "tankVolumeGal": 0.25,
+      "tankSize": "10",
+      "relatedProductIds": [
+        127,
+        348,
+        415,
+        287,
+        286,
+        293,
+        385,
+        300,
+        299,
+        298,
+        297,
+        288
+      ]
+    },
+    {
+      "id": 228,
+      "name": "Elma EP120H Ultrasonic Cleaner",
+      "sku": "111 8897-101",
+      "url": "/elma-ultrasonic-cleaner-ep120h/",
+      "price": 2499,
+      "tankVolumeGal": 3.5,
+      "tankSize": "120",
+      "relatedProductIds": [
+        135,
+        303,
+        311,
+        296,
+        354,
+        415,
+        287,
+        286,
+        293,
+        385,
+        300,
+        299,
+        298,
+        297
+      ]
+    },
+    {
+      "id": 229,
+      "name": "Elma EP180H Ultrasonic Cleaner",
+      "sku": "111 8899-101",
+      "url": "/elma-ultrasonic-cleaner-ep180h/",
+      "price": 3336,
+      "tankVolumeGal": 5,
+      "tankSize": "180",
+      "relatedProductIds": [
+        137,
+        304,
+        296,
+        355,
+        415,
+        287,
+        286,
+        293,
+        385,
+        300,
+        299,
+        298,
+        297
+      ]
+    },
+    {
+      "id": 399,
+      "name": "Elma EP20 Ultrasonic Cleaner",
+      "sku": "111 8884-101",
+      "url": "/elma-ep20-ultrasonic-cleaner/",
+      "price": 741,
+      "tankVolumeGal": 0.5,
+      "tankSize": "20",
+      "relatedProductIds": [
+        128,
+        286,
+        287,
+        293,
+        297,
+        298,
+        299,
+        300,
+        349,
+        385,
+        415
+      ]
+    },
+    {
+      "id": 223,
+      "name": "Elma EP20H Ultrasonic Cleaner",
+      "sku": "111 8886-101",
+      "url": "/elma-ultrasonic-cleaner-ep20h/",
+      "price": 826,
+      "tankVolumeGal": 0.5,
+      "tankSize": "20",
+      "relatedProductIds": [
+        128,
+        349,
+        415,
+        287,
+        286,
+        293,
+        385,
+        300,
+        299,
+        298,
+        297
+      ]
+    },
+    {
+      "id": 400,
+      "name": "Elma EP30 Ultrasonic Cleaner",
+      "sku": "111 8888-101",
+      "url": "/elma-ep30-ultrasonic-cleaner/",
+      "price": 889,
+      "tankVolumeGal": 0.75,
+      "tankSize": "30",
+      "relatedProductIds": [
+        246,
+        286,
+        287,
+        290,
+        293,
+        295,
+        297,
+        298,
+        299,
+        300,
+        302,
+        310,
+        350,
+        385,
+        415
+      ]
+    },
+    {
+      "id": 230,
+      "name": "Elma EP300H Ultrasonic Cleaner",
+      "sku": "111 8901-101",
+      "url": "/elma-ultrasonic-cleaner-ep300h/",
+      "price": 4003,
+      "tankVolumeGal": 7.5,
+      "tankSize": "300",
+      "relatedProductIds": [
+        138,
+        305,
+        312,
+        296,
+        356,
+        415,
+        287,
+        286,
+        293,
+        385,
+        300,
+        299,
+        298,
+        297
+      ]
+    },
+    {
+      "id": 224,
+      "name": "Elma EP30H Ultrasonic Cleaner",
+      "sku": "111 8890-101",
+      "url": "/elma-ultrasonic-cleaner-ep30h/",
+      "price": 1053,
+      "tankVolumeGal": 0.75,
+      "tankSize": "30",
+      "relatedProductIds": [
+        246,
+        302,
+        310,
+        295,
+        350,
+        415,
+        287,
+        286,
+        293,
+        385,
+        300,
+        299,
+        298,
+        297,
+        290
+      ]
+    },
+    {
+      "id": 225,
+      "name": "Elma EP40H Ultrasonic Cleaner",
+      "sku": "111 8891-101",
+      "url": "/elma-ultrasonic-cleaner-ep40h/",
+      "price": 1472,
+      "tankVolumeGal": 1,
+      "tankSize": "40",
+      "relatedProductIds": [
+        247,
+        302,
+        295,
+        350,
+        415,
+        287,
+        286,
+        293,
+        385,
+        300,
+        299,
+        298,
+        297
+      ]
+    },
+    {
+      "id": 226,
+      "name": "Elma EP60H Ultrasonic Cleaner",
+      "sku": "111 8893-101",
+      "url": "/elma-ultrasonic-cleaner-ep60h/",
+      "price": 1654,
+      "tankVolumeGal": 1.5,
+      "tankSize": "60",
+      "relatedProductIds": [
+        130,
+        302,
+        296,
+        352,
+        415,
+        287,
+        286,
+        293,
+        385,
+        300,
+        299,
+        298,
+        297,
+        290,
+        291
+      ]
+    },
+    {
+      "id": 373,
+      "name": "Elma P120H Ultrasonic Cleaner",
+      "sku": "103 8103-002",
+      "url": "/elma-ultrasonic-cleaner-p120h/",
+      "price": 4745,
+      "tankVolumeGal": 3.5,
+      "tankSize": "120",
+      "relatedProductIds": [
+        135,
+        303,
+        311,
+        296,
+        354,
+        415,
+        287,
+        286,
+        293,
+        385,
+        300,
+        299,
+        298,
+        297
+      ]
+    },
+    {
+      "id": 374,
+      "name": "Elma P180H Ultrasonic Cleaner",
+      "sku": "103 8158-002",
+      "url": "/elma-ultrasonic-cleaner-p180h/",
+      "price": 5175,
+      "tankVolumeGal": 5,
+      "tankSize": "180",
+      "relatedProductIds": [
+        137,
+        304,
+        296,
+        355,
+        415,
+        287,
+        286,
+        293,
+        385,
+        300,
+        299,
+        298,
+        297
+      ]
+    },
+    {
+      "id": 183,
+      "name": "Elma P300H Ultrasonic Cleaner",
+      "sku": "103 8008-002",
+      "url": "/elma-ultrasonic-cleaner-p300h/",
+      "price": 5832,
+      "tankVolumeGal": 7.5,
+      "tankSize": "300",
+      "relatedProductIds": [
+        138,
+        305,
+        312,
+        296,
+        356,
+        415,
+        287,
+        286,
+        293,
+        385,
+        300,
+        299,
+        298,
+        297
+      ]
+    },
+    {
+      "id": 179,
+      "name": "Elma P30H Digital Ultrasonic Cleaner",
+      "sku": "103 3218-002",
+      "url": "/elma-digital-ultrasonic-cleaner-p30h/",
+      "price": 1876,
+      "tankVolumeGal": 0.75,
+      "tankSize": "30",
+      "relatedProductIds": [
+        246,
+        286,
+        287,
+        290,
+        293,
+        295,
+        297,
+        298,
+        299,
+        300,
+        302,
+        310,
+        350,
+        385,
+        415
+      ]
+    },
+    {
+      "id": 180,
+      "name": "Elma P60H Ultrasonic Cleaner",
+      "sku": "103 3240-002",
+      "url": "/elma-ultrasonic-cleaner-p60h/",
+      "price": 2694,
+      "tankVolumeGal": 1.5,
+      "tankSize": "60",
+      "relatedProductIds": [
+        130,
+        302,
+        296,
+        352,
+        415,
+        287,
+        286,
+        293,
+        385,
+        300,
+        299,
+        298,
+        297,
+        290,
+        291
+      ]
+    },
+    {
+      "id": 372,
+      "name": "Elma P70H Digital Ultrasonic Cleaner",
+      "sku": "103 3325-002",
+      "url": "/elma-digital-ultrasonic-cleaner-p70h/",
+      "price": 2799,
+      "tankVolumeGal": 1.75,
+      "tankSize": "70",
+      "relatedProductIds": [
+        414,
+        295,
+        353,
+        415,
+        287,
+        286,
+        293,
+        385,
+        300,
+        299,
+        298,
+        297
+      ]
+    },
+    {
+      "id": 376,
+      "name": "Elma xtra ST 1400H Ultrasonic Cleaner",
+      "sku": "107 7058",
+      "url": "/elma-ultrasonic-cleaner-xtra-st-1400h/",
+      "price": 16613,
+      "tankVolumeGal": 33.3,
+      "tankSize": "1400",
+      "relatedProductIds": [
+        115,
+        274,
+        278
+      ]
+    },
+    {
+      "id": 236,
+      "name": "Elma xtra ST 1600H Ultrasonic Cleaner",
+      "sku": "107 7059",
+      "url": "/elma-ultrasonic-cleaner-xtra-st-1600h/",
+      "price": 20854,
+      "tankVolumeGal": 42.8,
+      "tankSize": "1600",
+      "relatedProductIds": [
+        116,
+        274,
+        278
+      ]
+    },
+    {
+      "id": 237,
+      "name": "Elma xtra ST 2500H Ultrasonic Cleaner",
+      "sku": "107 7060",
+      "url": "/elma-ultrasonic-cleaner-xtra-st-2500h/",
+      "price": 27012,
+      "tankVolumeGal": 67.4,
+      "tankSize": "2500",
+      "relatedProductIds": [
+        117,
+        275,
+        279
+      ]
+    },
+    {
+      "id": 231,
+      "name": "Elma xtra ST 300H Ultrasonic Cleaner",
+      "sku": "107 7481",
+      "url": "/elma-ultrasonic-cleaner-xtra-st-300h/",
+      "price": 8885,
+      "tankVolumeGal": 7.9,
+      "tankSize": "300",
+      "relatedProductIds": [
+        138,
+        305,
+        312,
+        296,
+        356,
+        415,
+        287,
+        286,
+        293,
+        385,
+        300,
+        299,
+        298,
+        297,
+        276
+      ]
+    },
+    {
+      "id": 232,
+      "name": "Elma xtra ST 500H Ultrasonic Cleaner",
+      "sku": "107 7482",
+      "url": "/elma-ultrasonic-cleaner-xtra-st-500h/",
+      "price": 10074,
+      "tankVolumeGal": 13.2,
+      "tankSize": "500",
+      "relatedProductIds": [
+        251,
+        272,
+        276
+      ]
+    },
+    {
+      "id": 233,
+      "name": "Elma xtra ST 600H Ultrasonic Cleaner",
+      "sku": "107 7483",
+      "url": "/elma-ultrasonic-cleaner-xtra-st-600h/",
+      "price": 11227,
+      "tankVolumeGal": 15.3,
+      "tankSize": "600",
+      "relatedProductIds": [
+        112,
+        273,
+        277
+      ]
+    },
+    {
+      "id": 234,
+      "name": "Elma xtra ST 800H Ultrasonic Cleaner",
+      "sku": "107 7056",
+      "url": "/elma-ultrasonic-cleaner-xtra-st-800h/",
+      "price": 13812,
+      "tankVolumeGal": 21.9,
+      "tankSize": "800",
+      "relatedProductIds": [
+        114,
+        273,
+        277
+      ]
+    },
+    {
+      "id": 363,
+      "name": "Elmasonic Select 100 Ultrasonic Cleaner",
+      "sku": "110 7000",
+      "url": "/elmasonic-select-100-ultrasonic-cleaner/",
+      "price": 2913,
+      "tankVolumeGal": 2.5,
+      "tankSize": "100",
+      "relatedProductIds": [
+        134,
+        303,
+        296,
+        354,
+        415,
+        287,
+        286,
+        293,
+        385,
+        300,
+        299,
+        298,
+        297
+      ]
+    },
+    {
+      "id": 364,
+      "name": "Elmasonic Select 120 Ultrasonic Cleaner",
+      "sku": "110 7001",
+      "url": "/elmasonic-select-120-ultrasonic-cleaner/",
+      "price": 3531,
+      "tankVolumeGal": 3.4,
+      "tankSize": "120",
+      "relatedProductIds": [
+        135,
+        303,
+        311,
+        296,
+        354,
+        415,
+        287,
+        286,
+        293,
+        385,
+        300,
+        299,
+        298,
+        297
+      ]
+    },
+    {
+      "id": 365,
+      "name": "Elmasonic Select 150 Ultrasonic Cleaner",
+      "sku": "110 7002",
+      "url": "/elmasonic-select-150-ultrasonic-cleaner/",
+      "price": 4638,
+      "tankVolumeGal": 3.9,
+      "tankSize": "150",
+      "relatedProductIds": [
+        410,
+        295,
+        356,
+        415,
+        287,
+        286,
+        293,
+        385,
+        300,
+        299,
+        298,
+        297
+      ]
+    },
+    {
+      "id": 366,
+      "name": "Elmasonic Select 180 Ultrasonic Cleaner",
+      "sku": "110 7003",
+      "url": "/elmasonic-select-180-ultrasonic-cleaner/",
+      "price": 3934,
+      "tankVolumeGal": 4.7,
+      "tankSize": "180",
+      "relatedProductIds": [
+        137,
+        304,
+        296,
+        355,
+        415,
+        287,
+        286,
+        293,
+        385,
+        300,
+        299,
+        298,
+        297
+      ]
+    },
+    {
+      "id": 359,
+      "name": "Elmasonic Select 30 Ultrasonic Cleaner",
+      "sku": "110 6996",
+      "url": "/elmasonic-select-30-ultrasonic-cleaner/",
+      "price": 1332,
+      "tankVolumeGal": 0.7,
+      "tankSize": "30",
+      "relatedProductIds": [
+        246,
+        302,
+        310,
+        295,
+        350,
+        415,
+        287,
+        286,
+        293,
+        385,
+        300,
+        299,
+        298,
+        297,
+        290
+      ]
+    },
+    {
+      "id": 367,
+      "name": "Elmasonic Select 300 Ultrasonic Cleaner",
+      "sku": "110 7004",
+      "url": "/elmasonic-select-300-ultrasonic-cleaner/",
+      "price": 4926,
+      "tankVolumeGal": 7.3,
+      "tankSize": "300",
+      "relatedProductIds": [
+        138,
+        305,
+        312,
+        296,
+        356,
+        415,
+        287,
+        286,
+        293,
+        385,
+        300,
+        299,
+        298,
+        297
+      ]
+    },
+    {
+      "id": 360,
+      "name": "Elmasonic Select 40 Ultrasonic Cleaner",
+      "sku": "110 6997",
+      "url": "/elmasonic-select-40-ultrasonic-cleaner/",
+      "price": 1867,
+      "tankVolumeGal": 1,
+      "tankSize": "40",
+      "relatedProductIds": [
+        247,
+        302,
+        295,
+        350,
+        415,
+        287,
+        286,
+        293,
+        385,
+        300,
+        299,
+        298,
+        297
+      ]
+    },
+    {
+      "id": 368,
+      "name": "Elmasonic Select 500 Ultrasonic Cleaner",
+      "sku": "110 8777 006",
+      "url": "/elmasonic-select-500-ultrasonic-cleaner/",
+      "price": 8438,
+      "tankVolumeGal": 13.1,
+      "tankSize": "500",
+      "relatedProductIds": [
+        408
+      ]
+    },
+    {
+      "id": 361,
+      "name": "Elmasonic Select 60 Ultrasonic Cleaner",
+      "sku": "110 6998",
+      "url": "/elmasonic-select-60-ultrasonic-cleaner/",
+      "price": 2400,
+      "tankVolumeGal": 1.6,
+      "tankSize": "60",
+      "relatedProductIds": [
+        130,
+        302,
+        296,
+        352,
+        415,
+        287,
+        286,
+        293,
+        385,
+        300,
+        299,
+        298,
+        297
+      ]
+    },
+    {
+      "id": 362,
+      "name": "Elmasonic Select 80 Ultrasonic Cleaner",
+      "sku": "110 6999",
+      "url": "/elmasonic-select-80-ultrasonic-cleaner/",
+      "price": 2995,
+      "tankVolumeGal": 2.5,
+      "tankSize": "80",
+      "relatedProductIds": [
+        133,
+        296,
+        353,
+        415,
+        287,
+        286,
+        293,
+        385,
+        300,
+        299,
+        298,
+        297
+      ]
+    },
+    {
+      "id": 370,
+      "name": "Elmasonic Select 900 Ultrasonic Cleaner",
+      "sku": "110 8778 006",
+      "url": "/elmasonic-select-900-ultrasonic-cleaner/",
+      "price": 12572,
+      "tankVolumeGal": 23.5,
+      "tankSize": "900",
+      "relatedProductIds": [
+        132
+      ]
+    },
+    {
+      "id": 428,
+      "name": "Shiraclean TVT-025G",
+      "sku": "TVT-025G",
+      "url": "/shiraclean-25-gal/",
+      "price": 14932,
+      "tankVolumeGal": 25,
+      "tankSize": null,
+      "relatedProductIds": []
+    },
+    {
+      "id": 429,
+      "name": "Shiraclean TVT-033G",
+      "sku": "TVT-033G",
+      "url": "/shiraclean-33-gal/",
+      "price": 17000,
+      "tankVolumeGal": 33,
+      "tankSize": null,
+      "relatedProductIds": []
+    },
+    {
+      "id": 430,
+      "name": "Shiraclean TVT-045G",
+      "sku": "TVT-045G",
+      "url": "/shiraclean-45-gal/",
+      "price": 24000,
+      "tankVolumeGal": 45,
+      "tankSize": null,
+      "relatedProductIds": []
+    },
+    {
+      "id": 431,
+      "name": "Shiraclean TVT-086G",
+      "sku": "TVT-086G",
+      "url": "/shiraclean-86-gal/",
+      "price": 32667,
+      "tankVolumeGal": 85,
+      "tankSize": null,
+      "relatedProductIds": []
+    },
+    {
+      "id": 432,
+      "name": "Shiraclean TVT-110G",
+      "sku": "TVT-110G",
+      "url": "/shiraclean-110-gal/",
+      "price": 45333,
+      "tankVolumeGal": 110,
+      "tankSize": null,
+      "relatedProductIds": []
+    },
+    {
+      "id": 448,
+      "name": "Shiraclean TVU-135",
+      "sku": "TVU-135",
+      "url": "/shiraclean-135-gal/",
+      "price": 36540,
+      "tankVolumeGal": 135,
+      "tankSize": null,
+      "relatedProductIds": []
+    },
+    {
+      "id": 449,
+      "name": "Shiraclean TVU-204",
+      "sku": "TVU-204",
+      "url": "/shiraclean-204-gal/",
+      "price": 55000,
+      "tankVolumeGal": 204,
+      "tankSize": null,
+      "relatedProductIds": []
+    },
+    {
+      "id": 411,
+      "name": "Xtra 120 3.75 Gal Ultrasonic Cleaner from Elma",
+      "sku": "112 7782-001",
+      "url": "/xtra-120-ultrasonic-cleaner/",
+      "price": 4411,
+      "tankVolumeGal": 3.8,
+      "tankSize": "120",
+      "relatedProductIds": [
+        135,
+        303,
+        311,
+        296,
+        354,
+        415,
+        287,
+        286,
+        293,
+        385,
+        300,
+        299,
+        298,
+        297
+      ]
+    },
+    {
+      "id": 491,
+      "name": "Xtra 180 5.2 Gal Ultrasonic Cleaner from Elma",
+      "sku": "112 7784-001",
+      "url": "/xtra-180/",
+      "price": 5429,
+      "tankVolumeGal": 5.2,
+      "tankSize": "180",
+      "relatedProductIds": [
+        355,
+        137,
+        304,
+        296,
+        415,
+        287,
+        286,
+        293,
+        385,
+        300,
+        299,
+        298,
+        297
+      ]
+    },
+    {
+      "id": 413,
+      "name": "Xtra 300 7.9 Gal Ultrasonic Cleaner from Elma",
+      "sku": "112 7786-001",
+      "url": "/xtra-300-ultrasonic-cleaner/",
+      "price": 6673,
+      "tankVolumeGal": 7.9,
+      "tankSize": "300",
+      "relatedProductIds": [
+        138,
+        305,
+        312,
+        296,
+        356,
+        415,
+        287,
+        286,
+        293,
+        385,
+        300,
+        299,
+        298,
+        297
+      ]
+    },
+    {
+      "id": 412,
+      "name": "Xtra 40 1.0 Gal Ultrasonic Cleaner from Elma",
+      "sku": "112 7778-001",
+      "url": "/xtra-40-ultrasonic-cleaner/",
+      "price": 2698,
+      "tankVolumeGal": 1.3,
+      "tankSize": "40",
+      "relatedProductIds": [
+        247,
+        302,
+        295,
+        350,
+        415,
+        287,
+        286,
+        293,
+        385,
+        300,
+        299,
+        298,
+        297
+      ]
+    },
+    {
+      "id": 416,
+      "name": "Xtra 60 (1.7 Gal) Ultrasonic Cleaner from Elma",
+      "sku": "113 0252-001",
+      "url": "/xtra-60-1-7-gal-ultrasonic-cleaner/",
+      "price": 3167,
+      "tankVolumeGal": 1.7,
+      "tankSize": "60",
+      "relatedProductIds": [
+        130,
+        302,
+        296,
+        352,
+        415,
+        287,
+        286,
+        293,
+        385,
+        300,
+        299,
+        298,
+        297,
+        290,
+        291
+      ]
+    }
+  ],
+  "baskets": [
+    {
+      "id": 286,
+      "name": "Basket, 2.3\" diameter, Fine mesh",
+      "sku": "207 054 0000",
+      "url": "/fine-mesh-basket-2-3-diameter/",
+      "price": 91,
+      "aiElmasonicSize": null,
+      "aiRelatedCleanerSkus": [
+        "103 3218-002",
+        "103 3240-002",
+        "103 3325-002",
+        "103 8008-002",
+        "103 8103-002",
+        "103 8158-002",
+        "107 7481",
+        "110 6996",
+        "110 6997",
+        "110 6998",
+        "110 6999",
+        "110 7000",
+        "110 7001",
+        "110 7002",
+        "110 7003",
+        "110 7004",
+        "111 8880-101",
+        "111 8882-101",
+        "111 8884-101",
+        "111 8886-101",
+        "111 8888-101",
+        "111 8890-101"
+      ],
+      "tankSize": null
+    },
+    {
+      "id": 287,
+      "name": "Basket, 3.3\" diameter, Fine mesh",
+      "sku": "100 7545",
+      "url": "/fine-mesh-basket-3-3-diameter/",
+      "price": 103,
+      "aiElmasonicSize": null,
+      "aiRelatedCleanerSkus": [
+        "103 3218-002",
+        "103 3240-002",
+        "103 3325-002",
+        "103 8008-002",
+        "103 8103-002",
+        "103 8158-002",
+        "107 7481",
+        "110 6996",
+        "110 6997",
+        "110 6998",
+        "110 6999",
+        "110 7000",
+        "110 7001",
+        "110 7002",
+        "110 7003",
+        "110 7004",
+        "111 8880-101",
+        "111 8882-101",
+        "111 8884-101",
+        "111 8886-101",
+        "111 8888-101",
+        "111 8890-101"
+      ],
+      "tankSize": null
+    },
+    {
+      "id": 172,
+      "name": "Basket, Crest 1100 models, Mesh Stainless Steel",
+      "sku": "SSMB1100DH",
+      "url": "/stainless-steel-mesh-basket-for-crest-325cr-models/",
+      "price": 432.6,
+      "aiElmasonicSize": "110",
+      "aiRelatedCleanerSkus": [],
+      "tankSize": null
+    },
+    {
+      "id": 171,
+      "name": "Basket, Crest 1200 models, Mesh Stainless Steel",
+      "sku": "SSMB1200DH",
+      "url": "/stainless-steel-mesh-basket-for-crest-250cr-models/",
+      "price": 439.6,
+      "aiElmasonicSize": "120",
+      "aiRelatedCleanerSkus": [],
+      "tankSize": null
+    },
+    {
+      "id": 335,
+      "name": "Basket, Crest 1800 models, Mesh Stainless Steel",
+      "sku": "SSMB180ODH",
+      "url": "/stainless-steel-mesh-basket-for-crest-1800-models/",
+      "price": 480.2,
+      "aiElmasonicSize": "180",
+      "aiRelatedCleanerSkus": [],
+      "tankSize": null
+    },
+    {
+      "id": 168,
+      "name": "Basket, Crest 230 models, Mesh Stainless Steel",
+      "sku": "SSMB230DH",
+      "url": "/stainless-steel-mesh-basket-for-crest-75cr-models/",
+      "price": 298.2,
+      "aiElmasonicSize": "230",
+      "aiRelatedCleanerSkus": [],
+      "tankSize": null
+    },
+    {
+      "id": 173,
+      "name": "Basket, Crest 2600 models, Mesh Stainless Steel",
+      "sku": "SSMB2600DH",
+      "url": "/stainless-steel-mesh-basket-for-crest-700cr-models/",
+      "price": 498.4,
+      "aiElmasonicSize": "260",
+      "aiRelatedCleanerSkus": [],
+      "tankSize": null
+    },
+    {
+      "id": 169,
+      "name": "Basket, Crest 360 models, Mesh Stainless Steel",
+      "sku": "SSMB360DH",
+      "url": "/stainless-steel-mesh-basket-for-crest-100cr-models/",
+      "price": 354.2,
+      "aiElmasonicSize": "360",
+      "aiRelatedCleanerSkus": [],
+      "tankSize": null
+    },
+    {
+      "id": 170,
+      "name": "Basket, Crest 500 models, Mesh Stainless Steel",
+      "sku": "SSMB500DH",
+      "url": "/stainless-steel-mesh-basket-for-crest-150cr-models/",
+      "price": 373.8,
+      "aiElmasonicSize": "500",
+      "aiRelatedCleanerSkus": [],
+      "tankSize": null
+    },
+    {
+      "id": 127,
+      "name": "Basket, Elmasonic 10 models, Modular, Stainless Steel",
+      "sku": "111 7923",
+      "url": "/stainless-steel-basket-10-for-elmasonic-models/",
+      "price": 110,
+      "aiElmasonicSize": "10",
+      "aiRelatedCleanerSkus": [
+        "111 8880-101",
+        "111 8882-101"
+      ],
+      "tankSize": null
+    },
+    {
+      "id": 134,
+      "name": "Basket, Elmasonic 100 models, Modular Stainless Steel",
+      "sku": "111 3387",
+      "url": "/stainless-steel-basket-100-for-elmasonic-models/",
+      "price": 364,
+      "aiElmasonicSize": "100",
+      "aiRelatedCleanerSkus": [
+        "110 7000",
+        "111 8895-101"
+      ],
+      "tankSize": null
+    },
+    {
+      "id": 135,
+      "name": "Basket, Elmasonic 120 models, Modular, Stainless Steel",
+      "sku": "111 3390",
+      "url": "/stainless-steel-basket-120-for-elmasonic-models/",
+      "price": 366,
+      "aiElmasonicSize": "120",
+      "aiRelatedCleanerSkus": [
+        "103 8103-002",
+        "110 7001",
+        "111 8897-101",
+        "112 7782-001"
+      ],
+      "tankSize": null
+    },
+    {
+      "id": 410,
+      "name": "Basket, Elmasonic 150 models, Modular, Stainless Steel",
+      "sku": "111 3110",
+      "url": "/basket-elmasonic-150-models-modular-stainless-steel/",
+      "price": 479,
+      "aiElmasonicSize": "150",
+      "aiRelatedCleanerSkus": [
+        "110 7002"
+      ],
+      "tankSize": null
+    },
+    {
+      "id": 137,
+      "name": "Basket, Elmasonic 180 models, Modular, Stainless Steel",
+      "sku": "111 3404",
+      "url": "/stainless-steel-basket-180-for-elmasonic-models/",
+      "price": 426,
+      "aiElmasonicSize": "180",
+      "aiRelatedCleanerSkus": [
+        "100 7156",
+        "103 8158-002",
+        "110 7003",
+        "111 8899-101"
+      ],
+      "tankSize": null
+    },
+    {
+      "id": 128,
+      "name": "Basket, Elmasonic 20 models, Stainless Steel Modular",
+      "sku": "111 9922",
+      "url": "/stainless-steel-basket-20-for-elmasonic-models/",
+      "price": 115,
+      "aiElmasonicSize": "20",
+      "aiRelatedCleanerSkus": [
+        "111 8884-101",
+        "111 8886-101"
+      ],
+      "tankSize": null
+    },
+    {
+      "id": 246,
+      "name": "Basket, Elmasonic 30 models, Modular, Stainless Steel",
+      "sku": "110 8916",
+      "url": "/stainless-steel-basket-30-for-elmasonic-models/",
+      "price": 122,
+      "aiElmasonicSize": "30",
+      "aiRelatedCleanerSkus": [
+        "103 3218-002",
+        "104 8321",
+        "110 6996",
+        "111 8888-101",
+        "111 8890-101"
+      ],
+      "tankSize": null
+    },
+    {
+      "id": 138,
+      "name": "Basket, Elmasonic 300 models, Modular, Stainless Steel",
+      "sku": "111 3072",
+      "url": "/stainless-steel-basket-300-for-elmasonic-models/",
+      "price": 476,
+      "aiElmasonicSize": "300",
+      "aiRelatedCleanerSkus": [
+        "103 8008-002",
+        "107 7481",
+        "110 7004",
+        "111 8901-101",
+        "112 7786-001"
+      ],
+      "tankSize": null
+    },
+    {
+      "id": 409,
+      "name": "Basket, Elmasonic 40 models, Modular, Stainless Steel",
+      "sku": "111 3045",
+      "url": "/basket-elmasonic-40-models-modular-stainless-steel/",
+      "price": 141,
+      "aiElmasonicSize": "40",
+      "aiRelatedCleanerSkus": [],
+      "tankSize": null
+    },
+    {
+      "id": 408,
+      "name": "Basket, Elmasonic 500 models, Stainless Steel",
+      "sku": "110 7675",
+      "url": "/basket-elmasonic-500-models-stainless-steel/",
+      "price": 658,
+      "aiElmasonicSize": "500",
+      "aiRelatedCleanerSkus": [
+        "110 8777 006"
+      ],
+      "tankSize": null
+    },
+    {
+      "id": 130,
+      "name": "Basket, Elmasonic 60 models, Modular, Stainless Steel",
+      "sku": "111 3050",
+      "url": "/stainless-steel-basket-60-for-elmasonic-models/",
+      "price": 170,
+      "aiElmasonicSize": "60",
+      "aiRelatedCleanerSkus": [
+        "103 3240-002",
+        "110 6998",
+        "111 8893-101",
+        "113 0252-001"
+      ],
+      "tankSize": null
+    },
+    {
+      "id": 414,
+      "name": "Basket, Elmasonic 70 models, Modular, Stainless Steel",
+      "sku": "112 7527",
+      "url": "/basket-elmasonic-70-models-modular-stainless-steel/",
+      "price": 411,
+      "aiElmasonicSize": "70",
+      "aiRelatedCleanerSkus": [
+        "103 3325-002"
+      ],
+      "tankSize": null
+    },
+    {
+      "id": 133,
+      "name": "Basket, Elmasonic 80 models, Modular, Stainless Steel",
+      "sku": "111 1838",
+      "url": "/stainless-steel-basket-for-elmasonic-80-models/",
+      "price": 400,
+      "aiElmasonicSize": "80",
+      "aiRelatedCleanerSkus": [
+        "110 6999"
+      ],
+      "tankSize": null
+    },
+    {
+      "id": 174,
+      "name": "Basket, LR1172 (PC3), Mesh Stainless Steel",
+      "sku": "MBLR1172",
+      "url": "/stainless-steel-mesh-basket-for-lr1172/",
+      "price": 65,
+      "aiElmasonicSize": "117",
+      "aiRelatedCleanerSkus": [],
+      "tankSize": null
+    },
+    {
+      "id": 176,
+      "name": "Basket, Q140H, Mesh Stainless Steel",
+      "sku": "MBQ140H",
+      "url": "/stainless-steel-mesh-basket-for-q140h/",
+      "price": 155,
+      "aiElmasonicSize": "140",
+      "aiRelatedCleanerSkus": [],
+      "tankSize": null
+    },
+    {
+      "id": 177,
+      "name": "Basket, Q210H, Mesh Stainless Steel",
+      "sku": "MBQ210H",
+      "url": "/stainless-steel-mesh-basket-for-q210h/",
+      "price": 192,
+      "aiElmasonicSize": "210",
+      "aiRelatedCleanerSkus": [],
+      "tankSize": null
+    },
+    {
+      "id": 207,
+      "name": "Basket, Q310, Stainless Steel Solid Side Draining",
+      "sku": "SSBQ310",
+      "url": "/stainless-steel-solid-side-draining-basket-for-l-r-q310/",
+      "price": 372,
+      "aiElmasonicSize": "310",
+      "aiRelatedCleanerSkus": [],
+      "tankSize": null
+    },
+    {
+      "id": 178,
+      "name": "Basket, Q360H, Mesh Stainless Steel",
+      "sku": "MBQ360H",
+      "url": "/stainless-steel-mesh-basket-for-q360h/",
+      "price": 244,
+      "aiElmasonicSize": "360",
+      "aiRelatedCleanerSkus": [],
+      "tankSize": null
+    },
+    {
+      "id": 271,
+      "name": "Basket, Q650H, Perforated Bottom",
+      "sku": "17954",
+      "url": "/mesh-bottom-basket-for-l-r-q650h/",
+      "price": 426,
+      "aiElmasonicSize": "650",
+      "aiRelatedCleanerSkus": [],
+      "tankSize": null
+    },
+    {
+      "id": 175,
+      "name": "Basket, Q90H, Mesh Stainless Steel",
+      "sku": "MBQ90H",
+      "url": "/stainless-steel-mesh-basket-for-q90h/",
+      "price": 129,
+      "aiElmasonicSize": "90",
+      "aiRelatedCleanerSkus": [],
+      "tankSize": null
+    },
+    {
+      "id": 129,
+      "name": "Basket, S450H, Stainless Steel",
+      "sku": "100 9030",
+      "url": "/stainless-steel-basket-for-elmasonic-s450h/",
+      "price": 520,
+      "aiElmasonicSize": "450",
+      "aiRelatedCleanerSkus": [],
+      "tankSize": null
+    },
+    {
+      "id": 132,
+      "name": "Basket, Select 900, Stainless Steel",
+      "sku": "110 7641",
+      "url": "/basket-select-900/",
+      "price": 951,
+      "aiElmasonicSize": null,
+      "aiRelatedCleanerSkus": [
+        "110 8778 006"
+      ],
+      "tankSize": null
+    },
+    {
+      "id": 115,
+      "name": "Basket, X-tra ST 1400H, Stainless Steel",
+      "sku": "102 7350",
+      "url": "/stainless-steel-basket-for-elma-x-tra-st-1400h/",
+      "price": 1193,
+      "aiElmasonicSize": null,
+      "aiRelatedCleanerSkus": [
+        "107 7058"
+      ],
+      "tankSize": "1400"
+    },
+    {
+      "id": 116,
+      "name": "Basket, X-tra ST 1600, Stainless Steel",
+      "sku": "102 7351",
+      "url": "/stainless-steel-basket-for-elma-x-tra-st-1600/",
+      "price": 1282,
+      "aiElmasonicSize": null,
+      "aiRelatedCleanerSkus": [
+        "107 7059"
+      ],
+      "tankSize": "1600"
+    },
+    {
+      "id": 117,
+      "name": "Basket, X-tra ST 2500, Stainless Steel",
+      "sku": "102 7352",
+      "url": "/stainless-steel-basket-for-elma-x-tra-st-2500/",
+      "price": 1500,
+      "aiElmasonicSize": null,
+      "aiRelatedCleanerSkus": [
+        "107 7060"
+      ],
+      "tankSize": "2500"
+    },
+    {
+      "id": 113,
+      "name": "Basket, X-tra ST 300H, Stainless Steel",
+      "sku": "102 7339",
+      "url": "/stainless-steel-basket-for-elma-x-tra-st-300h/",
+      "price": 666,
+      "aiElmasonicSize": null,
+      "aiRelatedCleanerSkus": [],
+      "tankSize": null
+    },
+    {
+      "id": 251,
+      "name": "Basket, X-tra ST 500H, Stainless Steel",
+      "sku": "107 6253",
+      "url": "/stainless-steel-basket-for-elma-x-tra-st-500h/",
+      "price": 940,
+      "aiElmasonicSize": null,
+      "aiRelatedCleanerSkus": [
+        "107 7482"
+      ],
+      "tankSize": "500"
+    },
+    {
+      "id": 112,
+      "name": "Basket, X-tra ST 600H, Stainless Steel",
+      "sku": "102 6584",
+      "url": "/stainless-steel-basket-for-elma-x-tra-st-600h/",
+      "price": 940,
+      "aiElmasonicSize": null,
+      "aiRelatedCleanerSkus": [
+        "107 7483"
+      ],
+      "tankSize": "600"
+    },
+    {
+      "id": 114,
+      "name": "Basket, X-tra ST 800H, Stainless Steel",
+      "sku": "102 7349",
+      "url": "/stainless-steel-basket-for-elma-x-tra-st-800h/",
+      "price": 1133,
+      "aiElmasonicSize": null,
+      "aiRelatedCleanerSkus": [
+        "107 7056"
+      ],
+      "tankSize": "800"
+    },
+    {
+      "id": 382,
+      "name": "Custom Basket, Size 300 Tub",
+      "sku": "TOV-181007",
+      "url": "/custom-basket-for-size-300-tub/",
+      "price": 275,
+      "aiElmasonicSize": "300",
+      "aiRelatedCleanerSkus": [],
+      "tankSize": null
+    },
+    {
+      "id": 446,
+      "name": "Elmasolvex VA basket set (3), 64mm, stainless",
+      "sku": "1052351",
+      "url": "/elmasolvex-va-basket-set-3-64mm-stainless/",
+      "price": 565,
+      "aiElmasonicSize": null,
+      "aiRelatedCleanerSkus": [],
+      "tankSize": null
+    },
+    {
+      "id": 445,
+      "name": "Elmasolvex VA basket set (5), 80mm, stainless electropolished",
+      "sku": "1055836",
+      "url": "/elmasolvex-va-basket-set-5-80mm-stainless-electropolished/",
+      "price": 1959,
+      "aiElmasonicSize": null,
+      "aiRelatedCleanerSkus": [],
+      "tankSize": null
+    }
+  ],
+  "solutions": [
+    {
+      "id": 268,
+      "name": "Elma Lab Clean N10 - 02.5L",
+      "sku": "800 0076",
+      "url": "/elma-lab-clean-n10-02-5l/",
+      "price": 95,
+      "productLine": "Elma Lab Clean N10",
+      "sizeLabel": "2.5L",
+      "sizeL": 2.5,
+      "sizeGal": null
+    },
+    {
+      "id": 269,
+      "name": "Elma Lab Clean N10 - 10L",
+      "sku": "800 0077",
+      "url": "/elma-lab-clean-n10-10l/",
+      "price": 297,
+      "productLine": "Elma Lab Clean N10",
+      "sizeLabel": "10L",
+      "sizeL": 10,
+      "sizeGal": null
+    },
+    {
+      "id": 209,
+      "name": "Elma tec clean A4 Universal Ultrasonic Degreaser - 02.5L",
+      "sku": "800 0132",
+      "url": "/elma-tec-clean-a4-degreaser-02-5l/",
+      "price": 117,
+      "productLine": "Elma tec clean A4",
+      "sizeLabel": "2.5L",
+      "sizeL": 2.5,
+      "sizeGal": null
+    },
+    {
+      "id": 240,
+      "name": "Elma tec clean A4 Universal Ultrasonic Degreaser - 10L",
+      "sku": "800 0131",
+      "url": "/elma-tec-clean-a4-degreaser-10l/",
+      "price": 323,
+      "productLine": "Elma tec clean A4",
+      "sizeLabel": "10L",
+      "sizeL": 10,
+      "sizeGal": null
+    },
+    {
+      "id": 241,
+      "name": "Elma tec clean A4 Universal Ultrasonic Degreaser - 25L",
+      "sku": "800 0130",
+      "url": "/elma-tec-clean-a4-degreaser-25l/",
+      "price": 673,
+      "productLine": "Elma tec clean A4",
+      "sizeLabel": "25L",
+      "sizeL": 25,
+      "sizeGal": null
+    },
+    {
+      "id": 210,
+      "name": "Elma tec clean S1 Ultrasonic Solution for Corrosion Removal - 02.5L",
+      "sku": "800 0162",
+      "url": "/elma-tec-s1-corrosion-remover-02-5l/",
+      "price": 117,
+      "productLine": "Elma tec clean S1",
+      "sizeLabel": "2.5L",
+      "sizeL": 2.5,
+      "sizeGal": null
+    },
+    {
+      "id": 242,
+      "name": "Elma tec clean S1 Ultrasonic Solution for Corrosion Removal - 10L",
+      "sku": "800 0161",
+      "url": "/elma-tec-s1-corrosion-remover-10l/",
+      "price": 323,
+      "productLine": "Elma tec clean S1",
+      "sizeLabel": "10L",
+      "sizeL": 10,
+      "sizeGal": null
+    },
+    {
+      "id": 346,
+      "name": "Tovatech NTB-100, 1 Gallon",
+      "sku": "NTB-100-1G",
+      "url": "/tovatech-ntb-100-1-gallon/",
+      "price": 69,
+      "productLine": "Tovatech NTB-100",
+      "sizeLabel": "1Gal",
+      "sizeL": null,
+      "sizeGal": 1
+    },
+    {
+      "id": 347,
+      "name": "Tovatech NTB-100, 5 Gallon",
+      "sku": "NTB-100-5G",
+      "url": "/tovatech-ntb-100-5-gallon/",
+      "price": 295,
+      "productLine": "Tovatech NTB-100",
+      "sizeLabel": "5Gal",
+      "sizeL": null,
+      "sizeGal": 5
+    }
+  ],
+  "productsById": {
+    "112": {
+      "id": 112,
+      "name": "Basket, X-tra ST 600H, Stainless Steel",
+      "sku": "102 6584",
+      "url": "/stainless-steel-basket-for-elma-x-tra-st-600h/",
+      "price": 940
+    },
+    "113": {
+      "id": 113,
+      "name": "Basket, X-tra ST 300H, Stainless Steel",
+      "sku": "102 7339",
+      "url": "/stainless-steel-basket-for-elma-x-tra-st-300h/",
+      "price": 666
+    },
+    "114": {
+      "id": 114,
+      "name": "Basket, X-tra ST 800H, Stainless Steel",
+      "sku": "102 7349",
+      "url": "/stainless-steel-basket-for-elma-x-tra-st-800h/",
+      "price": 1133
+    },
+    "115": {
+      "id": 115,
+      "name": "Basket, X-tra ST 1400H, Stainless Steel",
+      "sku": "102 7350",
+      "url": "/stainless-steel-basket-for-elma-x-tra-st-1400h/",
+      "price": 1193
+    },
+    "116": {
+      "id": 116,
+      "name": "Basket, X-tra ST 1600, Stainless Steel",
+      "sku": "102 7351",
+      "url": "/stainless-steel-basket-for-elma-x-tra-st-1600/",
+      "price": 1282
+    },
+    "117": {
+      "id": 117,
+      "name": "Basket, X-tra ST 2500, Stainless Steel",
+      "sku": "102 7352",
+      "url": "/stainless-steel-basket-for-elma-x-tra-st-2500/",
+      "price": 1500
+    },
+    "119": {
+      "id": 119,
+      "name": "Auxiliary Pan for Crest 230 models (AP075CR)",
+      "sku": "SSAP230",
+      "url": "/auxiliary-pan-for-crest-230-models-ap075cr/",
+      "price": 144.2
+    },
+    "120": {
+      "id": 120,
+      "name": "Auxiliary Pan for Crest 360 models (AP100CR)",
+      "sku": "SSAP360",
+      "url": "/auxiliary-pan-for-crest-360-models-ap100cr/",
+      "price": 155.4
+    },
+    "121": {
+      "id": 121,
+      "name": "Auxiliary Pan for Crest 500 models (AP150CR)",
+      "sku": "SSAP500",
+      "url": "/auxiliary-pan-for-crest-500-models-ap150cr/",
+      "price": 184.8
+    },
+    "122": {
+      "id": 122,
+      "name": "Auxiliary Pan for Crest 1200 models (AP250CR)",
+      "sku": "SSAP1200",
+      "url": "/auxiliary-pan-for-crest-1200-models-ap250cr/",
+      "price": 274.4
+    },
+    "123": {
+      "id": 123,
+      "name": "Auxiliary Pan for Crest 1100 models (AP325CR)",
+      "sku": "SSAP1100",
+      "url": "/auxiliary-pan-for-crest-1100-models-ap325cr/",
+      "price": 228.2
+    },
+    "124": {
+      "id": 124,
+      "name": "Auxiliary Pan for Crest 2600 models (AP700CR)",
+      "sku": "SSAP2600",
+      "url": "/auxiliary-pan-for-crest-2600-models-ap700cr/",
+      "price": 357
+    },
+    "125": {
+      "id": 125,
+      "name": "Auxiliary Pan for L&R Q90H",
+      "sku": "APQ90H",
+      "url": "/auxiliary-pan-for-l-r-q90h/",
+      "price": 88
+    },
+    "126": {
+      "id": 126,
+      "name": "Auxiliary Pan, Q210H",
+      "sku": "APQ210H",
+      "url": "/auxiliary-pan-for-l-r-q210h/",
+      "price": 184
+    },
+    "127": {
+      "id": 127,
+      "name": "Basket, Elmasonic 10 models, Modular, Stainless Steel",
+      "sku": "111 7923",
+      "url": "/stainless-steel-basket-10-for-elmasonic-models/",
+      "price": 110
+    },
+    "128": {
+      "id": 128,
+      "name": "Basket, Elmasonic 20 models, Stainless Steel Modular",
+      "sku": "111 9922",
+      "url": "/stainless-steel-basket-20-for-elmasonic-models/",
+      "price": 115
+    },
+    "129": {
+      "id": 129,
+      "name": "Basket, S450H, Stainless Steel",
+      "sku": "100 9030",
+      "url": "/stainless-steel-basket-for-elmasonic-s450h/",
+      "price": 520
+    },
+    "130": {
+      "id": 130,
+      "name": "Basket, Elmasonic 60 models, Modular, Stainless Steel",
+      "sku": "111 3050",
+      "url": "/stainless-steel-basket-60-for-elmasonic-models/",
+      "price": 170
+    },
+    "132": {
+      "id": 132,
+      "name": "Basket, Select 900, Stainless Steel",
+      "sku": "110 7641",
+      "url": "/basket-select-900/",
+      "price": 951
+    },
+    "133": {
+      "id": 133,
+      "name": "Basket, Elmasonic 80 models, Modular, Stainless Steel",
+      "sku": "111 1838",
+      "url": "/stainless-steel-basket-for-elmasonic-80-models/",
+      "price": 400
+    },
+    "134": {
+      "id": 134,
+      "name": "Basket, Elmasonic 100 models, Modular Stainless Steel",
+      "sku": "111 3387",
+      "url": "/stainless-steel-basket-100-for-elmasonic-models/",
+      "price": 364
+    },
+    "135": {
+      "id": 135,
+      "name": "Basket, Elmasonic 120 models, Modular, Stainless Steel",
+      "sku": "111 3390",
+      "url": "/stainless-steel-basket-120-for-elmasonic-models/",
+      "price": 366
+    },
+    "137": {
+      "id": 137,
+      "name": "Basket, Elmasonic 180 models, Modular, Stainless Steel",
+      "sku": "111 3404",
+      "url": "/stainless-steel-basket-180-for-elmasonic-models/",
+      "price": 426
+    },
+    "138": {
+      "id": 138,
+      "name": "Basket, Elmasonic 300 models, Modular, Stainless Steel",
+      "sku": "111 3072",
+      "url": "/stainless-steel-basket-300-for-elmasonic-models/",
+      "price": 476
+    },
+    "143": {
+      "id": 143,
+      "name": "Stainless Steel Lid for Elmasonic S450H",
+      "sku": "100 9050",
+      "url": "/stainless-steel-lid-for-elmasonic-s450h/",
+      "price": 145
+    },
+    "144": {
+      "id": 144,
+      "name": "Stainless Steel Lid for Elmasonic S900H",
+      "sku": "100 9058",
+      "url": "/stainless-steel-lid-for-elmasonic-s900h/",
+      "price": 269
+    },
+    "145": {
+      "id": 145,
+      "name": "GunClean L6 Firearm Ultrasonic Cleaner Concentrate - 1gal",
+      "sku": "CLN-LR215",
+      "url": "/gunclean-l6-firearm-ultrasonic-cleaner-concentrate-1gal/",
+      "price": 108
+    },
+    "146": {
+      "id": 146,
+      "name": "GunLube L5 Ultrasonic Firearm Lubricating Solution - 1gal",
+      "sku": "CLN-LR212",
+      "url": "/gunlube-l5-ultrasonic-firearm-lubricating-solution-1gal/",
+      "price": 88
+    },
+    "147": {
+      "id": 147,
+      "name": "JewelryClean S8 Precious Metals & Gems Cleaner - 2qt",
+      "sku": "CLN-SH-JWL",
+      "url": "/jewelryclean-s8-precious-metals-gems-cleaner-2qt/",
+      "price": 53
+    },
+    "151": {
+      "id": 151,
+      "name": "Powersonic P230H-45 (CP230HT) Crest Ultrasonic Cleaner",
+      "sku": "0230PH045-1",
+      "url": "/powersonic-p230h-45-cp230ht-crest-ultrasonic-cleaner/",
+      "price": 1365
+    },
+    "152": {
+      "id": 152,
+      "name": "Powersonic P360D-45 (CP360D) Crest Ultrasonic Cleaner",
+      "sku": "0360PD045-1",
+      "url": "/powersonic-p360d-45-cp360d-crest-ultrasonic-cleaner/",
+      "price": 1483
+    },
+    "153": {
+      "id": 153,
+      "name": "Powersonic P1100D-45 (CP1100D) Crest Ultrasonic Cleaner",
+      "sku": "1100PD045-1",
+      "url": "/powersonic-p1100d-45-cp1100d-crest-ultrasonic-cleaner/",
+      "price": 2128
+    },
+    "154": {
+      "id": 154,
+      "name": "Powersonic P2600D-45 (CP2600D) Crest Ultrasonic Cleaner",
+      "sku": "2600PD045-1",
+      "url": "/powersonic-p2600d-45-cp2600d-crest-ultrasonic-cleaner/",
+      "price": 3359
+    },
+    "155": {
+      "id": 155,
+      "name": "Powersonic P230D-45 (CP230D) Crest Ultrasonic Cleaner",
+      "sku": "0230PD045-1",
+      "url": "/powersonic-p230d-45-cp230d-crest-ultrasonic-cleaner/",
+      "price": 1428
+    },
+    "156": {
+      "id": 156,
+      "name": "Powersonic P1200H-45 (CP1200HT) Crest Ultrasonic Cleaner",
+      "sku": "1200PH045-1",
+      "url": "/powersonic-p1200h-45-cp1200ht-crest-ultrasonic-cleaner/",
+      "price": 2085
+    },
+    "157": {
+      "id": 157,
+      "name": "Powersonic P1100H-45 (CP1100HT) Crest Ultrasonic Cleaner",
+      "sku": "1100PH045-1",
+      "url": "/powersonic-p1100h-45-cp1100ht-crest-ultrasonic-cleaner/",
+      "price": 1974
+    },
+    "158": {
+      "id": 158,
+      "name": "Powersonic P2600H-45 (CP2600HT) Crest Ultrasonic Cleaner",
+      "sku": "2600PH045-1",
+      "url": "/powersonic-p2600h-45-cp2600ht-crest-ultrasonic-cleaner/",
+      "price": 3325
+    },
+    "162": {
+      "id": 162,
+      "name": "L&R LR1172 (PC3) Ultrasonic Cleaner",
+      "sku": "LR1172",
+      "url": "/l-r-lr1172-pc3-ultrasonic-cleaner/",
+      "price": 280
+    },
+    "163": {
+      "id": 163,
+      "name": "Sharpertek XPS-120-3L Ultrasonic Cleaner",
+      "sku": "XPS-120-3L",
+      "url": "/sharpertek-ultrasonic-cleaner-xps-120-3l/",
+      "price": 564
+    },
+    "164": {
+      "id": 164,
+      "name": "L&R Q210H Ultrasonic Cleaner",
+      "sku": "Q210H",
+      "url": "/l-r-ultrasonic-cleaner-q210h/",
+      "price": 1597
+    },
+    "165": {
+      "id": 165,
+      "name": "L&R Q360H Ultrasonic Cleaner",
+      "sku": "Q360H",
+      "url": "/l-r-ultrasonic-cleaner-q360h/",
+      "price": 2448
+    },
+    "166": {
+      "id": 166,
+      "name": "L&R Q310 Ultrasonic Cleaner",
+      "sku": "Q310",
+      "url": "/l-r-ultrasonic-cleaner-q310/",
+      "price": 2345
+    },
+    "167": {
+      "id": 167,
+      "name": "L&R Q650H Ultrasonic Cleaner",
+      "sku": "Q650H",
+      "url": "/l-r-ultrasonic-cleaner-q650h/",
+      "price": 3609
+    },
+    "168": {
+      "id": 168,
+      "name": "Basket, Crest 230 models, Mesh Stainless Steel",
+      "sku": "SSMB230DH",
+      "url": "/stainless-steel-mesh-basket-for-crest-75cr-models/",
+      "price": 298.2
+    },
+    "169": {
+      "id": 169,
+      "name": "Basket, Crest 360 models, Mesh Stainless Steel",
+      "sku": "SSMB360DH",
+      "url": "/stainless-steel-mesh-basket-for-crest-100cr-models/",
+      "price": 354.2
+    },
+    "170": {
+      "id": 170,
+      "name": "Basket, Crest 500 models, Mesh Stainless Steel",
+      "sku": "SSMB500DH",
+      "url": "/stainless-steel-mesh-basket-for-crest-150cr-models/",
+      "price": 373.8
+    },
+    "171": {
+      "id": 171,
+      "name": "Basket, Crest 1200 models, Mesh Stainless Steel",
+      "sku": "SSMB1200DH",
+      "url": "/stainless-steel-mesh-basket-for-crest-250cr-models/",
+      "price": 439.6
+    },
+    "172": {
+      "id": 172,
+      "name": "Basket, Crest 1100 models, Mesh Stainless Steel",
+      "sku": "SSMB1100DH",
+      "url": "/stainless-steel-mesh-basket-for-crest-325cr-models/",
+      "price": 432.6
+    },
+    "173": {
+      "id": 173,
+      "name": "Basket, Crest 2600 models, Mesh Stainless Steel",
+      "sku": "SSMB2600DH",
+      "url": "/stainless-steel-mesh-basket-for-crest-700cr-models/",
+      "price": 498.4
+    },
+    "174": {
+      "id": 174,
+      "name": "Basket, LR1172 (PC3), Mesh Stainless Steel",
+      "sku": "MBLR1172",
+      "url": "/stainless-steel-mesh-basket-for-lr1172/",
+      "price": 65
+    },
+    "175": {
+      "id": 175,
+      "name": "Basket, Q90H, Mesh Stainless Steel",
+      "sku": "MBQ90H",
+      "url": "/stainless-steel-mesh-basket-for-q90h/",
+      "price": 129
+    },
+    "176": {
+      "id": 176,
+      "name": "Basket, Q140H, Mesh Stainless Steel",
+      "sku": "MBQ140H",
+      "url": "/stainless-steel-mesh-basket-for-q140h/",
+      "price": 155
+    },
+    "177": {
+      "id": 177,
+      "name": "Basket, Q210H, Mesh Stainless Steel",
+      "sku": "MBQ210H",
+      "url": "/stainless-steel-mesh-basket-for-q210h/",
+      "price": 192
+    },
+    "178": {
+      "id": 178,
+      "name": "Basket, Q360H, Mesh Stainless Steel",
+      "sku": "MBQ360H",
+      "url": "/stainless-steel-mesh-basket-for-q360h/",
+      "price": 244
+    },
+    "179": {
+      "id": 179,
+      "name": "Elma P30H Digital Ultrasonic Cleaner",
+      "sku": "103 3218-002",
+      "url": "/elma-digital-ultrasonic-cleaner-p30h/",
+      "price": 1876
+    },
+    "180": {
+      "id": 180,
+      "name": "Elma P60H Ultrasonic Cleaner",
+      "sku": "103 3240-002",
+      "url": "/elma-ultrasonic-cleaner-p60h/",
+      "price": 2694
+    },
+    "183": {
+      "id": 183,
+      "name": "Elma P300H Ultrasonic Cleaner",
+      "sku": "103 8008-002",
+      "url": "/elma-ultrasonic-cleaner-p300h/",
+      "price": 5832
+    },
+    "185": {
+      "id": 185,
+      "name": "Portable Rack on Wheels for Elmasonic S900H",
+      "sku": "210 100 0130",
+      "url": "/portable-rack-on-wheels-for-elmasonic-s900h/",
+      "price": 632
+    },
+    "194": {
+      "id": 194,
+      "name": "XM 60 Moisture Analyzer with 20 Program Memory",
+      "sku": "XM 60",
+      "url": "/precisa-xm-60-moisture-analyzer/",
+      "price": 4193
+    },
+    "201": {
+      "id": 201,
+      "name": "Elma Ultrasonic Cleaner S180H",
+      "sku": "100 7156",
+      "url": "/elma-ultrasonic-cleaner-s180h/",
+      "price": 2859
+    },
+    "207": {
+      "id": 207,
+      "name": "Basket, Q310, Stainless Steel Solid Side Draining",
+      "sku": "SSBQ310",
+      "url": "/stainless-steel-solid-side-draining-basket-for-l-r-q310/",
+      "price": 372
+    },
+    "208": {
+      "id": 208,
+      "name": "Elma tec clean A1 Electronics/PCB Ultrasonic Cleaner Solution - 02.5L",
+      "sku": "800 0102",
+      "url": "/elma-tec-clean-a1-electronics-pcb-ultrasonic-cleaner-solution-02-5l/",
+      "price": 117
+    },
+    "209": {
+      "id": 209,
+      "name": "Elma tec clean A4 Universal Ultrasonic Degreaser - 02.5L",
+      "sku": "800 0132",
+      "url": "/elma-tec-clean-a4-degreaser-02-5l/",
+      "price": 117
+    },
+    "210": {
+      "id": 210,
+      "name": "Elma tec clean S1 Ultrasonic Solution for Corrosion Removal - 02.5L",
+      "sku": "800 0162",
+      "url": "/elma-tec-s1-corrosion-remover-02-5l/",
+      "price": 117
+    },
+    "216": {
+      "id": 216,
+      "name": "Sharpertek XPD360-6L Ultrasonic Cleaner",
+      "sku": "XPD360-6L",
+      "url": "/sharpertek-ultrasonic-cleaner-xpd360-6l/",
+      "price": 790
+    },
+    "218": {
+      "id": 218,
+      "name": "Sharpertek SH500-15L Ultrasonic Cleaner",
+      "sku": "SH500-15L",
+      "url": "/sharpertek-ultrasonic-cleaner-sh500-15l/",
+      "price": 1542
+    },
+    "220": {
+      "id": 220,
+      "name": "Sharpertek SH720-10G Ultrasonic Cleaner",
+      "sku": "SH720-10G",
+      "url": "/sharpertek-ultrasonic-cleaner-sh720-10g/",
+      "price": 2630
+    },
+    "221": {
+      "id": 221,
+      "name": "Elma EP10 Ultrasonic Cleaner",
+      "sku": "111 8880-101",
+      "url": "/elma-ultrasonic-cleaner-ep10/",
+      "price": 622
+    },
+    "222": {
+      "id": 222,
+      "name": "Elma EP10H Ultrasonic Cleaner",
+      "sku": "111 8882-101",
+      "url": "/elma-ultrasonic-cleaner-ep10h/",
+      "price": 750
+    },
+    "223": {
+      "id": 223,
+      "name": "Elma EP20H Ultrasonic Cleaner",
+      "sku": "111 8886-101",
+      "url": "/elma-ultrasonic-cleaner-ep20h/",
+      "price": 826
+    },
+    "224": {
+      "id": 224,
+      "name": "Elma EP30H Ultrasonic Cleaner",
+      "sku": "111 8890-101",
+      "url": "/elma-ultrasonic-cleaner-ep30h/",
+      "price": 1053
+    },
+    "225": {
+      "id": 225,
+      "name": "Elma EP40H Ultrasonic Cleaner",
+      "sku": "111 8891-101",
+      "url": "/elma-ultrasonic-cleaner-ep40h/",
+      "price": 1472
+    },
+    "226": {
+      "id": 226,
+      "name": "Elma EP60H Ultrasonic Cleaner",
+      "sku": "111 8893-101",
+      "url": "/elma-ultrasonic-cleaner-ep60h/",
+      "price": 1654
+    },
+    "227": {
+      "id": 227,
+      "name": "Elma EP100H Ultrasonic Cleaner",
+      "sku": "111 8895-101",
+      "url": "/elma-ultrasonic-cleaner-ep100h/",
+      "price": 1937
+    },
+    "228": {
+      "id": 228,
+      "name": "Elma EP120H Ultrasonic Cleaner",
+      "sku": "111 8897-101",
+      "url": "/elma-ultrasonic-cleaner-ep120h/",
+      "price": 2499
+    },
+    "229": {
+      "id": 229,
+      "name": "Elma EP180H Ultrasonic Cleaner",
+      "sku": "111 8899-101",
+      "url": "/elma-ultrasonic-cleaner-ep180h/",
+      "price": 3336
+    },
+    "230": {
+      "id": 230,
+      "name": "Elma EP300H Ultrasonic Cleaner",
+      "sku": "111 8901-101",
+      "url": "/elma-ultrasonic-cleaner-ep300h/",
+      "price": 4003
+    },
+    "231": {
+      "id": 231,
+      "name": "Elma xtra ST 300H Ultrasonic Cleaner",
+      "sku": "107 7481",
+      "url": "/elma-ultrasonic-cleaner-xtra-st-300h/",
+      "price": 8885
+    },
+    "232": {
+      "id": 232,
+      "name": "Elma xtra ST 500H Ultrasonic Cleaner",
+      "sku": "107 7482",
+      "url": "/elma-ultrasonic-cleaner-xtra-st-500h/",
+      "price": 10074
+    },
+    "233": {
+      "id": 233,
+      "name": "Elma xtra ST 600H Ultrasonic Cleaner",
+      "sku": "107 7483",
+      "url": "/elma-ultrasonic-cleaner-xtra-st-600h/",
+      "price": 11227
+    },
+    "234": {
+      "id": 234,
+      "name": "Elma xtra ST 800H Ultrasonic Cleaner",
+      "sku": "107 7056",
+      "url": "/elma-ultrasonic-cleaner-xtra-st-800h/",
+      "price": 13812
+    },
+    "235": {
+      "id": 235,
+      "name": "DSC 71P - Our Most Popular Moisture Analyzer for Plastics",
+      "sku": "DSC71P",
+      "url": "/dsc-71p-moisture-analyzer-for-plastics/",
+      "price": 5250
+    },
+    "236": {
+      "id": 236,
+      "name": "Elma xtra ST 1600H Ultrasonic Cleaner",
+      "sku": "107 7059",
+      "url": "/elma-ultrasonic-cleaner-xtra-st-1600h/",
+      "price": 20854
+    },
+    "237": {
+      "id": 237,
+      "name": "Elma xtra ST 2500H Ultrasonic Cleaner",
+      "sku": "107 7060",
+      "url": "/elma-ultrasonic-cleaner-xtra-st-2500h/",
+      "price": 27012
+    },
+    "238": {
+      "id": 238,
+      "name": "Elma tec clean A1 Electronics & PCB Ultrasonic Cleaner Solution - 10L",
+      "sku": "800 0101",
+      "url": "/elma-tec-clean-a1-solution-10l/",
+      "price": 323
+    },
+    "240": {
+      "id": 240,
+      "name": "Elma tec clean A4 Universal Ultrasonic Degreaser - 10L",
+      "sku": "800 0131",
+      "url": "/elma-tec-clean-a4-degreaser-10l/",
+      "price": 323
+    },
+    "241": {
+      "id": 241,
+      "name": "Elma tec clean A4 Universal Ultrasonic Degreaser - 25L",
+      "sku": "800 0130",
+      "url": "/elma-tec-clean-a4-degreaser-25l/",
+      "price": 673
+    },
+    "242": {
+      "id": 242,
+      "name": "Elma tec clean S1 Ultrasonic Solution for Corrosion Removal - 10L",
+      "sku": "800 0161",
+      "url": "/elma-tec-s1-corrosion-remover-10l/",
+      "price": 323
+    },
+    "244": {
+      "id": 244,
+      "name": "Powersonic P360H-45 (CP360HT) Crest Ultrasonic Cleaner",
+      "sku": "0360PH045-1",
+      "url": "/powersonic-p360h-45-cp360ht-crest-ultrasonic-cleaner/",
+      "price": 1397
+    },
+    "245": {
+      "id": 245,
+      "name": "Powersonic P500H-45 (CP500H) Crest Ultrasonic Cleaner",
+      "sku": "0500PH045-1",
+      "url": "/powersonic-p500h-45-cp500h-crest-ultrasonic-cleaner/",
+      "price": 1610
+    },
+    "246": {
+      "id": 246,
+      "name": "Basket, Elmasonic 30 models, Modular, Stainless Steel",
+      "sku": "110 8916",
+      "url": "/stainless-steel-basket-30-for-elmasonic-models/",
+      "price": 122
+    },
+    "248": {
+      "id": 248,
+      "name": "FS EP30 Kit: 2 x 1000 mL beakers",
+      "sku": "FSEP30",
+      "url": "/fs-ep30-kit/",
+      "price": 1177
+    },
+    "249": {
+      "id": 249,
+      "name": "Powersonic P1800D-45 (CP1800D) Crest 5.25 Gal Ultrasonic Cleaner",
+      "sku": "1800D-45",
+      "url": "/powersonic-p1800d-45-cp1800d-crest-5-25-gal-ultrasonic-cleaner/",
+      "price": 3150
+    },
+    "250": {
+      "id": 250,
+      "name": "Powersonic P1800H-45 (CP1800HT) Crest 5.25 Gal. Ultrasonic Cleaner",
+      "sku": "1800H-45",
+      "url": "/powersonic-p1800h-45-cp1800ht-crest-5-25-gal-ultrasonic-cleaner/",
+      "price": 3045
+    },
+    "251": {
+      "id": 251,
+      "name": "Basket, X-tra ST 500H, Stainless Steel",
+      "sku": "107 6253",
+      "url": "/stainless-steel-basket-for-elma-x-tra-st-500h/",
+      "price": 940
+    },
+    "252": {
+      "id": 252,
+      "name": "Elma Clean 260 Ultrasonic Solution - 02.5L",
+      "sku": "800 0072",
+      "url": "/elma-clean-260-ultrasonic-solution-02-5l/",
+      "price": 117
+    },
+    "253": {
+      "id": 253,
+      "name": "Elma KS Ultrasonic Solution - 02.5L",
+      "sku": "800 0320",
+      "url": "/elma-ks-ultrasonic-solution-02-5l/",
+      "price": 256
+    },
+    "254": {
+      "id": 254,
+      "name": "Elma tec clean A2 Ultrasonic Solution - 02.5L",
+      "sku": "800 0112",
+      "url": "/elma-tec-clean-a2-ultrasonic-solution-02-5l/",
+      "price": 118
+    },
+    "256": {
+      "id": 256,
+      "name": "Shellac-Buster CLN-SH RS75 Cleaner - 1G",
+      "sku": "CLN-SH RS75",
+      "url": "/shellac-buster-cln-sh-rs75-cleaner-1g/",
+      "price": 82
+    },
+    "257": {
+      "id": 257,
+      "name": "Hydro-Sonic Non-Ammoniated Cleaning Concentrate - 1G",
+      "sku": "LRHYDRO",
+      "url": "/hydro-sonic-non-ammoniated-cleaning-concentrate-1g/",
+      "price": 140
+    },
+    "258": {
+      "id": 258,
+      "name": "FS EP10 Kit: 2 x 600 mL beakers",
+      "sku": "FSEP10",
+      "url": "/fs-ep10-kit-2-x-600-ml-beakers/",
+      "price": 823
+    },
+    "260": {
+      "id": 260,
+      "name": "FS P30SE Kit: HI POWER: 2 x 1000 mL beakers",
+      "sku": "FSP30SE",
+      "url": "/fs-p30se-kit-hi-power-2-x-1000-ml-beakers/",
+      "price": 2164
+    },
+    "268": {
+      "id": 268,
+      "name": "Elma Lab Clean N10 - 02.5L",
+      "sku": "800 0076",
+      "url": "/elma-lab-clean-n10-02-5l/",
+      "price": 95
+    },
+    "269": {
+      "id": 269,
+      "name": "Elma Lab Clean N10 - 10L",
+      "sku": "800 0077",
+      "url": "/elma-lab-clean-n10-10l/",
+      "price": 297
+    },
+    "271": {
+      "id": 271,
+      "name": "Basket, Q650H, Perforated Bottom",
+      "sku": "17954",
+      "url": "/mesh-bottom-basket-for-l-r-q650h/",
+      "price": 426
+    },
+    "272": {
+      "id": 272,
+      "name": "Lid for Elma xtra ST 300H and ST 500H",
+      "sku": "107 6813",
+      "url": "/lid-for-elma-xtra-st-300h-and-st-500h/",
+      "price": 203
+    },
+    "273": {
+      "id": 273,
+      "name": "Lid for Elma xtra ST 600H and ST 800H",
+      "sku": "107 6814",
+      "url": "/lid-for-elma-xtra-st-600h-and-st-800h/",
+      "price": 233
+    },
+    "274": {
+      "id": 274,
+      "name": "Lid for Elma xtra ST 1400H and ST 1600H",
+      "sku": "107 6810",
+      "url": "/lid-for-elma-xtra-st-1400h-and-st-1600h/",
+      "price": 486
+    },
+    "275": {
+      "id": 275,
+      "name": "Lid for Elma xtra ST 2500H",
+      "sku": "107 6807",
+      "url": "/lid-for-elma-xtra-st-2500h/",
+      "price": 548
+    },
+    "276": {
+      "id": 276,
+      "name": "Hinged Lid with Noise Reduction for Elma xtra ST 300H and 500H",
+      "sku": "107 6213",
+      "url": "/hinged-lid-with-noise-reduction-for-elma-xtra-st-300h-and-500h/",
+      "price": 921
+    },
+    "277": {
+      "id": 277,
+      "name": "Hinged Lid with Noise Reduction for Elma xtra ST 600H and 800H",
+      "sku": "107 6211",
+      "url": "/hinged-lid-with-noise-reduction-for-elma-xtra-st-600h-and-800h/",
+      "price": 986
+    },
+    "278": {
+      "id": 278,
+      "name": "Hinged Lid with Noise Reduction for Elma xtra ST 1400H and 1600H",
+      "sku": "107 6206",
+      "url": "/hinged-lid-with-noise-reduction-for-elma-xtra-st-1400h-and-1600h/",
+      "price": 1297
+    },
+    "279": {
+      "id": 279,
+      "name": "Hinged Lid with Noise Reduction for Elma xtra ST 2500H",
+      "sku": "107 6202",
+      "url": "/hinged-lid-with-noise-reduction-for-elma-xtra-st-2500h/",
+      "price": 1420
+    },
+    "282": {
+      "id": 282,
+      "name": "Tovatech CLN-SC75 - 1 Gallon",
+      "sku": "CLN-SC75-1G",
+      "url": "/cln-sc75-1-gallon/",
+      "price": 132
+    },
+    "283": {
+      "id": 283,
+      "name": "Tovatech CLN-SC75 - 5 Gallon",
+      "sku": "CLN-SC75-5G",
+      "url": "/cln-sc75-5-gallon/",
+      "price": 470
+    },
+    "286": {
+      "id": 286,
+      "name": "Basket, 2.3\" diameter, Fine mesh",
+      "sku": "207 054 0000",
+      "url": "/fine-mesh-basket-2-3-diameter/",
+      "price": 91
+    },
+    "287": {
+      "id": 287,
+      "name": "Basket, 3.3\" diameter, Fine mesh",
+      "sku": "100 7545",
+      "url": "/fine-mesh-basket-3-3-diameter/",
+      "price": 103
+    },
+    "288": {
+      "id": 288,
+      "name": "Beaker support, size 10",
+      "sku": "207 052 0000",
+      "url": "/beaker-support-size-10/",
+      "price": 69
+    },
+    "290": {
+      "id": 290,
+      "name": "Beaker support, size 30",
+      "sku": "207 030 0000",
+      "url": "/beaker-support-size-30/",
+      "price": 104
+    },
+    "291": {
+      "id": 291,
+      "name": "Beaker support, size 60",
+      "sku": "207 093 0000",
+      "url": "/beaker-support-size-60/",
+      "price": 125
+    },
+    "292": {
+      "id": 292,
+      "name": "Beaker, 600 mL, size 10",
+      "sku": "104 6011",
+      "url": "/beaker-600-ml-size-10/",
+      "price": 61
+    },
+    "293": {
+      "id": 293,
+      "name": "Beaker, 600 mL",
+      "sku": "104 7272",
+      "url": "/beaker-600-ml/",
+      "price": 36
+    },
+    "295": {
+      "id": 295,
+      "name": "Cooling Coil - for 30/40/70/150 tank sizers",
+      "sku": "103 8735",
+      "url": "/cooling-coil-for-30-40-70-150-tank-sizers/",
+      "price": 368
+    },
+    "296": {
+      "id": 296,
+      "name": "Cooling Coil - for 60/80/100/120/180/300 tank sizes",
+      "sku": "103 7515",
+      "url": "/cooling-coil-for-60-80-100-120-180-300-tank-sizes/",
+      "price": 445
+    },
+    "297": {
+      "id": 297,
+      "name": "50 mL Flask Clamp",
+      "sku": "100 7553",
+      "url": "/50-ml-flask-clamp/",
+      "price": 56
+    },
+    "298": {
+      "id": 298,
+      "name": "250 mL Flask Clamp",
+      "sku": "100 7555",
+      "url": "/250-ml-flask-clamp/",
+      "price": 72
+    },
+    "299": {
+      "id": 299,
+      "name": "500 mL Flask Clamp",
+      "sku": "100 7557",
+      "url": "/500-ml-flask-clamp/",
+      "price": 84
+    },
+    "300": {
+      "id": 300,
+      "name": "1000 mL Flask Clamp",
+      "sku": "100 7558",
+      "url": "/1000-ml-flask-clamp/",
+      "price": 99
+    },
+    "301": {
+      "id": 301,
+      "name": "Stainless Steel Test Tube Rack",
+      "sku": "207 077 0000",
+      "url": "/stainless-steel-test-tube-rack/",
+      "price": 169
+    },
+    "302": {
+      "id": 302,
+      "name": "Acid Resistant Tub, for 30/40/60 size tanks",
+      "sku": "207 089 0000",
+      "url": "/acid-resistant-tub-for-30-40-60-size-tanks/",
+      "price": 126
+    },
+    "303": {
+      "id": 303,
+      "name": "Acid Resistant Tub, for 100/120 tank sizes",
+      "sku": "207 090 0000",
+      "url": "/acid-resistant-tub-for-100-120-tank-sizes/",
+      "price": 353
+    },
+    "304": {
+      "id": 304,
+      "name": "Acid Resistant Tub, for 180 tank size",
+      "sku": "207 091 0000",
+      "url": "/acid-resistant-tub-for-180-tank-size/",
+      "price": 464
+    },
+    "305": {
+      "id": 305,
+      "name": "Acid Resistant Tub, for 300 tank size",
+      "sku": "200 000 8000",
+      "url": "/acid-resistant-tub-for-300-tank-size/",
+      "price": 545
+    },
+    "306": {
+      "id": 306,
+      "name": "Silicone Nap Mat",
+      "sku": "200 000 0168",
+      "url": "/silicone-nap-mat/",
+      "price": 256
+    },
+    "307": {
+      "id": 307,
+      "name": "Hook Rack for Jewelry",
+      "sku": "111 7432",
+      "url": "/hook-rack-for-jewelry/",
+      "price": 53
+    },
+    "310": {
+      "id": 310,
+      "name": "Elma Dry 30",
+      "sku": "108 2662",
+      "url": "/elma-dry-30/",
+      "price": 1023
+    },
+    "311": {
+      "id": 311,
+      "name": "Elma Dry 120",
+      "sku": "108 2664",
+      "url": "/elma-dry-120/",
+      "price": 1429
+    },
+    "312": {
+      "id": 312,
+      "name": "Elma Dry 300",
+      "sku": "108 2666",
+      "url": "/elma-dry-300/",
+      "price": 2588
+    },
+    "320": {
+      "id": 320,
+      "name": "Mold Cleaning Concentrate – 5 Gallon",
+      "sku": "CLN-OM-S27",
+      "url": "/mold-cleaning-concentrate-5-gallon/",
+      "price": 209
+    },
+    "321": {
+      "id": 321,
+      "name": "Elmasteam 45 Steam Jet Cleaner with Fixed Nozzle",
+      "sku": "107 2646",
+      "url": "/elmasteam-45-steam-jet-cleaner-fixed-nozzle/",
+      "price": 2885
+    },
+    "322": {
+      "id": 322,
+      "name": "Elmasteam 45 Steam Jet Cleaner with Hand Piece on Flexible Hose",
+      "sku": "109 8077",
+      "url": "/elmasteam-45-steam-jet-cleaner-flexible-hose/",
+      "price": 3703
+    },
+    "323": {
+      "id": 323,
+      "name": "Elmasteam 8 Steam Jet Cleaner with Hand Piece on Flexible Hose",
+      "sku": "107 5955",
+      "url": "/elmasteam-8-steam-jet-cleaner-hand-piece-flexible-hose/",
+      "price": 6111
+    },
+    "324": {
+      "id": 324,
+      "name": "Elmasteam 8 Steam Jet Cleaner - Water Pump and Compressed Air",
+      "sku": "107 5958",
+      "url": "/elmasteam-8-steam-jet-cleaner-water-pump-compressed-air/",
+      "price": 7982
+    },
+    "325": {
+      "id": 325,
+      "name": "MedClean C7 Medical And Surgical Instrument Cleaner - 4x1gal",
+      "sku": "7014EZC",
+      "url": "/medclean-c7-medical-and-surgical-instrument-cleaner-4x1gal/",
+      "price": 320
+    },
+    "326": {
+      "id": 326,
+      "name": "SFX150 40 kHz Sonicator Sonifier with 1/2-inch Horns",
+      "sku": "101-063-962R",
+      "url": "/sfx150-stand-mountable/",
+      "price": 3995
+    },
+    "327": {
+      "id": 327,
+      "name": "SFX150 40 kHz Sonicator Sonifier with 1/2-inch Horns - Hand Held",
+      "sku": "101-063-1096R",
+      "url": "/sfx150-40-khz-hand-held/",
+      "price": 4025
+    },
+    "328": {
+      "id": 328,
+      "name": "SFX250 20 kHz Sonicator Sonifier with 1/2-inch Horns",
+      "sku": "101-063-965R",
+      "url": "/sfx250-20khz-sonifier/",
+      "price": 4610
+    },
+    "329": {
+      "id": 329,
+      "name": "SFX550 20 kHz Sonicator Sonifier 1/2-inch Horns",
+      "sku": "101-063-969R",
+      "url": "/sfx550-20-khz-ultrasonic-1-2-inch-horns/",
+      "price": 5870
+    },
+    "330": {
+      "id": 330,
+      "name": "Tapered 1/8” Diameter Microtip for use with ½” Tapped Horn",
+      "sku": "101-148-062",
+      "url": "/branson-sonifier-tapered-microtip/",
+      "price": 400
+    },
+    "331": {
+      "id": 331,
+      "name": "Double Step 1/8” Diameter Microtip with Coupler",
+      "sku": "101-063-212",
+      "url": "/double-step-1-8-dia-coupler-branson-sonfier/",
+      "price": 580
+    },
+    "332": {
+      "id": 332,
+      "name": "Stand with Rod (does not include Converter Clamp)",
+      "sku": "101-063-1108",
+      "url": "/branson-sonifier-stand-with-rod/",
+      "price": 75
+    },
+    "333": {
+      "id": 333,
+      "name": "Converter clamp for use with SFX150 Sonifier",
+      "sku": "101-063-1109",
+      "url": "/converter-clamp-sfx150-sonifier/",
+      "price": 100
+    },
+    "334": {
+      "id": 334,
+      "name": "Converter clamp for use with SFX250 and SFX550 Branson Sonifier",
+      "sku": "101-063-1110",
+      "url": "/converter-clamp-for-use-with-sfx250-sfx550-sonifier/",
+      "price": 100
+    },
+    "335": {
+      "id": 335,
+      "name": "Basket, Crest 1800 models, Mesh Stainless Steel",
+      "sku": "SSMB180ODH",
+      "url": "/stainless-steel-mesh-basket-for-crest-1800-models/",
+      "price": 480.2
+    },
+    "344": {
+      "id": 344,
+      "name": "Elma Clean 260 Ultrasonic Solution - 10L",
+      "sku": "800 0073",
+      "url": "/elma-clean-260-ultrasonic-solution-10l/",
+      "price": 323
+    },
+    "345": {
+      "id": 345,
+      "name": "Shellac-Buster CLN-SH RS75 Cleaner - 5G",
+      "sku": "CLN-SHR7-5-5",
+      "url": "/shellac-buster-cln-sh-rs75-cleaner-5g/",
+      "price": 232
+    },
+    "346": {
+      "id": 346,
+      "name": "Tovatech NTB-100, 1 Gallon",
+      "sku": "NTB-100-1G",
+      "url": "/tovatech-ntb-100-1-gallon/",
+      "price": 69
+    },
+    "347": {
+      "id": 347,
+      "name": "Tovatech NTB-100, 5 Gallon",
+      "sku": "NTB-100-5G",
+      "url": "/tovatech-ntb-100-5-gallon/",
+      "price": 295
+    },
+    "348": {
+      "id": 348,
+      "name": "Cover for Elmasonic 10",
+      "sku": "100 3278",
+      "url": "/cover-elmasonic-10/",
+      "price": 38
+    },
+    "349": {
+      "id": 349,
+      "name": "Cover for Elmasonic 15 or 20",
+      "sku": "100 3280",
+      "url": "/cover-elmasonic-15-20/",
+      "price": 47
+    },
+    "350": {
+      "id": 350,
+      "name": "Cover for Elmasonic 30 or 40",
+      "sku": "100 3281",
+      "url": "/cover-elmasonic-30-40",
+      "price": 49
+    },
+    "351": {
+      "id": 351,
+      "name": "Cover, Elmasonic S50R",
+      "sku": "104 6008",
+      "url": "/cover-elmasonic-s50r/",
+      "price": 61
+    },
+    "352": {
+      "id": 352,
+      "name": "Cover for Elmasonic 60",
+      "sku": "100 3282",
+      "url": "/cover-elmasonic-60/",
+      "price": 61
+    },
+    "353": {
+      "id": 353,
+      "name": "Cover for Elmasonic 70 or 80",
+      "sku": "100 3283",
+      "url": "/cover-elmasonic-70-80/",
+      "price": 76
+    },
+    "354": {
+      "id": 354,
+      "name": "Cover for Elmasonic 100 or 120",
+      "sku": "100 3285",
+      "url": "/cover-elmasonic-100-120/",
+      "price": 82
+    },
+    "355": {
+      "id": 355,
+      "name": "Cover for Elmasonic 180",
+      "sku": "100 3286",
+      "url": "/cover-elmasonic-180/",
+      "price": 73
+    },
+    "356": {
+      "id": 356,
+      "name": "Cover for Elmasonic 150 or 300",
+      "sku": "100 3287",
+      "url": "/cover-elmasonic-150-300/",
+      "price": 100
+    },
+    "357": {
+      "id": 357,
+      "name": "ATS60 High Accuracy Moisture Analyzer",
+      "sku": "ATAS60",
+      "url": "/ats60-high-accuracy-moisture-analyzer/",
+      "price": 1329
+    },
+    "359": {
+      "id": 359,
+      "name": "Elmasonic Select 30 Ultrasonic Cleaner",
+      "sku": "110 6996",
+      "url": "/elmasonic-select-30-ultrasonic-cleaner/",
+      "price": 1332
+    },
+    "360": {
+      "id": 360,
+      "name": "Elmasonic Select 40 Ultrasonic Cleaner",
+      "sku": "110 6997",
+      "url": "/elmasonic-select-40-ultrasonic-cleaner/",
+      "price": 1867
+    },
+    "361": {
+      "id": 361,
+      "name": "Elmasonic Select 60 Ultrasonic Cleaner",
+      "sku": "110 6998",
+      "url": "/elmasonic-select-60-ultrasonic-cleaner/",
+      "price": 2400
+    },
+    "362": {
+      "id": 362,
+      "name": "Elmasonic Select 80 Ultrasonic Cleaner",
+      "sku": "110 6999",
+      "url": "/elmasonic-select-80-ultrasonic-cleaner/",
+      "price": 2995
+    },
+    "363": {
+      "id": 363,
+      "name": "Elmasonic Select 100 Ultrasonic Cleaner",
+      "sku": "110 7000",
+      "url": "/elmasonic-select-100-ultrasonic-cleaner/",
+      "price": 2913
+    },
+    "364": {
+      "id": 364,
+      "name": "Elmasonic Select 120 Ultrasonic Cleaner",
+      "sku": "110 7001",
+      "url": "/elmasonic-select-120-ultrasonic-cleaner/",
+      "price": 3531
+    },
+    "365": {
+      "id": 365,
+      "name": "Elmasonic Select 150 Ultrasonic Cleaner",
+      "sku": "110 7002",
+      "url": "/elmasonic-select-150-ultrasonic-cleaner/",
+      "price": 4638
+    },
+    "366": {
+      "id": 366,
+      "name": "Elmasonic Select 180 Ultrasonic Cleaner",
+      "sku": "110 7003",
+      "url": "/elmasonic-select-180-ultrasonic-cleaner/",
+      "price": 3934
+    },
+    "367": {
+      "id": 367,
+      "name": "Elmasonic Select 300 Ultrasonic Cleaner",
+      "sku": "110 7004",
+      "url": "/elmasonic-select-300-ultrasonic-cleaner/",
+      "price": 4926
+    },
+    "368": {
+      "id": 368,
+      "name": "Elmasonic Select 500 Ultrasonic Cleaner",
+      "sku": "110 8777 006",
+      "url": "/elmasonic-select-500-ultrasonic-cleaner/",
+      "price": 8438
+    },
+    "370": {
+      "id": 370,
+      "name": "Elmasonic Select 900 Ultrasonic Cleaner",
+      "sku": "110 8778 006",
+      "url": "/elmasonic-select-900-ultrasonic-cleaner/",
+      "price": 12572
+    },
+    "372": {
+      "id": 372,
+      "name": "Elma P70H Digital Ultrasonic Cleaner",
+      "sku": "103 3325-002",
+      "url": "/elma-digital-ultrasonic-cleaner-p70h/",
+      "price": 2799
+    },
+    "373": {
+      "id": 373,
+      "name": "Elma P120H Ultrasonic Cleaner",
+      "sku": "103 8103-002",
+      "url": "/elma-ultrasonic-cleaner-p120h/",
+      "price": 4745
+    },
+    "374": {
+      "id": 374,
+      "name": "Elma P180H Ultrasonic Cleaner",
+      "sku": "103 8158-002",
+      "url": "/elma-ultrasonic-cleaner-p180h/",
+      "price": 5175
+    },
+    "376": {
+      "id": 376,
+      "name": "Elma xtra ST 1400H Ultrasonic Cleaner",
+      "sku": "107 7058",
+      "url": "/elma-ultrasonic-cleaner-xtra-st-1400h/",
+      "price": 16613
+    },
+    "377": {
+      "id": 377,
+      "name": "Auxiliary Pan for Crest 1800 models",
+      "sku": "SSAP1800",
+      "url": "/auxiliary-pan-for-crest-1800-models/",
+      "price": 333.2
+    },
+    "378": {
+      "id": 378,
+      "name": "Silicone Mat Insert",
+      "sku": "108 2378",
+      "url": "/silicone-mat-insert-large/",
+      "price": 88
+    },
+    "379": {
+      "id": 379,
+      "name": "Silicone Mat Insert - Elmasonic Size 30",
+      "sku": "108 2379",
+      "url": "/silicone-mat-small/",
+      "price": 45
+    },
+    "380": {
+      "id": 380,
+      "name": "Tap for 10 L Bottles",
+      "sku": "800 000 3927",
+      "url": "/tap-for-10-l-bottles/",
+      "price": 23
+    },
+    "381": {
+      "id": 381,
+      "name": "Tap for 25 L Bottles",
+      "sku": "800 000 3928",
+      "url": "/tap-for-25-l-bottles/",
+      "price": 23
+    },
+    "382": {
+      "id": 382,
+      "name": "Custom Basket, Size 300 Tub",
+      "sku": "TOV-181007",
+      "url": "/custom-basket-for-size-300-tub/",
+      "price": 275
+    },
+    "383": {
+      "id": 383,
+      "name": "Elma  P30SE Digital Ultrasonic Cleaner",
+      "sku": "104 8321",
+      "url": "/elma-digital-ultrasonic-cleaner-p30se/",
+      "price": 1876
+    },
+    "384": {
+      "id": 384,
+      "name": "Elma tec clean N1 Neutral Cleaner - 02.5L",
+      "sku": "800 0152",
+      "url": "/elma-tec-clean-n1-neutral-cleaner-02-5l/",
+      "price": 126
+    },
+    "385": {
+      "id": 385,
+      "name": "Rubber Positioning Ring",
+      "sku": "200 000 5119",
+      "url": "/rubber-positioning-ring/",
+      "price": 12
+    },
+    "386": {
+      "id": 386,
+      "name": "DLB 160-3A Moisture Analyzer",
+      "sku": "DLB1603A",
+      "url": "/dlb-160-3a-moisture-analyzer/",
+      "price": 2343
+    },
+    "388": {
+      "id": 388,
+      "name": "L&R Q140H Ultrasonic Cleaner",
+      "sku": "Q140H",
+      "url": "/l-r-ultrasonic-cleaner-q140h/",
+      "price": 961
+    },
+    "389": {
+      "id": 389,
+      "name": "Powersonic P500D-45 (CP500D) Crest Ultrasonic Cleaner",
+      "sku": "0500PD045-1",
+      "url": "/powersonic-p500d-45-cp500d-crest-ultrasonic-cleaner/",
+      "price": 1680
+    },
+    "390": {
+      "id": 390,
+      "name": "Powersonic P1200D-45 (CP1200D) Crest Ultrasonic Cleaner",
+      "sku": "1200PD045-1",
+      "url": "/powersonic-p1200d-45-cp1200d-crest-ultrasonic-cleaner/",
+      "price": 2170
+    },
+    "391": {
+      "id": 391,
+      "name": "L&R Q90H Ultrasonic Cleaner",
+      "sku": "Q90H",
+      "url": "/l-r-ultrasonic-cleaner-q90h/",
+      "price": 740
+    },
+    "393": {
+      "id": 393,
+      "name": "Benchtop Ultrasonic Gun Cleaning Kit | L&R HCS 200",
+      "sku": "HCS-200",
+      "url": "/benchtop-ultrasonic-gun-cleaning-kit-l-r-hcs-200/",
+      "price": 739
+    },
+    "397": {
+      "id": 397,
+      "name": "Sharpertek Handgun Gun Cleaning System",
+      "sku": "6L GUN SET",
+      "url": "/sharpertek-handgun-gun-cleaning-system/",
+      "price": 1099
+    },
+    "398": {
+      "id": 398,
+      "name": "Sharpertek Professional Ultrasonic Gun Cleaning System",
+      "sku": "6L DBL GUN SET",
+      "url": "/sharpertek-professional-ultrasonic-gun-cleaning-system/",
+      "price": 1969
+    },
+    "399": {
+      "id": 399,
+      "name": "Elma EP20 Ultrasonic Cleaner",
+      "sku": "111 8884-101",
+      "url": "/elma-ep20-ultrasonic-cleaner/",
+      "price": 741
+    },
+    "400": {
+      "id": 400,
+      "name": "Elma EP30 Ultrasonic Cleaner",
+      "sku": "111 8888-101",
+      "url": "/elma-ep30-ultrasonic-cleaner/",
+      "price": 889
+    },
+    "401": {
+      "id": 401,
+      "name": "Rifle Cleaner | LG 3606 Ultrasonic Firearm Cleaning and Lubricating System",
+      "sku": "50-26-617-D",
+      "url": "/rifle-cleaner-lg-3606-ultrasonic-firearm-cleaning-and-lubricating-system/",
+      "price": 7495
+    },
+    "402": {
+      "id": 402,
+      "name": "Mutebox ML",
+      "sku": "111 1901",
+      "url": "/mutebox-ml/",
+      "price": 2247
+    },
+    "403": {
+      "id": 403,
+      "name": "Mutebox XL",
+      "sku": "112 3006",
+      "url": "/mutebox-xl/",
+      "price": 2649
+    },
+    "404": {
+      "id": 404,
+      "name": "Elma KS Ultrasonic Solution - 1.0L",
+      "sku": "582 060 0000",
+      "url": "/elma-ks-ultrasonic-solution-1-0l/",
+      "price": 114
+    },
+    "406": {
+      "id": 406,
+      "name": "Elma Easy 50R - Round Ultrasonic Cleaner",
+      "sku": "112 0118-001",
+      "url": "/elma-easy-50r-round-ultrasonic-cleaner/",
+      "price": 1783
+    },
+    "407": {
+      "id": 407,
+      "name": "Elma Easy 350R - Round Ultrasonic Cleaner",
+      "sku": "112 0120",
+      "url": "/elma-easy-350r-round-ultrasonic-cleaner/",
+      "price": 6375
+    },
+    "408": {
+      "id": 408,
+      "name": "Basket, Elmasonic 500 models, Stainless Steel",
+      "sku": "110 7675",
+      "url": "/basket-elmasonic-500-models-stainless-steel/",
+      "price": 658
+    },
+    "409": {
+      "id": 409,
+      "name": "Basket, Elmasonic 40 models, Modular, Stainless Steel",
+      "sku": "111 3045",
+      "url": "/basket-elmasonic-40-models-modular-stainless-steel/",
+      "price": 141
+    },
+    "410": {
+      "id": 410,
+      "name": "Basket, Elmasonic 150 models, Modular, Stainless Steel",
+      "sku": "111 3110",
+      "url": "/basket-elmasonic-150-models-modular-stainless-steel/",
+      "price": 479
+    },
+    "411": {
+      "id": 411,
+      "name": "Xtra 120 3.75 Gal Ultrasonic Cleaner from Elma",
+      "sku": "112 7782-001",
+      "url": "/xtra-120-ultrasonic-cleaner/",
+      "price": 4411
+    },
+    "412": {
+      "id": 412,
+      "name": "Xtra 40 1.0 Gal Ultrasonic Cleaner from Elma",
+      "sku": "112 7778-001",
+      "url": "/xtra-40-ultrasonic-cleaner/",
+      "price": 2698
+    },
+    "413": {
+      "id": 413,
+      "name": "Xtra 300 7.9 Gal Ultrasonic Cleaner from Elma",
+      "sku": "112 7786-001",
+      "url": "/xtra-300-ultrasonic-cleaner/",
+      "price": 6673
+    },
+    "414": {
+      "id": 414,
+      "name": "Basket, Elmasonic 70 models, Modular, Stainless Steel",
+      "sku": "112 7527",
+      "url": "/basket-elmasonic-70-models-modular-stainless-steel/",
+      "price": 411
+    },
+    "415": {
+      "id": 415,
+      "name": "Beaker, 1 Liter w/rubber ring",
+      "sku": "104 7376",
+      "url": "/beaker-1-liter-w-rubber-ring/",
+      "price": 92
+    },
+    "416": {
+      "id": 416,
+      "name": "Xtra 60 (1.7 Gal) Ultrasonic Cleaner from Elma",
+      "sku": "113 0252-001",
+      "url": "/xtra-60-1-7-gal-ultrasonic-cleaner/",
+      "price": 3167
+    },
+    "417": {
+      "id": 417,
+      "name": "Liposomal EP30 Kit: 2 x 1000 mL beakers: Makes up to 54 oz.",
+      "sku": "FSEP30-L",
+      "url": "/fs-ep30-kit-2-x-1000-ml-beakers-liposomal-vitamin-c",
+      "price": 1177
+    },
+    "418": {
+      "id": 418,
+      "name": "Liposomal EP10 Kit: 2 x 600 mL beakers: Makes up to 32 oz.",
+      "sku": "FSEP10-L",
+      "url": "/fs-ep10-kit-2-x-600-ml-beakers-liposomal-vitamin-c/",
+      "price": 823
+    },
+    "419": {
+      "id": 419,
+      "name": "Liposomal P30SE Kit: HI POWER: 2 x 1000 mL beakers: Makes up to 54 oz.",
+      "sku": "FSP30SE-L",
+      "url": "/fs-p30se-kit-hi-power-2-x-1000-ml-beakers-liposomal-vitamin-c/",
+      "price": 2164
+    },
+    "428": {
+      "id": 428,
+      "name": "Shiraclean TVT-025G",
+      "sku": "TVT-025G",
+      "url": "/shiraclean-25-gal/",
+      "price": 14932
+    },
+    "429": {
+      "id": 429,
+      "name": "Shiraclean TVT-033G",
+      "sku": "TVT-033G",
+      "url": "/shiraclean-33-gal/",
+      "price": 17000
+    },
+    "430": {
+      "id": 430,
+      "name": "Shiraclean TVT-045G",
+      "sku": "TVT-045G",
+      "url": "/shiraclean-45-gal/",
+      "price": 24000
+    },
+    "431": {
+      "id": 431,
+      "name": "Shiraclean TVT-086G",
+      "sku": "TVT-086G",
+      "url": "/shiraclean-86-gal/",
+      "price": 32667
+    },
+    "432": {
+      "id": 432,
+      "name": "Shiraclean TVT-110G",
+      "sku": "TVT-110G",
+      "url": "/shiraclean-110-gal/",
+      "price": 45333
+    },
+    "444": {
+      "id": 444,
+      "name": "Elmasolvex VA - 115V",
+      "sku": "1052330-001",
+      "url": "/elmasolvex-va-115v/",
+      "price": 31348
+    },
+    "445": {
+      "id": 445,
+      "name": "Elmasolvex VA basket set (5), 80mm, stainless electropolished",
+      "sku": "1055836",
+      "url": "/elmasolvex-va-basket-set-5-80mm-stainless-electropolished/",
+      "price": 1959
+    },
+    "446": {
+      "id": 446,
+      "name": "Elmasolvex VA basket set (3), 64mm, stainless",
+      "sku": "1052351",
+      "url": "/elmasolvex-va-basket-set-3-64mm-stainless/",
+      "price": 565
+    },
+    "447": {
+      "id": 447,
+      "name": "Elmasolvex VA Activated Carbon Unit Set",
+      "sku": "1053376",
+      "url": "/elmasolvex-va-activated-carbon-unit/",
+      "price": 2575
+    },
+    "448": {
+      "id": 448,
+      "name": "Shiraclean TVU-135",
+      "sku": "TVU-135",
+      "url": "/shiraclean-135-gal/",
+      "price": 36540
+    },
+    "449": {
+      "id": 449,
+      "name": "Shiraclean TVU-204",
+      "sku": "TVU-204",
+      "url": "/shiraclean-204-gal/",
+      "price": 55000
+    },
+    "450": {
+      "id": 450,
+      "name": "SRH 4/200 Sieve Rotator",
+      "sku": "104 4904",
+      "url": "/srh-4-200-sieve-rotator/",
+      "price": 3010
+    },
+    "467": {
+      "id": 467,
+      "name": "Elma Pin Starter Set",
+      "sku": "112 4042",
+      "url": "/elma-pin-starter-set/",
+      "price": 118
+    },
+    "491": {
+      "id": 491,
+      "name": "Xtra 180 5.2 Gal Ultrasonic Cleaner from Elma",
+      "sku": "112 7784-001",
+      "url": "/xtra-180/",
+      "price": 5429
+    }
+  }
+}

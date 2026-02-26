@@ -130,3 +130,37 @@
     }
   }
 }
+
+// Category grid cards: add a clear hover/focus lift so active cards are obvious.
+.page.category {
+  // Product sale badge styles set `.product { overflow: hidden; }`,
+  // which clips hover shadows. Allow full card shadow rendering in category grids.
+  .productGrid .product {
+    overflow: visible;
+  }
+
+  .productGrid .card {
+    border-radius: remCalc(8px) remCalc(8px) remCalc(8px) remCalc(8px);
+    box-shadow: none;
+    transform: none;
+    transition: box-shadow 0.24s ease, transform 0.24s ease;
+  }
+
+  .productGrid .card-figure {
+    border-top-left-radius: remCalc(8px);
+    border-top-right-radius: remCalc(8px);
+    overflow: hidden;
+  }
+
+  .productGrid .card:hover,
+  .productGrid .card:focus-within {
+    // Layered ambient + depth shadow for a "lifted" card effect on all sides.
+    box-shadow:
+      0 -4px 12px rgba(15, 31, 64, 0.08),
+      0 10px 22px rgba(15, 31, 64, 0.14),
+      0 22px 40px rgba(15, 31, 64, 0.18);
+    transform: translateY(-3px);
+    position: relative;
+    z-index: 2;
+  }
+}

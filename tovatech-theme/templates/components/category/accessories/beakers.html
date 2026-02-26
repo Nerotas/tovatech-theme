@@ -27,13 +27,13 @@
 </style>
 
 <div class="acc-shell">
-  <div class="acc-hero">
+  {{!-- <div class="acc-hero">
     <div class="acc-hero-text">
-      <h1>Beakers for Ultrasonic Cleaning</h1>
+      <h2>Beakers for Ultrasonic Cleaning</h2>
       <p>Glass and plastic beakers sized for Elmasonic baskets and beaker holders—ideal for isolating chemistries and small parts.</p>
     </div>
     <img class="acc-hero-img" src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/beakers.jpg" alt="Ultrasonic cleaning beakers">
-  </div>
+  </div> --}}
 
   <div class="acc-section">
     <h2>Choose your beaker size</h2>
@@ -113,6 +113,7 @@
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
+  "@id": "{{settings.secure_base_url}}{{category.url}}#faq",
   "mainEntity": [
     {
       "@type": "Question",

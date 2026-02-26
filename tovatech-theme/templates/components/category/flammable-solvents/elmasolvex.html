@@ -93,7 +93,7 @@ document.addEventListener('DOMContentLoaded', function() {
 		<ul class="xp-resource-list">
 			<li><a href="/ultrasonic-cleaners/elmasolvex-va-explosion-proof-tabletop-ultrasonic-cleaner">Elmasolvex product page</a></li>
 			<li><a href="/ultrasonic-cleaners/cleaning-with-flammable-solvents/">Flammable solvent safety guide</a></li>
-			<li><a href="/ultrasonic-cleaners/chemicals/">Ultrasonic chemicals</a></li>
+			<li><a href="/ultrasonic-cleaners/ultrasonic-cleaning-solutions/">Ultrasonic cleaning solutions</a></li>
 			<li><a href="/contact-us/">Ask an ultrasonic specialist</a></li>
 		</ul>
 	</div>
@@ -128,12 +128,49 @@ document.addEventListener('DOMContentLoaded', function() {
 	{
 		"@context": "https://schema.org",
 		"@type": "FAQPage",
+		"@id": "{{settings.secure_base_url}}{{category.url}}#faq",
 		"mainEntity": [
 			{"@type": "Question","name": "What makes Elmasolvex explosion-proof?","acceptedAnswer": {"@type": "Answer","text": "It uses sealed chambers, rated controls, and vapor handling to isolate flammable solvent during cleaning."}},
 			{"@type": "Question","name": "Is it for production or lab use?","acceptedAnswer": {"@type": "Answer","text": "Best for labs, service benches, and small-batch production that need validated solvent cleaning in a compact unit."}},
 			{"@type": "Question","name": "Can it filter and reuse solvent?","acceptedAnswer": {"@type": "Answer","text": "Yes. Built-in filtration helps extend solvent life; follow your change-out schedule for compliance."}},
 			{"@type": "Question","name": "What parts fit well?","acceptedAnswer": {"@type": "Answer","text": "Small precision parts such as watch components, optics, connectors, and medical subassemblies."}},
 			{"@type": "Question","name": "Do I still need ventilation?","acceptedAnswer": {"@type": "Answer","text": "Use per your EHS plan. Even with containment, ensure ventilation keeps vapors below limits and follow facility policies."}}
+		]
+	}
+	</script>
+
+	<script type="application/ld+json">
+	{
+		"@context": "https://schema.org",
+		"@type": "HowTo",
+		"@id": "{{settings.secure_base_url}}{{category.url}}#howto",
+		"name": "How to run an Elmasolvex solvent cleaning cycle",
+		"description": "Step-by-step solvent cleaning cycle using Elmasolvex sealed chamber operation.",
+		"step": [
+			{
+				"@type": "HowToStep",
+				"position": 1,
+				"name": "Load basket and solvent",
+				"text": "Place parts in the basket and fill the chamber with approved solvent per spec."
+			},
+			{
+				"@type": "HowToStep",
+				"position": 2,
+				"name": "Program the cycle",
+				"text": "Select agitation, timing, and drying steps to match your parts and soil."
+			},
+			{
+				"@type": "HowToStep",
+				"position": 3,
+				"name": "Run sealed",
+				"text": "The chamber contains vapors while the unit agitates, filters, and cycles solvent."
+			},
+			{
+				"@type": "HowToStep",
+				"position": 4,
+				"name": "Drain and reclaim",
+				"text": "Use built-in filtration and drains to manage solvent change-out safely."
+			}
 		]
 	}
 	</script>

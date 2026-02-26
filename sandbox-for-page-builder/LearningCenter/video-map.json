@@ -1,0 +1,90 @@
+[
+  {
+    "cardnumber": 0,
+    "src": null,
+    "paragraph-title": "Instructional Videos",
+    "video-title": null,
+    "correct": true,
+    "videoDestination": null
+  },
+  {
+    "cardnumber": 1,
+    "src": "https://www.youtube.com/embed/8Q0B1TqI0L0",
+    "paragraph-title": "Introduction to Ultrasonic Cleaners",
+    "video-title": "Ultrasonic Cleaner Tank Size",
+    "correct": true,
+    "videoDestination": 1
+  },
+  {
+    "cardnumber": 2,
+    "src": "https://www.youtube.com/embed/XoQPepd6QKU",
+    "paragraph-title": "Ultrasonic Tank Size",
+    "video-title": "Ultrasonic Clear Parts Basket",
+    "correct": true,
+    "videoDestination": 2
+  },
+  {
+    "cardnumber": 3,
+    "src": "https://www.youtube.com/embed/ve-tv53eOwo",
+    "paragraph-title": "Why Use Parts Baskets",
+    "video-title": "Ultrasonic Cleaner Parts Baskets",
+    "correct": true,
+    "videoDestination": 3
+  },
+  {
+    "cardnumber": 4,
+    "src": "https://www.youtube.com/embed/UZHR3pelZAQ",
+    "paragraph-title": "Elmasonic Benchtop Models",
+    "video-title": "Commercial Benchtop Ultrasonic Cleaners from Elma",
+    "correct": true,
+    "videoDestination": 4
+  },
+  {
+    "cardnumber": 5,
+    "src": "https://www.youtube.com/embed/2wetLSvoQwQ",
+    "paragraph-title": "Ultrasonic Sweep Mode",
+    "video-title": "Cleaning Solutions for Commercial Ultrasonic Cleaners",
+    "correct": true,
+    "videoDestination": 5
+  },
+  {
+    "cardnumber": 6,
+    "src": "https://www.youtube.com/embed/Dv45o9UkjEM",
+    "paragraph-title": "Cleaning Solutions",
+    "video-title": "Heated Ultrasonic Cleaner",
+    "correct": true,
+    "videoDestination": 6
+  },
+  {
+    "cardnumber": 7,
+    "src": "https://www.youtube.com/embed/zDqW7Yqtw7s",
+    "paragraph-title": "Heated Ultrasonic Cleaners",
+    "video-title": "Ultrasonic Cleaner Accessories",
+    "correct": true,
+    "videoDestination": 7
+  },
+  {
+    "cardnumber": 8,
+    "src": "https://www.youtube.com/embed/Kh7fk588B1c",
+    "paragraph-title": "Ultrasonic Cleaner Accessories",
+    "video-title": "Ultrasonic Cleaner Frequency",
+    "correct": true,
+    "videoDestination": 8
+  },
+  {
+    "cardnumber": 9,
+    "src": "https://www.youtube.com/embed/U6MsGy5ZRHY",
+    "paragraph-title": "Ultrasonic Frequency",
+    "video-title": "Ultrasonic Degassing",
+    "correct": true,
+    "videoDestination": 9
+  },
+  {
+    "cardnumber": 10,
+    "src": "https://www.youtube.com/embed/Wifs4zDvZVE",
+    "paragraph-title": "Ultrasonic Degassing",
+    "video-title": "Ultrasonic Cleaner Sweep Mode",
+    "correct": true,
+    "videoDestination": 10
+  }
+]

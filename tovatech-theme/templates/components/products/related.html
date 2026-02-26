@@ -2,7 +2,7 @@
 <ul class="product-list" {{#if settings.data_tag_enabled}} data-list-name="Related Products" {{/if}}>
     {{#each this}}
     <li class="product-card">
-            {{>components/products/card settings=../settings theme_settings=../theme_settings event="list" position=(add @index 1)}}
+            {{>components/products/card settings=../settings theme_settings=../theme_settings event="list" position=(add @index 1) hide_body_quote_cta=true}}
     </li>
     {{/each}}
 </ul>

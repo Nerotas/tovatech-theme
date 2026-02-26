@@ -1,21 +1,196 @@
-<h2>Elmasonic Xtra TT: Benchtop Industrial Power</h2>
-<div class="hero">
-  <div class="hero-row" style="align-items:center; justify-content:center; text-align:center;">
-    <div class="col" style="text-align:center;">
-      <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/img-elma-xtra-tt-group-v1-1.jpeg?t=1765903697" alt="Elmasonic TT line" loading="lazy" />
+<h2>Elmasonic xtra TT: Benchtop Industrial Power</h2>
+<style>
+  .xtratt-hero {
+    margin: 18px 0 24px;
+    padding: clamp(16px, 2vw, 28px);
+    border: 1px solid #d7e3f5;
+    border-radius: 16px;
+    background: linear-gradient(135deg, #f7fbff 0%, #eef5ff 45%, #f8f9fb 100%);
+    box-shadow: 0 12px 26px rgba(2, 51, 115, 0.08);
+  }
+
+  .xtratt-hero-shell {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: stretch;
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .xtratt-hero-features {
+    border: 1px solid #dce5f1;
+    border-radius: 14px;
+    background: #ffffff;
+    padding: 18px 20px;
+    box-shadow: 0 6px 14px rgba(2, 51, 115, 0.08);
+  }
+
+  .xtratt-hero-features h3 {
+    margin: 0 0 10px;
+    color: #0f376f;
+    font-size: 1.35rem;
+    line-height: 1.25;
+  }
+
+  .xtratt-feature-list {
+    margin: 0;
+    padding-left: 1.1rem;
+  }
+
+  .xtratt-feature-list li {
+    margin-bottom: 0.45rem;
+  }
+
+  .xtratt-hero-right {
+    flex: 1 1 54%;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    min-width: 280px;
+  }
+
+  .xtratt-hero-visual {
+    border: 1px solid #dce5f1;
+    border-radius: 14px;
+    background: #ffffff;
+    padding: 14px;
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.85);
+  }
+
+  .xtratt-hero-visual img {
+    display: block;
+    width: 100%;
+    max-width: 740px;
+    margin: 0 auto;
+  }
+
+  .xtratt-hero-badges {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 12px;
+  }
+
+  .xtratt-hero-badges span {
+    display: inline-block;
+    padding: 6px 10px;
+    border-radius: 999px;
+    border: 1px solid #cad9ef;
+    background: #ecf2fb;
+    color: #173f73;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.2;
+  }
+
+  .xtratt-hero-copy {
+    flex: 1 1 42%;
+    min-width: 280px;
+    border: 1px solid #dce5f1;
+    border-radius: 14px;
+    background: #ffffff;
+    padding: 18px 20px;
+    box-shadow: 0 6px 14px rgba(2, 51, 115, 0.08);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 12px;
+  }
+
+  .xtratt-copy-media {
+    border: 1px solid #dce5f1;
+    border-radius: 10px;
+    padding: 8px;
+    background: #f8fbff;
+  }
+
+  .xtratt-copy-media img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+  }
+
+  .xtratt-kicker {
+    margin: 0 0 6px;
+    color: #2a5b97;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  .xtratt-question {
+    margin: 0;
+    color: #0f376f;
+    font-size: 1rem;
+    line-height: 1.4;
+  }
+
+  .xtratt-summary {
+    margin: 0;
+    color: #334155;
+    line-height: 1.62;
+  }
+
+  .xtratt-section {
+    margin: 0 0 22px;
+    padding: 16px 18px;
+    border: 1px solid #dce5f1;
+    border-radius: 14px;
+    background: linear-gradient(145deg, #dce9fb 0%, #edf4ff 42%, #ffffff 100%);
+    box-shadow: 0 12px 26px rgba(2, 51, 115, 0.12);
+  }
+  @media (max-width: 880px) {
+    .xtratt-hero-features h3 {
+      font-size: 1.2rem;
+    }
+  }
+</style>
+
+<div class="hero xtratt-hero">
+  <div class="xtratt-hero-shell">
+    <div class="xtratt-hero-right">
+      <div class="xtratt-hero-visual">
+        {{#if category.image}}
+          {{> components/common/responsive-img
+              image=category.image
+              class="xtratt-hero-image"
+              fallback_size=theme_settings.zoom_size
+              lazyload=theme_settings.lazyload_mode
+          }}
+        {{else}}
+          <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/img-elma-xtra-tt-group-v1-1.jpeg?t=1765903697" alt="Elmasonic TT line" loading="lazy" />
+        {{/if}}
+        <div class="xtratt-hero-badges" aria-label="Elmasonic xtra TT highlights">
+          <span>Sweep + Dynamic modes</span>
+          <span>8-hour duty cycle</span>
+          <span>Ball-valve drains</span>
+          <span>3-year warranty</span>
+        </div>
+      </div>
+      <div class="xtratt-hero-features">
+        <h3>Key Features &amp; Benefits</h3>
+        <ul class="xtratt-feature-list">
+          <li>Sweep and Dynamic modes for uniform and boosted cleaning</li>
+          <li>Built for production: continuous duty up to 8 hours/day</li>
+          <li>Timer 1–30 minutes or continuous; heat 30°C–80°C with auto start</li>
+          <li>Safety shutoff at 90°C or 8 hours continuous</li>
+          <li>All models include ball-valve drains; robust stainless construction</li>
+        </ul>
+      </div>
     </div>
-    <div class="col" style="text-align:center;">
-      <p><strong>Key Features</strong></p>
-      <ul style="text-align:left; display:inline-block; margin:0 auto; padding-left:1.2rem;">
-        <li>Sweep and Dynamic modes for uniform and boosted cleaning</li>
-        <li>Built for production: continuous duty up to 8 hours/day</li>
-        <li>Timer 1–30 minutes or continuous; heat 30°C–80°C with auto start</li>
-        <li>Safety shutoff at 90°C or 8 hours continuous</li>
-        <li>All models include ball-valve drains; robust stainless construction</li>
-      </ul>
-    </div>
-    <div class="col" style="text-align:center;">
-      <p>Elmasonic Xtra TT units deliver industrial-grade performance in a benchtop footprint—ideal for machine shops, maintenance benches, and production cells that need reliable, repeatable cleaning.</p>
+    <div class="xtratt-hero-copy">
+      <div class="xtratt-copy-media">
+        <a href="/elma-xtra-tt-200h-ultrasonic-cleaner/" aria-label="View Elma xtra TT 200H Ultrasonic Cleaner">
+          <img class="xtratt-copy-product-image" src="https://cdn11.bigcommerce.com/s-ladgb845w3/products/343/images/477/elma-elmasonic-xtra-tt-ultrasonic-cleaning-unit-200-h-115-v__71835__18467.1732199794.386.513.jpg?c=1" alt="Elma xtra TT 200H Ultrasonic Cleaner" loading="lazy" />
+        </a>
+      </div>
+      <p class="xtratt-kicker">Elmasonic xtra TT</p>
+      <h3 class="xtratt-question">What is Elmasonic xtra TT?</h3>
+      <p class="xtratt-summary">Elmasonic xtra TT units deliver industrial-grade performance in a benchtop footprint—ideal for machine shops, maintenance benches, and production cells that need reliable, repeatable cleaning.</p>
     </div>
   </div>
 </div>
@@ -24,6 +199,7 @@
 
       Product Line Description
     </h3>
+<div class="xtratt-section">
     <div>
       <div class="info-box-container">
         <div class="info-box">
@@ -73,26 +249,31 @@
         </div>
       </div>
     </div>
-
-<h3 id="elmasonic-xtra-tt-models">Elmasonic Xtra TT Models</h3>
-<div class="table-container">
-  <table>
-    <thead>
-      <tr><th>Model</th><th>Tank Volume (gal)</th><th>Internal Dimensions (L x W x H in.)</th></tr>
-    </thead>
-    <tbody>
-      <tr><td><a href="/elma-xtra-tt-30h-ultrasonic-cleaner/">TT30H</a></td><td>0.75</td><td>9.4 x 5.1 x 3.9</td></tr>
-      <tr><td><a href="/elma-xtra-tt-200h-ultrasonic-cleaner/">TT200H</a></td><td>4.75</td><td>12.6 x 11 x 7.8</td></tr>
-    </tbody>
-  </table>
 </div>
 
-<h3 id="downloads">Downloads & Resources</h3>
-<div class="info-box-container">
-  <div class="info-box">
-    <span class="material-icons" aria-hidden="true">menu_book</span>
-    <h3>User Manual</h3>
-    <p>Operating instructions, maintenance guidance, and troubleshooting.</p>
-    <a class="fl-button" href="https://store-ladgb845w3.mybigcommerce.com/content/xtra_tt/spec_sheet_elmasonic_xtra_tt_en.pdf" target="_blank" rel="noopener"><p class="fl-button-text">Download Manual</p></a>
+  <h3 id="elmasonic-xtra-tt-models">Elmasonic xtra TT Models</h3>
+<div class="xtratt-section">
+  <div class="table-container">
+    <table>
+      <thead>
+        <tr><th>Model</th><th>Tank Volume (gal)</th><th>Internal Dimensions (L x W x H in.)</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><a href="/elma-xtra-tt-30h-ultrasonic-cleaner/">TT30H</a></td><td>0.75</td><td>9.4 x 5.1 x 3.9</td></tr>
+        <tr><td><a href="/elma-xtra-tt-200h-ultrasonic-cleaner/">TT200H</a></td><td>4.75</td><td>12.6 x 11 x 7.8</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+  <h3 id="downloads">Downloads & Resources</h3>
+<div class="xtratt-section">
+  <div class="info-box-container">
+    <div class="info-box">
+      <span class="material-icons" aria-hidden="true">menu_book</span>
+      <h3>User Manual</h3>
+      <p>Operating instructions, maintenance guidance, and troubleshooting.</p>
+      <a class="fl-button" href="https://store-ladgb845w3.mybigcommerce.com/content/xtra_tt/spec_sheet_elmasonic_xtra_tt_en.pdf" target="_blank" rel="noopener"><p class="fl-button-text">Download Manual</p></a>
+    </div>
   </div>
 </div>

@@ -1,4 +1,4 @@
-{{!-- ShiraClean Line Product View Partial --}}
+{{!-- Shiraclean Line Product View Partial --}}
 {{> components/common/breadcrumbs breadcrumbs=breadcrumbs}}
 
 <div class="productView" {{#if settings.data_tag_enabled}} data-event-type="product" data-entity-id="{{product.id}}" data-name="{{product.title}}" data-product-category="{{#each product.category}}{{#if @last}}{{this}}{{else}}{{this}}, {{/if}}{{/each}}" data-product-brand="{{product.brand.name}}" data-product-price="{{#if product.price.with_tax}}{{product.price.with_tax.value}}{{else}}{{product.price.without_tax.value}}{{/if}}" data-product-variant="single-product-option"{{/if}}>
@@ -80,6 +80,43 @@
                     <dt class="productView-info-name">{{lang 'products.sku'}}</dt>
                     <dd class="productView-info-value" data-product-sku>{{product.sku}}</dd>
                   </div>
+                {{/if}}
+                {{#if product.is_price_hidden}}
+                  <div class="line-item-details line-item-details--quote">
+                    <dd class="productView-info-value">
+                        <a
+                            class="button button--primary productView-quoteButton"
+                            href="/contact-us/?utm_source=onsite&amp;utm_medium=quote_cta&amp;utm_campaign=hidden_price_quote&amp;utm_content=pdp-sku-{{product.id}}&amp;quote_source=pdp_sku&amp;quote_product_id={{product.id}}&amp;quote_product_sku={{product.sku}}&amp;quote_product_path={{product.url}}"
+                            data-quote-cta
+                            data-quote-source="pdp_sku"
+                            data-quote-product-id="{{product.id}}"
+                            data-quote-product-sku="{{product.sku}}"
+                            data-quote-product-name="{{product.title}}"
+                            data-quote-product-path="{{product.url}}"
+                        >
+                            Get a Quote
+                        </a>
+                    </dd>
+                  </div>
+                {{else}}
+                    {{#unless product.can_purchase}}
+                      <div class="line-item-details line-item-details--quote">
+                        <dd class="productView-info-value">
+                            <a
+                                class="button button--primary productView-quoteButton"
+                                href="/contact-us/?utm_source=onsite&amp;utm_medium=quote_cta&amp;utm_campaign=hidden_price_quote&amp;utm_content=pdp-sku-{{product.id}}&amp;quote_source=pdp_sku&amp;quote_product_id={{product.id}}&amp;quote_product_sku={{product.sku}}&amp;quote_product_path={{product.url}}"
+                                data-quote-cta
+                                data-quote-source="pdp_sku"
+                                data-quote-product-id="{{product.id}}"
+                                data-quote-product-sku="{{product.sku}}"
+                                data-quote-product-name="{{product.title}}"
+                                data-quote-product-path="{{product.url}}"
+                            >
+                                Get a Quote
+                            </a>
+                        </dd>
+                      </div>
+                    {{/unless}}
                 {{/if}}
                 {{#if product.upc}}
                 <div class="line-item-details upc">
@@ -188,7 +225,7 @@
                         <div class="desc_table">
                                 {{#each product.custom_fields}}
                                     {{#if name '===' 'model_label'}}
-                                        <h3>ShiraClean {{value}} overview</h3>
+                                        <h3>Shiraclean {{value}} overview</h3>
                                     {{/if}}
                                 {{/each}}
                                 <div class="table-container">
@@ -216,7 +253,7 @@
                                                 </tbody>
                                         </table>
                                 </div>
-                                <p>ShiraClean high-capacity industrial ultrasonic cleaners are designed to clean a wide range of parts in machine shops and laboratories. Typical applications include removal of chips and coolant from machined parts, solder flux removal, injection mold cleaning, and 3-D mold support removal.</p>
+                                <p>Shiraclean high-capacity industrial ultrasonic cleaners are designed to clean a wide range of parts in machine shops and laboratories. Typical applications include removal of chips and coolant from machined parts, solder flux removal, injection mold cleaning, and 3-D mold support removal.</p>
                                 <ul>
                                         <li>Powerful high-capacity ultrasonic tank with 40 kHz Sweep frequency</li>
                                         <li>Dual cartridge filtration with particle and carbon oil filters</li>
@@ -226,17 +263,19 @@
                                         <li>Fully insulated stainless steel tank with Hammertone powder-coat exterior</li>
                                         <li>Mounted on casters for portability</li>
                                 </ul>
-                                <p>All ShiraClean models include a stainless steel basket and hinged cover, plus a solution filtration system with a particle filter and a carbon oil filter. Solution filtration extends bath life and helps reduce waste-disposal costs.</p>
+                                <p>All Shiraclean models include a stainless steel basket and hinged cover, plus a solution filtration system with a particle filter and a carbon oil filter. Solution filtration extends bath life and helps reduce waste-disposal costs.</p>
                                 <p>Ordering information: Basket, hinged lid, and one set of disposable filters are included. Optional UL certification is ordered separately.</p>
                         </div>
 
                         <h3 id="models-heading">Models:</h3>
                         <div class="pline-button-group" role="navigation" aria-labelledby="models-heading">
-                                <a href="/shiraclean-25-gal/" aria-label="Navigate to Shiraclean 25 gallon product page">Shiraclean 25 gal</a>
-                                <a href="/shiraclean-33-gal/" aria-label="Navigate to Shiraclean 33 gallon product page">Shiraclean 33 gal</a>
-                                <a href="/shiraclean-45-gal/" aria-label="Navigate to Shiraclean 45 gallon product page">Shiraclean 45 gal</a>
-                                <a href="/shiraclean-86-gal/" aria-label="Navigate to Shiraclean 86 gallon product page">Shiraclean 86 gal</a>
-                                <a href="/shiraclean-110-gal/" aria-label="Navigate to Shiraclean 110 gallon product page">Shiraclean 110 gal</a>
+                                <a href="/shiraclean-25-gal/" aria-label="Navigate to Shiraclean TVT-025G product page">Shiraclean TVT-025G</a>
+                                <a href="/shiraclean-33-gal/" aria-label="Navigate to Shiraclean TVT-033G product page">Shiraclean TVT-033G</a>
+                                <a href="/shiraclean-45-gal/" aria-label="Navigate to Shiraclean TVT-045G product page">Shiraclean TVT-045G</a>
+                                <a href="/shiraclean-86-gal/" aria-label="Navigate to Shiraclean TVT-086G product page">Shiraclean TVT-086G</a>
+                                <a href="/shiraclean-110-gal/" aria-label="Navigate to Shiraclean TVT-110G product page">Shiraclean TVT-110G</a>
+                                <a href="/shiraclean-135-gal/" aria-label="Navigate to Shiraclean TVU-135 product page">Shiraclean TVU-135</a>
+                                <a href="/shiraclean-204-gal/" aria-label="Navigate to Shiraclean TVU-204 product page">Shiraclean TVU-204</a>
                         </div>
 
         </dl>
@@ -254,7 +293,7 @@
                         <span data-product-stock>{{product.stock_level}}</span>
                     </label>
                 </div>
-                {{> components/products/add-to-cart with_wallet_buttons=true}}
+                {{> components/products/add-to-cart with_wallet_buttons=true quote_cta_inline=true}}
                 {{#if product.out_of_stock}}
                     {{#if product.out_of_stock_message}}
                         {{> components/common/alert/alert-error product.out_of_stock_message}}

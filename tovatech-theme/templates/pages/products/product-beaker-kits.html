@@ -431,7 +431,7 @@
 
   <div class="related-product-section" id="tab-related">{{> components/products/tabs}}</div>
 
-  <div id="accordion" data-beaker-kits="true">
+  <div id="accordion" data-allow-multiple="true" data-beaker-kits="true">
     <h3 id="overview">
       <svg aria-hidden="true" style="width: 20px; height: 20px; vertical-align: middle; margin-right: 8px;">
         <use xlink:href="#icon-chevron-right"></use>
@@ -501,7 +501,7 @@
       {{!--
         NOTE: Populate this table with all FS beaker kits in the category.
         Source candidates:
-          - exports CSV at tovatech-theme/exports/products-2026-01-07.csv
+          - exports CSV at exports/products-2026-01-07.csv
           - PDF summary: 2026_Flammable-solvent-beaker-kits.pdf
         Suggested columns: Kit, Tank Size Fit, Beakers Included, Lid Type, Rack/Tray, SKU, Price, Link
       --}}

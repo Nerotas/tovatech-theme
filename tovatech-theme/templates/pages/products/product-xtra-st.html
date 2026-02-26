@@ -3,7 +3,7 @@ product.shipping_messages}} {{> components/common/alert/alert-info message}}
 {{/each}}
 
 <div>
-    {{!-- Xtra ST-line specific product view --}}
+    {{!-- xtra ST-line specific product view --}}
   {{> components/products/product-views/xtra-st-product-view settings=../settings schema=true}}
 
   {{> components/products/has-docs}}
@@ -11,9 +11,9 @@ product.shipping_messages}} {{> components/common/alert/alert-info message}}
 <nav class="tab-navigation" role="navigation" aria-label="Product sections">
     <ul>
         <li><a href="#tab-related">Related Products</a></li>
-        <li><a href="#product-line-description">Product Line Description</a></li>
+        <li><a href="#product-line-description">Features & Benefits</a></li>
         <li><a href="#model-specifications">Model Specifications</a></li>
-        <li><a href="#elmasonic-xtra-st-models">Elmasonic Xtra ST Models</a></li>
+        <li><a href="#elmasonic-xtra-st-models">Elmasonic xtra ST Models</a></li>
         {{#if (getVar 'hasDocs') '===' '1'}}
 
         <li><a href="#downloads">Downloads</a></li>
@@ -25,8 +25,8 @@ product.shipping_messages}} {{> components/common/alert/alert-info message}}
   <div class="related-product-section" id="tab-related">{{> components/products/tabs}}</div>
 
   <!-- Accordion Container -->
-  <div id="accordion" data-xtra-st-line="true">
-    <!-- Section 1: Product Line Description -->
+  <div id="accordion" data-allow-multiple="true" data-xtra-st-line="true">
+    <!-- Section 1: Features & Benefits -->
     <h3 id="product-line-description">
       <svg
         aria-hidden="true"
@@ -39,7 +39,7 @@ product.shipping_messages}} {{> components/common/alert/alert-info message}}
       >
         <use xlink:href="#icon-chevron-right"></use>
       </svg>
-      Product Line Description
+      Features & Benefits
     </h3>
     <div>
       <div class="info-box-container">

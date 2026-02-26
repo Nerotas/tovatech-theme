@@ -33,7 +33,7 @@
     }'>
     {{#each products}}
     <div class="productCarousel-slide">
-            {{> components/products/card show_rating=../settings.show_product_rating settings=../settings theme_settings=../theme_settings customer=../customer event="list" position=(add @index 1)}}
+            {{> components/products/card show_rating=../settings.show_product_rating settings=../settings theme_settings=../theme_settings customer=../customer event="list" position=(add @index 1) hide_body_quote_cta=../hide_body_quote_cta}}
     </div>
     {{/each}}
 </section>

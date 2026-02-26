@@ -1,0 +1,82 @@
+<section class="kb-root" id="kit-builder" aria-labelledby="kb-title">
+  <div class="kb-hero">
+    <span class="kb-kicker">Kit Builder Sandbox</span>
+    <h1 class="kb-title" id="kb-title">Build a Complete Ultrasonic Cleaning Kit</h1>
+    <p class="kb-subtitle">
+      Filter by minimum tank volume, choose a cleaner, and the correct basket is matched automatically.
+      Then pick a cleaning solution family and package size to build a complete cleaning setup in one flow.
+    </p>
+  </div>
+
+  <div class="kb-layout">
+    <div class="kb-card" aria-label="Cleaner finder">
+      <h2>1) Find Tanks by Minimum Gallons</h2>
+      <form class="kb-filter-form" id="kb-filter-form">
+        <div class="kb-field">
+          <label for="kb-min-gallons">Minimum tank volume (gallons)</label>
+          <input
+            id="kb-min-gallons"
+            name="minimum_gallons"
+            type="number"
+            min="0"
+            step="0.1"
+            value="0"
+            inputmode="decimal"
+          />
+        </div>
+        <button class="kb-btn kb-btn-primary" type="submit">Show Tanks</button>
+      </form>
+      <p class="kb-note">
+        Only cleaners with deterministic basket matching and available curated solution families are shown.
+      </p>
+      <p class="kb-result-count" id="kb-result-count" aria-live="polite"></p>
+      <div class="kb-cleaner-list" id="kb-cleaner-list"></div>
+    </div>
+
+    <div class="kb-card" aria-label="Kit configuration">
+      <h2>2) Configure Your Kit</h2>
+      <div class="kb-detail-stack" id="kb-detail-stack">
+        <p class="kb-empty" id="kb-select-prompt">Select a cleaner to build your kit.</p>
+
+        <div id="kb-selected-cleaner-wrap" hidden>
+          <h3 class="kb-section-title">Selected Cleaner</h3>
+          <div class="kb-item-card" id="kb-selected-cleaner"></div>
+        </div>
+
+        <div id="kb-basket-wrap" hidden>
+          <h3 class="kb-section-title">Auto-Matched Basket <span class="kb-lock">Locked</span></h3>
+          <div class="kb-item-card" id="kb-basket-card"></div>
+        </div>
+
+        <div id="kb-solution-wrap" hidden>
+          <h3 class="kb-section-title">Cleaning Solution</h3>
+          <div class="kb-family-row kb-field">
+            <label for="kb-solution-family">Solution family</label>
+            <select id="kb-solution-family" name="solution_family"></select>
+          </div>
+          <div class="kb-size-options" id="kb-size-options"></div>
+        </div>
+
+        <div id="kb-accessory-wrap" hidden>
+          <h3 class="kb-section-title">Optional Accessories</h3>
+          <div class="kb-accessory-list" id="kb-accessory-list"></div>
+        </div>
+      </div>
+
+      <div class="kb-summary" id="kb-summary-wrap" hidden>
+        <h3 class="kb-section-title">Kit Summary</h3>
+        <ul class="kb-summary-list" id="kb-summary-list"></ul>
+        <p class="kb-summary-total"><span>Estimated subtotal</span><span id="kb-summary-total">$0.00</span></p>
+        <button class="kb-btn kb-btn-primary" id="kb-add-kit" type="button">Add Kit to Cart</button>
+        <p class="kb-status" id="kb-status" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+  </div>
+
+  <p class="kb-foot">
+    Sandbox MVP: deterministic matching only. Builder-only discount logic is planned for Phase 2.
+  </p>
+</section>
+
+<link rel="stylesheet" href="./kit-builder.css" />
+<script src="./kit-builder.js" defer></script>

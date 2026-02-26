@@ -70,7 +70,6 @@ tovatech-theme/category-seo-report.csv
 tovatech-theme/product-seo-report.csv
 PriceCalc
 productData
-tovatech-theme/exports
 wp-images
 ignorethis
 gitignorethis
@@ -82,3 +81,9 @@ tovatech-theme/assets/dist/theme-bundle.polyfill_form_data.js
 tovatech-theme/assets/dist/theme-bundle.main.js
 tovatech-theme/assets/dist/theme-bundle.head_async.js
 tovatech-theme/assets/dist/theme-bundle.font.js
+tovatech-theme/chrome
+exports
+
+# Lighthouse temp profile artifacts (WSL/Windows env leakage)
+C:*lighthouse.*/
+tovatech-theme/C:*lighthouse.*/

@@ -118,7 +118,91 @@
     margin: 0 0 0.5rem;
   }
 
+  .cs-chooser {
+    max-width: 1200px;
+    margin: 0 auto 2rem;
+    padding: 0 2rem;
+  }
+
+  .cs-chooser h2 {
+    font-size: 1.8rem;
+    margin: 0 0 0.75rem;
+    color: #1a3a34;
+    text-align: center;
+  }
+
+  .cs-chooser-lead {
+    margin: 0 0 1.25rem;
+    color: #4a4a4a;
+    text-align: center;
+    line-height: 1.6;
+  }
+
+  .cs-chooser-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1rem;
+  }
+
+  .cs-choice-card {
+    display: block;
+    text-decoration: none;
+    background: #eef7f4;
+    border: 1px solid #cde8df;
+    border-radius: 10px;
+    padding: 1rem;
+    color: #1f2933;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  }
+
+  .cs-choice-card h3 {
+    margin: 0 0 0.4rem;
+    color: #0d5f4a;
+    font-size: 1.05rem;
+  }
+
+  .cs-choice-card p {
+    margin: 0 0 0.55rem;
+    color: #425466;
+    line-height: 1.5;
+    font-size: 0.95rem;
+  }
+
+  .cs-choice-card span {
+    color: #0a4d3c;
+    font-weight: 700;
+    font-size: 0.95rem;
+  }
+
+  .cs-choice-card:hover,
+  .cs-choice-card:focus {
+    background: #e4f3ee;
+    border-color: #9fd5c4;
+  }
+
+  .cs-chooser-cta {
+    margin: 1rem 0 0;
+    text-align: center;
+    color: #334155;
+    line-height: 1.6;
+  }
+
+  .cs-chooser-cta a {
+    color: #0a4d3c;
+    font-weight: 700;
+    text-decoration: none;
+  }
+
+  .cs-chooser-cta a:hover,
+  .cs-chooser-cta a:focus {
+    text-decoration: underline;
+  }
+
   @media (max-width: 768px) {
+    .cs-chooser {
+      padding: 0 1.25rem;
+    }
+
     .cs-table-section {
       padding: 2.5rem 1.25rem;
     }
@@ -128,6 +212,34 @@
     }
   }
 </style>
+
+<div class="cs-chooser">
+  <h2>Choose a Cleaning Solution by Application</h2>
+  <p class="cs-chooser-lead">Start with your part type and contamination, then shop a recommended concentrate. If your materials are sensitive or regulated, contact us before ordering and we will confirm chemistry fit.</p>
+  <div class="cs-chooser-grid">
+    <a class="cs-choice-card" href="/elma-tec-clean-a4-degreaser-02-5l/">
+      <h3>Metals with Oil and Heavy Shop Soils</h3>
+      <p>Best for grease, soot, combustion residue, and general production contamination.</p>
+      <span>Shop Elma tec clean A4</span>
+    </a>
+    <a class="cs-choice-card" href="/elma-tec-clean-a1-solution-02-5l/">
+      <h3>Electronics and PCB Cleaning</h3>
+      <p>Designed for flux residue, fingerprints, and light oils on electronic assemblies.</p>
+      <span>Shop Elma tec clean A1</span>
+    </a>
+    <a class="cs-choice-card" href="/elma-lab-clean-n10-02-5l/">
+      <h3>Medical Instruments and Labware</h3>
+      <p>Good fit for mixed lab materials where reliable, repeatable cleaning is required.</p>
+      <span>Shop Elma Lab Clean N10</span>
+    </a>
+    <a class="cs-choice-card" href="/gunclean-l6-firearm-ultrasonic-cleaner-concentrate-1gal/">
+      <h3>Firearms and Carbon Removal</h3>
+      <p>Formulated for carbon, oil, and residue on firearm components.</p>
+      <span>Shop GunClean L6</span>
+    </a>
+  </div>
+  <p class="cs-chooser-cta"><strong>Need confirmation before purchase?</strong> <a href="/contact-us/">Talk to our applications team</a> or call <a href="tel:908-402-7243">(908) 402-7243</a>.</p>
+</div>
 
 <div class="cs-table-section">
   <div class="cs-table-shell">
@@ -306,7 +418,7 @@
 
 <div class="cs-section">
   <h2>Ultrasonic Cleaning Solutions and Applications</h2>
-  <p>Equipment and chemistry decisions can be made in parallel: the ultrasonic cleaner you use does not limit the ultrasonic cleaning liquid you choose*. The choice depends on what you are cleaning and the contaminants being removed. If you are unfamiliar with the process, review how ultrasonic cleaning works.</p>
+  <p>Equipment and chemistry decisions can be made in parallel: the ultrasonic cleaner you use does not limit the ultrasonic cleaning liquid you choose. The choice depends on what you are cleaning and the contaminants being removed. If you are unfamiliar with the process, review how ultrasonic cleaning works.</p>
 </div>
 
 <div class="cs-section">
@@ -354,7 +466,7 @@
       </div>
       <div>
         <h3 style="color: #11998e; margin-top: 0;">Temperature & Safety</h3>
-        <p style="color: #555; line-height: 1.6; font-size: 0.95rem;">Manufacturers provide detailed instructions on dilution, recommended cleaning temperatures, and material safety data sheets (MSDS) detailing chemistry, handling, and disposal procedures.</p>
+        <p style="color: #555; line-height: 1.6; font-size: 0.95rem;">Manufacturers provide detailed instructions on dilution, recommended cleaning temperatures, and Safety Data Sheets (SDS, formerly MSDS) detailing chemistry, handling, and disposal procedures.</p>
       </div>
       <div>
         <h3 style="color: #11998e; margin-top: 0;">Acidic Solution Protection</h3>

@@ -1,7 +1,8 @@
 <style>
 	.xp-shell {max-width: 1100px; margin: 0 auto; padding: 0 1.5rem 3rem; color: #1f2933;}
-	.xp-hero {background: linear-gradient(135deg, #0f172a 0%, #1d4ed8 60%, #38bdf8 100%); color: #fff; padding: 2.75rem 1.5rem; text-align: center; border-radius: 12px; margin: 0 0 2.25rem; box-shadow: 0 10px 26px rgba(0,0,0,0.12);}
-	.xp-hero h1 {margin: 0 0 0.6rem; font-size: 2.3rem; line-height: 1.1;}
+	.xp-hero {background: linear-gradient(rgba(15, 23, 42, 0.62), rgba(15, 23, 42, 0.78)), url('https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/solxp-hero-tank.jpg?t=1771947791') center/cover no-repeat; color: #fff; padding: 2.75rem 1.5rem; text-align: center; border-radius: 12px; margin: 0 0 2.25rem; box-shadow: 0 10px 26px rgba(0,0,0,0.12);}
+	.xp-hero h1,
+	.xp-hero h2 {margin: 0 0 0.6rem; font-size: 2.3rem; line-height: 1.1;}
 	.xp-hero p {margin: 0; font-size: 1.05rem; opacity: 0.95;}
 	.xp-warning {margin: 1rem auto 1.5rem; max-width: 900px; background: rgba(239, 68, 68, 0.12); color: #7f1d1d; border: 1px solid #ef4444; border-radius: 10px; padding: 1.25rem 1.25rem; font-weight: 700;}
 	.xp-section {margin: 0 0 2.3rem;}
@@ -12,6 +13,9 @@
 	.xp-card h3 {margin: 0 0 0.35rem; font-size: 1.1rem; color: #0f172a;}
 	.xp-card p {margin: 0 0 0.5rem; line-height: 1.55; color: #334155;}
 	.xp-card ul {margin: 0.35rem 0 0; padding-left: 1.05rem; line-height: 1.5; color: #334155;}
+	.xp-photo {margin: 0 auto 2.25rem; max-width: 980px; border: 1px solid #dbe2ea; border-radius: 12px; overflow: hidden; background: #ffffff; box-shadow: 0 8px 20px rgba(0,0,0,0.08);}
+	.xp-photo img {display: block; width: 100%; height: auto;}
+	.xp-photo figcaption {margin: 0; padding: 0.7rem 0.9rem; font-size: 0.95rem; color: #475569; background: #f8fafc; border-top: 1px solid #e5e7eb;}
 	.xp-steps {counter-reset: step; display: grid; gap: 0.9rem;}
 	.xp-step {background: #0f172a; color: #e2e8f0; border-radius: 10px; padding: 0.95rem 1.05rem; box-shadow: 0 8px 20px rgba(0,0,0,0.12);}
 	.xp-step strong {display: block; margin-bottom: 0.25rem;}
@@ -25,7 +29,8 @@
 	.xp-resource-list li {border: 1px solid #e2e8f0; border-radius: 8px; padding: 0.85rem 1rem; background: #f8fafc;}
 	.xp-resource-list a {text-decoration: none; color: #0f172a; font-weight: 600;}
 	@media (max-width: 640px) {
-		.xp-hero h1 {font-size: 2rem;}
+		.xp-hero h1,
+		.xp-hero h2 {font-size: 2rem;}
 		.xp-card {padding: 1rem;}
 	}
 </style>
@@ -40,15 +45,20 @@ document.addEventListener('DOMContentLoaded', function() {
 
 <div class="xp-shell">
 	<div class="xp-hero">
-		<h1 style="color:#ffffff">SOL XP Explosion-Proof Ultrasonic Cleaners</h1>
+		<h2 style="color:#ffffff">SOL XP Explosion-Proof Ultrasonic Cleaners</h2>
 		<p>Floor-standing ultrasonic tanks with explosion-proof controls for flammable solvents and classified areas.</p>
 		<div style="color:#ffffff" class="xp-warning">Do not run flammable solvents in non-rated tanks. SOL XP provides ignition control, grounding, and ventilation connections for compliance.</div>
 		<div class="xp-cta">
 			<a href="/ultrasonic-cleaners/tovatech-sol-xp-series-explosion-proof-ultrasonic-cleaner">See SOL XP overview</a>
-			<a class="secondary" href="/ultrasonic-cleaners/chemicals/">Shop ultrasonic chemicals</a>
+			<a class="secondary" href="/ultrasonic-cleaners/ultrasonic-cleaning-solutions/">Shop ultrasonic cleaning solutions</a>
 			<a href="/contact-us/">Talk to a specialist</a>
 		</div>
 	</div>
+
+	<figure class="xp-photo">
+		<img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/solxp-remote-panel-reference.jpg?t=1771947796" alt="SOL XP explosion-proof control enclosure and remote service disconnect panel" loading="lazy" />
+		<figcaption>SOL XP control enclosure with remote service disconnect configuration.</figcaption>
+	</figure>
 
 	<div class="xp-section">
 		<h2>Built for Flammable Solvents</h2>
@@ -109,7 +119,7 @@ document.addEventListener('DOMContentLoaded', function() {
 			<li><a href="https://cdn11.bigcommerce.com/s-ladgb845w3/content/explosion_proof/SOLXP_Price_List_2026.pdf" target="_blank" rel="noopener">📥 SOL XP Price List (2026)</a></li>
 			<li><a href="/ultrasonic-cleaners/cleaning-with-flammable-solvents/">Flammable solvent safety guide</a></li>
 			<li><a href="/ultrasonic-cleaners/ultrasonic-cleaning-using-flammable-solvents-beaker-kits">Beaker kits for small volumes</a></li>
-			<li><a href="/ultrasonic-cleaners/chemicals/">Ultrasonic chemicals</a></li>
+			<li><a href="/ultrasonic-cleaners/ultrasonic-cleaning-solutions/">Ultrasonic cleaning solutions</a></li>
 			<li><a href="/contact-us/">Ask an ultrasonic specialist</a></li>
 		</ul>
 	</div>
@@ -144,12 +154,54 @@ document.addEventListener('DOMContentLoaded', function() {
 	{
 		"@context": "https://schema.org",
 		"@type": "FAQPage",
+		"@id": "{{settings.secure_base_url}}{{category.url}}#faq",
 		"mainEntity": [
 			{"@type": "Question","name": "When do I need SOL XP instead of beaker kits?","acceptedAnswer": {"@type": "Answer","text": "Choose SOL XP when solvent volumes are larger, throughput is higher, or your safety program requires explosion-proof controls and venting."}},
 			{"@type": "Question","name": "Do I still need ventilation?","acceptedAnswer": {"@type": "Answer","text": "Yes. Connect the lid port to local exhaust and confirm airflow keeps vapors below LEL."}},
 			{"@type": "Question","name": "How do I ground the system?","acceptedAnswer": {"@type": "Answer","text": "Bond and ground the tank, plumbing, and fixtures to a verified ground point; check continuity on a schedule."}},
 			{"@type": "Question","name": "Can I use any solvent?","acceptedAnswer": {"@type": "Answer","text": "Use only approved solvents per your EHS guidance. Confirm compatibility with seals, baskets, and parts."}},
 			{"@type": "Question","name": "What documentation is available?","acceptedAnswer": {"@type": "Answer","text": "We can provide installation guidance and a process checklist; contact us for application-specific SOL support."}}
+		]
+	}
+	</script>
+	<script type="application/ld+json">
+	{
+		"@context": "https://schema.org",
+		"@type": "HowTo",
+		"@id": "{{settings.secure_base_url}}{{category.url}}#howto",
+		"name": "How to set up SOL XP for compliant operation",
+		"description": "Follow this setup checklist before operating SOL XP ultrasonic cleaners with flammable solvents.",
+		"step": [
+			{
+				"@type": "HowToStep",
+				"position": 1,
+				"name": "Power and classification",
+				"text": "Install per the unit rating; keep controls in the correct classified area or outside the hazard zone."
+			},
+			{
+				"@type": "HowToStep",
+				"position": 2,
+				"name": "Ventilation",
+				"text": "Plumb the lid port to local exhaust; verify airflow keeps vapors below LEL."
+			},
+			{
+				"@type": "HowToStep",
+				"position": 3,
+				"name": "Bonding and grounding",
+				"text": "Ground the tank, plumbing, and fixtures; verify continuity regularly."
+			},
+			{
+				"@type": "HowToStep",
+				"position": 4,
+				"name": "Chemistry handling",
+				"text": "Store and label solvents, set change-out schedules, and keep spill response on hand."
+			},
+			{
+				"@type": "HowToStep",
+				"position": 5,
+				"name": "Process validation",
+				"text": "Document cycle times, temperature, frequency, and inspection steps for repeatability."
+			}
 		]
 	}
 	</script>

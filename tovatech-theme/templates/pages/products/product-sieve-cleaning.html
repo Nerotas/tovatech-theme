@@ -12,7 +12,7 @@
   <nav class="tab-navigation" role="navigation" aria-label="Product sections">
     <ul>
       <li><a href="#tab-related">Related Products</a></li>
-      <li><a href="#product-line-description">Product Line Description</a></li>
+      <li><a href="#product-line-description">Features & Benefits</a></li>
       <li><a href="#model-specifications">Model Specifications</a></li>
       <li><a href="#sieve-models">Elmasonic Easy R Models</a></li>
       {{#if (getVar 'hasDocs') '===' '1'}}
@@ -26,8 +26,8 @@
   </div>
 
   <!-- Accordion Container -->
-  <div id="accordion" data-sieve-cleaning-line="true">
-    <!-- Section 1: Product Line Description -->
+  <div id="accordion" data-allow-multiple="true" data-sieve-cleaning-line="true">
+    <!-- Section 1: Features & Benefits -->
     <h3 id="product-line-description">
       <svg
         aria-hidden="true"
@@ -40,7 +40,7 @@
       >
         <use xlink:href="#icon-chevron-right"></use>
       </svg>
-      Product Line Description
+      Features & Benefits
     </h3>
     <div>
       <div class="info-box-container">

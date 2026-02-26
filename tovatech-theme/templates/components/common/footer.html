@@ -38,7 +38,7 @@
                 <ul class="footer-info-list">
                     {{#each pages}}
                         <li>
-                            <a href="{{url}}">{{name}}</a>
+                            <a href="{{#contains url '/pages.php'}}/{{else}}{{url}}{{/contains}}">{{name}}</a>
                         </li>
                     {{/each}}
                     {{#if settings.account_creation_enabled}}
@@ -1465,9 +1465,17 @@ $(document).ready(function(){
 </script>
 
 <script>
-$("#accordion").accordion({
-  heightStyle: "content",
-  collapsible: true,
+$("#accordion").each(function() {
+  var $accordion = $(this);
+  if ($accordion.attr("data-allow-multiple") === "true") {
+    return;
+  }
+
+  $accordion.accordion({
+    heightStyle: "content",
+    collapsible: true,
+    animate: 200,
+  });
 });
 var pageURL = $(location).attr("href");
 var incStr = pageURL.includes("#product-reviews");

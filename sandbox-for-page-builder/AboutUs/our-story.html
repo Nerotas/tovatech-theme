@@ -121,11 +121,24 @@
   grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
 }
 .founder-card {
+  display: block;
   background: var(--card);
   border: 1px solid var(--line);
   border-radius: 14px;
   padding: 12px;
   text-align: center;
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+.founder-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(27, 40, 51, 0.12);
+  border-color: #d2b79e;
+}
+.founder-card:focus-visible {
+  outline: 3px solid #ffb300;
+  outline-offset: 2px;
 }
 .founder-card img {
   width: 100%;
@@ -220,7 +233,7 @@
   <section class="about-hero">
     <div>
       <p class="eyebrow">About Tovatech</p>
-      <h1>Ultrasonic Cleaner and Lab Equipment Specialists</h1>
+      <h2>Ultrasonic Cleaner and Lab Equipment Specialists</h2>
       <p class="lead">Founded in 2005 by two Ph.D. chemists, Tovatech delivers ultrasonic cleaning and lab equipment backed by real application expertise.</p>
       <div class="hero-actions">
         <a class="btn primary" href="/contact-us/">Talk with an Expert</a>
@@ -235,8 +248,11 @@
   <section class="about-story">
     <div class="card">
       <h2>Our Story</h2>
-      <p>Tovatech was established by two Ph.D. chemists, Dr. Rachel Kohn and Dr. Robert Sandor, in July 2005 as a distributor of laboratory instruments. Our mission was to serve the scientific community with our technical expertise, ensuring that each customer was offered the product that best solved their specific problem.</p>
-      <p>Tovatech initially targeted the needs of the chemical and pharmaceutical research communities. Our early products were innovative chromatography and spectrometry systems and accessories. Over time we have shifted our focus to equipment that addresses a much broader market.</p>
+      <p>Tovatech was founded in July 2005 by two Ph.D. chemists, Dr. Rachel Kohn and Dr. Robert Sandor, to provide technically informed distribution of laboratory and industrial equipment. From the outset, the company's mission has been to serve the scientific and technical community by applying deep subject-matter expertise to help customers select solutions that precisely meet their application requirements.</p>
+      <p>The founders bring extensive hands-on laboratory and analytical experience, including direct use of many of the instruments Tovatech represents. This practical background enables Tovatech to provide a level of technical guidance, application support, and product insight that goes well beyond the capabilities of a typical equipment distributor. Tovatech's ultrasonic cleaner product line, now the company's largest category, was selected based on Dr. Kohn's direct laboratory experience with these systems and her confidence in their value in demanding research and industrial applications.</p>
+      <p>Tovatech is committed to offering only high-quality, professional-grade equipment from established manufacturers known for engineering excellence, performance, and reliability. Rather than supplying low-cost, commodity products, Tovatech focuses on premium solutions designed for demanding laboratory, medical, and industrial environments where consistent performance, durability, and process confidence are essential.</p>
+      <p>Tovatech initially focused on the needs of chemical and pharmaceutical research laboratories, supplying advanced chromatography and spectrometry systems and accessories. Building on this strong technical foundation, the company expanded to serve a broad range of industries, including automotive, medical device, precision manufacturing, electronics, optics, aerospace, and pharmaceutical.</p>
+      <p>Today, Tovatech is recognized for application expertise, a consultative approach, and a commitment to helping customers implement reliable, high-performance solutions for their most critical cleaning and laboratory processes.</p>
     </div>
     <div class="story-side">
       <div class="story-media">
@@ -255,16 +271,16 @@
       <div class="card">
         <h3>Our Founders</h3>
         <div class="founders-grid">
-          <div class="founder-card">
+          <a class="founder-card" href="/about-us/founders/" aria-label="Read founder biographies for Dr. Rachel Kohn and Dr. Robert Sandor">
             <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/dr-rachel-kohn-tovatech-300x225-square.jpeg" alt="Dr. Rachel Kohn, co-founder of Tovatech">
             <h4>Dr. Rachel Kohn</h4>
             <p>Co-Founder, Ph.D. Chemist</p>
-          </div>
-          <div class="founder-card">
+          </a>
+          <a class="founder-card" href="/about-us/founders/" aria-label="Read founder biographies for Dr. Rachel Kohn and Dr. Robert Sandor">
             <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/dr-robert-sandor-tovatech.jpeg" alt="Dr. Robert Sandor, co-founder of Tovatech">
             <h4>Dr. Robert Sandor</h4>
             <p>Co-Founder, Ph.D. Chemist</p>
-          </div>
+          </a>
         </div>
       </div>
     </div>

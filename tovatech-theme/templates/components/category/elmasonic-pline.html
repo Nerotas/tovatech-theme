@@ -1,53 +1,239 @@
-<h2>Ultimate Control and Maxium Power - New Pulse Technology</h2>
+<h2>Ultimate Control and Maximum Power - New Pulse Technology</h2>
 
-<div class="hero">
+<style>
+  .pline-hero {
+    margin: 18px 0 24px;
+    padding: clamp(16px, 2vw, 28px);
+    border: 1px solid #d7e3f5;
+    border-radius: 16px;
+    background: linear-gradient(135deg, #f7fbff 0%, #eef5ff 45%, #f8f9fb 100%);
+    box-shadow: 0 12px 26px rgba(2, 51, 115, 0.08);
+  }
 
-  <div class="hero-row">
+  .pline-hero-shell {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: stretch;
+    justify-content: center;
+    gap: 20px;
+  }
 
-    <!-- col 1 -->
-    <div class="col">
-      <img
-        loading="lazy"
-        decoding="async"
-        src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/p30-se-lid-off.jpg?t=1765398382"
-        alt="Elmasonic P30SE ultrasonic cleaner, lid off, front view"
-        height="800"
-        width="800"
-        title="p30-SE-Lid-Off"
-        srcset="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/p30-se-lid-off.jpg?t=1765398382"
-        sizes="auto, (max-width: 800px) 100vw, 800px"
-      />
+  .pline-hero-features {
+    border: 1px solid #dce5f1;
+    border-radius: 14px;
+    background: #ffffff;
+    padding: 18px 20px;
+    box-shadow: 0 6px 14px rgba(2, 51, 115, 0.08);
+  }
+
+  .pline-hero-features h3 {
+    margin: 0 0 10px;
+    color: #0f376f;
+    font-size: 1.35rem;
+    line-height: 1.25;
+  }
+
+  .pline-feature-list {
+    margin: 0;
+    padding-left: 1.1rem;
+  }
+
+  .pline-feature-list li {
+    margin-bottom: 0.45rem;
+  }
+
+  .pline-hero-right {
+    flex: 1 1 54%;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    min-width: 280px;
+  }
+
+  .pline-hero-visual {
+    border: 1px solid #dce5f1;
+    border-radius: 14px;
+    background: #ffffff;
+    padding: 14px;
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.85);
+  }
+
+  .pline-hero-visual img {
+    display: block;
+    width: 100%;
+    max-width: 740px;
+    margin: 0 auto;
+    height: auto;
+  }
+
+  .pline-hero-badges {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 12px;
+  }
+
+  .pline-hero-badges span {
+    display: inline-block;
+    padding: 6px 10px;
+    border-radius: 999px;
+    border: 1px solid #cad9ef;
+    background: #ecf2fb;
+    color: #173f73;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.2;
+  }
+
+  .pline-hero-copy {
+    flex: 1 1 42%;
+    min-width: 280px;
+    border: 1px solid #dce5f1;
+    border-radius: 14px;
+    background: #ffffff;
+    padding: 18px 20px;
+    box-shadow: 0 6px 14px rgba(2, 51, 115, 0.08);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 12px;
+  }
+
+  .pline-copy-media {
+    border: 1px solid #dce5f1;
+    border-radius: 10px;
+    padding: 8px;
+    background: #f8fbff;
+  }
+
+  .pline-copy-media img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+  }
+
+  .pline-kicker {
+    margin: 0 0 6px;
+    color: #2a5b97;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  .pline-question {
+    margin: 0;
+    color: #0f376f;
+    font-size: 1rem;
+    line-height: 1.4;
+  }
+
+  .pline-summary {
+    margin: 0;
+    color: #334155;
+    line-height: 1.62;
+  }
+
+  .pline-section {
+    margin: 0 0 22px;
+    padding: 16px 18px;
+    border: 1px solid #dce5f1;
+    border-radius: 14px;
+    background: linear-gradient(145deg, #dce9fb 0%, #edf4ff 42%, #ffffff 100%);
+    box-shadow: 0 12px 26px rgba(2, 51, 115, 0.12);
+  }
+  @media (max-width: 880px) {
+    .pline-hero-features h3 {
+      font-size: 1.2rem;
+    }
+  }
+
+  .pline-upload-test {
+    margin: 0 0 22px;
+    padding: 14px 16px;
+    border: 1px dashed #8aa5ca;
+    border-radius: 12px;
+    background: #f6f9ff;
+  }
+
+  .pline-upload-test p {
+    margin: 0 0 8px;
+  }
+
+  .pline-upload-test img {
+    display: block;
+    width: 100%;
+    max-width: 740px;
+    margin: 10px auto 0;
+    height: auto;
+    border-radius: 8px;
+    background: #ffffff;
+  }
+
+  .pline-upload-test code {
+    white-space: normal;
+    word-break: break-all;
+  }
+</style>
+
+<div class="hero pline-hero">
+  <div class="pline-hero-shell">
+    <div class="pline-hero-right">
+      <div class="pline-hero-visual">
+        {{> components/common/responsive-img
+            image=category.image
+            class="pline-hero-image"
+            fallback_size=theme_settings.zoom_size
+            lazyload=theme_settings.lazyload_mode
+            default_image=theme_settings.default_image_product
+        }}
+        <div class="pline-hero-badges" aria-label="Elmasonic P highlights">
+          <span>Dual frequency 37/80 kHz</span>
+          <span>4 ultrasonic modes</span>
+          <span>Variable power control</span>
+          <span>2-year warranty</span>
+        </div>
+      </div>
+      <div class="pline-hero-features">
+        <h3>Key Features &amp; Benefits</h3>
+        <ul class="pline-feature-list">
+          <li>Unprecedented ultrasonic power for fastest cleaning and mixing</li>
+          <li>Adjustable power and two ultrasonic frequencies; 37 &amp; 80 kHz</li>
+          <li>Quiet 80 kHz operation gently cleans fragile and tiny instruments</li>
+          <li>4 ultrasonic modes for cleaning, intense cleaning, dissolving, degassing</li>
+          <li>Digital readout of power, frequency, time, temp</li>
+          <li>Tanks up to 7.5 gallon capacity</li>
+        </ul>
+      </div>
     </div>
-
-    <!-- col 2 -->
-    <div class="col">
-      <p><span style="font-size: 16px;"><strong>Key Features</strong></span></p>
-      <ul>
-        <li>Variable ultrasonic power</li>
-        <li>4 Modes for cleaning, mixing, degassing</li>
-        <li>Dual frequency: 37 kHz and 80 kHz</li>
-        <li>Timer and heater up to 80° C</li>
-        <li>Six tank sizes from 0.75 gal to 7.5 gal</li>
-      </ul>
+    <div class="pline-hero-copy">
+      <div class="pline-copy-media">
+        <a href="/elma-digital-ultrasonic-cleaner-p30h/" aria-label="View Elma P30H Ultrasonic Cleaner">
+          <img
+            class="pline-copy-product-image"
+            src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/1280x1280/products/179/1101/P30H_in_lab_setting_chatgpt__54443.1771437503.png?c=1"
+            sizes="(max-width: 880px) 100vw, 42vw"
+            alt="Elma P30H Ultrasonic Cleaner in Lab Setting"
+            loading="lazy"
+            decoding="async"
+          />
+        </a>
+      </div>
+      <p class="pline-kicker">Elmasonic P</p>
+      <h3 class="pline-question">What is Elmasonic P?</h3>
+      <p class="pline-summary">The <strong>Elmasonic P Ultrasonic Cleaners</strong> have an incredible amount of ultrasonic power for the fastest and most thorough cleaning and sample preparation. Offers total control of the ultrasonic process: choose frequency, power level, time, temperature, ultrasonic mode. Select operation at 80 kHz for virtually silent cleaning of fragile instruments and even fine capillary tubes. The versatile ultrasonic cleaner preferred by R&amp;D laboratories.</p>
     </div>
-
   </div>
-  <div>
-    <p>The
-      <strong>Elmasonic P Ultrasonic Cleaners</strong>
-      have an incredible amount of ultrasonic power for the fastest and most thorough cleaning and
-      sample preparation. Offers total control of the ultrasonic process: choose frequency, power
-      level, time, temperature, ultrasonic mode. Select operation at 80 kHz for virtually silent
-      cleaning of fragile instruments and even fine capillary tubes. The versatile ultrasonic
-      cleaner preferred by R&amp;D laboratories.</p>
-  </div>
-
 </div>
 
 <h3 id="product-line-description">
 
   Product Line Description
 </h3>
+<div class="pline-section">
 <div>
   <div class="info-box-container">
     <div class="info-box">
@@ -160,12 +346,11 @@
     </div>
   </div>
 </div>
+</div>
 
 <!-- Section 3: Elmasonic P Models Comparison -->
-<h3 id="elmasonic-p-models">
-
-  Elmasonic P Models
-</h3>
+<h3 id="elmasonic-p-models">Elmasonic P Models</h3>
+<div class="pline-section">
 <div>
   <div class="table-container">
     <table>
@@ -218,12 +403,11 @@
     </table>
   </div>
 </div>
+</div>
 
 <!-- Section 4: Downloads & Resources -->
-<h3 id="downloads">
-
-  Downloads & Resources
-</h3>
+<h3 id="downloads">Downloads & Resources</h3>
+<div class="pline-section">
 <div>
   <div class="info-box-container">
     <div class="info-box">
@@ -258,4 +442,5 @@
     </div>
 
   </div>
+ </div>
 </div>

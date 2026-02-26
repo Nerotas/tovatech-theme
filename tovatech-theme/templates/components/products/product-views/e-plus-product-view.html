@@ -187,6 +187,8 @@
 
             <h3 id="models-heading">Models:</h3>
     <div class="pline-button-group" role="navigation" aria-labelledby="models-heading">
+        <a href="/elma-ultrasonic-cleaner-ep10/" aria-label="Navigate to EP10 product page">EP10</a>
+        <a href="/elma-ultrasonic-cleaner-ep10h/" aria-label="Navigate to EP10H product page">EP10H</a>
         <a href="/elma-ep20-ultrasonic-cleaner/" aria-label="Navigate to EP20 product page">EP20</a>
         <a href="/elma-ultrasonic-cleaner-ep20h/" aria-label="Navigate to EP20H product page">EP20H</a>
         <a href="/elma-ep30-ultrasonic-cleaner/" aria-label="Navigate to EP30 product page">EP30</a>
@@ -200,6 +202,20 @@
     </div>
 
             <div class="desc_table">
+                {{assignVar 'eplusHasHeater' '1'}}
+                {{#each product.custom_fields}}
+                  {{#if name '===' 'model_label'}}
+                    {{#if value '===' 'EP10'}}
+                      {{assignVar 'eplusHasHeater' '0'}}
+                    {{/if}}
+                    {{#if value '===' 'EP20'}}
+                      {{assignVar 'eplusHasHeater' '0'}}
+                    {{/if}}
+                    {{#if value '===' 'EP30'}}
+                      {{assignVar 'eplusHasHeater' '0'}}
+                    {{/if}}
+                  {{/if}}
+                {{/each}}
                 {{#each product.custom_fields}}
                   {{#if name '===' 'model_label'}}
                     <h3>Elmasonic {{value}} overview</h3>
@@ -230,17 +246,19 @@
                         </tbody>
                     </table>
                 </div>
-                <p>The 37 kHz Elmasonic E Plus ultrasonic cleaner series includes nine tank sizes with simple, user-friendly operation. The E Plus thoroughly cleans a broad range of parts made of metal, glass, or plastic. Use Dynamic mode for powerful cleaning, to degas fresh cleaning solutions, or to mix, dissolve, and disperse samples. Use Eco mode for gentle cleaning of sensitive parts. Sweep frequency with power tracking assures consistent, uniform cleaning. An economical product for industrial or laboratory applications.</p>
                 <ul>
-                    <li>Dynamic mode for strong cleaning or mixing</li>
-                    <li>Eco mode for gentle cleaning</li>
-                    <li>Timer 1-30 min or continuous</li>
-                    <li>Temperature settings up to 80° C</li>
-                    <li>Nine tank sizes from 0.25 gal to 7.5 gal</li>
+<li>Easy to operate</li>
+<li>Rapid, thorough cleaning and mixing</li>
+<li>Powerful Dynamic mode removes stubborn contaminants</li>
+<li>Quiet, gentle, energy-saving in Eco mode</li>
+<li>Made in Germany</li>
+
+                    {{#if (getVar 'eplusHasHeater') '===' '1'}}
+                      <li>Temperature settings up to 80° C</li>
+                    {{/if}}
+                    <li>Lid Included</li>
+                    <li>Basket sold separately</li>
                 </ul>
-                <p>Choose the easily operated Elmasonic E Plus for fast and thorough cleaning of a wide range of parts and instruments. Dynamic mode combines sweep frequency for uniform cleaning action with bursts of power to remove stubborn contaminants, quickly degas fresh cleaning solutions, or prepare lab samples. Eco mode offers quiet, gentle cleaning at reduced power. This economical product line is manufactured in Germany to the highest quality standards and is backed by a 2-year warranty from your purchase date.</p>
-                <p>Easy to use: set the timer and heater knobs and press the start key to begin cleaning. The Elmasonic E Plus is surprisingly quiet during operation.</p>
-                <p>The microprocessor-controlled generator maintains constant ultrasonic power, sensing and adjusting for light or heavy loads in the tank. Digital operation with power tracking ensures reproducible performance from run to run.</p>
             </div>
 
         </dl>

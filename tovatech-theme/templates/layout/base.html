@@ -1,9 +1,15 @@
 <!DOCTYPE html>
 <html class="no-js" lang="{{ locale_name }}">
     <head>
+        {{#if page_type '===' 'blog'}}
+        <title>{{ head.title }} | Ultrasonic Cleaning Guides and Lab Tips</title>
+        <meta name="description" content="Browse Tovatech blog articles on ultrasonic cleaning, lab equipment selection, process tips, and maintenance guidance for industrial and laboratory teams.">
+        {{else}}
         <title>{{ head.title }}</title>
+        {{/if}}
         {{{ resourceHints }}}
         {{{ head.meta_tags }}}
+        {{> components/common/social-meta-tags}}
         {{{ head.config }}}
         {{#block "head"}} {{/block}}
 

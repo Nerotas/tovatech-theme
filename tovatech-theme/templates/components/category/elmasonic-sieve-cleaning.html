@@ -1,25 +1,198 @@
 <h2>Elmasonic Easy R: Ultrasonic Sieve Cleaning Solutions</h2>
-<div class="hero">
-  <div class="hero-row" style="align-items:center; justify-content:center; text-align:center;">
-    <div class="col" style="text-align:center;">
-      <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/elmasonic-s50r-sieve-cleaner.jpg?t=1767815013" alt="Elmasonic Easy R Sieve Cleaners" loading="lazy" />
+<style>
+  .easyr-hero {
+    margin: 18px 0 24px;
+    padding: clamp(16px, 2vw, 28px);
+    border: 1px solid #d7e3f5;
+    border-radius: 16px;
+    background: linear-gradient(135deg, #f7fbff 0%, #eef5ff 45%, #f8f9fb 100%);
+    box-shadow: 0 12px 26px rgba(2, 51, 115, 0.08);
+  }
+
+  .easyr-hero-shell {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: stretch;
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .easyr-hero-right {
+    flex: 1 1 54%;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    min-width: 280px;
+  }
+
+  .easyr-hero-visual {
+    border: 1px solid #dce5f1;
+    border-radius: 14px;
+    background: #ffffff;
+    padding: 14px;
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.85);
+  }
+
+  .easyr-hero-visual img {
+    display: block;
+    width: 100%;
+    max-width: 740px;
+    margin: 0 auto;
+  }
+
+  .easyr-hero-badges {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 12px;
+  }
+
+  .easyr-hero-badges span {
+    display: inline-block;
+    padding: 6px 10px;
+    border-radius: 999px;
+    border: 1px solid #cad9ef;
+    background: #ecf2fb;
+    color: #173f73;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.2;
+  }
+
+  .easyr-hero-features {
+    border: 1px solid #dce5f1;
+    border-radius: 14px;
+    background: #ffffff;
+    padding: 18px 20px;
+    box-shadow: 0 6px 14px rgba(2, 51, 115, 0.08);
+  }
+
+  .easyr-hero-features h3 {
+    margin: 0 0 10px;
+    color: #0f376f;
+    font-size: 1.35rem;
+    line-height: 1.25;
+  }
+
+  .easyr-feature-list {
+    margin: 0;
+    padding-left: 1.1rem;
+  }
+
+  .easyr-feature-list li {
+    margin-bottom: 0.45rem;
+  }
+
+  .easyr-hero-copy {
+    flex: 1 1 42%;
+    min-width: 280px;
+    border: 1px solid #dce5f1;
+    border-radius: 14px;
+    background: #ffffff;
+    padding: 18px 20px;
+    box-shadow: 0 6px 14px rgba(2, 51, 115, 0.08);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 12px;
+  }
+
+  .easyr-copy-media {
+    border: 1px solid #dce5f1;
+    border-radius: 10px;
+    padding: 8px;
+    background: #f8fbff;
+  }
+
+  .easyr-copy-media img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+  }
+
+  .easyr-kicker {
+    margin: 0 0 6px;
+    color: #2a5b97;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  .easyr-question {
+    margin: 0;
+    color: #0f376f;
+    font-size: 1rem;
+    line-height: 1.4;
+  }
+
+  .easyr-summary {
+    margin: 0;
+    color: #334155;
+    line-height: 1.62;
+  }
+
+  .easyr-section {
+    margin: 0 0 22px;
+    padding: 16px 18px;
+    border: 1px solid #dce5f1;
+    border-radius: 14px;
+    background: linear-gradient(145deg, #dce9fb 0%, #edf4ff 42%, #ffffff 100%);
+    box-shadow: 0 12px 26px rgba(2, 51, 115, 0.12);
+  }
+  @media (max-width: 880px) {
+    .easyr-hero-features h3 {
+      font-size: 1.2rem;
+    }
+  }
+</style>
+
+<div class="hero easyr-hero">
+  <div class="easyr-hero-shell">
+    <div class="easyr-hero-right">
+      <div class="easyr-hero-visual">
+        {{#if category.image}}
+          {{> components/common/responsive-img
+              image=category.image
+              class="easyr-hero-image"
+              fallback_size=theme_settings.zoom_size
+              lazyload=theme_settings.lazyload_mode
+          }}
+        {{else}}
+          <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/elmasonic-s50r-sieve-cleaner.jpg?t=1767815013" alt="Elmasonic Easy R Sieve Cleaners" loading="lazy" />
+        {{/if}}
+        <div class="easyr-hero-badges" aria-label="Elmasonic Easy R highlights">
+          <span>Round tank geometry</span>
+          <span>3 cleaning modes</span>
+          <span>8-inch sieve ready</span>
+          <span>3-year warranty</span>
+        </div>
+      </div>
+      <div class="easyr-hero-features">
+        <h3>Key Features &amp; Benefits</h3>
+        <ul class="easyr-feature-list">
+          <li>Round tank geometry distributes ultrasonic energy evenly for superior sieve cleaning</li>
+          <li>Three optimized modes: Sieve Cleaning, Degas, and Sample Prep</li>
+          <li>Sized for standard 8-inch (200mm) lab sieves</li>
+          <li>Removes both soluble and insoluble particles without damaging delicate mesh</li>
+          <li>High-intensity ultrasound safely dislodges trapped particles from mesh screens</li>
+          <li>No drain design maximizes cavitation throughout the tank</li>
+          <li>Backed by Elma's 3-year warranty</li>
+        </ul>
+      </div>
     </div>
-    <div class="col" style="text-align:center;">
-      <p><strong>Why Choose Easy R Sieve Cleaners?</strong></p>
-      <ul style="text-align:left; display:inline-block; margin:0 auto; padding-left:1.2rem;">
-        <li>Round tank geometry distributes ultrasonic energy evenly for superior sieve cleaning</li>
-        <li>Three optimized modes: Sieve Cleaning, Degas, and Sample Prep</li>
-        <li>Sized for standard 8-inch (200mm) lab sieves</li>
-        <li>Removes both soluble and insoluble particles without damaging delicate mesh</li>
-        <li>High-intensity ultrasound safely dislodges trapped particles from mesh screens</li>
-        <li>No drain design maximizes cavitation throughout the tank</li>
-        <li>Backed by Elma's 3-year warranty</li>
-      </ul>
-    </div>
-  </div>
-  <div class="hero-row" style="justify-content:center; text-align:center;">
-    <div class="col" style="max-width:900px; margin:0 auto;">
-      <p>The Elmasonic Easy 50R and Easy 350R are specially engineered round ultrasonic cleaners for analytical, science, and testing laboratories. Cross-contamination is a constant concern in lab practices—these cleaners address that challenge by providing thorough, consistent cleaning of fine mesh lab sieves that meets GLP standards. The round tank design ensures uniform ultrasonic cavitation distribution throughout the cleaning solution, far superior to manual scrubbing which is time-consuming and can damage delicate mesh screens.</p>
+    <div class="easyr-hero-copy">
+      <div class="easyr-copy-media">
+        <a href="/elma-easy-350r-round-ultrasonic-cleaner/" aria-label="View Elma Easy 350R Round Ultrasonic Cleaner">
+          <img class="easyr-copy-product-image" src="https://cdn11.bigcommerce.com/s-ladgb845w3/products/407/images/984/Elmasonic_Easy_350R_front__44063.1733042659.386.513.jpg?c=1" alt="Elma Easy 350R Round Ultrasonic Cleaner" loading="lazy" />
+        </a>
+      </div>
+      <p class="easyr-kicker">Elmasonic Easy R</p>
+      <h3 class="easyr-question">What is Elmasonic Easy R?</h3>
+      <p class="easyr-summary">The Elmasonic Easy 50R and Easy 350R are specially engineered round ultrasonic cleaners for analytical, science, and testing laboratories. Cross-contamination is a constant concern in lab practices; these cleaners address that challenge by providing thorough, consistent cleaning of fine mesh lab sieves that meets GLP standards. The round tank design ensures uniform ultrasonic cavitation distribution throughout the cleaning solution, far superior to manual scrubbing which is time-consuming and can damage delicate mesh screens.</p>
     </div>
   </div>
 </div>
@@ -27,6 +200,7 @@
     <h3 id="product-line-description">
       Product Line Description
     </h3>
+<div class="easyr-section">
     <div>
       <div class="info-box-container">
         <div class="info-box">
@@ -73,28 +247,31 @@
         </div>
       </div>
     </div>
-
-
-<h3 id="elmasonic-e-plus-models">Elmasonic Easy R Models</h3>
-<div class="table-container">
-  <table>
-    <thead>
-      <tr><th>Model</th><th>Tank Volume (gal)</th><th>Internal Dimensions (Dia × H in.)</th></tr>
-    </thead>
-    <tbody>
-      <tr><td><a href="/elma-easy-50r-round-ultrasonic-cleaner/">Easy 50R</a></td><td>1.5</td><td>9.4 diameter × 5.5 height</td></tr>
-      <tr><td><a href="/elma-easy-350r-round-ultrasonic-cleaner/">Easy 350R</a></td><td>18</td><td>23.4 diameter × 9.6 height</td></tr>
-    </tbody>
-  </table>
 </div>
 
-<h3 id="downloads">Downloads & Resources</h3>
-<div class="info-box-container">
+  <h3 id="elmasonic-e-plus-models">Elmasonic Easy R Models</h3>
+<div class="easyr-section">
+  <div class="table-container">
+    <table>
+      <thead>
+        <tr><th>Model</th><th>Tank Volume (gal)</th><th>Internal Dimensions (Dia × H in.)</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><a href="/elma-easy-50r-round-ultrasonic-cleaner/">Easy 50R</a></td><td>1.5</td><td>9.4 diameter × 5.5 height</td></tr>
+        <tr><td><a href="/elma-easy-350r-round-ultrasonic-cleaner/">Easy 350R</a></td><td>18</td><td>23.4 diameter × 9.6 height</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
 
-  <div class="info-box">
-    <span class="material-icons" aria-hidden="true">description</span>
-    <h3>Product Brochure</h3>
-    <p>Overview of Easy R features, specifications, and sieve cleaning applications.</p>
-    <a class="fl-button" href="https://cdn11.bigcommerce.com/s-ladgb845w3/easy_r/elmasonic_easy_50r_350r.pdf" target="_blank" rel="noopener"><p class="fl-button-text">Download Brochure</p></a>
+  <h3 id="downloads">Downloads & Resources</h3>
+<div class="easyr-section">
+  <div class="info-box-container">
+    <div class="info-box">
+      <span class="material-icons" aria-hidden="true">description</span>
+      <h3>Product Brochure</h3>
+      <p>Overview of Easy R features, specifications, and sieve cleaning applications.</p>
+      <a class="fl-button" href="https://cdn11.bigcommerce.com/s-ladgb845w3/easy_r/elmasonic_easy_50r_350r.pdf" target="_blank" rel="noopener"><p class="fl-button-text">Download Brochure</p></a>
+    </div>
   </div>
 </div>

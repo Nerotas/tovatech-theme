@@ -1,0 +1,1857 @@
+Website Feedback
+Elma Brand Page
+* Product line cards
+   * Text and images from current page is good
+* Benefits of Elma
+* User Journey: New to product. They will need guidance.
+* Need selling points/benefits for top
+________________
+
+
+
+
+Categories
+Overall fixes:
+* Benefits over features
+* Need images, this is a sitewide issue. Justin to gather images and videos for Raffi.
+* Redesign benefits in top categories. Center alignment is weird, and the display is boring.
+* Remove “Compare” popup
+* Remove “Add To Cart” popup
+Ultrasonic Cleaners:
+* Table-align images.
+* Text looks boring?
+* Broken links
+* Needs blue card format like ultrasonic cleaner lines
+
+Benchtop:
+* Elmasonic E Plus- Easy, economical, and effective for everyday shop, lab, or clinic cleaning
+* Elmasonic P- Extremely powerful with advanced process control. Dual frequency, variable power.
+* Elmasonic Select- Powerful, programmable cleaning and mixing. 11 models, 0.8 to 24 gal.
+* Elmasonic Sieve Cleaners- Gentle yet thorough cleaning of sieves and mesh tooling
+* Broken links
+* Needs blue card format like ultrasonic cleaner lines
+
+
+Industrial:
+* Broken links
+* Needs blue card format like ultrasonic cleaner lines
+Chemicals:
+* Fix header
+* Move to top category instead of subcategory
+* Consider renaming to “Ultrasonic Cleaning Chemical Solutions”
+Accessories:
+* Need videos from https://tovatech.com/ultrasonic-cleaners/accessories
+* Add missing accessories. Compare the current catalog to the brochure.
+Flammable Solvent Cleaning:
+* Fix header
+Digital Scales:
+* Needs products added
+HPLC Flow Meters:
+* Note that this is service
+Moisture Analyzers:
+* Fix header
+Sonicator:
+* Fix header
+
+
+Steam Jet Cleaners:
+* Fix header
+
+
+Sol XP:
+* Fix header
+* Need current images
+* Information very inaccurate
+* Check list from brochures
+* Info in blogs
+* Generator is remote
+* Brochure should be there
+
+
+Beaker Kits
+* Fix header
+
+
+Elmasolvex
+* Fix header
+* We only sale Elmasolvex VA, need to update page/category/etc
+
+
+Optical:
+* Non-priority page. Doesn’t need much, just to exist.
+E Plus:
+* Fix images
+* Remove “Digital” from timer, it is analog
+* Missing EP10 & EP10H from product table and chip links
+* Remove “Heater” feature from non-heating units (missing an H)
+* Remove “Drain” feature from units less than 60
+* All SKUs need to be updated
+* Timer
+* Select the cleaning time on the microprocessor-controlled timer from 1-30 minutes.  Or set the unit for continuous operation up to 6 hours. In this mode you can stop the cleaning manually.
+* Major blocker: Limited to 250 chars for description. Splitting into 17 parts is not a solution. We might need to hard code it. Possible to use a JSON and map it with a BC theme?
+P:
+* Fix images
+* Remove “Drain” feature from P30SE
+* Dual frequency selling point
+Select:
+* Fix images
+* Missing Select 500 & Select 900 from product table and chip links
+* Feature cards broken
+* All SKUs need to be updated
+Sieve Cleaners:
+* Fix images
+* Sieve rotation holders
+Xtra:
+* Fix images
+* Add “Industrial Grade” feature card from “xtra ST” line
+
+xtra ST:
+* Fix images
+* Consistent naming. Should always be “xtra ST” instead of “Xtra ST”
+* Has a digital LED countdown instead of a timer
+
+
+xtra TT:
+* Fix images
+* Keep until sold out
+* Consistent naming. Should always be “xtra TT” instead of “Xtra TT”
+
+
+Shiraclean:
+* Fix images
+* Replace all “ShiraClean” with “Shiraclean” capitalization
+* Expand specs
+* Feature cards are broken
+* Missing the 135 & 204
+* Change names from “25Gal” to SKU name like “Shiraclean TVT-025G”
+* Hide prices, ask for quote option
+
+
+Accessories:
+* Fix images
+Acid Tubs
+* Fix header
+Lids
+* Fix header
+
+
+SharperTek
+* SharperTEK vs SharperTek
+* Double product page? Issue with default PDL
+
+
+L&R
+* Double product page? Issue with default PDL
+Crest
+* Double product page? Issue with default PDL
+Kits:
+Learning Center
+
+How do Ultrasonic Cleaners Work?:
+How to Choose an Ultrasonic Cleaner Frequency
+Ultrasonic is typically defined as sound above the human range of hearing. Low frequencies such as 25,000 cycles per second or 25 kHz produce relatively large bubbles that implode more violently than those created at higher frequencies such as 37, 80 or 130 kHz that produce progressively gentle cleaning action. As an example, the radius of a cavitation bubble produced at 37 kHz is approximately 88 microns. At 80 kHz it is 41 microns.
+As a bit of digression, the implosion of cavitation bubbles produce shock waves radiating from the site of the collapse and create temperatures in excess of 10,000°F and pressures in excess of 10,000 psi at the implosion site.  Yet the process is so fast that there is little heat buildup and no damage to parts being cleaned. That said, one should  never  reach into an operating ultrasonic cleaner to check, reposition or remove parts for examination.
+The majority of cleaning tasks can be accomplished in the frequency range of 35-45 kHz.  Removing coarse contaminants from robust parts such as fabricated or cast metals may require lower frequency cleaners. Softer metals with polished surfaces and very fragile parts should be cleaned at higher frequencies. In addition to protecting polished surfaces smaller bubbles are better able to penetrate tight areas such as seams and crevices. If you'd like more information on this particular topic check this article on  selecting ultrasonic cleaner frequencies .
+Our point is that purchasing decisions for an ultrasonic cleaner should be made on more than price.
+Why You Need an Ultrasonic Cleaner Basket
+Ultrasonic cleaners work best when cavitation bubbles access all surfaces immersed in the cleaning solution. This is best accomplished when parts are suspended in the solution, not reposing on the cleaning tank floor. In the majority of instances, baskets are used to hold the parts at the proper distance from the tank bottom. Baskets typically are of perforated stainless steel or stainless steel mesh. Small parts such as screws can be placed in fine mesh baskets that either rest in the tank basket or are suspended in the solution. Very large parts can be suspended from overhead supports to the correct depth for cleaning.  Some large capacity industrial tanks have a bottom rack to support large parts without using a basket.
+Why is a basket usually needed? In addition to promoting more efficient cleaning, baskets keep parts from contact with the vibrating tank bottom. Metal parts in contact with this vibrating surface will cause wear to the tank. Eventually this may lead to holes being developed in the tank and vibration damage to the parts being cleaned.
+This brings up a point when considering the size of your ultrasonic cleaner. Ultrasonic cleaners work best when parts are totally immersed in the solution. In addition to noting the width and length of the parts basket, pay attention to the working depth of the unit, or the distance between the bottom of the basket and the surface of the cleaning solution. When selecting your unit, keep in mind that this distance determines whether your parts can be totally submerged.
+An Explanation of Ultrasonic Cleaner Bells and Whistles
+Ultrasonic cleaners work best when they provide features that make the cleaning faster, more thorough and hence more efficient. Earlier we mentioned that basic units may be equipped only with a simple on-off switch, but indicated other features that can lead to the desired results. Here is a brief rundown of those:
+* Timers let you program the length of the cleaning cycle (often gained through experience) so you can set the time and do other tasks while cleaning takes place.
+* Temperature controls let you set the cleaning temperature as recommended by the cleaning solution provider. Some units are equipped to provide auto-start when the set temperature is reached.
+* Sweep Mode provides a small continuous ± variation in ultrasonic frequency that prevents what are called hot spots (potentially damaging high cavitation), dead zones (low or no cleaning action) and harmonic vibration that can damage delicate parts such as printed circuit boards. The opposite of Sweep is Normal, or fixed frequency, which has use in labs for sample preparation. Some units offer a choice of Sweep and Normal.
+* Degas Mode drives off trapped air in fresh cleaning solutions. Trapped gas interferes with cleaning action. If the tank does not have Degas Mode, running the unit without a load will eventually degas the solution but takes longer.
+* Pulse Mode delivers pulses of increased ultrasonic power to blast away tenacious contaminants or for intensive mixing.
+* Dynamic Mode alternates between Sweep and Pulse to provide optimized cleaning.
+* Eco Mode is a reduced power Sweep Mode.  Cleaning in this mode is quiet, gentle, uses less energy, and prolongs the lifetime of the tank.
+* Ultrasonic frequency can be varied on certain units, letting users set the frequency best-suited for the job and thereby broadening the use of their ultrasonic cleaner. Examples are 25/45 kHz and 37/80 kHz.
+* Ultrasonic power is adjustable on certain models, letting users set the best cleaning parameters for the jobs at hand. Some models allow 10% increments from 30 to 100%.
+* Safety shutoffs help protect the unit and contents against excess temperatures and overlong cleaning cycles that may cause cleaning solution evaporation below recommended levels.
+FAQ:
+Need help choosing a system?
+Tell us what you want to clean.  Share the type and size of your part, soils, and throughput. We'll recommend the right tank size, frequency, accessories, and cleaning chemistry.
+Contact our applications team
+
+
+What is Dynamic Mode?
+The dynamic mode optimizes cleaning results by automatically combining the sweep mode for uniform cleaning with the pulse mode that removes stubborn contaminants. It is a feature found in the Elmasonic E Plus, Elmasonic Select, Elmasonic Xtra, Elmasonic xtra TT, and Elmasonic xtra ST ultrasonic cleaners.
+What is oscillation?- this section should be deleted.  We don’t offer this feature in the USA
+Oscillation, also called agitation, is precisely controlling the up-and-down movement (+/- 2 cm) of cleaning baskets to maximize the efficacy of the cavitation process. Precision is critical because if movement is more severe it will in effect reduce or even eliminate the cavitation action. Oscillation is offered as a Move option on the Elmasonic xtra ST industrial ultrasonic cleaners.
+What factors affect ultrasonic cleaning effectiveness?
+In addition to the ultrasonic frequency, ultrasonic power, cleaning solution chemistry, temperature, time, ultrasonic mode (sweep, pulse, dynamic, eco, degas...) and bath maintenance we suggest this: remove gross contaminants first, disassemble complex components, separate parts in the basket, inspect and reposition if necessary. The user manual provides information on effective operation, and running a performance validation will indicate your unit is operating properly or needs attention.  When a high level of cleanliness is required, rinsing after cleaning is critical and multiple rinses may be required.
+How often should I change the cleaning solution?
+The lifetime of the solution depends primarily on how much soil is being removed from parts. Oily contaminants removed during ultrasonic cleaning cycles either rise to the surface or are suspended in the solution. Hard contaminants settle to the tank bottom and unless removed may cause damage. Solution replacement is signaled when cleaning efficiency drops off. Drain the tank and dispose of spent solution according to local regulations, and take the time to clean the tank following user manual instructions. Check the section "where contaminants go" in our post on how ultrasonic cleaners work. Note that solutions for cleaning used medical instruments should be replaced daily.
+Glossary:
+* No major issues found
+* Add id’s so link to specific words in possible
+Video Tutorials:
+* Match video and description
+* Replace Bob videos
+
+
+
+
+Our Story
+
+
+Tovatech was founded in July 2005 by two Ph.D. chemists, Dr. Rachel Kohn and Dr. Robert Sandor, to provide technically informed distribution of laboratory and industrial equipment. From the outset, the company’s mission has been to serve the scientific and technical community by applying deep subject-matter expertise to help customers select solutions that precisely meet their application requirements.
+The founders bring extensive hands-on laboratory and analytical experience, including direct use of many of the instruments Tovatech represents. This practical background enables Tovatech to provide a level of technical guidance, application support, and product insight that goes well beyond the capabilities of a typical equipment distributor. Tovatech’s ultrasonic cleaner product line, now the company’s largest category, was selected based on Dr. Kohn’s direct laboratory experience with these systems and her confidence in their value in demanding research and industrial applications.
+Tovatech is committed to offering only high-quality, professional-grade equipment from established manufacturers known for engineering excellence, performance, and reliability. Rather than supplying low-cost, commodity products, we focus on premium solutions designed for demanding laboratory, medical, and industrial environments where consistent performance, durability, and process confidence are essential.
+Tovatech initially focused on the needs of chemical and pharmaceutical research laboratories, supplying advanced chromatography and spectrometry systems and accessories. Building on this strong technical foundation, the company has expanded to serve a broad range of industries, including automotive, medical device, precision manufacturing, electronics, optics, aerospace, and pharmaceutical. Today, Tovatech is recognized for its application expertise, consultative approach, and commitment to helping customers implement reliable, high-performance solutions for their most critical cleaning and laboratory processes.
+________________
+
+
+Landing Page
+
+
+* Update images
+* Add gTag to detect if the FAQ is clicked.
+________________
+
+
+
+
+About Us
+Contact Us:
+History:
+
+
+
+
+
+
+Biographies
+* Add bios from current site
+   * https://tovatech.com/about/dr-rachel-kohn
+   * https://tovatech.com/about/dr-robert-sandor
+________________
+
+
+Blog
+* Major landing pages
+* [x] Needs to be more visually appealing
+* [x] Needs CTA
+* [ ] Links to relevant products
+* [x] Fix broken images
+
+
+________________
+
+
+Product Pages
+Written as they come up. We have 200+ products.
+________________
+
+
+Checkout
+Add to cart error: Please choose an option for Tank Volume
+Offer a basket at checkout?
+Lid if needed? Xtra ST.
+Industial - Finished
+Industrial Fixes
+Overall fixes
+None of the Elma solutions come in a 5L size.  They come in 2.5L, 10L, and 25L.  In some cases we stock only the two smaller sizes.  Check SF or ask me.  You included a 5L size on several pages. I see you replaced the 5 L with 25 L, but now they are not in size order.  Please reorder.
+
+
+* Manufacturing Vs. Maintenance
+* Cleaner suggestion (can be based on anything, even just what we want to sell!)
+* Ideal cleaning solvent per industry?
+* Possibly remove tiering and manufacturing V.s Maintenance
+* H1 titles V2 H2 titles
+* Add SEO metas
+* Perfect JSON-LDs for everything
+* Move suggested Ultrasonic Systems under hero
+* Check all links in all pages.
+* Increase image size. Move Perfect fit to below H2?
+* I question whether Best Fit Programs is the right terminology.  It seems odd to me.  I asked ChatGPT for alternatives:
+Best Uses
+Best Applications
+Recommended Uses
+Primary Uses
+Typical Applications
+Key Applications
+Use Cases
+Application Scenarios
+Target Applications
+Ideal For
+Where It Excels
+Designed For
+Perfect For
+Optimized For
+Best Suited For
+Optimal Applications
+Preferred Applications
+Recommended Application Areas
+Application Fit
+
+
+
+
+Additive Manufacturing
+* This application is a bit complicated.  Most resin-based parts are best cleaned with flammable solvents such as IPA.  Since you can’t put IPA directly in an ultrasonic cleaner, you have to use a secondary container such as a plastic bag https://siraya.tech/blogs/news/how-to-safely-use-solvent-ipa-ethanol-with-ultrasonic-cleaner or beaker kit.  This works only for very small parts.  For larger parts you can clean with TPM (a high flash point solvent) in an acid resistant tub inserted in a P300H. We used to offer this kit, but since sales completely stopped, we stopped offering it.  You currently show tec clean A4 as the cleaning solution.  This solution would work only to remove loose powder, not to dissolve most support materials.
+* The xtra ST units are not applicable unless the customer has a special, non-flammable cleaning solution that Tovatech doesn’t offer..
+* According to Jay, we don’t get any calls for this application any more. Should we include it anyway?
+Aerospace
+* Looks good.  You do talk about MRO, which is the maintenance side of cleaning.  One missing aspect:  Using an ultrasonic cleaner substantially reduces manual labor, which saves cost.
+
+
+I suggest moving the last bullet under Perfect For to the section on Ultrasonic Cleaning Benefits where it fits better.  It could be shortened to: Reduces manual labor; saves cost
+
+
+Honestly, I’m not familiar with much of this material so I asked ChatGPT to explain this sentence: “Because processes are spec-driven, ultrasonic cleaning also helps standardize cycle time, temperature, and chemistry so results are repeatable across batches—reducing rework and supporting inspection-ready surface preparation”.  Here’s the answer:
+
+
+Because aerospace processes are controlled by written specifications, ultrasonic cleaning lets them lock in exact cleaning conditions so every batch is cleaned the same way, every time — which means fewer failures and surfaces that always pass inspection.  Unlike manual or spray washing, ultrasonics makes the cycle time, temperature, chemistry, and cleaning power repeatable.  In other words, ultrasonic cleaning is aerospace compliant because it produces validated, repeatable, auditable cleaning results.
+Why aviation depends on ultrasonics
+Modern aircraft parts have:
+* Blind holes
+
+* Micro-orifices
+
+* Capillaries
+
+* Internal passages
+
+* Fragile coatings
+
+No spray, brush, or solvent dip can clean:
+   * A fuel nozzle
+
+   * A hydraulic spool valve
+
+   * A bearing race
+
+Ultrasonics:
+      * Clean without abrasion
+
+      * Remove particles down to microns
+
+      * Reach internal geometries
+
+      * Are repeatable and controllable
+
+
+The text above is similar to the current page content.  I’ll let you decide whether to incorporate it in any way.  I don’t see anything incorrect in what is currently on the page.  I just found it a bit hard to understand.
+
+
+FYI, NASA’s document on Process Specification for Cleaning of Hardware discusses ultrasonic cleaning.  We could reference this somewhere (maybe in a blog post). https://www.nasa.gov/wp-content/uploads/2023/03/prc-5001-current.pdf?utm_source=chatgpt.com
+
+
+^I added this reference. It’s a link to more information and adds authority to our page.^
+
+
+
+
+
+
+Process Priorities
+         * Repeatable cavitation and heat control- change to Repeatable controllable cleaning
+         * Safe cleaning for alloys and coatings
+         * Spec-driven, documented results
+         * Fast turnaround for AOG needs
+
+
+Automotive
+         * Specify parts that can be cleaned (maintenance applications)
+         * Carburetor
+         * Fuel injectors
+         * Cylinder heads
+         * Recommended products are different for maintenance applications.  E Plus for small parts, small shops.  Shiraclean for removal of oil from large parts.
+         * Accessories for automotive do not include solid pans and mats.  Remove those. You could add the dryers.
+All Elma product lines have heat, so mentioning heat as a reason for a specific model doesn’t really make sense.
+If you plan to include both manufacturing and maintenance on this page, the intro sentence needs to be expanded.  Right now it’s written for manufacturing only: Support OEM and Tier suppliers with consistent, production-ready cleaning for injectors, valves, and precision components. A second sentence should be added about restoring used engine components to like-new condition.  See: https://www.omegasonics.com/industry-specialties/engine-valves/ for a representative description of maintenance operations.
+
+
+Support manufacturing, OEM, and Tier suppliers with consistent, production-ready cleaning for injectors, valves, and precision components.
+Perfect For
+         * Fuel system and injector lines
+         * Transmission and brake components
+         * Prototype and R&D labs
+         * Auto maintenance shops, service centers
+         * Remanufacturing operations
+
+
+Ultrasonic Cleaning Benefits
+         * Repeatable cycle control
+         * Reduced manual labor
+         * High throughput performance
+         * No toxic solvents
+         * Surface prep for coating
+         * Low rework and rejects
+
+
+Why Ultrasonic Cleaning for Automotive and Powertrain
+Automotive components often carry a mix of cutting oils, carbon deposits, and fine debris that can be difficult to remove consistently—especially in internal passages and tight tolerances. Ultrasonic cavitation helps lift contamination from complex parts with repeatable results across batches. Small engine repair shops get professional results with virtually no labor.
+With controlled time, temperature, and chemistry, ultrasonic cleaning supports production-ready workflows and reduces rework before assembly, coating, or inspection.
+         * Replaces toxic solvents with water-based biodegradable cleaning solutions
+         * Improves consistency on carburetors, injectors, valve bodies, and precision housings
+         * Reduces manual cleaning labor and variability
+         * Supports higher throughput with standardized cycle control
+Suggested Ultrasonic Systems
+Ultrasonic Cleaner
+	Best Fit
+	Why It Works
+	Shiraclean
+	Large industrial parts with grease and oil. Great for manufacturing operations
+	Spray bar and weir remove oil. Filtration removes particulates
+	Elmasonic Xtra
+	Prototype runs and maintenance for mid-size batches
+	Heavy-duty tanks designed to run 8 hours/day
+	Elmasonic E Plus
+	Maintenance for carburetors, injectors, small parts
+	Powerful cleaning and simple operation
+	Electronics
+         * For higher throughput workflows, replace the Elmasoinc xtra with the Shiraclean.
+         * We should not mention ESD sensitive workflows, since we don’t specifically offer features to support this.
+         * We should not mention segregated chemistry options.  This is relevant to multi-tank systems, which we generally don’t offer.
+
+
+
+
+Accessories: remove solid pans and tubs.
+
+
+Frequently Asked Questions (see edited text below for 2 of the questions)
+Can ultrasonic cleaning be used for PCBs?
+Yes, ultrasonic cleaning is effective for removing flux, residues, and contaminants from printed circuit boards. Always measure your largest board to ensure that it fits in the tank and basket selected.
+What solutions are recommended for PCB cleaning?
+Use a mild ultrasonic cleaning solution that will leave no residue after rinsing, such as elma tec clean A1. Never put a flammable solvent, such as IPA, directly in the tank unless it has an explosion-proof rating.
+
+Electronics-safe ultrasonic cleaning for assemblies and PCBs reduces residue risk.
+Precision cleaning to remove flux residues, water damage, and other contaminants on delicate assemblies with controlled cavitation.
+
+
+Ultrasonic Cleaning Benefits
+         * Gentle yet thorough cleaning
+         * Reproducible cleaning results
+         * Eliminates toxic, flammable solvents
+         * Reduces manual labor
+
+
+Why Ultrasonic Cleaning for Electronics and PCB
+Electronics cleaning requires controlled energy and compatible chemistry to remove flux residues, ionic films, and particulates without damaging delicate components. Ultrasonic cavitation provides uniform cleaning action that reaches under components and into tight features where brushing can leave residues behind.
+With the right frequency, temperature control, and process safeguards, ultrasonic cleaning supports repeatable results for assembly, rework, and production workflows.
+         * Reaches tight geometries and under-component areas more consistently
+         * Supports repeatable cleaning results across batches
+         * Environmentally friendly
+
+
+Suggested Ultrasonic Systems
+Ultrasonic Cleaner
+	Best Fit
+	Why It Works
+	Elmasonic P
+	Delicate parts and mixed materials
+	Dual frequency and adjustable power for precise cleaning control.
+	Elmasonic Select
+	Flexible lab and production cycles
+	Digital programmable for repeatable cleaning. Wide range of tank sizes.
+	Shiraclean
+	Higher throughput workflows
+	Industrial capacity for larger batches and higher volumes.
+	Firearms
+
+
+Fast, thorough ultrasonic cleaning for firearm components—reduce fouling and downtime with the right tank, basket and chemistry.
+
+
+Ultrasonic Cleaning Benefits
+         * Fast turnaround times
+         * Reduced manual labor
+         * Safe handling for finishes
+         * Repeatable cleaning cycles
+         * Post-cleaning lubrication
+
+
+In my opinion, the kits should be on the page right below the table with the suggested ultrasonic systems.
+
+
+         * Suggest kits- use the kits that are on iUltrasonic.  There are no Elma kits for gun cleaning.
+         * Also suitable for gun clubs or individual gun owners.
+What is meant by Noise and splash control?  Do you mean that the tanks have lids?
+
+
+-Generated Content, doesn’t mean anything. If it doesn’t make sense then we should remove it.
+
+
+We offer both a gun cleaning solution and a gun lubricating solution for after cleaning.
+Offer E Plus and non-Elma units and kits designed for guns.  Units with solid pans are good for lubrications, but this doesn’t include the Elma tubs.
+
+
+FYI- the only kit we have sold successfully is the L&R HCS 200.  However, we have lots of competition in the US.
+
+
+Factory bluing is okay, but not DYI.
+
+
+I’m struggling with which products to offer.  We sell so little into this market it’s hard to guess.
+
+
+See bolded text for edits below
+Post-Cleaning Lubrication
+GunLube L5 (1 Gallon)
+Use GunLube L5 full strength in either a solid pan or a separate tank for lubricating firearms after cleaning.
+Gun Cleaning Kits
+Complete ultrasonic gun cleaning systems with tank, basket, lubricating pan, cleaning solution, and lubricating solution—ready to use out of the box.
+Recommended Accessories: This depends on which tanks we are promoting.  There are no suitable Elma accessories for this.The only solid pans offered currently on iUltrasonic are for Crest units.  No point in pushing those unless we are suggesting Crest tanks.  None of the other accessories currently listed are relevant.  If we’re not promoting Crest, the accessories section can be removed.
+What cleaning solution should I use for gun parts?  This brings up an interesting question.  We call the solution GunClean L6 on iUltrasonic because we were trying to hide the fact that it’s L&R weapons cleaning solution (the point was to avoid having the customer shop around for a lower price for the same product).  If we are not hiding the identity of the solution, we could change the name on iUltrasonic to L&R’s name.  Right now the new page is using two different names so this won’t work.  We need to pick one and use it on both sites.  Same goes for the lubricating solution.
+What types of firearms can be cleaned with ultrasonic cleaners?
+Handguns, rifles, shotguns, and even suppressors can be safely cleaned using ultrasonic technology. Always measure your longest firearm or part to ensure it fits in the basket.
+
+
+Industrial & MRO
+Edit the text for suggested ultrasonic cleaners:
+         * Shiraclean        Large industrial parts with grease and oil        Spray bar and weir remove oil
+
+
+Soils Removed
+         * Grease, oil, and varnish
+         * Carbon and soot
+         * Process residue and debris
+         * Rust and mineral deposits
+
+
+
+
+Process Priorities
+         * Rapid, thorough cleaning
+         * Easy to use equipment
+         * Non-toxic cleaning solutions
+         * Rugged tanks for heavy parts
+
+
+Frequently Asked Questions
+What industrial parts can be cleaned ultrasonically?
+Bearings, valves, filters, and machine components are commonly cleaned with ultrasonic systems in MRO settings. Always measure your largest part to ensure you select a tank that fits.
+Is ultrasonic cleaning safe for heavy-duty equipment?
+Yes, ultrasonic cleaning is effective and safe for most metals and alloys used in industrial equipment.
+What solutions are recommended for industrial cleaning?
+Alkaline detergents such as tec clean A4 are best for removing oil and grease. A neutral solution such as elma clean 260 d&s is best for aluminum and laser machined parts. A mildly acidic solution such as elma tec clean S1 removes rust and corrosion.
+
+
+Laboratory
+         *
+
+You did a good job separating the applications, but it needs editing.
+Application 1 is fine.
+Application 2: Remove statement about NOT cleaning.  This is obvious to an end user.  Start with: Uses ultrasonic energy for:
+Application 3: Degassing. Removes dissolved or entrained gas from samples, solvents, or cleaning solutions.
+         * Samples may require degassing before analysis, e.g. carbonated liquids
+         * HPLC solvents must be degassed before use
+         * Cleaning solution must be degassed before cleaning can proceed
+
+
+Laboratory ultrasonic systems serve three distinct purposes:
+Cleaning with ultrasonic cavitation uses cleaning solution to remove residues, films, and particulates from glassware, holders, and tools.
+Sample Preparation uses ultrasonic energy for mixing, dispersing, dissolving, deagglomerating, emulsifying, or homogenizing samples before analysis.
+Degassing removes dissolved or entrained gas from samples, solvents, or cleaning solutions. Note: Gas inhibits cavitation, therefore, before the unit can begin to clean or mix, the liquid must first be degassed.
+
+
+Degassing can be a standalone step or a prerequisite before cleaning or sample preparation.
+⚠️ Gas inhibits cavitation, so liquids must be degassed before the unit can effectively clean or mix.
+Delete the two lines above.  They are redundant.
+In the section on Recommended systems, remove the words “for cleaning only” from the cleaning solution descriptions.  This is obvious and need not be stated.
+This would be the section to mention Elma’s broad range of accessories to support different sample types.
+
+
+What about the Easy 50R sieve cleaner?  It’s designed for laboratory and performs cleaning, sample prep, and degassing.  It was especially designed for food laboratories.
+Medical Device Manufacturing
+Ultrasonic cleaning for medical devices—thorough, repeatable cleanliness
+Precision cleaning for newly manufactured surgical instruments, implants, and device assemblies.
+Perfect For
+         * Pilot scale or prototype device production
+         * Surgical instruments
+         * Implant and orthopedic components
+         * Precision assemblies and housings
+         * Final cleaning before packaging
+.
+Why Ultrasonic Cleaning for Medical Device Manufacturing
+
+
+         * Reaches fine features and complex assemblies consistently
+         * Can be incorporated into validated methods
+         * Pairs with drying for production flow efficiency
+
+
+Suggested Ultrasonic Systems
+Ultrasonic Cleaner
+	Best Fit
+	Why It Works
+	Elmasonic P
+	Delicate instruments and implants
+	Dual frequency and variable power for controlled cleaning
+	Elmasonic Xtra
+	Extended duty production
+	Reinforced construction for daily use
+	Elmasonic xtra ST
+	Large batch processing
+	Industrial tanks for higher throughput
+	Recommended Cleaning Solutions
+Lab Clean N10 (2.5L)Lab Clean N10 (5L)Lab Clean N10 (10L)- Raffi, there is no 5L size.  It comes in 2.5L, 10L, and 25L.
+
+
+
+
+Medical & Dental Instrument Cleaning
+Pharmaceutical and Biotech
+         * I’m inclined not to mention CIP.
+         * For production I suggest the Elmasonic xtra ST line. Much higher capacity than the benchtop units.
+
+
+
+
+Replace the introductory part with:
+
+
+Ultrasonic cleaners remove contaminants from complex, critical pharmaceutical and biotech components that cannot be cleaned any other way.
+
+
+They are incorporated in validated, repeatable, controlled cleaning processes in GMP environments. Their effectiveness is directly measured by residue testing.
+
+
+Where to Use
+         * R&D labs
+         * Process development and scale-up
+         * QC and analytical labs
+         * GMP support operations
+
+
+
+
+Common Parts:
+         * Stainless and brass fixtures and fittings
+         * Pumps, valves, and manifolds
+         * Sieves, filters, filter housings and hardware
+         * Lab glassware, plasticware and tools
+
+
+Soils Removed is good.
+
+
+Process Priorities
+         * Rapid, thorough, gentle cleaning
+         * Validatable cleaning performance
+         * Reproducible results
+         * Easy to use
+
+
+Why Ultrasonic Cleaning for Pharmaceutical and Biotech
+Pharma and biotech production environments require validatable, repeatable cleaning for parts, fixtures, and labware. Ultrasonic cavitation helps remove process films, buffers, media buildup, and light oils from complex geometries with consistent results.
+With controlled cycle parameters and appropriate handling, ultrasonic cleaning supports fast changeovers by cleaning small, hard-to-clean components that are removed from the line.
+         * Supports repeatable cleaning outcomes for critical parts and fixtures
+         * Cleans complex parts that are impossible to clean by hand or with spray washers
+         * Fits changeover, QC, and scale-up support operations
+Suggested Ultrasonic Systems
+
+
+Elmasonic Select
+	Flexible process development
+	Programmable digital control for repeatable cycles.
+	Elmasonic P
+	Sensitive components
+	Dual frequency, variable power for controlled cleaning.
+	Elmasonic xtra ST
+	Daily production support
+	Large capacity tanks for large parts or batches.
+
+
+ Frequently Asked Questions
+What pharmaceutical equipment can be cleaned ultrasonically?
+Mixing blades, tools, glassware, and metal, ceramic or plastic components are commonly cleaned with ultrasonic systems in pharma and biotech labs. Always measure your largest item to ensure you select a tank that fits.
+Is ultrasonic cleaning validated for GMP environments?
+Yes, ultrasonic cleaning is often part of validated cleaning protocols. Always document and verify your process for compliance.
+What solutions are recommended for pharma cleaning?
+Use neutral pH or laboratory-grade detergents. Avoid strong acids or bases unless compatible with your equipment.
+Plastics Injection Molding
+         * These parts are almost always large and heavy.  Remove P line and add Shiraclean.
+         * Cleaning solution is called Mold Release.
+         * Remove accessories that don’t apply: beakers and supports, solid pans and tubs, drying units, and mats.
+         * Lids apply only to xtra ST so they can stay.
+
+
+This statement is not correct:
+What solutions are recommended for plastics tooling?
+Use neutral or mildly alkaline detergents. Avoid harsh solvents that may damage tool surfaces.
+Change to:
+What solutions are recommended for steel tooling for plastics molding?
+Burnt-on plastic residues are effectively removed with highly alkaline water-based cleaning solutions such as Mold Release.
+
+
+Precision Machining and Tooling
+         * Clean the parts themselves.
+         * Update common parts
+         * Remove “Rust inhibitors”
+
+
+Remove 5L elma tec clean A4 and add 25L.
+What solutions are recommended for machining tools?
+Use neutral or alkaline detergents. Rinse thoroughly after cleaning to prevent residue. Add rust inhibitor to rinse if needed.
+
+
+Optics
+         * This section should include the Elmasolvex VA. This unit is used to clean small optical lenses with volatile solvents that leave no residue.
+Change Low-damage to either Gentle or Damage-free.  We don’t want to imply that it does damage!
+
+
+Best Fit Programs
+         * Production of small or Micro-optics
+         * Optical components of lab equipment
+         * Optical shops
+         * Pilot scale lens and prism production
+
+
+Common Parts
+         * Eyeglasses, lenses, prisms, and mirrors
+         * Optical mounts and housings
+         * Fiber and photonics components
+         * Precision glass parts
+Process Priorities
+         * Protect sensitive surfaces
+         * Uniform cleaning distribution
+         * Residue-free results
+         * Quiet operation
+
+
+Medical & Dental Instrument Cleaning
+Ultrasonic Cleaning Benefits
+         * Thorough soil removal
+         * Reaching hinges and crevices
+         * Safe handling of sharps
+         * CDC-compliant workflow
+         * Preparation for sterilization
+Frequently Asked Questions
+Are ultrasonic cleaners safe for surgical instruments?
+Yes, ultrasonic cleaning is widely used for surgical and dental instruments, providing thorough cleaning without manual scrubbing. Common items include forceps, scissors, clamps, and dental tools. Always measure your largest instrument to ensure it fits in the basket.
+What solution should I use for medical devices?
+Use enzymatic detergents designed for medical instruments. Use non-enzymatic cleaning solution for ophthalmic instruments. Always follow manufacturer guidelines.
+Do we want to mention the Crest cleaning solution that we offer?  Do we want to use our ‘made-up’ name (Medclean C7) or the original name (Chem-Crest 14EZ)?
+Semiconductor and Cleanroom- remove this page
+Leave out this entire section.
+Finished:
+         * Automotive is ready to be completed
+         * ALL OF THEM!!!!
+Landing Page
+FAQ Questions
+What industries does Tovatech support?
+Tovatech supports laboratory, medical device, aerospace, automotive, electronics, and industrial cleaning programs with application-specific ultrasonic and lab equipment.
+
+
+How do I choose the right ultrasonic cleaner?
+We match tank size, chemistry compatibility, throughput, and part geometry to your process so you can select a system that fits your workflow and cleaning standard.
+
+
+Do you offer technical guidance before purchase?
+Yes. Our team helps qualify models, accessories, and process steps before you buy, reducing implementation risk and helping you deploy faster.
+
+
+Can Tovatech support complete cleaning workflows?
+Yes. We support complete workflows with cleaners, accessories, drying options, and process recommendations aligned to production and quality requirements.
+
+
+How do I choose the right tank size?
+Measure your largest part and add 2–3 inches on each side for solution clearance and basket room. We can help you size based on batch volume and throughput. Read more about tank sizing →
+
+
+What frequency should I choose?
+Lower frequencies (25–37 kHz) deliver aggressive cleaning for heavy soils and durable parts. Higher frequencies (80+ kHz) are gentler for delicate or precision surfaces. Learn how to avoid part damage →
+
+
+How long does a typical cleaning cycle take?
+Most cycles run 3–15 minutes depending on soil type and part geometry. Heavily soiled parts or blind holes may need longer. See our machined parts guide →
+
+
+Do you ship internationally?
+Yes. We ship to most countries. Contact us with your location and product list for a freight quote and lead time estimate.
+
+
+What warranty do you offer?
+Warranty terms vary by manufacturer and product line. Most Elmasonic units include a 2-year warranty. Contact us for specific coverage details before purchase.
+
+
+Can I clean different parts in the same tank?
+Yes, as long as the parts share compatible materials and cleaning chemistry. Avoid mixing parts that could cause cross-contamination or require different solutions. Learn about solution selection →
+Ultrasonic Cleaners
+How do ultrasonic cleaners work and what is cavitation?
+Transducers vibrate the tank to create high-frequency pressure waves. These form and collapse microscopic bubbles (cavitation) that scrub surfaces, including crevices, without abrasion.
+
+
+What size tank do I need?
+Match internal dimensions to the largest part and its basket; allow clearance for solution fill level and avoid resting parts on the tank bottom.
+
+
+What frequency should I use?
+Lower frequencies (25-37 kHz) suit heavy soils and rugged parts; higher frequencies (45-80 kHz) suit delicate items or fine features.
+
+
+What is Sweep, Pulse, Dynamic, and Eco mode?
+Sweep evens out energy for uniform results; Pulse adds bursts for stubborn soils; Dynamic boosts power for throughput; Eco lowers power to reduce noise and energy use.
+
+
+What liquids can I put in the tank?
+Use water with purpose-formulated ultrasonic solutions for the soil and material. For flammable solvents, only use an explosion proof ultrasonic cleaner rated for hazardous materials.
+
+
+Do you offer explosion proof ultrasonic cleaners?
+Yes! We offer explosion proof ultrasonic cleaners designed for safe use with flammable solvents and hazardous environments. Learn more here.
+
+
+Can I put dishwashing liquid in the tank?
+No, this is not recommended. Use only approved ultrasonic chemistries or tank-safe cleaning solutions.
+
+
+What temperature should I use?
+Follow the chemistry guidance; many detergents work best around 40-60°C. Heat speeds cleaning but confirm compatibility for sensitive parts.
+
+
+How long should I clean my parts?
+Typical cycles run a few to 20 minutes depending on soil load, chemistry, and frequency. Validate on your parts and record the winning recipe.
+
+
+Do I need a basket?
+Yes—keep parts off the tank bottom to protect transducers and improve cavitation. Fixtures also prevent parts from touching each other.
+
+
+How can I check if my ultrasonic tank is working properly?
+Periodically verify with a wattmeter and a foil test: stable power draw and uniform foil pitting indicate healthy cavitation.
+
+
+How often should I change the cleaning solution?
+Change when visibly dirty, oily, or when results slow. Skim oils, filter if available, and refresh to maintain p
+Benchtop
+Which Elma line should I pick?
+Choose E Plus for routine work, Select for programmable recipes, P for dual-frequency control and variable power, and xtra TT for heavy-duty duty cycles.
+
+
+What tank size do I need?
+Size to your largest part plus a basket. Leave clearance above the fill line and keep parts off the tank bottom for even cavitation.
+
+
+Do I need special chemistry?
+Use ultrasonic-safe detergents matched to your soils and materials. They reduce foam, improve wetting, and protect soft metals and optics.
+
+
+How long should cycles run?
+Most loads clean in 5-20 minutes. Tough soils may need Dynamic or Pulse mode; delicate items may prefer Eco or higher frequency.
+
+
+Do I need a dryer?
+For fast turnaround or spotting-sensitive parts, add an Elma Dry unit to push filtered hot or ambient air through baskets.
+
+
+What about warranty?
+Elma benchtop units carry a 2-year warranty; xtra TT tanks carry a 3-year warranty. Call us for service and scheduling.
+
+
+
+
+Notes:
+         * Header mismatch
+Industrial
+Industrial Ultrasonic Cleaner FAQs
+
+
+Which line should I start with?
+Use xtra TT for benchtop duty, xtra ST for portable floor tanks and dual frequency, xtra for power at 37 kHz, Shiraclean for filtered large tanks, and SOL XP for volatile solvents.
+
+
+How do I size the tank?
+Fit your largest part in a basket with clearance above the fill line. For batches, size for throughput and include drains and filtration when soils are oily.
+
+
+What duty cycle can these run?
+xtra TT handles up to 8 hours/day; xtra ST and Shiraclean are built for daily industrial duty; consult us for continuous or multi-shift use.
+
+
+Can I run flammable solvents?
+Use SOL XP, which is nitrogen inerted and ETL listed. Standard aqueous units must not be used with low flash point solvents.
+
+
+Do I need filtration?
+If oils or particulates build up, add filtration or choose Shiraclean with weir and spray bar to extend bath life and maintain performance.
+
+
+What about warranty and support?
+Elma industrial tanks carry up to a 3-year tank warranty (xtra TT and xtra); SOL XP transducers carry 10 years. Our team supports sizing, install, and service.
+Products
+pro
+E Plus  - Heated
+E Plus - Easy, Economical, Effective (for product line page)
+         * Easy to operate
+         * Rapid, thorough cleaning and mixing
+         * Powerful Dynamic mode removes stubborn contaminants
+         * Quiet, gentle, energy-saving in Eco mode
+         * Tanks up to 7.5 gallon capacity
+         * Made in Germany
+
+
+E Plus - Easy, Economical, Effective (for product detail page, needs additional  individualized bullet for each unit)
+         * Easy to operate
+         * Rapid, thorough cleaning and mixing
+         * Powerful Dynamic mode removes stubborn contaminants
+         * Quiet, gentle, energy-saving in Eco mode
+         * Made in Germany
+         * Lid included
+         * Basket sold separately
+
+
+
+
+This 37 kHz Elmasonic E Plus ultrasonic cleaner combines precision ultrasonic cleaning with simple, user-friendly operation. The E Plus thoroughly cleans a broad range of parts made of metal, glass, or plastic. It is ideal for removing oils, greases, polishing compounds, and other contaminants that clean more effectively at elevated temperatures.
+Digitally controlled sweep frequency with automatic power tracking maintains consistent cavitation throughout the tank, even with changing loads, ensuring uniform and repeatable cleaning performance.
+Two optimized operating modes allow you to fine-tune the process to your application:
+         * Dynamic mode provides high-power ultrasonic bursts for rapid removal of stubborn contamination, fast degassing of fresh solutions, and effective mixing, dissolving, and dispersing of samples.
+         * Eco mode delivers reduced-power, low-noise operation for gentle cleaning of delicate or precision parts.
+Operation is simple and intuitive: set the temperature and timer, then press Start. A microprocessor-controlled generator continuously monitors the load and automatically adjusts ultrasonic output to maintain constant power from cycle to cycle.
+Manufactured in Germany to the highest quality standards, this Elmasonic E Plus provides a reliable, cost-effective ultrasonic cleaning and is backed by a 2-year manufacturer’s warranty.
+Key features
+         * 37 kHz ultrasonic sweep frequency
+         * Heater with temperature control from 30-80°C
+         * Rear drain with convenient side-mounted valve
+         * Dynamic mode for strong cleaning or mixing
+         * Eco mode for gentle cleaning
+         * Timer: 1–30 minutes or continuous up to 6 hours
+         * Quiet operation
+         *  Includes tank and cover
+         * Basket and other accessories sold separately
+
+
+
+
+
+E Plus - Heated w/o Drain
+This 37 kHz Elmasonic E Plus ultrasonic cleaner combines precision ultrasonic cleaning with simple, user-friendly operation. The E Plus thoroughly cleans a broad range of parts made of metal, glass, or plastic. It is ideal for removing oils, greases, polishing compounds, and other contaminants that clean more effectively at elevated temperatures.
+Digitally controlled sweep frequency with automatic power tracking maintains consistent cavitation throughout the tank, even with changing loads, ensuring uniform and repeatable cleaning performance.
+Two optimized operating modes allow you to fine-tune the process to your application:
+         * Dynamic mode provides high-power ultrasonic bursts for rapid removal of stubborn contamination, fast degassing of fresh solutions, and effective mixing, dissolving, and dispersing of samples.
+         * Eco mode delivers reduced-power, low-noise operation for gentle cleaning of delicate or precision parts.
+Operation is simple and intuitive: set the temperature and timer, then press Start. A microprocessor-controlled generator continuously monitors the load and automatically adjusts ultrasonic output to maintain constant power from cycle to cycle.
+Manufactured in Germany to the highest quality standards, this Elmasonic E Plus provides a reliable, cost-effective ultrasonic cleaning and is backed by a 2-year manufacturer’s warranty.
+Key features
+         * 37 kHz ultrasonic sweep frequency
+         * Heater with temperature control from 30-80°C
+         * Dynamic mode for strong cleaning or mixing
+         * Eco mode for gentle cleaning
+         * Timer: 1–30 minutes or continuous up to 6 hours
+         * Quiet operation
+         *  Includes tank and cover
+         * Basket and other accessories sold separately
+E Plus - Unheated
+This 37 kHz Elmasonic E Plus ultrasonic cleaner (unheated version) delivers powerful, uniform ultrasonic cleaning for applications that do not require tank heating. It is ideal for temperature-sensitive parts and for cleaning or mixing in solvent-containing beakers.
+Designed for industrial and laboratory use, the Elmasonic E Plus thoroughly cleans metal, glass, and plastic components with digitally controlled ultrasonic performance. Sweep frequency with automatic power tracking maintains consistent cavitation across the tank, even with varying loads, ensuring reproducible cleaning results.
+Two optimized operating modes let you tailor the cleaning action to your process:
+         * Dynamic mode delivers high-power ultrasonic bursts for fast removal of stubborn contaminants, degassing of fresh solutions, and effective mixing, dissolving, and dispersing of samples.
+         * Eco mode provides reduced-power, low-noise Sweep frequency operation for gentle cleaning of delicate parts.
+The operation is simple and intuitive: set the timer and press Start. A microprocessor-controlled generator continuously senses the load and adjusts output to maintain constant ultrasonic power from run to run.
+Manufactured in Germany to the highest quality standards, this Elmasonic E Plus model offers a cost-effective, reliable ultrasonic cleaning and is backed by a 2-year manufacturer’s warranty.
+Key features
+         * 37 kHz ultrasonic sweep frequency
+         * Unheated tank design
+         * Dynamic mode for strong cleaning or mixing
+         * Eco mode for gentle cleaning
+         * Timer: 1–30 minutes or continuous up to 6 hours
+         * Quiet operation
+         * Includes tank and cover
+         * Basket and other accessories sold separately
+
+
+P Line
+For P30SE:
+No drain ensures uniform ultrasonic power distribution
+
+
+         * 80hz second to 37hz in order
+         * Power over volume
+         *
+
+Convenient Digital Display
+
+
+All important info displayed all at once. P line offers total control over the ultrasonic process. You can select ultrasonic power, ultrasonic frequency, ultrasonic mode, time, and temperature. You can even pause a process with the Hold button, remove your samples temporarily, and resume the ultrasonic process when ready.
+
+
+NEEDS: Adjustable and visible
+
+
+Variable Power
+The ultrasonic power is fully adjustable allowing you to set the intensity of the ultrasonic cleaning process to suit the durability of the surface to be cleaned. Power regulation enables cleaning without etching, scratching, marking, or otherwise damaging fragile instruments.
+NEEDS: All levels, and increments
+
+
+                                                SAFETY FEATURES
+For safety purposes the unit will turn off automatically after 12 hours of continuous operation or if the temperature reaches 90°C. These safety shut-off features prevent damage to the items in the tank as well as to the ultrasonic equipment.
+
+
+NEEDS: Separate from timer.
+Shiraclean
+
+
+Select
+
+
+Xtra
+
+
+xtra ST
+
+
+Kits
+
+
+Flammable Solvent
+
+
+sol xp
+
+
+Elmsolvex
+Elmsolvex
+Accessories
+
+
+Baskets
+
+
+Mute Boxes
+
+
+Drying Units
+
+
+Pans/Tubs
+
+
+Beakers & Supports
+
+
+Lids
+
+
+Mats
+
+
+Other
+
+
+Reports
+
+
+SEO & AEO Audit
+Live vs New Site SEO/AEO/AI Comparison Report
+Date: 2026-02-24 Live site: https://tovatech.com New site: http://localhost:3000
+Scope and Method
+         * Crawled new-site links from / + sitemap seeds up to depth 5 with max 320 discovered paths.
+         * For each new-site page, checked exact path on live site first.
+         * Applied curated manual path mappings for known URL migrations (8 mappings configured).
+         * If exact path was unavailable, matched to live sitemap URL by slug/token similarity (scored).
+         * Some pages are intentionally new on the new site and may remain unmatched against live.
+         * Scoring: SEO (title/meta/h1/canonical/indexability/content/schema) + AEO/AI extractability (FAQ/schema/QA readiness).
+         * Classification: Improved >= +8, Regressed <= -8 total score delta.
+Coverage
+         * New-site paths discovered: 320
+         * Candidate new-site HTML paths: 68
+         * Compared pages (new site + matched live): 41
+         * Exact path matches: 9
+         * Mapped URL matches: 32
+         * Manual mapped comparisons: 8
+         * Similarity mapped comparisons: 24
+         * Unmatched new-site pages: 27
+         * Expected unmatched new-only pages: 17
+         * Fetch/analyze errors: 0
+Confidence Bands
+         * High confidence: 9 exact-path comparisons.
+         * Medium confidence: 8 mapped comparisons using curated path mappings.
+         * Medium confidence: 24 mapped comparisons using slug/token similarity.
+         * Low confidence: unmatched new-site paths are listed but not force-matched to unrelated live URLs.
+Expected New-Only Pages
+         * These paths are expected to be unmatched because they do not exist on the live site.
+         * /aerospace/
+         * /automotive-industry/
+         * /crest/
+         * /electronics-industry/
+         * /firearms-industry/
+         * /industrial-mro/
+         * /industries/
+         * /l-r/
+         * /laboratory-industry/
+         * /medical-device-manufacturing-industry/
+         * /medical-instrument-cleaning/
+         * /optics-industry/
+         * /pharmaceutical-and-biotech/
+         * /plastics-injection-molding-industry/
+         * /precision-machining-and-tooling/
+         * /sonicator/
+         * /tovatech/
+Mapping Quality
+         * High-confidence mapped rows (score >= 0.80): 16
+         * Medium-confidence mapped rows (0.50 - 0.79): 8
+         * Low-confidence mapped rows (< 0.50): 8
+Headline Result
+         * Improved: 36
+         * Neutral: 5
+         * Regressed: 0
+         * Avg total score: new site 91.5 vs live 74.1 (delta 17.3)
+         * Avg SEO score: new site 59.8 vs live 58.0 (delta 1.7)
+         * Avg AEO score: new site 31.7 vs live 16.1 (delta 15.6)
+Structured Data Snapshot (Compared Set)
+         * Pages with JSON-LD: new site 41 vs live 41
+         * Pages with FAQPage schema: new site 25 vs live 1
+Landing Page Snapshot
+Path
+	New Site
+	Live
+	Delta
+	Match Type
+	/
+	100
+	74
+	26
+	exact
+	/ultrasonic-cleaners/
+	100
+	88
+	12
+	exact
+	Exact-Path Snapshot (High Confidence)
+Path
+	New Site
+	Live
+	Delta
+	Status
+	/ultrasonic-cleaners/industrial/
+	100
+	69
+	31
+	Improved
+	/
+	100
+	74
+	26
+	Improved
+	/ultrasonic-cleaners/benchtop/
+	100
+	76
+	24
+	Improved
+	/digital-scales/
+	100
+	82
+	18
+	Improved
+	/ultrasonic-cleaners/accessories/
+	100
+	82
+	18
+	Improved
+	/blog/
+	85
+	69
+	16
+	Improved
+	/ultrasonic-cleaners/
+	100
+	88
+	12
+	Improved
+	/learning-center/
+	80
+	69
+	11
+	Improved
+	/moisture-analyzers/
+	85
+	80
+	5
+	Neutral
+	Top Improved Paths
+New Site Path
+	Matched Live Path
+	Match Type
+	Match Score
+	New Site
+	Live
+	Delta
+	/cleaning-with-flammable-solvents/
+	/ultrasonic-cleaners/cleaning-with-flammable-solvents/
+	mapped
+	1
+	94
+	63
+	31
+	/ultrasonic-cleaners/industrial/
+	/ultrasonic-cleaners/industrial/
+	exact
+	1
+	100
+	69
+	31
+	/ultrasonic-cleaners/kits/
+	/ultrasonic-cleaners/ultrasonic-cleaning-using-flammable-solvents-beaker-kits/
+	mapped
+	0.54
+	100
+	69
+	31
+	/steam-jet-cleaners/
+	/ultrasonic-cleaners/elmasteam-steam-jet-cleaners/
+	mapped
+	0.557
+	100
+	72
+	28
+	/
+	/
+	exact
+	1
+	100
+	74
+	26
+	/ultrasonic-cleaners/accessories/drying-units/
+	/ultrasonic-cleaners/elmadry-td-drying-units/
+	mapped
+	0.74
+	100
+	74
+	26
+	/ultrasonic-cleaners/benchtop/
+	/ultrasonic-cleaners/benchtop/
+	exact
+	1
+	100
+	76
+	24
+	/flammable-solvent-cleaning/sol-xp/
+	/ultrasonic-cleaners/tovatech-sol-xp-series-explosion-proof-ultrasonic-cleaner/
+	mapped
+	1
+	89
+	68
+	21
+	/ultrasonic-cleaners/industrial/shiraclean/
+	/ultrasonic-cleaners/shiraclean/
+	mapped
+	1
+	94
+	74
+	20
+	/digital-scales/
+	/digital-scales/
+	exact
+	1
+	100
+	82
+	18
+	/ultrasonic-cleaners/accessories/
+	/ultrasonic-cleaners/accessories/
+	exact
+	1
+	100
+	82
+	18
+	/ultrasonic-cleaners/accessories/lids/
+	/ultrasonic-cleaners/accessories/
+	mapped
+	0.6
+	100
+	82
+	18
+	/ultrasonic-cleaners/accessories/mats/
+	/ultrasonic-cleaners/accessories/
+	mapped
+	0.6
+	100
+	82
+	18
+	/ultrasonic-cleaners/accessories/other/
+	/ultrasonic-cleaners/accessories/
+	mapped
+	0.6
+	100
+	82
+	18
+	/contact-us/
+	/contact/
+	mapped
+	1
+	74
+	57
+	17
+	/ultrasonic-cleaners/benchtop/elmasonic-sieve-cleaners/
+	/ultrasonic-cleaners/ultrasonic-sieve-cleaning/
+	mapped
+	0.6
+	85
+	68
+	17
+	/blog/
+	/blog/
+	exact
+	1
+	85
+	69
+	16
+	/ultrasonic-cleaners/benchtop/elmasonic-e-plus/
+	/ultrasonic-cleaners/elmasonic-e-plus-line-cleaners/
+	mapped
+	1
+	85
+	69
+	16
+	/flammable-solvent-cleaning/elmasolvex/
+	/ultrasonic-cleaners/elmasolvex-va-explosion-proof-tabletop-ultrasonic-cleaner/
+	mapped
+	1
+	89
+	74
+	15
+	/ultrasonic-cleaners/
+	/ultrasonic-cleaners/
+	exact
+	1
+	100
+	88
+	12
+
+
+Low-confidence mapped improvements (score < 0.50) were excluded from the table: 8.
+Regressed Paths (Review)
+         * No meaningful regressions in this run.
+Unmatched New-Site Paths
+         * /about-us/
+         * /about-us/founders/
+         * /aerospace/
+         * /automotive-industry/
+         * /branson/
+         * /crest/
+         * /electronics-industry/
+         * /firearms-industry/
+         * /industrial-mro/
+         * /industries/
+         * /l-r/
+         * /laboratory-industry/
+         * /medical-device-manufacturing-industry/
+         * /medical-instrument-cleaning/
+         * /optical/
+         * /optics-industry/
+         * /pharmaceutical-and-biotech/
+         * /plastics-injection-molding-industry/
+         * /precision-machining-and-tooling/
+         * /sharpertek/
+         * /sitemap.php
+         * /sonicator/
+         * /tovatech/
+         * /ultrasonic-cleaners/benchtop/crest-powersonic/
+         * /ultrasonic-cleaners/benchtop/l-r-quantrex/
+         * /ultrasonic-cleaners/benchtop/sharpertek/
+         * /ultrasonic-cleaners/ultrasonic-cleaning-solutions/
+Artifacts
+         * CSV: tovatech-theme/exports/live-vs-local-seo-aeo-comparison-2026-02-24.csv
+         * Report: LIVE-VS-LOCAL-SEO-AEO-REPORT-2026-02-24.md
+Notes
+         * This is a rendered HTML comparison, not an organic rank report.
+         * Mapped-url rows are useful for migration benchmarking but carry lower certainty than exact path matches.
+
+
+Site Launch Forecast
+New Site Launch Forecast Report
+Date: 2026-02-25 Scope: Forecast for replacing current production site with the new site build Model: Evidence-based operational forecast (crawl/index + visibility + traffic + conversion)
+Executive Summary
+         * Yes, Google will need time to process the launch. The first visible effects are usually indexing/visibility changes, then ranking stabilization, then traffic and conversion changes.
+         * Based on your current pre-launch quality deltas, the new site is likely to improve visibility first, with traffic lift following only after Google re-evaluates pages and users respond to new snippets/rank positions.
+         * Practical expectation window:
+         * Initial discovery/re-crawl: T+2 to T+14 days
+         * Meaningful indexing/ranking movement: T+14 to T+56 days
+         * Stable traffic trend signal: T+56 to T+120 days
+         * Full stabilization (including CWV field-data effects): T+90 to T+180 days
+
+
+T = launch day.
+Baseline Inputs Used (Your Current Data)
+         * reports/LIVE-VS-LOCAL-SEO-AEO-REPORT-2026-02-24.md
+         * Compared pages: 41
+         * Avg total score delta: +17.3 (91.5 vs 74.1)
+         * Avg SEO delta: +1.7
+         * Avg AEO/AI delta: +15.6
+         * reports/FINDABILITY-GATE-2026-02-24.md
+         * Gate status: 5/6 on target
+         * Remaining miss: one broken internal link (crawlability gate)
+         * reports/PERFORMANCE-4-WAY-COMPARISON-2026-02-25.md
+         * New site is lighter but still has LCP/render-blocking improvement opportunity
+         * 4-way comparison reports
+         * Strong technical + AI parse readiness on new site
+         * Remaining gap is mostly transactional signaling depth (especially consistent Product/Offer clarity)
+Scientific Basis and Constraints
+This forecast is bounded by official Google behavior documented for crawling/indexing and reporting latency:
+
+
+         * Crawl and re-crawl is not instant and can take days to weeks.
+         * Site moves/replacements can produce temporary ranking volatility.
+         * Search Console data is delayed and partially preliminary for newest days.
+         * Core Web Vitals field effects are slower because CrUX is a rolling 28-day window.
+
+
+Therefore this report separates:
+
+
+         1. Detection (Google sees changes)
+         2. Evaluation (Google re-scores pages)
+         3. Exposure (impressions/positions move)
+         4. Response (users click/convert)
+What to Expect by Phase
+Phase 0: Launch Readiness (T-14 to T)
+Expected:
+
+
+         * Redirect mapping finalization, internal link hygiene, sitemap readiness, canonicals finalized.
+         * Any unresolved technical defects at this stage materially increase volatility post-launch.
+
+
+Required minimums before go-live:
+
+
+         * 0 broken internal links on priority templates
+         * 0 unintended noindex on money pages
+         * canonical self-reference on indexable pages
+         * sitemap contains all indexable launch URLs
+Phase 1: Discovery and Crawl (T to T+14)
+Expected:
+
+
+         * Googlebot starts re-crawl rapidly on high-importance URLs.
+         * Search Console may not show complete impact immediately due reporting lag.
+
+
+Observed behavior to watch:
+
+
+         * URL Inspection moves from old cache states to live content snapshots.
+         * New sitemap URLs trend from discovered to crawled.
+
+
+Forecast confidence: High for activity, Low for immediate ranking lift.
+Phase 2: Reindex and Early Volatility (T+14 to T+56)
+Expected:
+
+
+         * Most key pages transition to new indexed states.
+         * Ranking and impression volatility is normal.
+         * Visibility tends to move before clicks/revenue.
+
+
+Practical forecast:
+
+
+         * Indexed key URL coverage: 85-95% by end of phase (if no crawl blockers)
+         * Early impression movement: detectable by week 3-6
+         * Click trend: mixed/volatile; do not over-interpret week-to-week
+
+
+Forecast confidence: Medium.
+Phase 3: Re-ranking and Quality Confirmation (T+56 to T+120)
+Expected:
+
+
+         * More reliable trend detection for non-branded impressions/clicks.
+         * Content/system quality reassessment catches up (especially on large sets like blogs/categories).
+         * Schema/commerce signal improvements begin compounding if deployed consistently.
+
+
+Practical forecast:
+
+
+         * Visibility trend should be directionally clear by T+90
+         * Click trend becomes decision-grade by T+90 to T+120
+         * Conversion signal stabilizes only after both ranking and on-page UX settle
+
+
+Forecast confidence: Medium for visibility, Low-Medium for conversion.
+Phase 4: Stabilization and Compounding (T+120 to T+180)
+Expected:
+
+
+         * Most migration/replacement turbulence is past.
+         * Performance and UX improvements increasingly reflected in field-data systems.
+         * Competitive gains depend on sustained content quality + commercial intent clarity + technical consistency.
+
+
+Forecast confidence: Medium-High for trend direction.
+Visibility vs Traffic: Direct Answer
+         * You should expect visibility (index coverage, impressions, average position improvements) to improve before traffic does.
+         * Traffic is a downstream outcome:
+         * Traffic = impressions x CTR
+         * Revenue/leads = traffic x conversion rate
+         * So improved visibility without immediate traffic lift is normal and not a failure signal.
+90-Day Scenario Forecast (Relative, Not Absolute)
+Because baseline clicks/conversions were not provided in this report set, projections are relative ranges.
+
+
+Scenario
+	Preconditions
+	Visibility (Impressions) by ~T+90
+	Traffic (Clicks) by ~T+90
+	Leads/Revenue by ~T+90
+	Conservative
+	Minor technical debt persists (links/schema/perf), slower recrawl on long-tail pages
+	0% to +12%
+	-5% to +8%
+	-10% to +5%
+	Base Case
+	Clean technical launch + sitemap + post-launch fixes within 2 weeks
+	+10% to +30%
+	+5% to +20%
+	0% to +15%
+	Upside
+	Base case + fast schema/transactional improvements + strong snippet CTR gains
+	+25% to +60%
+	+15% to +40%
+	+10% to +35%
+
+
+Interpretation:
+
+
+         * Base case is the most likely if launch hygiene is tight.
+         * Upside requires fast execution after launch, not just launch day quality.
+KPI Tracking Plan (What to Measure and When)
+Daily (first 2 weeks):
+
+
+         * Crawlability and indexability defects (5xx, noindex, canonical, redirect errors)
+         * Top 50 revenue URLs via URL Inspection + log checks
+
+
+Twice weekly (weeks 3-8):
+
+
+         * Indexed URL coverage trend (priority sets)
+         * Non-branded impression trend
+         * Position buckets for top commercial query sets
+
+
+Weekly (weeks 4-16):
+
+
+         * CTR by landing page template
+         * Conversion rate by landing page template
+         * Revenue/session and lead rate
+
+
+Monthly:
+
+
+         * Core Web Vitals field trend (remember rolling-window lag)
+         * Competitive SERP share for target commercial clusters
+Key Risks That Can Delay Gains
+         * Incomplete URL parity/redirect handling for legacy high-value pages
+         * Residual internal 404s or canonical inconsistencies
+         * Weak transactional clarity on pages expected to rank for buying intent
+         * Snippet mismatch (title/meta not aligned to user intent)
+         * LCP/render-blocking issues on key category/collection templates
+High-Impact Actions (First 30 Days)
+         1. Fix remaining crawlability misses (broken internal links, any template edge-case canonicals).
+         2. Submit and monitor launch sitemap immediately, then delta sitemaps for priority updates.
+         3. Push Product/Offer clarity where purchasable (and quote intent where quote-only).
+         4. Run weekly snippet CTR tuning for top landing pages (title/meta iteration with controlled change logs).
+         5. Execute performance fixes on LCP-critical templates (render-blocking CSS and hero media strategy).
+Decision Guidance
+         * At T+14: Judge technical correctness, not business outcome.
+         * At T+42: Judge visibility direction, not full revenue outcome.
+         * At T+90: Judge SEO program effectiveness.
+         * At T+180: Judge durable business impact.
+Sources
+Official guidance used for timeline and uncertainty bounds:
+
+
+         * Ask Google to recrawl: https://developers.google.com/search/docs/crawling-indexing/ask-google-to-recrawl
+         * Site moves with URL changes: https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes
+         * Why page missing from Google Search: https://support.google.com/webmasters/answer/7474347
+         * Debug traffic drops (timing of effect): https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops
+         * Performance report (data lag/preliminary data): https://support.google.com/webmasters/answer/7576553
+         * About Search Console data: https://support.google.com/webmasters/answer/96568
+         * Page experience and ranking nuance: https://developers.google.com/search/docs/appearance/page-experience
+         * Core Web Vitals workflows (28-day CrUX window context): https://web.dev/articles/vitals-tools
+         * SEO Starter Guide (no automatic #1 guarantee): https://developers.google.com/search/docs/fundamentals/seo-starter-guide
+         * Crawling/indexing FAQ (no guarantees on timing): https://developers.google.com/search/help/crawling-index-faq
+         * Structured data guidelines (eligibility vs guarantee): https://developers.google.com/search/docs/appearance/structured-data/sd-policies
+
+
+Internal evidence used:
+
+
+         * reports/LIVE-VS-LOCAL-SEO-AEO-REPORT-2026-02-24.md
+         * reports/FINDABILITY-GATE-2026-02-24.md
+         * reports/PERFORMANCE-4-WAY-COMPARISON-2026-02-25.md
+         * reports/HIGH-TRAFFIC-4-WAY-COMPARISON-2026-02-25.md
+         * reports/LANDING-PAGES-4-WAY-COMPARISON-2026-02-25.md
+
+
+Lowest Score Pages
+Lowest Scored Pages (New Site)
+Date: 2026-02-24 Source: ../exports/live-vs-local-seo-aeo-comparison-2026-02-24.csv Scope: local/new-site pages with local_status=200, ranked by local_total_score ascending (utility paths excluded).
+
+
+Total pages ranked: 67
+Bottom 20
+Rank
+	Path
+	Total
+	SEO
+	AEO
+	Comparison
+	Live Equivalent
+	Key Issues
+	1
+	/about-us/
+	74
+	60
+	14
+	no-live-match
+	-
+	no_faq_schema
+	2
+	/about-us/founders/
+	74
+	60
+	14
+	no-live-match
+	-
+	no_faq_schema
+	3
+	/branson/
+	74
+	60
+	14
+	no-live-match
+	-
+	no_faq_schema
+	4
+	/clearance-units/
+	74
+	60
+	14
+	mapped
+	/discount-ultrasonic-cleaners/
+	no_faq_schema
+	5
+	/contact-us/
+	74
+	60
+	14
+	mapped
+	/contact/
+	no_faq_schema
+	6
+	/crest/
+	74
+	60
+	14
+	new-only
+	-
+	no_faq_schema
+	7
+	/elmasonic/
+	74
+	60
+	14
+	mapped
+	/ultrasonic-cleaners/about-elma-ultrasonic/
+	no_faq_schema
+	8
+	/l-r/
+	74
+	60
+	14
+	new-only
+	-
+	no_faq_schema
+	9
+	/sharpertek/
+	74
+	60
+	14
+	no-live-match
+	-
+	no_faq_schema
+	10
+	/tovatech/
+	74
+	60
+	14
+	new-only
+	-
+	no_faq_schema
+	11
+	/learning-center/glossary/
+	77
+	60
+	17
+	mapped
+	/learning-center/ultrasonic-cleaner-copy/
+	no_faq_schema
+	12
+	/learning-center/how-do-ultrasonic-cleaners-work/
+	77
+	60
+	17
+	mapped
+	-
+	no_faq_schema
+	13
+	/learning-center/video-tutorials/
+	77
+	60
+	17
+	mapped
+	/learning-center/ultrasonic-cleaner/
+	no_faq_schema
+	14
+	/precision-machining-and-tooling/
+	79
+	50
+	29
+	new-only
+	-
+	title_len=31; meta_len=114
+	15
+	/learning-center/
+	80
+	60
+	20
+	exact
+	-
+	no_faq_schema
+	16
+	/automotive-industry/
+	81
+	55
+	26
+	new-only
+	-
+	title_len=10
+	17
+	/electronics-industry/
+	81
+	55
+	26
+	new-only
+	-
+	title_len=11
+	18
+	/industrial-mro/
+	81
+	55
+	26
+	new-only
+	-
+	title_len=16
+	19
+	/learning-center/ultrasonic-cleaners-faq/
+	82
+	50
+	32
+	mapped
+	/ultrasonic-cleaners/faqs/
+	title_len=23; meta_len=53
+	20
+	/ultrasonic-cleaners/benchtop/crest-powersonic/
+	82
+	60
+	22
+	no-live-match
+	-
+	no_faq_schema
+	Context Legend
+         * exact: Same path exists on live site.
+         * mapped: Compared to a mapped or similarity-matched live URL.
+         * new-only: Intentionally new page with no live equivalent.
+         * no-live-match: No live match and not currently marked as expected new-only.
+Expected New-Only Paths In Ranked Set
+         * /crest/ (score 74)
+         * /l-r/ (score 74)
+         * /tovatech/ (score 74)
+         * /precision-machining-and-tooling/ (score 79)
+         * /automotive-industry/ (score 81)
+         * /electronics-industry/ (score 81)
+         * /industrial-mro/ (score 81)
+         * /laboratory-industry/ (score 84)
+         * /medical-device-manufacturing-industry/ (score 84)
+         * /medical-instrument-cleaning/ (score 84)
+         * /optics-industry/ (score 86)
+         * /pharmaceutical-and-biotech/ (score 86)
+         * /plastics-injection-molding-industry/ (score 86)
+         * /industries/ (score 87)
+         * /aerospace/ (score 89)
+         * /firearms-industry/ (score 89)
+         * /sonicator/ (score 100)
+Unmatched Paths To Review
+         * /about-us/ (score 74)
+         * /about-us/founders/ (score 74)
+         * /branson/ (score 74)
+         * /sharpertek/ (score 74)
+         * /ultrasonic-cleaners/benchtop/crest-powersonic/ (score 82)
+         * /ultrasonic-cleaners/benchtop/l-r-quantrex/ (score 82)
+         * /ultrasonic-cleaners/benchtop/sharpertek/ (score 82)
+         * /ultrasonic-cleaners/ultrasonic-cleaning-solutions/ (score 85)
+         * /optical/ (score 100)
+
+
+Findability Gate
+Findability Gate Report
+Date: 2026-02-24 Input comparison CSV: exports/live-vs-local-seo-aeo-comparison-2026-02-24.csv New site origin: http://localhost:3000
+
+
+Mode: Target Tracking (non-blocking) Targets Met: 5/6 (83.3%)
+Gate Targets
+Metric
+	Target
+	Measured
+	Status
+	T0 Average New-Site Score
+	avg local total score >= 80.0
+	avg 91.2
+	On Target
+	G1 Exact-Path SEO Average Delta
+	new-site exact avg SEO >= live +1.0
+	delta 2.22
+	On Target
+	G2 Meta Description Compliance
+	exact-path 100% in 120-160 and overall >= 95%
+	exact 100.0%, overall 92.7%
+	Below Target
+	G3 H1 Compliance
+	single H1 >= 98% overall and 100% on money pages
+	overall 100.0%, money-page 100%=yes
+	On Target
+	G4 Technical Crawlability
+	0 missing canonical, 0 noindex, 0 broken internal links
+	missing canonical 0, noindex 0, broken links 0
+	On Target
+	G5 Landing Page Wins
+	/ and /ultrasonic-cleaners/ both score above live
+	/ 100 vs 74; /ultrasonic-cleaners/ 100 vs 88
+	On Target
+	Scoring System (Quick)
+         * Per-page total score = SEO score + AEO score.
+         * Current weighting is SEO max 60 + AEO max 40 (total max 100).
+         * SEO score covers title/meta length, single H1, canonical, indexability, content depth, internal links, and structured data presence.
+         * AEO score covers answer-extractability signals such as FAQ schema, Collection/Product/ItemList schema, visible FAQ/QA patterns, and heading structure.
+         * Report averages are calculated from the compared page set in the input CSV.
+Methodology Defense
+         * This is an internal composite KPI, not an official Google/Bing ranking score.
+         * There is no single widely accepted industry score for SEO+AEO; most tools use proprietary models. Our method is intentionally transparent and repeatable.
+         * The underlying signals are widely accepted best practices from search-engine guidance and schema standards (indexability, canonicalization, metadata, headings, internal linking, structured data, answer clarity).
+         * Why this is defensible for decision-making: Transparent (signals and thresholds are visible in code and output).
+         * Why this is defensible for decision-making: Deterministic (same input gives same score for consistent before/after comparisons).
+         * Why this is defensible for decision-making: Actionable (each point maps to concrete page-level fixes).
+         * Why this is defensible for decision-making: Business-aligned (combines crawlability fundamentals with AI answer extractability).
+         * Known limits (important to state):
+         * Known limits: It does not predict exact organic ranking positions.
+         * Known limits: It does not model backlink authority, competitor strength, or query-level intent shifts.
+         * Known limits: It is a pre-launch quality proxy and should be paired with post-launch GSC/analytics outcomes.
+Coverage
+         * Compared pages: 41
+         * Exact-path pages: 9
+         * Money pages evaluated: 10/10
+         * Technical scope: exact (9 pages crawled)
+         * Internal links checked: 132

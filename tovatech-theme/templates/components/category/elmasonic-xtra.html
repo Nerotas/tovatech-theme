@@ -1,28 +1,200 @@
 <h2>Elmasonic Xtra: Your Power Package for Industrial Challenges</h2>
-<div class="hero">
-  <div class="hero-row" style="align-items:center; justify-content:center; text-align:center;">
-    <div class="col" style="text-align:center;">
+<style>
+  .xtra-hero {
+    margin: 18px 0 24px;
+    padding: clamp(16px, 2vw, 28px);
+    border: 1px solid #d7e3f5;
+    border-radius: 16px;
+    background: linear-gradient(135deg, #f7fbff 0%, #eef5ff 45%, #f8f9fb 100%);
+    box-shadow: 0 12px 26px rgba(2, 51, 115, 0.08);
+  }
 
- <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/web-banner-elmasonic-xtra-1600x500px-neutral.jpg?t=1765903695" alt="Elmasonic Xtra line" loading="lazy" />
+  .xtra-hero-shell {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: stretch;
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .xtra-hero-features {
+    border: 1px solid #dce5f1;
+    border-radius: 14px;
+    background: #ffffff;
+    padding: 18px 20px;
+    box-shadow: 0 6px 14px rgba(2, 51, 115, 0.08);
+  }
+
+  .xtra-hero-features h3 {
+    margin: 0 0 10px;
+    color: #0f376f;
+    font-size: 1.35rem;
+    line-height: 1.25;
+  }
+
+  .xtra-feature-list {
+    margin: 0;
+    padding-left: 1.1rem;
+  }
+
+  .xtra-feature-list li {
+    margin-bottom: 0.45rem;
+  }
+
+  .xtra-hero-right {
+    flex: 1 1 54%;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    min-width: 280px;
+  }
+
+  .xtra-hero-visual {
+    border: 1px solid #dce5f1;
+    border-radius: 14px;
+    background: #ffffff;
+    padding: 14px;
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.85);
+  }
+
+  .xtra-hero-visual img {
+    display: block;
+    width: 100%;
+    max-width: 740px;
+    margin: 0 auto;
+  }
+
+  .xtra-hero-badges {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 12px;
+  }
+
+  .xtra-hero-badges span {
+    display: inline-block;
+    padding: 6px 10px;
+    border-radius: 999px;
+    border: 1px solid #cad9ef;
+    background: #ecf2fb;
+    color: #173f73;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.2;
+  }
+
+  .xtra-hero-copy {
+    flex: 1 1 42%;
+    min-width: 280px;
+    border: 1px solid #dce5f1;
+    border-radius: 14px;
+    background: #ffffff;
+    padding: 18px 20px;
+    box-shadow: 0 6px 14px rgba(2, 51, 115, 0.08);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 12px;
+  }
+
+  .xtra-copy-media {
+    border: 1px solid #dce5f1;
+    border-radius: 10px;
+    padding: 8px;
+    background: #f8fbff;
+  }
+
+  .xtra-copy-media img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+  }
+
+  .xtra-kicker {
+    margin: 0 0 6px;
+    color: #2a5b97;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  .xtra-question {
+    margin: 0;
+    color: #0f376f;
+    font-size: 1rem;
+    line-height: 1.4;
+  }
+
+  .xtra-summary {
+    margin: 0;
+    color: #334155;
+    line-height: 1.62;
+  }
+
+  .xtra-section {
+    margin: 0 0 22px;
+    padding: 16px 18px;
+    border: 1px solid #dce5f1;
+    border-radius: 14px;
+    background: linear-gradient(145deg, #dce9fb 0%, #edf4ff 42%, #ffffff 100%);
+    box-shadow: 0 12px 26px rgba(2, 51, 115, 0.12);
+  }
+  @media (max-width: 880px) {
+    .xtra-hero-features h3 {
+      font-size: 1.2rem;
+    }
+  }
+</style>
+
+<div class="hero xtra-hero">
+  <div class="xtra-hero-shell">
+    <div class="xtra-hero-right">
+      <div class="xtra-hero-visual">
+        {{#if category.image}}
+          {{> components/common/responsive-img
+              image=category.image
+              class="xtra-hero-image"
+              fallback_size=theme_settings.zoom_size
+              lazyload=theme_settings.lazyload_mode
+          }}
+        {{else}}
+          <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/web-banner-elmasonic-xtra-1600x500px-neutral.jpg?t=1765903695" alt="Elmasonic Xtra line" loading="lazy" />
+        {{/if}}
+        <div class="xtra-hero-badges" aria-label="Elmasonic Xtra highlights">
+          <span>Industrial benchtop line</span>
+          <span>Dynamic + Eco modes</span>
+          <span>8-hour duty cycle</span>
+          <span>3-year tank warranty</span>
+        </div>
+      </div>
+      <div class="xtra-hero-features">
+        <h3>Key Features &amp; Benefits</h3>
+        <ul class="xtra-feature-list">
+          <li>Dynamic Mode for extra powerful cleaning with consistent, uniform cleaning results</li>
+          <li>Energy-saving Eco Mode for gentle cleaning less-soiled parts</li>
+          <li>Set bath temperature from 30 to 80°C</li>
+          <li>Set timed cleaning to 30 minutes, continuous to 6 hours with auto shut-off</li>
+          <li>Audio/visual alert at cycle completion frees you to attend to other matters</li>
+          <li>Auto safety shutoffs at 90°C or low cleaning solution level protect your investment</li>
+          <li>Welded stainless steel tanks carry a 3-year warranty</li>
+          <li>User-friendly splash proof control panel displays cleaning parameters</li>
+          <li>Drip-proof stainless steel lid reduces noise and cleaning solution evaporation</li>
+        </ul>
+      </div>
     </div>
-    <div class="col" style="text-align:center;">
-      <p><strong>The Xtra includes the following:</strong></p>
-      <ul style="text-align:left; display:inline-block; margin:0 auto; padding-left:1.2rem;">
-        <li>Dynamic Mode for extra powerful cleaning with consistent, uniform cleaning results</li>
-        <li>Energy-saving Eco Mode for gentle cleaning less-soiled parts</li>
-        <li>Set bath temperature from 30 to 80°C</li>
-        <li>Set timed cleaning to 30 minutes, continuous to 6 hours with auto shut-off</li>
-        <li>Audio/visual alert at cycle completion frees you to attend to other matters</li>
-        <li>Auto safety shutoffs at 90°C or low cleaning solution level protect your investment</li>
-        <li>Welded stainless steel tanks carry a 3-year warranty</li>
-        <li>User-friendly splash proof control panel displays cleaning parameters</li>
-        <li>Drip-proof stainless steel lid reduces noise and cleaning solution evaporation</li>
-      </ul>
-    </div>
-  </div>
-  <div class="hero-row" style="justify-content:center; text-align:center;">
-    <div class="col" style="max-width:900px; margin:0 auto;">
-      <p>The new Elmasonic Xtra series of 37 kHz industrial benchtop ultrasonic cleaners is perfect for production lines, workshops and service bays where longer term cleaning cycles are important to maintaining productivity and customer satisfaction. The tanks are designed to be operated 8 hours/day.</p>
+    <div class="xtra-hero-copy">
+      <div class="xtra-copy-media">
+        <a href="/xtra-300-ultrasonic-cleaner/" aria-label="View Xtra 300 Ultrasonic Cleaner">
+          <img class="xtra-copy-product-image" src="https://cdn11.bigcommerce.com/s-ladgb845w3/products/413/images/999/product-shots-xtra-300-oblique__88685.1745240001.386.513.jpg?c=1" alt="Xtra 300 Ultrasonic Cleaner" loading="lazy" />
+        </a>
+      </div>
+      <p class="xtra-kicker">Elmasonic Xtra</p>
+      <h3 class="xtra-question">What is Elmasonic Xtra?</h3>
+      <p class="xtra-summary">The new Elmasonic Xtra series of 37 kHz industrial benchtop ultrasonic cleaners is perfect for production lines, workshops and service bays where longer term cleaning cycles are important to maintaining productivity and customer satisfaction. The tanks are designed to be operated 8 hours/day.</p>
     </div>
   </div>
 </div>
@@ -30,6 +202,7 @@
     <h3 id="product-line-description">
       Product Line Description
     </h3>
+<div class="xtra-section">
     <div>
       <div class="info-box-container">
         <div class="info-box">
@@ -43,6 +216,11 @@
           <p>Select the eco mode for quiet, energy-saving cleaning of delicate and less-soiled products.</p>
         </div>
         <div class="info-box">
+          <span class="material-icons" aria-hidden="true">factory</span>
+          <h3>Industrial-Grade Construction</h3>
+          <p>Robust stainless steel tank construction is designed for continuous use in workshops and production environments.</p>
+        </div>
+        <div class="info-box">
           <span class="material-icons" aria-hidden="true">whatshot</span>
           <h3>Heater</h3>
           <p>Set the thermostat in 5°C increments up to 80°C; automatic safety shut-off occurs if temperature reaches 90°C.</p>
@@ -52,7 +230,9 @@
         <svg width="140" height="32" viewBox="0 0 140 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="vertical-align:middle;">
           <rect x="0" y="0" width="140" height="32" rx="6" fill="#222" stroke="#444" stroke-width="2"/>
           <text x="70" y="22" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="22" fill="#39FF14" font-weight="bold">12:34</text>
-        </svg>          <h3>Timer</h3>
+        </svg>
+      </span>
+          <h3>Timer</h3>
           <p>Set the timer from 1 to 30 minutes or continuous to 6 hours.</p>
         </div>
         <div class="info-box">
@@ -62,56 +242,65 @@
         </div>
       </div>
     </div>
-
-
-<h3 id="elmasonic-xtra-models">Elmasonic Xtra Models</h3>
-      <div class="table-container">
-        <table>
-          <thead>
-            <tr>
-              <th scope="col">Model</th>
-              <th scope="col">Tank Volume (Gallons)</th>
-              <th scope="col">Internal Dimensions (L x W x H in.)</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td><a href="/xtra-40-ultrasonic-cleaner/">Xtra 40</a></td>
-              <td>1.0</td>
-              <td>9.25 x 5 x 5.9</td>
-            </tr>
-            <tr>
-              <td><a href="/xtra-60-1-7-gal-ultrasonic-cleaner/">Xtra 60</a></td>
-              <td>1.7</td>
-              <td>11.8 x 5.3 x 5.9</td>
-            </tr>
-            <tr>
-              <td><a href="/xtra-120-ultrasonic-cleaner/">Xtra 120</a></td>
-              <td>3.75</td>
-              <td>11.8 x 9.25 x 7.4</td>
-            </tr>
-            <tr>
-              <td><a href="/xtra-300-ultrasonic-cleaner/">Xtra 300</a></td>
-              <td>7.9</td>
-              <td>19.6 x 11.6 x 7.4</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
 </div>
 
-<h3 id="downloads">Downloads & Resources</h3>
-<div class="info-box-container">
-  <div class="info-box">
-    <span class="material-icons" aria-hidden="true">menu_book</span>
-    <h3>User Manual</h3>
-    <p>Complete operating instructions, maintenance guidelines, and troubleshooting information.</p>
-    <a class="fl-button" href="https://store-ladgb845w3.mybigcommerce.com/content/xtra_benchtop_2024/pi_pl_elmasonic_xtra_english_1.pdf" target="_blank" rel="noopener"><p class="fl-button-text">Download Manual</p></a>
+
+  <h3 id="elmasonic-xtra-models">Elmasonic Xtra Models</h3>
+<div class="xtra-section">
+  <div class="table-container">
+    <table>
+      <thead>
+        <tr>
+          <th scope="col">Model</th>
+          <th scope="col">Tank Volume (Gallons)</th>
+          <th scope="col">Internal Dimensions (L x W x H in.)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="/xtra-40-ultrasonic-cleaner/">Xtra 40</a></td>
+          <td>1.3</td>
+          <td>9.3 x 5.3 x 5.9</td>
+        </tr>
+        <tr>
+          <td><a href="/xtra-60-1-7-gal-ultrasonic-cleaner/">Xtra 60</a></td>
+          <td>1.7</td>
+          <td>11.8 x 5.3 x 5.9</td>
+        </tr>
+        <tr>
+          <td><a href="/xtra-120-ultrasonic-cleaner/">Xtra 120</a></td>
+          <td>3.8</td>
+          <td>11.8 x 9.3 x 7.5</td>
+        </tr>
+        <tr>
+          <td><a href="/xtra-180/">Xtra 180</a></td>
+          <td>5.2</td>
+          <td>13.0 x 11.6 x 7.5</td>
+        </tr>
+        <tr>
+          <td><a href="/xtra-300-ultrasonic-cleaner/">Xtra 300</a></td>
+          <td>7.9</td>
+          <td>19.7 x 11.6 x 7.5</td>
+        </tr>
+      </tbody>
+    </table>
   </div>
-  <div class="info-box">
-    <span class="material-icons" aria-hidden="true">description</span>
-    <h3>Product Brochure</h3>
-    <p>Overview of features, benefits, and specifications for the Elmasonic Xtra line.</p>
-    <a class="fl-button" href="https://store-ladgb845w3.mybigcommerce.com/content/xtra_benchtop_2024/brochure_elmasonic_xtra_single_en.pdf" target="_blank" rel="noopener"><p class="fl-button-text">Download Brochure</p></a>
+</div>
+
+  <h3 id="downloads">Downloads & Resources</h3>
+<div class="xtra-section">
+  <div class="info-box-container">
+    <div class="info-box">
+      <span class="material-icons" aria-hidden="true">menu_book</span>
+      <h3>User Manual</h3>
+      <p>Complete operating instructions, maintenance guidelines, and troubleshooting information.</p>
+      <a class="fl-button" href="https://store-ladgb845w3.mybigcommerce.com/content/xtra_benchtop_2024/pi_pl_elmasonic_xtra_english_1.pdf" target="_blank" rel="noopener"><p class="fl-button-text">Download Manual</p></a>
+    </div>
+    <div class="info-box">
+      <span class="material-icons" aria-hidden="true">description</span>
+      <h3>Product Brochure</h3>
+      <p>Overview of features, benefits, and specifications for the Elmasonic Xtra line.</p>
+      <a class="fl-button" href="https://store-ladgb845w3.mybigcommerce.com/content/xtra_benchtop_2024/brochure_elmasonic_xtra_single_en.pdf" target="_blank" rel="noopener"><p class="fl-button-text">Download Brochure</p></a>
+    </div>
   </div>
 </div>

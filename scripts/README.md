@@ -1,0 +1,311 @@
+# BigCommerce Service Scripts
+
+This directory contains utility scripts for interacting with the BigCommerce API.
+
+## Directory Layout
+
+- `scripts/bc-service.js` shared BigCommerce API helper used by most scripts
+- `scripts/seo/` SEO/AEO audits, comparisons, and gate reports
+- `scripts/blogs/` blog export, sync, compare, and grading workflows
+- `scripts/categories/` category exports and category/page widget sync scripts
+- `scripts/pages/` content/page CRUD and SEO upsert utilities
+- `scripts/products/` product exports and remediation/audit scripts
+- `scripts/media/` media download/scan/image processing helpers
+- `scripts/updates/` bulk update/apply scripts for catalog content
+- `scripts/automation/` orchestration scripts (multi-step pushes)
+- `scripts/config/` configuration JSON consumed by scripts
+
+## Setup
+
+1. Copy `.env.example` to `.env` in the repo root (or `tovatech-theme/.env`)
+2. Fill in your BigCommerce API credentials (already populated from config)
+3. Install `dotenv` if needed: `npm install dotenv` (optional - env vars work without it)
+
+## Usage
+
+### bc-service.js
+
+General-purpose API helper with CLI interface.
+
+**Get product by SKU:**
+
+```bash
+node scripts/bc-service.js get-sku TVT-025G
+```
+
+**Update product:**
+
+```bash
+node scripts/bc-service.js patch-product 428 '{"price": 5999}'
+```
+
+### updates/bulk-update-products.js
+
+Bulk update products from a JSON file.
+
+```bash
+node scripts/updates/bulk-update-products.js --file ./exports/products-2026-02-12-sale-price-clear.upsert.json --dry-run
+node scripts/updates/bulk-update-products.js --file ./exports/products-2026-02-12-sale-price-clear.upsert.json
+```
+
+### updates/bulk-update-variants.js
+
+Bulk update product variants from a JSON file.
+
+```bash
+node scripts/updates/bulk-update-variants.js --file ./exports/products-2026-02-17-eplus-variant-sku-fix.upsert.json --dry-run
+node scripts/updates/bulk-update-variants.js --file ./exports/products-2026-02-17-eplus-variant-sku-fix.upsert.json
+```
+
+### updates/bulk-delete-variants.js
+
+Bulk delete product variants from a JSON file (useful when stale default variants conflict with product SKU updates).
+
+```bash
+node scripts/updates/bulk-delete-variants.js --file ./exports/products-2026-02-17-eplus-variant-sku-fix.upsert.json --dry-run
+node scripts/updates/bulk-delete-variants.js --file ./exports/products-2026-02-17-eplus-variant-sku-fix.upsert.json
+```
+
+**Update category:**
+
+```bash
+node scripts/bc-service.js patch-category 127 '{"page_title": "New Title"}'
+```
+
+### check-pages-seo.js
+
+Check BigCommerce pages for missing SEO fields (page title, meta title, meta description).
+
+```bash
+node scripts/seo/check-pages-seo.js
+node scripts/seo/check-pages-seo.js --out ./exports/pages-missing-seo.json
+node scripts/seo/check-pages-seo.js --include-hidden
+node scripts/seo/check-pages-seo.js --require-page-title
+node scripts/seo/check-pages-seo.js --types page,raw
+node scripts/seo/check-pages-seo.js --include-non-page
+node scripts/seo/check-pages-seo.js --source v3
+node scripts/seo/check-pages-seo.js --source v2
+node scripts/seo/check-pages-seo.js --channel 1785306
+node scripts/seo/check-pages-seo.js --all --include-body
+node scripts/seo/check-pages-seo.js --fail-on-missing
+```
+
+### seo/build-redirect-map.js
+
+Builds migration redirect artifacts in prep mode only (no API writes):
+- `exports/url-redirect-map-<date>.csv`
+- `exports/url-retired-410-<date>.csv`
+- `reports/REDIRECT-COVERAGE-<date>.md`
+- `exports/url-redirect-coverage-<date>.json`
+
+Policy implemented:
+- Redirects generated for changed slugs only
+- No forced catch-all redirects
+- No-replacement pages remain in retired 404/410 list
+
+```bash
+node scripts/seo/build-redirect-map.js
+node scripts/seo/build-redirect-map.js --new-origin http://localhost:3000
+node scripts/seo/build-redirect-map.js --min-match-score 0.5
+node scripts/seo/build-redirect-map.js --out-redirect-csv ./exports/url-redirect-map-custom.csv
+```
+
+### seo/validate-redirect-map.js
+
+Validates generated redirect CSV for loops/chains/conflicts and verifies destination 200 responses.
+
+```bash
+node scripts/seo/validate-redirect-map.js
+node scripts/seo/validate-redirect-map.js --new-origin http://localhost:3000
+node scripts/seo/validate-redirect-map.js --skip-destination-check
+node scripts/seo/validate-redirect-map.js --fail-on-error
+```
+
+### seo/generate-launch-gate-report.js
+
+Produces the hard launch gate decision report:
+- `reports/LAUNCH-GATE-<date>.md`
+- `exports/launch-gate-<date>.json`
+
+Checks:
+- redirect coverage
+- redirect loops/chains
+- broken internal links
+- money-page noindex/canonical checks
+- blog slug/WP parity checks
+
+```bash
+node scripts/seo/generate-launch-gate-report.js --local-origin http://localhost:3000 --fail-on-gate
+```
+
+### seo/run-launch-gate.js
+
+Orchestrates the full prep pipeline (still prep-only, no redirect apply):
+- baseline compare/gate commands
+- redirect map build + validation
+- link crawl check
+- launch gate report generation
+
+```bash
+node scripts/seo/run-launch-gate.js
+node scripts/seo/run-launch-gate.js --skip-baseline
+node scripts/seo/run-launch-gate.js --local-origin http://localhost:3000
+```
+
+### seo/scan-category-howto-opportunities.js
+
+Scans router-bound category templates and classifies `HowTo` eligibility using strict signals:
+- `Step n:` headings
+- `flow-steps` ordered lists
+- `xp-step` procedural cards
+
+Outputs:
+- `exports/category-howto-scan-<date>.json`
+- `exports/category-howto-scan-<date>.csv`
+- `reports/CATEGORY-HOWTO-SCAN-<date>.md`
+
+```bash
+node scripts/seo/scan-category-howto-opportunities.js
+node scripts/seo/scan-category-howto-opportunities.js --router-template ./tovatech-theme/templates/pages/category.html
+```
+
+### seo/validate-category-howto-schema.js
+
+Validates category `HowTo` rollout rules:
+- strict templates have exactly 1 parseable `HowTo`
+- non-strict templates do not emit `HowTo`
+- each `HowTo` has 3+ steps with non-empty `name` and `text`
+- checks duplicate `@id` collisions in page JSON-LD
+- optionally validates rendered localhost URLs for strict pages
+
+Outputs:
+- `exports/category-howto-validation-<date>.json`
+- `reports/CATEGORY-HOWTO-VALIDATION-<date>.md`
+
+```bash
+node scripts/seo/validate-category-howto-schema.js
+node scripts/seo/validate-category-howto-schema.js --skip-url-check
+node scripts/seo/validate-category-howto-schema.js --fail-on-error
+```
+
+### blogs/grade-blog-posts.js
+
+Comprehensive blog grading pipeline for SEO, AEO, schema, and readability.
+
+```bash
+node scripts/blogs/grade-blog-posts.js
+node scripts/blogs/grade-blog-posts.js --tag tovatech
+node scripts/blogs/grade-blog-posts.js --no-tag-filter
+node scripts/blogs/grade-blog-posts.js --origin http://localhost:3000
+node scripts/blogs/grade-blog-posts.js --max-posts 25
+node scripts/blogs/grade-blog-posts.js --include-unpublished
+node scripts/blogs/grade-blog-posts.js --origin https://tovatech-1785306.mybigcommerce.com --cookie "SHOP_SESSION_TOKEN=...; STORESUITE_CP_TOKEN=..."
+node scripts/blogs/grade-blog-posts.js --out-md ./reports/BLOG-GRADING-REPORT.md
+```
+
+### blogs/compare-live-vs-local-blogs.js
+
+Read-only technical comparison of blog slugs across local and live (same-path comparisons only). This does not write or modify blog content.
+
+```bash
+node scripts/blogs/compare-live-vs-local-blogs.js
+node scripts/blogs/compare-live-vs-local-blogs.js --tag tovatech
+node scripts/blogs/compare-live-vs-local-blogs.js --no-tag-filter
+node scripts/blogs/compare-live-vs-local-blogs.js --local-origin http://localhost:3000 --live-origin https://tovatech.com
+node scripts/blogs/compare-live-vs-local-blogs.js --live-origin https://tovatech-1785306.mybigcommerce.com --live-cookie "SHOP_SESSION_TOKEN=...; STORESUITE_CP_TOKEN=..."
+node scripts/blogs/compare-live-vs-local-blogs.js --max-posts 25
+node scripts/blogs/compare-live-vs-local-blogs.js --fail-on-regression
+node scripts/blogs/compare-live-vs-local-blogs.js --fail-on-lower-overall
+
+# STG (recommended via env var, avoids shell history with raw cookies)
+export STG_COOKIE='SHOP_SESSION_TOKEN=...; __HOST-SHOP_SESSION_TOKEN=...; STORESUITE_CP_TOKEN=...'
+npm run blog:compare:stg
+npm run blog:compare:stg:gate
+```
+
+### blogs/sync-wp-blog-repository.js
+
+Fetch legacy WordPress blog posts via REST API and export them to a local HTML repository for migration/parity work.
+
+```bash
+node scripts/blogs/sync-wp-blog-repository.js --replace --out-dir ./sandbox-for-page-builder/blogs
+node scripts/blogs/sync-wp-blog-repository.js --wp-origin https://tovatech.com --replace
+node scripts/blogs/sync-wp-blog-repository.js --max-posts 20
+node scripts/blogs/sync-wp-blog-repository.js --out-json ./reports/wp-blog-export-manifest.json --out-csv ./reports/wp-blog-export-manifest.csv
+```
+
+### blogs/sync-wp-manifest-to-bc-blogs.js
+
+Enforce 1:1 WordPress-to-BigCommerce blog parity for URL and body content using the WP export manifest and local HTML files.
+By default this is a dry run and only acts on posts tagged `tovatech` (excluding `iultrasonic`).
+
+```bash
+node scripts/blogs/sync-wp-manifest-to-bc-blogs.js
+node scripts/blogs/sync-wp-manifest-to-bc-blogs.js --apply
+node scripts/blogs/sync-wp-manifest-to-bc-blogs.js --manifest ./exports/wp-blog-export-manifest-2026-02-25.json
+node scripts/blogs/sync-wp-manifest-to-bc-blogs.js --include-tag tovatech --exclude-tag iultrasonic
+node scripts/blogs/sync-wp-manifest-to-bc-blogs.js --include-untagged
+```
+
+### blogs/compare-wp-vs-local-blogs.js
+
+Compare WordPress blog body content against localhost blog pages on the same `/blog/...` paths. This is parity checking only (no content rewrites).
+
+```bash
+node scripts/blogs/compare-wp-vs-local-blogs.js
+node scripts/blogs/compare-wp-vs-local-blogs.js --local-origin http://localhost:3000
+node scripts/blogs/compare-wp-vs-local-blogs.js --threshold 0.98
+node scripts/blogs/compare-wp-vs-local-blogs.js --max-posts 25
+node scripts/blogs/compare-wp-vs-local-blogs.js --local-cookie "SHOP_SESSION_TOKEN=...; STORESUITE_CP_TOKEN=..."
+node scripts/blogs/compare-wp-vs-local-blogs.js --fail-on-mismatch
+```
+
+### generate-pages-seo.js
+
+Generate suggested `meta_title` and `meta_description` for pages missing SEO fields.
+
+```bash
+node scripts/pages/generate-pages-seo.js
+node scripts/pages/generate-pages-seo.js --in ./exports/page_seo.json --out ./exports/page_seo.upsert.json
+node scripts/pages/generate-pages-seo.js --channel 1785306
+node scripts/pages/generate-pages-seo.js --include-hidden
+```
+
+### upsert-pages-seo.js
+
+Apply generated SEO fields to v3 content pages.
+
+```bash
+node scripts/pages/upsert-pages-seo.js --dry-run
+node scripts/pages/upsert-pages-seo.js --in ./exports/page_seo.upsert.json
+```
+
+### pages-cli.js
+
+Basic CRUD for BigCommerce pages via API (v2 pages endpoint).
+
+```bash
+node scripts/pages/pages-cli.js list
+node scripts/pages/pages-cli.js get 123
+node scripts/pages/pages-cli.js create ./exports/page-create.json
+node scripts/pages/pages-cli.js update 123 ./exports/page-update.json
+node scripts/pages/pages-cli.js delete 123
+```
+
+### content-pages-cli.js
+
+CRUD for BigCommerce v3 content pages (Page Builder pages).
+
+```bash
+node scripts/pages/content-pages-cli.js list
+node scripts/pages/content-pages-cli.js get 34
+node scripts/pages/content-pages-cli.js create ./exports/content-page-create.json
+node scripts/pages/content-pages-cli.js update 34 ./exports/content-page-update.json
+node scripts/pages/content-pages-cli.js delete 34
+```
+
+## Security
+
+- `.env` is gitignored and contains secrets - never commit it
+- `bigcommerce-api-config.json` is also gitignored
+- Use `.env.example` as a template for sharing config structure

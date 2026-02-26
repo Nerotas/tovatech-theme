@@ -1,7 +1,7 @@
 <style>
 .ind-shell {max-width: 1200px; margin: 0 auto; padding: 0 1.5rem 3rem; color: #1f2933;}
 .ind-hero {display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.25rem; align-items: center; background: linear-gradient(135deg, #0f2d4d 0%, #0d5f94 100%); color: #fff; padding: 2.75rem 2rem; border-radius: 12px; box-shadow: 0 10px 28px rgba(0,0,0,0.16);}
-.ind-hero h1 {margin: 0 0 0.5rem; font-size: 2.4rem; line-height: 1.1;}
+.ind-hero h2 {margin: 0 0 0.5rem; font-size: 2.4rem; line-height: 1.1;}
 .ind-hero p {margin: 0 0 0.75rem; font-size: 1.05rem; opacity: 0.96;}
 .ind-hero img {width: 170px; justify-self: center; background: #fff; border-radius: 10px; padding: 0.75rem; box-shadow: 0 6px 18px rgba(0,0,0,0.18);}
 .ind-cta-row {display: flex; gap: 0.75rem; flex-wrap: wrap; margin-top: 0.75rem;}
@@ -24,7 +24,7 @@
 .ind-acc-card p {margin: 0; line-height: 1.55; color: #31465a;}
 @media (max-width: 640px) {
   .ind-hero {padding: 2.25rem 1.25rem;}
-  .ind-hero h1 {font-size: 2rem;}
+  .ind-hero h2 {font-size: 2rem;}
 }
 </style>
 
@@ -43,7 +43,7 @@
 					<li>Timer, drain, heat to 80 C with safety shutoff</li>
 					<li>Four tanks from 0.79–4.8 gal; 3-year tank warranty</li>
 				</ul>
-				<div class="ind-links"><a class="ind-link" href="/ultrasonic-cleaners/elmasonic-xtra-tt/">View xtra TT</a></div>
+				<div class="ind-links"><a class="ind-link" href="/ultrasonic-cleaners/benchtop/elmasonic-xtra-tt/">View xtra TT</a></div>
 			</div>
 			<div class="ind-card">
 				<h3>Elmasonic xtra ST (floor, dual freq)</h3>
@@ -53,7 +53,7 @@
 					<li>Timer, drain, heat to 80 C; casters for mobility</li>
 					<li>Seven tanks from 8–67 gal; optional filter and rinse</li>
 				</ul>
-				<div class="ind-links"><a class="ind-link" href="/ultrasonic-cleaners/elmasonic-xtra-st/">View xtra ST</a></div>
+				<div class="ind-links"><a class="ind-link" href="/ultrasonic-cleaners/industrial/elmasonic-xtra-st/">View xtra ST</a></div>
 			</div>
 			<div class="ind-card">
 				<h3>Elmasonic Xtra (bench/floor)</h3>
@@ -63,7 +63,7 @@
 					<li>Bath temp 30–80 C; timed to 30 min or continuous</li>
 					<li>Welded stainless tanks with 3-year warranty</li>
 				</ul>
-				<div class="ind-links"><a class="ind-link" href="/ultrasonic-cleaners/elmasonic-xtra/">View Xtra</a></div>
+				<div class="ind-links"><a class="ind-link" href="/ultrasonic-cleaners/benchtop/elmasonic-xtra/">View Xtra</a></div>
 			</div>
 			<div class="ind-card">
 				<h3>Shiraclean (filtered)</h3>
@@ -71,9 +71,9 @@
 				<ul>
 					<li>40 kHz Sweep; filtration and oil removal</li>
 					<li>Timer, heater, drain; portable on casters</li>
-					<li>Five tanks from 25–204 gal</li>
+					<li>Seven tanks from 25–204 gal</li>
 				</ul>
-				<div class="ind-links"><a class="ind-link" href="/ultrasonic-cleaners/shiraclean/">View Shiraclean</a></div>
+				<div class="ind-links"><a class="ind-link" href="/ultrasonic-cleaners/industrial/shiraclean/">View Shiraclean</a></div>
 			</div>
 			<div class="ind-card">
 				<h3>SOL XP (explosion-proof)</h3>
@@ -83,7 +83,7 @@
 					<li>Optional cooling coils to reduce loss and odor</li>
 					<li>10-year warranty on ultrasonic transducers</li>
 				</ul>
-				<div class="ind-links"><a class="ind-link" href="/ultrasonic-cleaners/tovatech-sol-xp-series-explosion-proof-ultrasonic-cleaner/">View SOL XP</a></div>
+				<div class="ind-links"><a class="ind-link" href="/flammable-solvent-cleaning/sol-xp/">View SOL XP</a></div>
 			</div>
 			<div class="ind-card">
 				<h3>Custom systems</h3>
@@ -93,7 +93,7 @@
 					<li>Comparable pricing to standard tanks in many cases</li>
 					<li>2-year warranty; designed with PhD support</li>
 				</ul>
-				<div class="ind-links"><a class="ind-link" href="/ultrasonic-cleaners/custom-ultrasonic-cleaners/">View custom options</a></div>
+				<div class="ind-links"><a class="ind-link" href="/contact-us/">View custom options</a></div>
 			</div>
 		</div>
 	</section>
@@ -152,6 +152,7 @@
 {
 	"@context": "https://schema.org",
 	"@type": "FAQPage",
+	"@id": "{{settings.secure_base_url}}{{category.url}}#faq",
 	"mainEntity": [
 		{
 			"@type": "Question",

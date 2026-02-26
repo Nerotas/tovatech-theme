@@ -1,21 +1,193 @@
 <h2>Elmasonic Select: Five Modes, Programmable Cleaning</h2>
-<div class="hero">
-  <div class="hero-row" style="align-items:center; justify-content:center; text-align:center;">
-    <div class="col" style="text-align:center;">
-      <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/header-elma-select-with-unit.jpg?t=1765903698" alt="Elmasonic Select line" loading="lazy" />
+<style>
+  .select-hero {
+    margin: 18px 0 24px;
+    padding: clamp(16px, 2vw, 28px);
+    border: 1px solid #d7e3f5;
+    border-radius: 16px;
+    background: linear-gradient(135deg, #f7fbff 0%, #eef5ff 45%, #f8f9fb 100%);
+    box-shadow: 0 12px 26px rgba(2, 51, 115, 0.08);
+  }
+
+  .select-hero-shell {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: stretch;
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .select-hero-features {
+    border: 1px solid #dce5f1;
+    border-radius: 14px;
+    background: #ffffff;
+    padding: 18px 20px;
+    box-shadow: 0 6px 14px rgba(2, 51, 115, 0.08);
+  }
+
+  .select-hero-features h3 {
+    margin: 0 0 10px;
+    color: #0f376f;
+    font-size: 1.35rem;
+    line-height: 1.25;
+  }
+
+  .select-feature-list {
+    margin: 0;
+    padding-left: 1.1rem;
+  }
+
+  .select-feature-list li {
+    margin-bottom: 0.45rem;
+  }
+
+  .select-hero-right {
+    flex: 1 1 54%;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    min-width: 280px;
+  }
+
+  .select-hero-visual {
+    border: 1px solid #dce5f1;
+    border-radius: 14px;
+    background: #ffffff;
+    padding: 14px;
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.85);
+  }
+
+  .select-hero-visual img {
+    display: block;
+    width: 100%;
+    max-width: 740px;
+    margin: 0 auto;
+  }
+
+  .select-hero-badges {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 12px;
+  }
+
+  .select-hero-badges span {
+    display: inline-block;
+    padding: 6px 10px;
+    border-radius: 999px;
+    border: 1px solid #cad9ef;
+    background: #ecf2fb;
+    color: #173f73;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.2;
+  }
+
+  .select-hero-copy {
+    flex: 1 1 42%;
+    min-width: 280px;
+    border: 1px solid #dce5f1;
+    border-radius: 14px;
+    background: #ffffff;
+    padding: 18px 20px;
+    box-shadow: 0 6px 14px rgba(2, 51, 115, 0.08);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 12px;
+  }
+
+  .select-copy-media {
+    border: 1px solid #dce5f1;
+    border-radius: 10px;
+    padding: 8px;
+    background: #f8fbff;
+  }
+
+  .select-copy-media img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+  }
+
+  .select-kicker {
+    margin: 0 0 6px;
+    color: #2a5b97;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  .select-question {
+    margin: 0;
+    color: #0f376f;
+    font-size: 1rem;
+    line-height: 1.4;
+  }
+
+  .select-summary {
+    margin: 0;
+    color: #334155;
+    line-height: 1.62;
+  }
+
+  .select-section {
+    margin: 0 0 22px;
+    padding: 16px 18px;
+    border: 1px solid #dce5f1;
+    border-radius: 14px;
+    background: linear-gradient(145deg, #dce9fb 0%, #edf4ff 42%, #ffffff 100%);
+    box-shadow: 0 12px 26px rgba(2, 51, 115, 0.12);
+  }
+  @media (max-width: 880px) {
+    .select-hero-features h3 {
+      font-size: 1.2rem;
+    }
+  }
+</style>
+
+<div class="hero select-hero">
+  <div class="select-hero-shell">
+    <div class="select-hero-right">
+      <div class="select-hero-visual">
+        {{> components/common/responsive-img
+            image=category.image
+            class="select-hero-image"
+            fallback_size=theme_settings.zoom_size
+            lazyload=theme_settings.lazyload_mode
+            default_image=theme_settings.default_image_product
+        }}
+        <div class="select-hero-badges" aria-label="Elmasonic Select highlights">
+          <span>11 tank sizes</span>
+          <span>5 ultrasonic modes</span>
+          <span>Programmable presets</span>
+          <span>2-year warranty</span>
+        </div>
+      </div>
+      <div class="select-hero-features">
+        <h3>Key Features &amp; Benefits</h3>
+        <ul class="select-feature-list">
+          <li>Sweep, Pulse, Dynamic, Eco, and Degas modes</li>
+          <li>Programmable presets with up to 4 stored programs</li>
+          <li>Timer 1 minute–6 hours; heat 25°C–80°C (or °F)</li>
+          <li>Power boost for stubborn soils; Eco for quiet gentle cleaning</li>
+          <li>Side-controlled drains on 60–300; valve + drain on 500/900</li>
+        </ul>
+      </div>
     </div>
-    <div class="col" style="text-align:center;">
-      <p><strong>Key Features</strong></p>
-      <ul style="text-align:left; display:inline-block; margin:0 auto; padding-left:1.2rem;">
-        <li>Sweep, Pulse, Dynamic, Eco, and Degas modes</li>
-        <li>Programmable presets with up to 4 stored programs</li>
-        <li>Timer 1 minute–6 hours; heat 25°C–80°C (or °F)</li>
-        <li>Power boost for stubborn soils; Eco for quiet gentle cleaning</li>
-        <li>Side-controlled drains on 60–300; valve + drain on 500/900</li>
-      </ul>
-    </div>
-    <div class="col" style="text-align:center;">
-      <p>The Elmasonic Select line combines multiple ultrasonic modes, programmability, and heating control to handle lab, workshop, and service tasks with repeatable results.</p>
+    <div class="select-hero-copy">
+      <div class="select-copy-media">
+        <a href="/elmasonic-select-300-ultrasonic-cleaner/" aria-label="View Elmasonic Select 300 Ultrasonic Cleaner">
+          <img class="select-copy-product-image" src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/select-300-lab.png?t=1771439158" alt="Elmasonic Select 300 Ultrasonic Cleaner" loading="lazy" />
+        </a>
+      </div>
+      <p class="select-kicker">Elmasonic Select</p>
+      <h3 class="select-question">What is Elmasonic Select?</h3>
+      <p class="select-summary">The Elmasonic Select line combines multiple ultrasonic modes, programmability, and heating control to handle lab, workshop, and service tasks with repeatable results.</p>
     </div>
   </div>
 </div>
@@ -24,6 +196,7 @@
     <h3 id="product-line-description">
       Product Line Description
     </h3>
+<div class="select-section">
     <div>
       <div class="info-box-container">
         <div class="info-box">
@@ -62,23 +235,18 @@
           <p>Select 25°C to 80°C or in °F; can program unit to auto-start when it reaches set temperature.</p>
         </div>
         <div class="info-box">
-            <span class="material-icons" aria-hidden="true">whatshot</span>
-            <h3>Heater</h3>
+          <span class="material-icons" aria-hidden="true">timer</span>
+          <h3>Digital Timer</h3>
           <p>Set 1 minute to 6 hours; count-down display with audio/visual completion signal.</p>
         </div>
         <div class="info-box">
-          <span class="material-icons" aria-hidden="true">water</span>
+          <span class="material-icons" aria-hidden="true">water_drop</span>
           <h3>Drain</h3>
           <p>Side-controlled rear drain on Select 60–300; side-controlled valve and drain on Select 500 and 900.</p>
         </div>
         <div class="info-box">
-            <span aria-hidden="true" style="display:inline-block;vertical-align:middle;">
-              <svg width="140" height="32" viewBox="0 0 140 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="vertical-align:middle;">
-                <rect x="0" y="0" width="140" height="32" rx="6" fill="#222" stroke="#444" stroke-width="2"/>
-                <text x="70" y="22" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="22" fill="#39FF14" font-weight="bold">12:34</text>
-              </svg>
-            </span>
-            <h3>Digital Timer</h3>
+          <img
+            src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/2-year-warranty.png"
             alt="Elma Ultrasonic Cleaners 2-Year Warranty"
           />
           <h3>Elma 2 Year Warranty</h3>
@@ -89,40 +257,47 @@
         </div>
       </div>
     </div>
-
-
-<h3 id="elmasonic-select-models">Elmasonic Select Models</h3>
-<div class="table-container">
-  <table>
-    <thead>
-      <tr><th>Model</th><th>Tank Volume (gal)</th><th>Internal Dimensions (L x W x H in.)</th></tr>
-    </thead>
-    <tbody>
-      <tr><td><a href="/elmasonic-select-30-ultrasonic-cleaner/">Select 30</a></td><td>0.75</td><td>9.4 x 5.4 x 3.9</td></tr>
-      <tr><td><a href="/elmasonic-select-40-ultrasonic-cleaner/">Select 40</a></td><td>1.0</td><td>9.4 x 5.4 x 5.9</td></tr>
-      <tr><td><a href="/elmasonic-select-60-ultrasonic-cleaner/">Select 60</a></td><td>1.5</td><td>11.8 x 5.9 x 5.9</td></tr>
-      <tr><td><a href="/elmasonic-select-80-ultrasonic-cleaner/">Select 80</a></td><td>2.5</td><td>19.9 x 5.4 x 5.9</td></tr>
-      <tr><td><a href="/elmasonic-select-100-ultrasonic-cleaner/">Select 100</a></td><td>2.5</td><td>11.8 x 9.4 x 5.9</td></tr>
-      <tr><td><a href="/elmasonic-select-120-ultrasonic-cleaner/">Select 120</a></td><td>3.5</td><td>11.8 x 9.4 x 7.9</td></tr>
-      <tr><td><a href="/elmasonic-select-150-ultrasonic-cleaner/">Select 150</a></td><td>4.0</td><td>19.9 x 9.4 x 5.9</td></tr>
-      <tr><td><a href="/elmasonic-select-180-ultrasonic-cleaner/">Select 180</a></td><td>5.0</td><td>12.9 x 11.8 x 7.9</td></tr>
-      <tr><td><a href="/elmasonic-select-300-ultrasonic-cleaner/">Select 300</a></td><td>7.5</td><td>19.9 x 11.8 x 7.9</td></tr>
-    </tbody>
-  </table>
 </div>
 
-<h3 id="downloads">Downloads & Resources</h3>
-<div class="info-box-container">
-  <div class="info-box">
-    <span class="material-icons" aria-hidden="true">menu_book</span>
-    <h3>User Manual</h3>
-    <p>Operating instructions, maintenance guidance, and troubleshooting.</p>
-    <a class="fl-button" href="https://store-ladgb845w3.mybigcommerce.com/content/SELECT/elmasonic_select_techspecs_9_22.pdf" target="_blank" rel="noopener"><p class="fl-button-text">Download Manual</p></a>
+
+  <h3 id="elmasonic-select-models">Elmasonic Select Models</h3>
+<div class="select-section">
+  <div class="table-container">
+    <table>
+      <thead>
+        <tr><th>Model</th><th>Tank Volume (gal)</th><th>Internal Dimensions (L x W x H in.)</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><a href="/elmasonic-select-30-ultrasonic-cleaner/">Select 30</a></td><td>0.7</td><td>8.7 x 4.7 x 3.7</td></tr>
+        <tr><td><a href="/elmasonic-select-40-ultrasonic-cleaner/">Select 40</a></td><td>1</td><td>8.7 x 44.5 x 5.7</td></tr>
+        <tr><td><a href="/elmasonic-select-60-ultrasonic-cleaner/">Select 60</a></td><td>1.6</td><td>10.8 x 4.9 x 5.7</td></tr>
+        <tr><td><a href="/elmasonic-select-80-ultrasonic-cleaner/">Select 80</a></td><td>2.5</td><td>18.7 x 4.3 x 5.7</td></tr>
+        <tr><td><a href="/elmasonic-select-100-ultrasonic-cleaner/">Select 100</a></td><td>2.5</td><td>11.0 x 8.7 x 5.7</td></tr>
+        <tr><td><a href="/elmasonic-select-120-ultrasonic-cleaner/">Select 120</a></td><td>3.4</td><td>11.8 x 8.5 x 7.7</td></tr>
+        <tr><td><a href="/elmasonic-select-150-ultrasonic-cleaner/">Select 150</a></td><td>3.9</td><td>19.1 x 11.0 x 3.7</td></tr>
+        <tr><td><a href="/elmasonic-select-180-ultrasonic-cleaner/">Select 180</a></td><td>4.7</td><td>11.8 x 10.6 x 7.7</td></tr>
+        <tr><td><a href="/elmasonic-select-300-ultrasonic-cleaner/">Select 300</a></td><td>7.3</td><td>18.7 x 10.6 x 7.7</td></tr>
+        <tr><td><a href="/elmasonic-select-500-ultrasonic-cleaner/">Select 500</a></td><td>13.1</td><td>19.7 x 13.0 x 11.4</td></tr>
+        <tr><td><a href="/elmasonic-select-900-ultrasonic-cleaner/">Select 900</a></td><td>23.5</td><td>23.6 x 19.7 x 11.2</td></tr>
+      </tbody>
+    </table>
   </div>
-  <div class="info-box">
-    <span class="material-icons" aria-hidden="true">description</span>
-    <h3>Product Brochure</h3>
-    <p>Overview of features, benefits, and application examples.</p>
-    <a class="fl-button" href="https://store-ladgb845w3.mybigcommerce.com/content/SELECT/Brochure_Elmasonic_Select_EN.pdf" target="_blank" rel="noopener"><p class="fl-button-text">Download Brochure</p></a>
+</div>
+
+  <h3 id="downloads">Downloads & Resources</h3>
+<div class="select-section">
+  <div class="info-box-container">
+    <div class="info-box">
+      <span class="material-icons" aria-hidden="true">menu_book</span>
+      <h3>User Manual</h3>
+      <p>Operating instructions, maintenance guidance, and troubleshooting.</p>
+      <a class="fl-button" href="https://store-ladgb845w3.mybigcommerce.com/content/SELECT/elmasonic_select_techspecs_9_22.pdf" target="_blank" rel="noopener"><p class="fl-button-text">Download Manual</p></a>
+    </div>
+    <div class="info-box">
+      <span class="material-icons" aria-hidden="true">description</span>
+      <h3>Product Brochure</h3>
+      <p>Overview of features, benefits, and application examples.</p>
+      <a class="fl-button" href="https://store-ladgb845w3.mybigcommerce.com/content/SELECT/Brochure_Elmasonic_Select_EN.pdf" target="_blank" rel="noopener"><p class="fl-button-text">Download Brochure</p></a>
+    </div>
   </div>
 </div>

@@ -1,4 +1,4 @@
-<article class="blog" aria-labelledby="blog-title-{{post.id}}" aria-describedby="blog-meta-{{post.id}}">
+<article class="blog">
     <div class="blog-post-figure">
       {{#if post.thumbnail}}
           <figure class="blog-thumbnail blog-image uploaded">
@@ -14,9 +14,9 @@
     <div class="blog-post-body">
         <header class="blog-header">
             <h2 class="blog-title">
-                <a href="{{post.url}}" id="blog-title-{{post.id}}">{{post.title}}</a>
+                <a href="{{post.url}}">{{post.title}}</a>
             </h2>
-            <p class="blog-date" id="blog-meta-{{post.id}}" data-maxlength="55">{{#if post.author}}{{lang 'blog.posted_by' name=post.author}} on {{/if}}{{post.date_published}}</p>
+            <p class="blog-date" data-maxlength="55">{{#if post.author}}{{lang 'blog.posted_by' name=post.author}} on {{/if}}{{post.date_published}}</p>
         </header>
 
         <div class="blog-post">

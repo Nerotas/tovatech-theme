@@ -41,14 +41,13 @@ category:
     }
 
     .uc-subcat-card-img {
+        display: block;
         width: 100%;
         aspect-ratio: 16 / 9;
         border-radius: 8px;
         margin: 0 0 0.75rem;
         background-color: #f3f4f6;
-        background-repeat: no-repeat;
-        background-size: cover;
-        background-position: 50% 50%;
+        object-fit: cover;
     }
 
     .uc-subcat-card-img.placeholder {
@@ -570,9 +569,12 @@ category:
           "@type": "BreadcrumbList",
           "@id": "{{settings.secure_base_url}}{{category.url}}#breadcrumb",
           "itemListElement": [
-            { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{settings.secure_base_url}}/" }
             {{#each breadcrumbs}}
-            ,{ "@type": "ListItem", "position": {{add @index 2}}, "name": "{{name}}", "item": "{{../settings.secure_base_url}}{{url}}" }
+            {{#if @first}}
+            { "@type": "ListItem", "position": {{add @index 1}}, "name": "{{name}}", "item": "{{../settings.secure_base_url}}{{url}}" }
+            {{else}}
+            ,{ "@type": "ListItem", "position": {{add @index 1}}, "name": "{{name}}", "item": "{{../settings.secure_base_url}}{{url}}" }
+            {{/if}}
             {{/each}}
           ]
         },
@@ -633,7 +635,13 @@ category:
                             {{#each category.subcategories}}
                                 <a class="uc-subcat-card" href="{{url}}">
                                     {{#if image}}
-                                        <div class="uc-subcat-card-img" style="background-image: url('{{getImage image}}');"></div>
+                                        {{> components/common/responsive-img
+                                            image=image
+                                            class="uc-subcat-card-img"
+                                            alt=name
+                                            fallback_size=../theme_settings.zoom_size
+                                            lazyload=../theme_settings.lazyload_mode
+                                        }}
                                     {{else}}
                                         <div class="uc-subcat-card-img placeholder"></div>
                                     {{/if}}
@@ -650,7 +658,13 @@ category:
                         {{#each category.subcategories}}
                             <a class="uc-subcat-card" href="{{url}}">
                                 {{#if image}}
-                                    <div class="uc-subcat-card-img" style="background-image: url('{{getImage image}}');"></div>
+                                    {{> components/common/responsive-img
+                                        image=image
+                                        class="uc-subcat-card-img"
+                                        alt=name
+                                        fallback_size=../theme_settings.zoom_size
+                                        lazyload=../theme_settings.lazyload_mode
+                                    }}
                                 {{else}}
                                     <div class="uc-subcat-card-img placeholder"></div>
                                 {{/if}}
@@ -667,6 +681,11 @@ category:
       {{/if}}
 
 {{!-- Productless pages --}}
+                {{assignVar 'isSonicatorCategory' '0'}}
+                {{#contains category.name 'Sonicators'}}{{assignVar 'isSonicatorCategory' '1'}}{{/contains}}
+                {{#contains category.name 'Sonifiers'}}{{assignVar 'isSonicatorCategory' '1'}}{{/contains}}
+                {{#contains category.url 'sonicator'}}{{assignVar 'isSonicatorCategory' '1'}}{{/contains}}
+                {{#contains category.url 'sonifier'}}{{assignVar 'isSonicatorCategory' '1'}}{{/contains}}
                 {{#contains category.name 'Digital Scales'}}
               {{> components/category/digital-scales}}
           {{/contains}}
@@ -727,9 +746,9 @@ category:
               {{> components/category/accessories}}
           {{/contains}}
 
-          {{#contains category.name 'Sonicators'}}
+          {{#if (getVar 'isSonicatorCategory') '===' '1'}}
               {{> components/category/sonifiers}}
-          {{/contains}}
+          {{/if}}
           {{#contains category.name 'Steam Jet Cleaners'}}
               {{> components/category/steam-jet-dryers}}
           {{/contains}}
@@ -740,7 +759,7 @@ category:
               {{> components/category/industrial}}
           {{/contains}} --}}
 
-          {{#contains category.name 'Chemicals'}}
+          {{#contains category.name 'Ultrasonic Cleaning Solutions'}}
               {{> components/category/cleaner-solutions}}
           {{/contains}}
 
@@ -782,114 +801,9 @@ category:
                 {{> components/category/elmasonic-sieve-cleaning}}
             {{/contains}}
 
-
-                                                    {{!-- Fallback when no category-specific partial matched --}}
-                                                    {{!-- This giant block of code is ugly, stencil doesn't allow for much else --}}
-
-                                                {{#contains category.name 'Mute Boxes'}}
-                                                    {{> components/category/accessories/mute-boxes}}
-                                                {{else}}
-                                                    {{#contains category.name 'Gun Cleaning Kits'}}
-                                                    {{else}}
-                                                        {{#contains category.name 'Liposomal Vitamin C'}}
-                                                        {{else}}
-                                                            {{#contains category.name 'Kits'}}
-                                                            {{else}}
-                                                                {{#contains category.name 'Elmasonic Sieve Cleaners'}}
-                                                                {{else}}
-                                                                    {{#contains category.name 'Beaker Kits'}}
-                                                                    {{else}}
-                                                                        {{#contains category.name 'Elmasolvex'}}
-                                                                        {{else}}
-                                                                            {{#contains category.name 'SOL XP'}}
-                                                                            {{else}}
-                                                                                {{#contains category.name 'Flammable Solvent Cleaning'}}
-                                                                                {{else}}
-                                                                                    {{#contains category.name 'Digital Scales'}}
-                                                                                    {{else}}
-                                                                                        {{#contains category.name 'HPLC Flow Meters'}}
-                                                                                        {{else}}
-                                                                                            {{#contains category.name 'Optical'}}
-                                                                                            {{else}}
-                                                                                                {{#contains category.name 'Ultrasonic Cleaners'}}
-                                                                                                {{else}}
-                                                                                                    {{#contains category.name 'Benchtop'}}
-                                                                                                    {{else}}
-                                                                                                        {{#contains category.name 'Industrial'}}
-                                                                                                        {{else}}
-                                                                                                            {{#contains category.name 'Elmasonic P'}}
-                                                                                                            {{else}}
-                                                                                                                {{#contains category.name 'Elmasonic E Plus'}}
-                                                                                                                {{else}}
-                                                                                                                    {{#contains category.name 'Elmasonic Select'}}
-                                                                                                                    {{else}}
-                                                                                                                        {{#contains category.name 'Elmasonic xtra TT'}}
-                                                                                                                        {{else}}
-                                                                                                                            {{#contains category.name 'Elmasonic xtra ST'}}
-                                                                                                                            {{else}}
-                                                                                                                                {{#contains category.name 'Elmasonic Xtra'}}
-                                                                                                                                {{else}}
-                                                                                                                                    {{#contains category.name 'Shiraclean'}}
-                                                                                                                                    {{else}}
-                                                                                                                                        {{#contains category.name 'Accessories'}}
-                                                                                                                                        {{else}}
-                                                                                                                                            {{#contains category.name 'Baskets'}}
-                                                                                                                                            {{else}}
-                                                                                                                                                {{#contains category.name 'Solid Pans and Tubs'}}
-                                                                                                                                                {{else}}
-                                                                                                                                                    {{#contains category.name 'Lids'}}
-                                                                                                                                                    {{else}}
-                                                                                                                                                        {{#contains category.name 'Other'}}
-                                                                                                                                                        {{else}}
-                                                                                                                                                            {{#contains category.name 'Beakers and Supports'}}
-                                                                                                                                                            {{else}}
-                                                                                                                                                                {{#contains category.name 'Mats'}}
-                                                                                                                                                                {{else}}
-                                                                                                                                                                    {{#contains category.name 'Drying Units'}}
-                                                                                                                                                                    {{else}}
-                                                                                                                                                                        {{#contains category.name 'Sonicators'}}
-                                                                                                                                                                        {{else}}
-                                                                                                                                                                            {{#contains category.name 'Steam Jet Cleaners'}}
-                                                                                                                                                                            {{else}}
-                                                                                                                                                                                {{#contains category.name 'Moisture Analyzers'}}
-                                                                                                                                                                                {{else}}
-                                                                                                                                                                                    {{#contains category.name 'Chemicals'}}
-                                                                                                                                                                                    {{else}}
-                                                                                                                                                                                        {{> pages/products/default-product}}
-                                                                                                                                                                                    {{/contains}}
-                                                                                                                                                                                {{/contains}}
-                                                                                                                                                                            {{/contains}}
-                                                                                                                                                                        {{/contains}}
-                                                                                                                                                                    {{/contains}}
-                                                                                                                                                                {{/contains}}
-                                                                                                                                                            {{/contains}}
-                                                                                                                                                        {{/contains}}
-                                                                                                                                                    {{/contains}}
-                                                                                                                                                {{/contains}}
-                                                                                                                                            {{/contains}}
-                                                                                                                                        {{/contains}}
-                                                                                                                                    {{/contains}}
-                                                                                                                                {{/contains}}
-                                                                                                                            {{/contains}}
-                                                                                                                        {{/contains}}
-                                                                                                                    {{/contains}}
-                                                                                                                {{/contains}}
-                                                                                                            {{/contains}}
-                                                                                                        {{/contains}}
-                                                                                                    {{/contains}}
-                                                                                                {{/contains}}
-                                                                                            {{/contains}}
-                                                                                        {{/contains}}
-                                                                                    {{/contains}}
-                                                                                {{/contains}}
-                                                                            {{/contains}}
-                                                                        {{/contains}}
-                                                                    {{/contains}}
-                                                                {{/contains}}
-                                                            {{/contains}}
-                                                        {{/contains}}
-                                                    {{/contains}}
-                                                {{/contains}}
+            {{#contains category.name 'Mute Boxes'}}
+                {{> components/category/accessories/mute-boxes}}
+            {{/contains}}
 
 {{else}}
                     <p class="category-no-products">{{lang 'categories.no_products'}}</p>

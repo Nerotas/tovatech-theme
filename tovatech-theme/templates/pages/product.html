@@ -10,6 +10,7 @@ product:
         limit: {{theme_settings.productpage_similar_by_views_count}}
 ---
 {{inject 'productId' product.id}}
+{{inject 'graphQLToken' settings.storefront_api.token}}
 
 {{#partial "page"}}
     {{!-- Category-first product routing --}}
@@ -42,7 +43,7 @@ product:
                                                         {{#contains product.category 'Flammable Solvent Cleaning/Beaker Kits'}}
                                                             {{> pages/products/product-beaker-kits}}
                                                         {{else}}
-                                                            {{#contains product.category 'Ultrasonic Cleaners/Chemicals'}}
+                                                            {{#contains product.category 'Ultrasonic Cleaners/Ultrasonic Cleaning Solutions'}}
                                                                 {{> pages/products/product-cleaning-solutions}}
                                                             {{else}}
                                                                 {{#contains product.category 'Ultrasonic Cleaners'}}

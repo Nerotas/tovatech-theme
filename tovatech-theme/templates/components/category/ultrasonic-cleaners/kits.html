@@ -1,12 +1,5 @@
 <style>
   .kit-shell {max-width: 1200px; margin: 0 auto; padding: 0 1.5rem 3rem; color: #1f2933;}
-  .kit-hero {background: linear-gradient(135deg, #123d6a 0%, #0f6cbf 100%); color: #fff; padding: 2.75rem 1.75rem; border-radius: 12px; margin: 0 0 2.5rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.5rem; align-items: center; box-shadow: 0 8px 24px rgba(0,0,0,0.12);}
-  .kit-hero h1 {margin: 0 0 0.5rem; font-size: 2.4rem; line-height: 1.1; color: #fff;}
-  .kit-hero p {margin: 0 0 1rem; font-size: 1.05rem; opacity: 0.95;}
-  .kit-hero img {width: 100%; max-width: 320px; justify-self: center; border-radius: 10px; background: #fff; padding: 0.4rem; box-shadow: 0 8px 18px rgba(0,0,0,0.2);}
-  .kit-cta-row {display: flex; gap: 0.75rem; flex-wrap: wrap;}
-  .kit-btn {display: inline-flex; align-items: center; justify-content: center; padding: 0.75rem 1.1rem; border-radius: 999px; text-decoration: none; font-weight: 700; border: 1px solid rgba(255,255,255,0.6); background: #fff; color: #0b4d7a;}
-  .kit-btn.secondary {background: transparent; color: #fff;}
   .kit-section {margin: 0 0 2.5rem;}
   .kit-section h2 {text-align: center; font-size: 1.9rem; margin: 0 0 0.75rem; color: #123d6a;}
   .kit-lead {text-align: center; max-width: 900px; margin: 0 auto 1.5rem; line-height: 1.65; color: #31465a;}
@@ -25,26 +18,11 @@
   .kit-resources li {border: 1px solid #e3e8ef; border-radius: 10px; padding: 0.9rem 1rem; background: #f8f9fb;}
   .kit-resources a {text-decoration: none; color: #123d6a; font-weight: 600;}
   @media (max-width: 640px) {
-    .kit-hero {padding: 2.25rem 1.25rem; text-align: center;}
-    .kit-hero h1 {font-size: 2rem;}
-    .kit-cta-row {justify-content: center;}
     .kit-card img {height: 150px;}
   }
 </style>
 
 <div class="kit-shell">
-  {{!-- <div class="kit-hero">
-    <div>
-      <h1>Ultrasonic Cleaning Kits</h1>
-      <p>Purpose-built bundles for firearm maintenance and DIY liposomal mixing. Pick the kit type that matches your workflow and batch size.</p>
-      <div class="kit-cta-row">
-        <a class="kit-btn" href="/ultrasonic-cleaners/kits/gun-cleaning-kits/">Gun Cleaning Kits</a>
-        <a class="kit-btn secondary" href="/ultrasonic-cleaners/kits/liposomal-vitamin-c/">Liposomal Kits</a>
-      </div>
-    </div>
-    <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/products/418/images/1018/LiposomalEP10Kit-v2__60667.1752245488.1280.1280__44308.1752248034.386.513.jpg?c=1" alt="Ultrasonic kit bundle">
-  </div> --}}
-
   <section class="kit-section">
     <h2>Choose your kit type</h2>
     <p class="kit-lead">Each kit includes a matched ultrasonic cleaner plus accessories so you can get results right away.</p>
@@ -131,7 +109,7 @@
           <li>SKU: FSEP30-L</li>
           <li>Makes up to 54 oz</li>
         </ul>
-        <a class="kit-link" href="/fs-ep30-kit-2-x-1000-ml-beakers-liposomal-vitamin-c">View kit</a>
+        <a class="kit-link" href="/fs-ep30-kit-2-x-1000-ml-beakers-liposomal-vitamin-c/">View kit</a>
       </div>
       <div class="kit-card">
         <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/products/419/images/1021/LiposomalP30SEKit-v2__91852__17068.1752246193.1280.1280__72799.1761817628.386.513.jpg?c=1" alt="Liposomal P30SE kit">
@@ -154,6 +132,46 @@
       <li><a href="/contact-us/">Talk to an ultrasonic specialist</a></li>
     </ul>
   </section>
+
+  <section class="kit-section" aria-label="Ultrasonic kit frequently asked questions">
+    <h2>Frequently Asked Questions</h2>
+    <div class="kit-grid">
+      <div class="kit-card">
+        <h3>How do I choose between gun cleaning kits and liposomal kits?</h3>
+        <p>Choose based on application: gun cleaning kits are configured for firearms maintenance, while liposomal kits are configured for beaker-based DIY liposomal mixing.</p>
+      </div>
+      <div class="kit-card">
+        <h3>Are accessories already included in these kits?</h3>
+        <p>Yes. Kits are assembled as matched packages so you can start quickly with the cleaner and core accessories required for the listed workflow.</p>
+      </div>
+    </div>
+  </section>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "@id": "{{settings.secure_base_url}}{{category.url}}#faq",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How do I choose between gun cleaning kits and liposomal kits?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Choose based on application: gun cleaning kits are configured for firearms maintenance, while liposomal kits are configured for beaker-based DIY liposomal mixing."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Are accessories already included in these kits?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Kits are assembled as matched packages so you can start quickly with the cleaner and core accessories required for the listed workflow."
+        }
+      }
+    ]
+  }
+  </script>
 
   {{> components/category/cta-section bgColor="#0f6cbf" heading="Need help choosing a kit?" description="Tell us your application and batch size. We will point you to the right kit and accessories." ctaText="Contact us" ctaLink="/contact-us/"}}
 </div>
