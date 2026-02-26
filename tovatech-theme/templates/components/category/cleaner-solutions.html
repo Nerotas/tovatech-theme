@@ -198,6 +198,30 @@
     text-decoration: underline;
   }
 
+  .cs-faq {
+    margin-top: 1rem;
+  }
+
+  .cs-faq details {
+    border: 1px solid #d5e3df;
+    border-radius: 10px;
+    padding: 0.9rem 1rem;
+    background: #f8fafc;
+    margin-bottom: 0.75rem;
+  }
+
+  .cs-faq summary {
+    font-weight: 700;
+    cursor: pointer;
+    color: #0f172a;
+  }
+
+  .cs-faq p {
+    margin: 0.5rem 0 0;
+    color: #334155;
+    line-height: 1.55;
+  }
+
   @media (max-width: 768px) {
     .cs-chooser {
       padding: 0 1.25rem;
@@ -487,5 +511,111 @@
     </div>
   </div>
 </div>
+
+<div class="cs-section">
+  <h2>FAQs: Ultrasonic Cleaning Solutions</h2>
+  <div class="cs-faq">
+    <details>
+      <summary>What ultrasonic cleaning solution should I use?</summary>
+      <p>Choose by material and contaminant. Match chemistry to what is on the part (oil, carbon, oxide, flux, biological residue) and verify compatibility with the substrate.</p>
+    </details>
+    <details>
+      <summary>Can I use plain water in an ultrasonic cleaner?</summary>
+      <p>For light soils, sometimes. For production cleaning, a purpose-formulated solution is usually required for wetting, soil lift, and repeatable results.</p>
+    </details>
+    <details>
+      <summary>How do I choose alkaline, acidic, or neutral chemistry?</summary>
+      <p>Alkaline chemistries are commonly used for oils and grease, acidic for oxide, rust, and mineral films, and neutral for mixed-material sensitivity. Confirm with technical data and SDS.</p>
+    </details>
+    <details>
+      <summary>What dilution ratio should I use?</summary>
+      <p>Start with the manufacturer&rsquo;s recommended range. Increase only if cleaning results require it. Over-concentration can increase cost, residue, and rinse load.</p>
+    </details>
+    <details>
+      <summary>What temperature is best for ultrasonic cleaning solutions?</summary>
+      <p>Use the chemistry&rsquo;s specified temperature window. Warmer baths often improve cleaning speed, but excessive heat can damage parts, coatings, or chemistry stability.</p>
+    </details>
+    <details>
+      <summary>Why should I degas a fresh bath?</summary>
+      <p>Freshly mixed solutions hold dissolved air that reduces cavitation efficiency. Degassing before production cycles improves consistency and cleaning performance.</p>
+    </details>
+    <details>
+      <summary>How do I know when to change the bath?</summary>
+      <p>Change when cleaning time increases, parts come out inconsistent, the bath is visibly loaded (cloudy, oily, particulate), or quality limits are missed.</p>
+    </details>
+    <details>
+      <summary>Can I mix different ultrasonic cleaning chemicals?</summary>
+      <p>No, not unless explicitly approved by the manufacturer. Mixing can reduce performance, create residue, or introduce safety and compliance issues.</p>
+    </details>
+    <details>
+      <summary>Are flammable solvents safe in any ultrasonic cleaner?</summary>
+      <p>No. Flammable solvents require properly rated systems, containment, ventilation, and EHS controls. Use your flammable-solvent workflow and equipment guidance.</p>
+    </details>
+    <details>
+      <summary>How should spent ultrasonic solution be handled?</summary>
+      <p>Treat disposal as a compliance task. Follow SDS guidance plus site, local, and federal disposal requirements based on both chemistry and removed contaminants.</p>
+    </details>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "{{settings.secure_base_url}}{{category.url}}#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What ultrasonic cleaning solution should I use?",
+      "acceptedAnswer": {"@type": "Answer", "text": "Choose by material and contaminant. Match chemistry to what is on the part (oil, carbon, oxide, flux, biological residue) and verify compatibility with the substrate."}
+    },
+    {
+      "@type": "Question",
+      "name": "Can I use plain water in an ultrasonic cleaner?",
+      "acceptedAnswer": {"@type": "Answer", "text": "For light soils, sometimes. For production cleaning, a purpose-formulated solution is usually required for wetting, soil lift, and repeatable results."}
+    },
+    {
+      "@type": "Question",
+      "name": "How do I choose alkaline, acidic, or neutral chemistry?",
+      "acceptedAnswer": {"@type": "Answer", "text": "Alkaline chemistries are commonly used for oils and grease, acidic for oxide, rust, and mineral films, and neutral for mixed-material sensitivity. Confirm with technical data and SDS."}
+    },
+    {
+      "@type": "Question",
+      "name": "What dilution ratio should I use?",
+      "acceptedAnswer": {"@type": "Answer", "text": "Start with the manufacturer's recommended range. Increase only if cleaning results require it. Over-concentration can increase cost, residue, and rinse load."}
+    },
+    {
+      "@type": "Question",
+      "name": "What temperature is best for ultrasonic cleaning solutions?",
+      "acceptedAnswer": {"@type": "Answer", "text": "Use the chemistry's specified temperature window. Warmer baths often improve cleaning speed, but excessive heat can damage parts, coatings, or chemistry stability."}
+    },
+    {
+      "@type": "Question",
+      "name": "Why should I degas a fresh bath?",
+      "acceptedAnswer": {"@type": "Answer", "text": "Freshly mixed solutions hold dissolved air that reduces cavitation efficiency. Degassing before production cycles improves consistency and cleaning performance."}
+    },
+    {
+      "@type": "Question",
+      "name": "How do I know when to change the bath?",
+      "acceptedAnswer": {"@type": "Answer", "text": "Change when cleaning time increases, parts come out inconsistent, the bath is visibly loaded (cloudy, oily, particulate), or quality limits are missed."}
+    },
+    {
+      "@type": "Question",
+      "name": "Can I mix different ultrasonic cleaning chemicals?",
+      "acceptedAnswer": {"@type": "Answer", "text": "No, not unless explicitly approved by the manufacturer. Mixing can reduce performance, create residue, or introduce safety and compliance issues."}
+    },
+    {
+      "@type": "Question",
+      "name": "Are flammable solvents safe in any ultrasonic cleaner?",
+      "acceptedAnswer": {"@type": "Answer", "text": "No. Flammable solvents require properly rated systems, containment, ventilation, and EHS controls. Use your flammable-solvent workflow and equipment guidance."}
+    },
+    {
+      "@type": "Question",
+      "name": "How should spent ultrasonic solution be handled?",
+      "acceptedAnswer": {"@type": "Answer", "text": "Treat disposal as a compliance task. Follow SDS guidance plus site, local, and federal disposal requirements based on both chemistry and removed contaminants."}
+    }
+  ]
+}
+</script>
 
 {{> components/category/cta-section bgColor="#11998e" color="#ffffff" heading="Not Sure Which Solution is Right for Your Application?" description="Our experts help you select the perfect ultrasonic cleaner solution for your specific materials and contaminants. We provide detailed recommendations on dilution, safety, and disposal." ctaText="Get Expert Advice" ctaLink="/contact-us/"}}

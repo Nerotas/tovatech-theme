@@ -272,7 +272,47 @@ Liposomal C
 
 
 Ultrasonic Cleaning Solutions
-Does this need an FAQ?
+FAQs: Ultrasonic Cleaning Solutions
+
+
+What ultrasonic cleaning solution should I use?
+Choose by material and contaminant. Match chemistry to what is on the part (oil, carbon, oxide, flux, biological residue) and verify compatibility with the substrate.
+
+
+Can I use plain water in an ultrasonic cleaner?
+For light soils, sometimes. For production cleaning, a purpose-formulated solution is usually required for wetting, soil lift, and repeatable results.
+
+
+How do I choose alkaline, acidic, or neutral chemistry?
+Alkaline chemistries are commonly used for oils and grease, acidic for oxide, rust, and mineral films, and neutral for mixed-material sensitivity. Confirm with technical data and SDS.
+
+
+What dilution ratio should I use?
+Start with the manufacturer’s recommended range. Increase only if cleaning results require it. Over-concentration can increase cost, residue, and rinse load.
+
+
+What temperature is best for ultrasonic cleaning solutions?
+Use the chemistry’s specified temperature window. Warmer baths often improve cleaning speed, but excessive heat can damage parts, coatings, or chemistry stability.
+
+
+Why should I degas a fresh bath?
+Freshly mixed solutions hold dissolved air that reduces cavitation efficiency. Degassing before production cycles improves consistency and cleaning performance.
+
+
+How do I know when to change the bath?
+Change when cleaning time increases, parts come out inconsistent, the bath is visibly loaded (cloudy, oily, particulate), or quality limits are missed.
+
+
+Can I mix different ultrasonic cleaning chemicals?
+No, not unless explicitly approved by the manufacturer. Mixing can reduce performance, create residue, or introduce safety and compliance issues.
+
+
+Are flammable solvents safe in any ultrasonic cleaner?
+No. Flammable solvents require properly rated systems, containment, ventilation, and EHS controls. Use your flammable-solvent workflow and equipment guidance.
+
+
+How should spent ultrasonic solution be handled?
+Treat disposal as a compliance task. Follow SDS guidance plus site, local, and federal disposal requirements based on both chemistry and removed contaminants.
 Flammable Solvent
 FAQs: Flammable Solvents and Ultrasonics
 
