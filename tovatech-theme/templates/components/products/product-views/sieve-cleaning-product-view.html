@@ -81,6 +81,10 @@
                     <dd class="productView-info-value" data-product-sku>{{product.sku}}</dd>
                   </div>
                 {{/if}}
+                <div class="line-item-details stock productView-lowStockInline{{#unless product.stock_level}} u-hiddenVisually{{/unless}}">
+                    <dt class="productView-info-name">Low Stock</dt>
+                    <dd class="productView-info-value">Only <strong data-product-stock>{{product.stock_level}}</strong> left in stock</dd>
+                </div>
                 {{#if product.upc}}
                 <div class="line-item-details upc">
                     <dt class="productView-info-name">{{lang 'products.upc'}}</dt>
@@ -221,11 +225,8 @@
                   data-cart-item-add>
                 <input type="hidden" name="action" value="add">
                 <input type="hidden" name="product_id" value="{{product.id}}"/>
-                <div class="form-field form-field--stock{{#unless product.stock_level}} u-hiddenVisually{{/unless}}">
-                    <label class="form-label form-label--alternate">
-                        {{lang 'products.current_stock'}}
-                        <span data-product-stock>{{product.stock_level}}</span>
-                    </label>
+                <div class="productView-lowStockCta{{#unless product.stock_level}} u-hiddenVisually{{/unless}}">
+                    <span class="productView-lowStockCta-badge">Only <strong data-product-stock>{{product.stock_level}}</strong> left in stock</span>
                 </div>
                 {{> components/products/add-to-cart with_wallet_buttons=true}}
                 {{#if product.out_of_stock}}

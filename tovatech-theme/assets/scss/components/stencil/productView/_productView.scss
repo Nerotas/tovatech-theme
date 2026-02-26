@@ -267,6 +267,41 @@
   }
 }
 
+.productView-lowStockInline {
+  border: 1px solid #f2c27b;
+  border-radius: 6px;
+  margin-bottom: spacing("half");
+  padding: spacing("quarter") spacing("half");
+  background: #fff4e5;
+
+  .productView-info-name {
+    color: #8a4b00;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+  }
+
+  .productView-info-value {
+    color: #7a2f0b;
+    font-weight: 600;
+    margin-bottom: 0;
+  }
+}
+
+.productView-lowStockCta {
+  margin: 0 0 spacing("half");
+}
+
+.productView-lowStockCta-badge {
+  display: inline-block;
+  border: 1px solid #f2c27b;
+  border-radius: 999px;
+  padding: spacing("quarter") spacing("half");
+  background: #fff4e5;
+  color: #7a2f0b;
+  font-weight: 700;
+}
+
 // Details - Product options
 // -----------------------------------------------------------------------------
 //

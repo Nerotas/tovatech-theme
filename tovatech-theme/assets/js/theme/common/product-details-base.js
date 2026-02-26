@@ -172,7 +172,7 @@ export default class ProductDetailsBase {
       $addToCartForm: $("form[data-cart-item-add]", $scope),
       $wishlistVariation: $('[data-wishlist-add] [name="variation_id"]', $scope),
       stock: {
-        $container: $(".form-field--stock", $scope),
+        $container: $(".form-field--stock, .line-item-details.stock, .productView-lowStockCta", $scope),
         $input: $("[data-product-stock]", $scope),
       },
       sku: {

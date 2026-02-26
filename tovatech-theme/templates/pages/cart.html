@@ -4,6 +4,24 @@ cart: true
 {{inject 'cancelButtonText' (lang 'common.cancel')}}
 {{#partial "page"}}
 <div class="page">
+    {{assignVar 'cartHasUltrasonicCleaner' '0'}}
+    {{assignVar 'cartHasBasketAccessory' '0'}}
+    {{#if cart.items.length}}
+        {{#each cart.items}}
+            {{#contains url '/ultrasonic-cleaners/'}}
+                {{#contains url '/ultrasonic-cleaners/accessories/'}}
+                    {{#contains url 'basket'}}
+                        {{assignVar 'cartHasBasketAccessory' '1'}}
+                    {{/contains}}
+                {{else}}
+                    {{#contains url '/ultrasonic-cleaning-solutions/'}}
+                    {{else}}
+                        {{assignVar 'cartHasUltrasonicCleaner' '1'}}
+                    {{/contains}}
+                {{/contains}}
+            {{/contains}}
+        {{/each}}
+    {{/if}}
 
     <main class="page-content" data-cart>
         {{> components/common/breadcrumbs breadcrumbs=breadcrumbs}}
@@ -24,6 +42,49 @@ cart: true
             <div data-cart-totals>
                 {{> components/cart/totals}}
             </div>
+
+            {{#if (getVar 'cartHasUltrasonicCleaner') '===' '1'}}
+                <section class="cart-upsell cart-upsell--basket" data-basket-upsell>
+                    <h2 class="cart-upsell-title">Recommended with ultrasonic cleaners: add a matched basket</h2>
+                    <p class="cart-upsell-description">
+                        For proper operation, parts should be cleaned in a fitted basket rather than resting on the tank bottom.
+                    </p>
+
+                    <div class="cart-upsell-actions">
+                        <a class="button button--primary" href="/search.php?search_query=basket">Find a basket</a>
+                        <a class="button" href="/ultrasonic-cleaners/accessories/">Shop accessories</a>
+                        <a class="button button--small" href="/contact-us/">Get basket fit help</a>
+                    </div>
+
+                    {{assignVar 'hasBasketSuggestions' '0'}}
+                    {{#if cart.suggested_products}}
+                        {{#each cart.suggested_products}}
+                            {{#contains name 'Basket'}}
+                                {{assignVar 'hasBasketSuggestions' '1'}}
+                            {{/contains}}
+                        {{/each}}
+                    {{/if}}
+
+                    {{#if (getVar 'hasBasketSuggestions') '===' '1'}}
+                        <div class="cart-upsell-grid-wrap">
+                            <h3 class="cart-upsell-subtitle">Suggested basket add-ons</h3>
+                            <ul class="productGrid productGrid--maxCol3">
+                                {{#each cart.suggested_products}}
+                                    {{#contains name 'Basket'}}
+                                        <li class="product">
+                                            {{> components/products/card settings=../settings hide_product_quick_view=true theme_settings=../theme_settings}}
+                                        </li>
+                                    {{/contains}}
+                                {{/each}}
+                            </ul>
+                        </div>
+                    {{/if}}
+
+                    {{#if (getVar 'cartHasBasketAccessory') '===' '1'}}
+                        <p class="cart-upsell-note">Basket already in cart. This setup is on track.</p>
+                    {{/if}}
+                </section>
+            {{/if}}
 
             {{#if cart.show_primary_checkout_button}}
                 <div class="cart-actions">

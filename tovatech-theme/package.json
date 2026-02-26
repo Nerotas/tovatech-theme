@@ -76,6 +76,7 @@
     "lighthouse": "LOCALAPPDATA=/tmp APPDATA=/tmp USERPROFILE=/tmp TMPDIR=/tmp TEMP=/tmp TMP=/tmp npx lighthouse --config-path=../tooling/lighthouse/lighthouse.performance.config.cjs --quiet --output html --chrome-flags=\"--headless --no-sandbox --disable-dev-shm-usage --user-data-dir=../gitignorethis/lighthouse/profiles/theme-cli\" $URL",
     "seo:howto:scan": "node ../scripts/seo/scan-category-howto-opportunities.js",
     "seo:howto:validate": "node ../scripts/seo/validate-category-howto-schema.js",
+    "products:baskets:map": "node ../scripts/products/generate-basket-unit-map.js",
     "redirect:build": "node ../scripts/seo/build-redirect-map.js",
     "redirect:validate": "node ../scripts/seo/validate-redirect-map.js",
     "launch:gate": "node ../scripts/seo/run-launch-gate.js",

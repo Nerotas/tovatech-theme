@@ -1,0 +1,580 @@
+{
+  "meta": {
+    "generated_at": "2026-02-26T20:04:19.586Z",
+    "generated_by": "scripts/products/generate-basket-unit-map.js",
+    "source_files": {
+      "catalog_csv": "exports/Tovatech Product Content.csv",
+      "products_csv": "exports/products-2026-02-25.csv"
+    },
+    "basket_entry_count": 28,
+    "mapped_unit_model_count": 35,
+    "mapped_unit_sku_count": 29
+  },
+  "baskets": [
+    {
+      "basket_sku": "100 4170",
+      "basket_name": "Basket 10",
+      "line": "Elmasonic E Plus/Select/P",
+      "model_raw": "EP10, EP10H",
+      "compatible_unit_models": [
+        "EP10",
+        "EP10H"
+      ],
+      "compatible_unit_skus": [
+        "111 8880-101",
+        "111 8882-101"
+      ],
+      "is_universal": false
+    },
+    {
+      "basket_sku": "100 4176",
+      "basket_name": "Basket 30",
+      "line": "Elmasonic E Plus/Select/P",
+      "model_raw": "EP30, EP30H/30/P30H",
+      "compatible_unit_models": [
+        "EP30",
+        "EP30H",
+        "P30H"
+      ],
+      "compatible_unit_skus": [
+        "103 3218-002",
+        "111 8888-101",
+        "111 8890-101"
+      ],
+      "is_universal": false
+    },
+    {
+      "basket_sku": "100 4178",
+      "basket_name": "Basket 100",
+      "line": "Elmasonic E Plus/Select/P",
+      "model_raw": "EP100H/100",
+      "compatible_unit_models": [
+        "EP100H"
+      ],
+      "compatible_unit_skus": [
+        "111 8895-101"
+      ],
+      "is_universal": false
+    },
+    {
+      "basket_sku": "100 4209",
+      "basket_name": "Basket 15 / 20",
+      "line": "Elmasonic E Plus/Select/P",
+      "model_raw": "EP20/EP20H",
+      "compatible_unit_models": [
+        "EP20",
+        "EP20H"
+      ],
+      "compatible_unit_skus": [
+        "111 8884-101",
+        "111 8886-101"
+      ],
+      "is_universal": false
+    },
+    {
+      "basket_sku": "100 4232",
+      "basket_name": "Basket 40",
+      "line": "Elmasonic E Plus/Select/P",
+      "model_raw": "EP40H/40",
+      "compatible_unit_models": [
+        "EP40H"
+      ],
+      "compatible_unit_skus": [
+        "111 8891-101"
+      ],
+      "is_universal": false
+    },
+    {
+      "basket_sku": "100 4243",
+      "basket_name": "Basket 60",
+      "line": "Elmasonic E Plus/Select/P",
+      "model_raw": "EP60H/60/P60H",
+      "compatible_unit_models": [
+        "EP60H",
+        "P60H"
+      ],
+      "compatible_unit_skus": [
+        "103 3240-002",
+        "111 8893-101"
+      ],
+      "is_universal": false
+    },
+    {
+      "basket_sku": "100 4247",
+      "basket_name": "Basket 70",
+      "line": "Elmasonic E Plus/Select/P",
+      "model_raw": "P70H",
+      "compatible_unit_models": [
+        "P70H"
+      ],
+      "compatible_unit_skus": [
+        "103 3325-002"
+      ],
+      "is_universal": false
+    },
+    {
+      "basket_sku": "100 4265",
+      "basket_name": "Basket 80",
+      "line": "Elmasonic E Plus/Select/P",
+      "model_raw": "80",
+      "compatible_unit_models": [
+        "EP80",
+        "SELECT80"
+      ],
+      "compatible_unit_skus": [
+        "110 6999"
+      ],
+      "is_universal": false
+    },
+    {
+      "basket_sku": "100 4271",
+      "basket_name": "Basket 300",
+      "line": "Elmasonic E Plus/Select/P",
+      "model_raw": "EP300H/300/P300H",
+      "compatible_unit_models": [
+        "EP300H",
+        "P300H"
+      ],
+      "compatible_unit_skus": [
+        "103 8008-002",
+        "111 8901-101"
+      ],
+      "is_universal": false
+    },
+    {
+      "basket_sku": "100 4275",
+      "basket_name": "Basket 180",
+      "line": "Elmasonic E Plus/Select/P",
+      "model_raw": "EP180H/180/P180H",
+      "compatible_unit_models": [
+        "EP180H",
+        "P180H"
+      ],
+      "compatible_unit_skus": [
+        "103 8158-002",
+        "111 8899-101"
+      ],
+      "is_universal": false
+    },
+    {
+      "basket_sku": "100 4277",
+      "basket_name": "Basket 120",
+      "line": "Elmasonic E Plus/Select/P",
+      "model_raw": "EP120H/120/P120H",
+      "compatible_unit_models": [
+        "EP120H",
+        "P120H"
+      ],
+      "compatible_unit_skus": [
+        "103 8103-002",
+        "111 8897-101"
+      ],
+      "is_universal": false
+    },
+    {
+      "basket_sku": "100 7545",
+      "basket_name": "Immersion basket, 3.3\" diam.",
+      "line": "All",
+      "model_raw": "All",
+      "compatible_unit_models": [],
+      "compatible_unit_skus": [],
+      "is_universal": true
+    },
+    {
+      "basket_sku": "102 6584",
+      "basket_name": "Basket for xtra ST 600",
+      "line": "Elmasonic Xtra ST",
+      "model_raw": "ST600H",
+      "compatible_unit_models": [
+        "ST600H"
+      ],
+      "compatible_unit_skus": [
+        "107 7483"
+      ],
+      "is_universal": false
+    },
+    {
+      "basket_sku": "102 7339",
+      "basket_name": "Basket for xtra ST 300",
+      "line": "Elmasonic Xtra ST",
+      "model_raw": "ST300H",
+      "compatible_unit_models": [
+        "ST300H"
+      ],
+      "compatible_unit_skus": [
+        "107 7481"
+      ],
+      "is_universal": false
+    },
+    {
+      "basket_sku": "102 7349",
+      "basket_name": "Basket for xtra ST 800",
+      "line": "Elmasonic Xtra ST",
+      "model_raw": "ST800H",
+      "compatible_unit_models": [
+        "ST800H"
+      ],
+      "compatible_unit_skus": [
+        "107 7056"
+      ],
+      "is_universal": false
+    },
+    {
+      "basket_sku": "102 7350",
+      "basket_name": "Basket for xtra ST 1400",
+      "line": "Elmasonic Xtra ST",
+      "model_raw": "ST1400H",
+      "compatible_unit_models": [
+        "ST1400H"
+      ],
+      "compatible_unit_skus": [
+        "107 7058"
+      ],
+      "is_universal": false
+    },
+    {
+      "basket_sku": "102 7351",
+      "basket_name": "Basket for xtra ST 1600",
+      "line": "Elmasonic Xtra ST",
+      "model_raw": "ST1600H",
+      "compatible_unit_models": [
+        "ST1600H"
+      ],
+      "compatible_unit_skus": [
+        "107 7059"
+      ],
+      "is_universal": false
+    },
+    {
+      "basket_sku": "102 7352",
+      "basket_name": "Basket for xtra ST 2500",
+      "line": "Elmasonic Xtra ST",
+      "model_raw": "ST2500H",
+      "compatible_unit_models": [
+        "ST2500H"
+      ],
+      "compatible_unit_skus": [
+        "107 7060"
+      ],
+      "is_universal": false
+    },
+    {
+      "basket_sku": "103 1243",
+      "basket_name": "Basket 150",
+      "line": "Elmasonic Select",
+      "model_raw": "150",
+      "compatible_unit_models": [
+        "SELECT150"
+      ],
+      "compatible_unit_skus": [
+        "110 7002"
+      ],
+      "is_universal": false
+    },
+    {
+      "basket_sku": "104 6006",
+      "basket_name": "Basket for the S50R sieve cleaner",
+      "line": "Sieve",
+      "model_raw": "S50R",
+      "compatible_unit_models": [
+        "S50R"
+      ],
+      "compatible_unit_skus": [],
+      "is_universal": false
+    },
+    {
+      "basket_sku": "107 6253",
+      "basket_name": "Basket for xtra ST 500H",
+      "line": "Elmasonic Xtra ST",
+      "model_raw": "ST500H",
+      "compatible_unit_models": [
+        "ST500H"
+      ],
+      "compatible_unit_skus": [
+        "107 7482"
+      ],
+      "is_universal": false
+    },
+    {
+      "basket_sku": "108 2392",
+      "basket_name": "Basket for xtra TT200H",
+      "line": "Elmasonic Xtra TT",
+      "model_raw": "TT200H",
+      "compatible_unit_models": [
+        "TT200H"
+      ],
+      "compatible_unit_skus": [],
+      "is_universal": false
+    },
+    {
+      "basket_sku": "108 2408",
+      "basket_name": "Basket for xtra TT60H",
+      "line": "Elmasonic Xtra TT",
+      "model_raw": "TT60H",
+      "compatible_unit_models": [
+        "TT60H"
+      ],
+      "compatible_unit_skus": [],
+      "is_universal": false
+    },
+    {
+      "basket_sku": "108 2417",
+      "basket_name": "Basket for xtra TT30H",
+      "line": "Elmasonic Xtra TT",
+      "model_raw": "TT30H",
+      "compatible_unit_models": [
+        "TT30H"
+      ],
+      "compatible_unit_skus": [],
+      "is_universal": false
+    },
+    {
+      "basket_sku": "108 2422",
+      "basket_name": "Basket for xtra TT120H",
+      "line": "Elmasonic Xtra TT",
+      "model_raw": "TT120H",
+      "compatible_unit_models": [
+        "TT120H"
+      ],
+      "compatible_unit_skus": [],
+      "is_universal": false
+    },
+    {
+      "basket_sku": "110 7641",
+      "basket_name": "Stainless steel basket for Select 900",
+      "line": "Elmasonic Select",
+      "model_raw": "900",
+      "compatible_unit_models": [
+        "SELECT900"
+      ],
+      "compatible_unit_skus": [
+        "110 8778 006"
+      ],
+      "is_universal": false
+    },
+    {
+      "basket_sku": "110 7675",
+      "basket_name": "Stainless steel basket for Select 500",
+      "line": "Elmasonic Select",
+      "model_raw": "500",
+      "compatible_unit_models": [
+        "SELECT500"
+      ],
+      "compatible_unit_skus": [
+        "110 8777 006"
+      ],
+      "is_universal": false
+    },
+    {
+      "basket_sku": "207 054 0000",
+      "basket_name": "Immersion Basket.  stainless steel, 59 mm diam",
+      "line": "All",
+      "model_raw": "All",
+      "compatible_unit_models": [],
+      "compatible_unit_skus": [],
+      "is_universal": true
+    }
+  ],
+  "unit_to_baskets": {
+    "by_model": {
+      "EP10": [
+        "100 4170"
+      ],
+      "EP10H": [
+        "100 4170"
+      ],
+      "EP30": [
+        "100 4176"
+      ],
+      "EP30H": [
+        "100 4176"
+      ],
+      "P30H": [
+        "100 4176"
+      ],
+      "EP100H": [
+        "100 4178"
+      ],
+      "EP20": [
+        "100 4209"
+      ],
+      "EP20H": [
+        "100 4209"
+      ],
+      "EP40H": [
+        "100 4232"
+      ],
+      "EP60H": [
+        "100 4243"
+      ],
+      "P60H": [
+        "100 4243"
+      ],
+      "P70H": [
+        "100 4247"
+      ],
+      "EP80": [
+        "100 4265"
+      ],
+      "SELECT80": [
+        "100 4265"
+      ],
+      "EP300H": [
+        "100 4271"
+      ],
+      "P300H": [
+        "100 4271"
+      ],
+      "EP180H": [
+        "100 4275"
+      ],
+      "P180H": [
+        "100 4275"
+      ],
+      "EP120H": [
+        "100 4277"
+      ],
+      "P120H": [
+        "100 4277"
+      ],
+      "ST600H": [
+        "102 6584"
+      ],
+      "ST300H": [
+        "102 7339"
+      ],
+      "ST800H": [
+        "102 7349"
+      ],
+      "ST1400H": [
+        "102 7350"
+      ],
+      "ST1600H": [
+        "102 7351"
+      ],
+      "ST2500H": [
+        "102 7352"
+      ],
+      "SELECT150": [
+        "103 1243"
+      ],
+      "S50R": [
+        "104 6006"
+      ],
+      "ST500H": [
+        "107 6253"
+      ],
+      "TT200H": [
+        "108 2392"
+      ],
+      "TT60H": [
+        "108 2408"
+      ],
+      "TT30H": [
+        "108 2417"
+      ],
+      "TT120H": [
+        "108 2422"
+      ],
+      "SELECT900": [
+        "110 7641"
+      ],
+      "SELECT500": [
+        "110 7675"
+      ]
+    },
+    "by_sku": {
+      "111 8880-101": [
+        "100 4170"
+      ],
+      "111 8882-101": [
+        "100 4170"
+      ],
+      "103 3218-002": [
+        "100 4176"
+      ],
+      "111 8888-101": [
+        "100 4176"
+      ],
+      "111 8890-101": [
+        "100 4176"
+      ],
+      "111 8895-101": [
+        "100 4178"
+      ],
+      "111 8884-101": [
+        "100 4209"
+      ],
+      "111 8886-101": [
+        "100 4209"
+      ],
+      "111 8891-101": [
+        "100 4232"
+      ],
+      "103 3240-002": [
+        "100 4243"
+      ],
+      "111 8893-101": [
+        "100 4243"
+      ],
+      "103 3325-002": [
+        "100 4247"
+      ],
+      "110 6999": [
+        "100 4265"
+      ],
+      "103 8008-002": [
+        "100 4271"
+      ],
+      "111 8901-101": [
+        "100 4271"
+      ],
+      "103 8158-002": [
+        "100 4275"
+      ],
+      "111 8899-101": [
+        "100 4275"
+      ],
+      "103 8103-002": [
+        "100 4277"
+      ],
+      "111 8897-101": [
+        "100 4277"
+      ],
+      "107 7483": [
+        "102 6584"
+      ],
+      "107 7481": [
+        "102 7339"
+      ],
+      "107 7056": [
+        "102 7349"
+      ],
+      "107 7058": [
+        "102 7350"
+      ],
+      "107 7059": [
+        "102 7351"
+      ],
+      "107 7060": [
+        "102 7352"
+      ],
+      "110 7002": [
+        "103 1243"
+      ],
+      "107 7482": [
+        "107 6253"
+      ],
+      "110 8778 006": [
+        "110 7641"
+      ],
+      "110 8777 006": [
+        "110 7675"
+      ]
+    }
+  },
+  "universal_baskets": [
+    "100 7545",
+    "207 054 0000"
+  ]
+}

@@ -110,6 +110,16 @@ node scripts/seo/build-redirect-map.js --min-match-score 0.5
 node scripts/seo/build-redirect-map.js --out-redirect-csv ./exports/url-redirect-map-custom.csv
 ```
 
+### products/generate-basket-unit-map.js
+
+Generates a static compatibility map of basket SKUs to ultrasonic unit models/SKUs:
+- `scripts/config/basket-unit-map.json`
+
+```bash
+node scripts/products/generate-basket-unit-map.js
+node scripts/products/generate-basket-unit-map.js --catalog "exports/Tovatech Product Content.csv" --products exports/products-2026-02-25.csv --out scripts/config/basket-unit-map.json
+```
+
 ### seo/validate-redirect-map.js
 
 Validates generated redirect CSV for loops/chains/conflicts and verifies destination 200 responses.

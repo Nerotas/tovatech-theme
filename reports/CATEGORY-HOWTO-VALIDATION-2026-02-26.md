@@ -1,6 +1,6 @@
 # Category HowTo Validation Report
 
-Generated: 2026-02-26T17:23:31.172Z
+Generated: 2026-02-26T20:21:06.525Z
 Router template: `tovatech-theme/templates/pages/category.html`
 Templates root: `tovatech-theme/templates`
 Local origin: `http://localhost:3000`
