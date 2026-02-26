@@ -570,6 +570,7 @@ function analyzeHtml(html, origin, pathName) {
   if (schemaTypes.has("ItemList") || schemaTypes.has("Product") || schemaTypes.has("CollectionPage")) {
     aeoScore += 8;
   }
+  if (schemaTypes.has("HowTo")) aeoScore += 4;
   if (hasFaqHeading) aeoScore += 8;
   if (qaPairs >= 2) aeoScore += 6;
   else if (qaPairs >= 1) aeoScore += 3;
@@ -680,6 +681,8 @@ function buildMdReport({
 
   const localFaq = comparedRows.filter((r) => r.local_has_faq_schema === "yes").length;
   const liveFaq = comparedRows.filter((r) => r.live_has_faq_schema === "yes").length;
+  const localHowTo = comparedRows.filter((r) => r.local_has_howto_schema === "yes").length;
+  const liveHowTo = comparedRows.filter((r) => r.live_has_howto_schema === "yes").length;
 
   const localSchema = comparedRows.filter((r) => Number(r.local_jsonld_blocks) > 0).length;
   const liveSchema = comparedRows.filter((r) => Number(r.live_jsonld_blocks) > 0).length;
@@ -740,7 +743,7 @@ function buildMdReport({
   );
   lines.push("- If exact path was unavailable, matched to live sitemap URL by slug/token similarity (scored). ");
   lines.push("- Some pages are intentionally new on the new site and may remain unmatched against live.");
-  lines.push("- Scoring: SEO (title/meta/h1/canonical/indexability/content/schema) + AEO/AI extractability (FAQ/schema/QA readiness).");
+  lines.push("- Scoring: SEO (title/meta/h1/canonical/indexability/content/schema) + AEO/AI extractability (FAQ/HowTo/schema/QA readiness).");
   lines.push("- Classification: `Improved` >= +8, `Regressed` <= -8 total score delta.");
   lines.push("");
   lines.push("## Coverage");
@@ -791,6 +794,7 @@ function buildMdReport({
   lines.push("## Structured Data Snapshot (Compared Set)");
   lines.push(`- Pages with JSON-LD: new site **${localSchema}** vs live **${liveSchema}**`);
   lines.push(`- Pages with FAQPage schema: new site **${localFaq}** vs live **${liveFaq}**`);
+  lines.push(`- Pages with HowTo schema: new site **${localHowTo}** vs live **${liveHowTo}**`);
   lines.push("");
   const landingRows = comparedRows
     .filter((r) => r.path === "/" || r.path === "/ultrasonic-cleaners/")
@@ -1040,6 +1044,8 @@ async function main() {
       live_jsonld_blocks: vm ? vm.jsonLdBlockCount : "",
       local_has_faq_schema: lm && lm.schemaTypes.includes("FAQPage") ? "yes" : "no",
       live_has_faq_schema: vm && vm.schemaTypes.includes("FAQPage") ? "yes" : "no",
+      local_has_howto_schema: lm && lm.schemaTypes.includes("HowTo") ? "yes" : "no",
+      live_has_howto_schema: vm && vm.schemaTypes.includes("HowTo") ? "yes" : "no",
       local_schema_types: lm ? lm.schemaTypes.join("|") : "",
       live_schema_types: vm ? vm.schemaTypes.join("|") : "",
       local_first_h1: lm ? lm.firstH1 : "",

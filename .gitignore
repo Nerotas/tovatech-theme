@@ -83,3 +83,7 @@ tovatech-theme/assets/dist/theme-bundle.head_async.js
 tovatech-theme/assets/dist/theme-bundle.font.js
 tovatech-theme/chrome
 exports
+
+# Lighthouse temp profile artifacts (WSL/Windows env leakage)
+C:*lighthouse.*/
+tovatech-theme/C:*lighthouse.*/

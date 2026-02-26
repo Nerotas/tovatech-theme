@@ -108,3 +108,33 @@
 </div>
 
 {{> components/category/cta-section bgColor="#fa709a" heading="Need Help Selecting the Right Moisture Analyzer?" description="Our experts can help you choose the ideal instrument for your industry, sample type, and moisture range requirements. Let us help you select your moisture analyzer." ctaText="Contact Our Experts" ctaLink="/contact-us/"}}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "{{settings.secure_base_url}}{{category.url}}#howto",
+  "name": "How to maintain a moisture analyzer",
+  "description": "Step-by-step maintenance workflow for moisture analyzers covering calibration, cleaning, and temperature sensor care.",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Calibration",
+      "text": "Moisture balances must be calibrated before first use and recalibrated periodically. Gravity variations worldwide affect measurement accuracy, making proper calibration essential for reliable results."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Cleaning",
+      "text": "Regular cleaning maintains accuracy. Remove and wash sample dishes, holders, and shield with mild soap and water. Use soft cloths and avoid solvents or aggressive cleaners that could damage the instrument."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Temperature Sensor Care",
+      "text": "The temperature sensor is crucial and delicate. Clean gently using same mild soap and water method. Never touch the halogen or infrared lamp; handle only with extreme care."
+    }
+  ]
+}
+</script>

@@ -10,7 +10,7 @@ New site: `http://localhost:3000`
 - Applied curated manual path mappings for known URL migrations (8 mappings configured).
 - If exact path was unavailable, matched to live sitemap URL by slug/token similarity (scored). 
 - Some pages are intentionally new on the new site and may remain unmatched against live.
-- Scoring: SEO (title/meta/h1/canonical/indexability/content/schema) + AEO/AI extractability (FAQ/schema/QA readiness).
+- Scoring: SEO (title/meta/h1/canonical/indexability/content/schema) + AEO/AI extractability (FAQ/HowTo/schema/QA readiness).
 - Classification: `Improved` >= +8, `Regressed` <= -8 total score delta.
 
 ## Coverage
@@ -57,16 +57,17 @@ New site: `http://localhost:3000`
 - Low-confidence mapped rows (< 0.50): **8**
 
 ## Headline Result
-- Improved: **36**
-- Neutral: **5**
+- Improved: **37**
+- Neutral: **4**
 - Regressed: **0**
-- Avg total score: new site **91.5** vs live **74.1** (delta **17.3**)
+- Avg total score: new site **92.0** vs live **74.1** (delta **17.8**)
 - Avg SEO score: new site **59.8** vs live **58.0** (delta **1.7**)
-- Avg AEO score: new site **31.7** vs live **16.1** (delta **15.6**)
+- Avg AEO score: new site **32.2** vs live **16.1** (delta **16.1**)
 
 ## Structured Data Snapshot (Compared Set)
 - Pages with JSON-LD: new site **41** vs live **41**
 - Pages with FAQPage schema: new site **25** vs live **1**
+- Pages with HowTo schema: new site **5** vs live **0**
 
 ## Landing Page Snapshot
 | Path | New Site | Live | Delta | Match Type |
@@ -85,7 +86,7 @@ New site: `http://localhost:3000`
 | `/blog/` | 85 | 69 | 16 | Improved |
 | `/ultrasonic-cleaners/` | 100 | 88 | 12 | Improved |
 | `/learning-center/` | 80 | 69 | 11 | Improved |
-| `/moisture-analyzers/` | 85 | 80 | 5 | Neutral |
+| `/moisture-analyzers/` | 89 | 80 | 9 | Improved |
 
 ## Top Improved Paths
 | New Site Path | Matched Live Path | Match Type | Match Score | New Site | Live | Delta |
@@ -96,9 +97,10 @@ New site: `http://localhost:3000`
 | `/steam-jet-cleaners/` | `/ultrasonic-cleaners/elmasteam-steam-jet-cleaners/` | mapped | 0.557 | 100 | 72 | 28 |
 | `/` | `/` | exact | 1 | 100 | 74 | 26 |
 | `/ultrasonic-cleaners/accessories/drying-units/` | `/ultrasonic-cleaners/elmadry-td-drying-units/` | mapped | 0.74 | 100 | 74 | 26 |
+| `/flammable-solvent-cleaning/sol-xp/` | `/ultrasonic-cleaners/tovatech-sol-xp-series-explosion-proof-ultrasonic-cleaner/` | mapped | 1 | 93 | 68 | 25 |
 | `/ultrasonic-cleaners/benchtop/` | `/ultrasonic-cleaners/benchtop/` | exact | 1 | 100 | 76 | 24 |
-| `/flammable-solvent-cleaning/sol-xp/` | `/ultrasonic-cleaners/tovatech-sol-xp-series-explosion-proof-ultrasonic-cleaner/` | mapped | 1 | 89 | 68 | 21 |
 | `/ultrasonic-cleaners/industrial/shiraclean/` | `/ultrasonic-cleaners/shiraclean/` | mapped | 1 | 94 | 74 | 20 |
+| `/flammable-solvent-cleaning/elmasolvex/` | `/ultrasonic-cleaners/elmasolvex-va-explosion-proof-tabletop-ultrasonic-cleaner/` | mapped | 1 | 93 | 74 | 19 |
 | `/digital-scales/` | `/digital-scales/` | exact | 1 | 100 | 82 | 18 |
 | `/ultrasonic-cleaners/accessories/` | `/ultrasonic-cleaners/accessories/` | exact | 1 | 100 | 82 | 18 |
 | `/ultrasonic-cleaners/accessories/lids/` | `/ultrasonic-cleaners/accessories/` | mapped | 0.6 | 100 | 82 | 18 |
@@ -108,7 +110,6 @@ New site: `http://localhost:3000`
 | `/ultrasonic-cleaners/benchtop/elmasonic-sieve-cleaners/` | `/ultrasonic-cleaners/ultrasonic-sieve-cleaning/` | mapped | 0.6 | 85 | 68 | 17 |
 | `/blog/` | `/blog/` | exact | 1 | 85 | 69 | 16 |
 | `/ultrasonic-cleaners/benchtop/elmasonic-e-plus/` | `/ultrasonic-cleaners/elmasonic-e-plus-line-cleaners/` | mapped | 1 | 85 | 69 | 16 |
-| `/flammable-solvent-cleaning/elmasolvex/` | `/ultrasonic-cleaners/elmasolvex-va-explosion-proof-tabletop-ultrasonic-cleaner/` | mapped | 1 | 89 | 74 | 15 |
 | `/ultrasonic-cleaners/` | `/ultrasonic-cleaners/` | exact | 1 | 100 | 88 | 12 |
 
 Low-confidence mapped improvements (score < 0.50) were excluded from the table: **8**.

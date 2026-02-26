@@ -20,6 +20,10 @@ This writes JSON reports to:
 
 `reports/lighthouse-raw/`
 
+Chrome user profiles are kept outside the theme bundle under:
+
+`gitignorethis/lighthouse/profiles/`
+
 ## Optional: override Chrome path
 
 ```bash

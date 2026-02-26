@@ -14,6 +14,13 @@ const configPath = path.join(
 );
 const outputDir = path.join(repoRoot, "reports", "lighthouse-raw");
 const chromeBaseDir = path.join(repoRoot, "gitignorethis", "lighthouse", "chrome");
+const chromeUserDataDir = path.join(
+  repoRoot,
+  "gitignorethis",
+  "lighthouse",
+  "profiles",
+  "landing-4way"
+);
 
 const targets = [
   {
@@ -75,6 +82,7 @@ function main() {
   }
 
   fs.mkdirSync(outputDir, { recursive: true });
+  fs.mkdirSync(chromeUserDataDir, { recursive: true });
 
   console.log(`Using CHROME_PATH=${chromePath}`);
   console.log(`Using config: ${configPath}`);
@@ -95,7 +103,7 @@ function main() {
         "--output-path",
         outputPath,
         "--quiet",
-        "--chrome-flags=--headless --no-sandbox --disable-dev-shm-usage --user-data-dir=/tmp/lighthouse-profile",
+        `--chrome-flags=--headless --no-sandbox --disable-dev-shm-usage --user-data-dir=${chromeUserDataDir}`,
       ],
       {
         cwd: themeDir,
@@ -103,6 +111,12 @@ function main() {
         env: {
           ...process.env,
           CHROME_PATH: chromePath,
+          LOCALAPPDATA: "/tmp",
+          APPDATA: "/tmp",
+          USERPROFILE: "/tmp",
+          TMPDIR: "/tmp",
+          TEMP: "/tmp",
+          TMP: "/tmp",
         },
       }
     );

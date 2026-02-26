@@ -15,6 +15,8 @@
     "seo:compare": "node scripts/seo/compare-live-vs-local-seo.js",
     "seo:gate": "node scripts/seo/generate-findability-gate-report.js",
     "seo:lowest": "node scripts/seo/export-lowest-scored-pages.js",
+    "seo:howto:scan": "node scripts/seo/scan-category-howto-opportunities.js",
+    "seo:howto:validate": "node scripts/seo/validate-category-howto-schema.js",
     "seo:grade": "npm run seo:require-local && npm run seo:compare && npm run seo:gate && npm run seo:lowest",
     "redirect:build": "node scripts/seo/build-redirect-map.js",
     "redirect:validate": "node scripts/seo/validate-redirect-map.js",

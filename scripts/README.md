@@ -152,6 +152,42 @@ node scripts/seo/run-launch-gate.js --skip-baseline
 node scripts/seo/run-launch-gate.js --local-origin http://localhost:3000
 ```
 
+### seo/scan-category-howto-opportunities.js
+
+Scans router-bound category templates and classifies `HowTo` eligibility using strict signals:
+- `Step n:` headings
+- `flow-steps` ordered lists
+- `xp-step` procedural cards
+
+Outputs:
+- `exports/category-howto-scan-<date>.json`
+- `exports/category-howto-scan-<date>.csv`
+- `reports/CATEGORY-HOWTO-SCAN-<date>.md`
+
+```bash
+node scripts/seo/scan-category-howto-opportunities.js
+node scripts/seo/scan-category-howto-opportunities.js --router-template ./tovatech-theme/templates/pages/category.html
+```
+
+### seo/validate-category-howto-schema.js
+
+Validates category `HowTo` rollout rules:
+- strict templates have exactly 1 parseable `HowTo`
+- non-strict templates do not emit `HowTo`
+- each `HowTo` has 3+ steps with non-empty `name` and `text`
+- checks duplicate `@id` collisions in page JSON-LD
+- optionally validates rendered localhost URLs for strict pages
+
+Outputs:
+- `exports/category-howto-validation-<date>.json`
+- `reports/CATEGORY-HOWTO-VALIDATION-<date>.md`
+
+```bash
+node scripts/seo/validate-category-howto-schema.js
+node scripts/seo/validate-category-howto-schema.js --skip-url-check
+node scripts/seo/validate-category-howto-schema.js --fail-on-error
+```
+
 ### blogs/grade-blog-posts.js
 
 Comprehensive blog grading pipeline for SEO, AEO, schema, and readability.
