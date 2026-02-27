@@ -348,6 +348,43 @@ category:
         outline-offset: 2px;
     }
 
+    .category-related-articles {
+        margin: 2rem 0 1.5rem;
+        padding: 1.25rem;
+        border: 1px solid #d6e2f0;
+        border-radius: 8px;
+        background: #f8fbff;
+    }
+
+    .category-related-articles__heading {
+        margin: 0 0 0.75rem;
+        color: #023373;
+        font-size: 1.3rem;
+    }
+
+    .category-related-articles__list {
+        margin: 0;
+        padding-left: 1.1rem;
+    }
+
+    .category-related-articles__list li + li {
+        margin-top: 0.35rem;
+    }
+
+    .category-related-articles__link {
+        color: #0a4d3c;
+        text-decoration: underline;
+    }
+
+    .category-related-articles__link:hover {
+        color: #023373;
+    }
+
+    .category-related-articles__link:focus-visible {
+        outline: 3px solid #ffb300;
+        outline-offset: 2px;
+    }
+
     @media (min-width: 768px) {
         .info-box span {
             font-size: 3rem;
@@ -808,6 +845,7 @@ category:
 {{else}}
                     <p class="category-no-products">{{lang 'categories.no_products'}}</p>
                 {{/if}}
+        {{> components/category/related-articles}}
         {{{region name="category_below_content"}}}
     </main>
 

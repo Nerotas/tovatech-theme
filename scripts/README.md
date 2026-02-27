@@ -270,6 +270,76 @@ node scripts/blogs/compare-wp-vs-local-blogs.js --local-cookie "SHOP_SESSION_TOK
 node scripts/blogs/compare-wp-vs-local-blogs.js --fail-on-mismatch
 ```
 
+### blogs/generate-category-related-links.js
+
+Builds first-wave category `Related Articles` mappings using hybrid auto-scoring + manual overrides.
+
+Outputs:
+- `exports/category-related-links-<date>.json`
+- `exports/category-related-links-<date>.csv`
+- `reports/CATEGORY-RELATED-LINKS-<date>.md`
+- `tovatech-theme/templates/components/category/related-articles-map.html` (render map partial)
+
+Rules:
+- Published posts only
+- Must include `tovatech` tag
+- Must exclude `iultrasonic` tag
+- Grade must be `A` or `B` (from latest grading export)
+- Top 2 links per category after overrides
+
+```bash
+node scripts/blogs/generate-category-related-links.js
+node scripts/blogs/generate-category-related-links.js --grading-json ./exports/blog-grading-2026-02-26.json
+node scripts/blogs/generate-category-related-links.js --categories-json ./exports/categories-channel-1785306-2026-02-25T16-14-28-046Z.json
+node scripts/blogs/generate-category-related-links.js --overrides-json ./scripts/config/category-related-blog-overrides.json
+```
+
+Override config schema (`scripts/config/category-related-blog-overrides.json`):
+
+```json
+{
+  "overrides": [
+    {
+      "category_url": "/ultrasonic-cleaners/",
+      "force_include_paths": ["/blog/.../", "/blog/.../"],
+      "force_exclude_paths": [],
+      "force_order_paths": [],
+      "notes": "Optional editorial notes"
+    }
+  ]
+}
+```
+
+### blogs/validate-category-related-links.js
+
+Validates first-wave category related-article mappings and template integration.
+
+Checks:
+- Required category URLs are mapped
+- Exactly 2 links per mapped category
+- Internal `/blog/...` links only
+- `ItemList` schema exists in generated map template
+- Category page includes `components/category/related-articles`
+- No hardcoded absolute `https://tovatech.com/blog/...` links remain in first-wave modules
+
+Outputs:
+- `exports/category-related-links-validation-<date>.json`
+- `reports/CATEGORY-RELATED-LINKS-VALIDATION-<date>.md`
+
+```bash
+node scripts/blogs/validate-category-related-links.js
+node scripts/blogs/validate-category-related-links.js --map-json ./exports/category-related-links-2026-02-26.json
+node scripts/blogs/validate-category-related-links.js --fail-on-error
+```
+
+### NPM shortcuts
+
+```bash
+npm run category:blogs:build
+npm run category:blogs:validate
+npm run category:blogs:refresh
+```
+
 ### generate-pages-seo.js
 
 Generate suggested `meta_title` and `meta_description` for pages missing SEO fields.

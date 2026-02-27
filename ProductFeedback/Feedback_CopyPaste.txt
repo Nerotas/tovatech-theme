@@ -1,7 +1,7 @@
 Landing Page
 FAQ Questions
 What industries does Tovatech support?
-Tovatech supports laboratory, medical device, aerospace, automotive, electronics, and industrial cleaning programs with application-specific ultrasonic and lab equipment.
+Tovatech supports laboratory, academia, medical device, pharmaceutical, aerospace, automotive, marine, electronics, firearm, food & beverage, cannabis, and industrial cleaning programs with application-specific ultrasonic and lab equipment.
 
 
 How do I choose the right ultrasonic cleaner?
@@ -9,19 +9,17 @@ We match tank size, chemistry compatibility, throughput, and part geometry to yo
 
 
 Do you offer technical guidance before purchase?
-Yes. Our team helps qualify models, accessories, and process steps before you buy, reducing implementation risk and helping you deploy faster.
-
-
-Can Tovatech support complete cleaning workflows?
-Yes. We support complete workflows with cleaners, accessories, drying options, and process recommendations aligned to production and quality requirements.
+Yes. Our team helps qualify models, accessories, cleaning solutions and process steps before you buy, reducing implementation risk and helping you deploy faster.
 
 
 How do I choose the right tank size?
-Measure your largest part and add 2–3 inches on each side for solution clearance and basket room. We can help you size based on batch volume and throughput. Read more about tank sizing →
+Measure your largest part and add 1-2 inches on each side for solution clearance and basket room. We can help you size based on batch volume and throughput. Read more about tank sizing →
 
 
 What frequency should I choose?
-Lower frequencies (25–37 kHz) deliver aggressive cleaning for heavy soils and durable parts. Higher frequencies (80+ kHz) are gentler for delicate or precision surfaces. Learn how to avoid part damage →
+Lower frequencies (25 kHz) deliver aggressive cleaning for heavy soils and durable parts.
+Mid-range frequencies (37-45 kHz) are suitable for the majority of cleaning applications.
+Higher frequencies (80+ kHz) are gentler for extremely delicate surfaces. Learn how to avoid part damage →
 
 
 How long does a typical cleaning cycle take?
@@ -33,30 +31,33 @@ Yes. We ship to most countries. Contact us with your location and product list f
 
 
 What warranty do you offer?
-Warranty terms vary by manufacturer and product line. Most Elmasonic units include a 2-year warranty. Contact us for specific coverage details before purchase.
+We offer the manufacturer’s warranty.  Warranty terms vary by manufacturer and product line. Most Elmasonic units include a 2-year warranty. Contact us for specific coverage details.
 
 
 Can I clean different parts in the same tank?
-Yes, as long as the parts share compatible materials and cleaning chemistry. Avoid mixing parts that could cause cross-contamination or require different solutions. Learn about solution selection →
+Yes, as long as the parts share compatible materials and cleaning chemistry. Avoid mixing parts that could cause cross-contamination or require different solutions. Note that staining, discoloration, and corrosion can occur when dissimilar metals (e.g., aluminum and stainless steel, or copper and steel) are cleaned together in the same bath. This phenomenon, often called galvanic corrosion or "plating out," occurs because the ultrasonic bath acts as an electrolyte, creating a battery-like reaction between the metals. Learn about solution selection →
+
 Ultrasonic Cleaners
 How do ultrasonic cleaners work and what is cavitation?
 Transducers vibrate the tank to create high-frequency pressure waves. These form and collapse microscopic bubbles (cavitation) that scrub surfaces, including crevices, without abrasion.
 
 
 What size tank do I need?
-Match internal dimensions to the largest part and its basket; allow clearance for solution fill level and avoid resting parts on the tank bottom.
+Match the dimensions of the largest part to both tank and basket.  Ensure that the part will be fully submerged in the bath. Avoid resting parts on the tank bottom.
 
 
 What frequency should I use?
-Lower frequencies (25-37 kHz) suit heavy soils and rugged parts; higher frequencies (45-80 kHz) suit delicate items or fine features.
+Lower frequencies (25 kHz) deliver aggressive cleaning for heavy soils and rugged parts.
+Mid-range frequencies (37-45 kHz) are suitable for the overwhelming majority of cleaning applications.
+Higher frequencies (80+ kHz) are for extremely delicate surfaces or fine features.
 
 
 What is Sweep, Pulse, Dynamic, and Eco mode?
-Sweep evens out energy for uniform results; Pulse adds bursts for stubborn soils; Dynamic boosts power for throughput; Eco lowers power to reduce noise and energy use.
+Sweep evens out energy for uniform results; Pulse adds bursts for stubborn soils; Dynamic alternates between Sweep and Pulse to optimize cleaning; Eco lowers power to reduce noise and energy use.
 
 
 What liquids can I put in the tank?
-Use water with purpose-formulated ultrasonic solutions for the soil and material. For flammable solvents, only use an explosion proof ultrasonic cleaner rated for hazardous materials.
+Use water with purpose-formulated ultrasonic solutions for the soil and material. For flammable solvents, use solvent-filled beakers immersed in water, or use an explosion proof ultrasonic cleaner rated for hazardous materials.
 
 
 Do you offer explosion proof ultrasonic cleaners?
@@ -64,11 +65,11 @@ Yes! We offer explosion proof ultrasonic cleaners designed for safe use with fla
 
 
 Can I put dishwashing liquid in the tank?
-No, this is not recommended. Use only approved ultrasonic chemistries or tank-safe cleaning solutions.
+You could, but it’s not recommended.  To get the best results use only approved ultrasonic chemistries or tank-safe cleaning solutions.
 
 
 What temperature should I use?
-Follow the chemistry guidance; many detergents work best around 40-60°C. Heat speeds cleaning but confirm compatibility for sensitive parts.
+Follow the guidance on the technical specifications sheet for the cleaning solution; many detergents work best around 40-60°C. Heat speeds cleaning but confirm compatibility for sensitive parts.
 
 
 How long should I clean my parts?
@@ -84,14 +85,15 @@ Periodically verify with a wattmeter and a foil test: stable power draw and unif
 
 
 How often should I change the cleaning solution?
-Change when visibly dirty, oily, or when results slow. Skim oils, filter if available, and refresh to maintain p
+Change when visibly dirty, oily, or when results are less than optimum. Skim oils, filter out particulates, and refresh to maintain performance. If cleaning dental or medical instruments, solution should be changed daily.
+
 Benchtop
 Which Elma line should I pick?
-Choose E Plus for routine work, Select for programmable recipes, P for dual-frequency control and variable power, and xtra TT for heavy-duty duty cycles.
+Choose E Plus for routine work, Select for programmable recipes, P for dual-frequency control and variable power, and Xtra or xtra TT for heavy-duty cleaning or shift operation (cleaning 6-8 hours/day).
 
 
 What tank size do I need?
-Size to your largest part plus a basket. Leave clearance above the fill line and keep parts off the tank bottom for even cavitation.
+Size to the basket that will hold your largest part. Make sure the part will be fully submerged in the bath and keep parts off the tank bottom for even cavitation.
 
 
 Do I need special chemistry?
@@ -99,7 +101,7 @@ Use ultrasonic-safe detergents matched to your soils and materials. They reduce 
 
 
 How long should cycles run?
-Most loads clean in 5-20 minutes. Tough soils may need Dynamic or Pulse mode; delicate items may prefer Eco or higher frequency.
+Most loads clean in 5-20 minutes. Use the shortest time that does the job. Tough soils may need Dynamic or Pulse mode; delicate items may prefer Eco or higher frequency.
 
 
 Do I need a dryer?
@@ -107,7 +109,7 @@ For fast turnaround or spotting-sensitive parts, add an Elma Dry unit to push fi
 
 
 What about warranty?
-Elma benchtop units carry a 2-year warranty; xtra TT tanks carry a 3-year warranty. Call us for service and scheduling.
+Elma benchtop units carry a 2-year warranty; Xtra and xtra TT tanks carry a 3-year warranty. Call us for service and scheduling.
 
 
 
@@ -139,7 +141,7 @@ If oils or particulates build up, add filtration or choose Shiraclean with weir 
 
 
 What about warranty and support?
-Elma industrial tanks carry up to a 3-year tank warranty (xtra TT and xtra); SOL XP transducers carry 10 years. Our team supports sizing, install, and service.
+Elma industrial tanks carry up to a 3-year tank warranty (xtra TT, Xtra, and xtra ST); SOL XP transducers carry 10 years. Our team supports sizing, installation, and service.
 Ultrasonic Cleaner Products
 pro
 E Plus  - Heated

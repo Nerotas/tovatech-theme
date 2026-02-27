@@ -1,0 +1,94 @@
+{
+  "overrides": [
+    {
+      "category_url": "/ultrasonic-cleaners/",
+      "force_include_paths": [
+        "/blog/27774/ultrasonic-cleaner-blogs/ultrasonic-cleaner-machine-10-selection-tips/",
+        "/blog/25644/ultrasonic-cleaner-blogs/selecting-ultrasonic-parts-cleaner-size/"
+      ],
+      "force_exclude_paths": [],
+      "force_order_paths": [],
+      "notes": "Prioritize buyer-intent selection guides for main ultrasonic category."
+    },
+    {
+      "category_url": "/ultrasonic-cleaners/benchtop/",
+      "force_include_paths": [
+        "/blog/27774/ultrasonic-cleaner-blogs/ultrasonic-cleaner-machine-10-selection-tips/",
+        "/blog/10933/ultrasonic-cleaner-blogs/lab-apps-for-ultrasonic-cleaning-equipment/"
+      ],
+      "force_exclude_paths": [],
+      "force_order_paths": [],
+      "notes": "Bias benchtop visitors to sizing/spec and lab-use guidance."
+    },
+    {
+      "category_url": "/ultrasonic-cleaners/industrial/",
+      "force_include_paths": [
+        "/blog/22048/ultrasonic-cleaner-blogs/industrial-ultrasonic-cleaners-for-parts-degreasing/",
+        "/blog/26218/ultrasonic-cleaner-blogs/industrial-ultrasonic-cleaner-101/"
+      ],
+      "force_exclude_paths": [],
+      "force_order_paths": [],
+      "notes": "Keep industrial-focused authority links for high-throughput workflows."
+    },
+    {
+      "category_url": "/ultrasonic-cleaners/ultrasonic-cleaning-solutions/",
+      "force_include_paths": [
+        "/blog/10933/ultrasonic-cleaner-blogs/lab-apps-for-ultrasonic-cleaning-equipment/",
+        "/blog/19180/ultrasonic-cleaner-blogs/ultrasonic-parts-cleaner-specification-tips/"
+      ],
+      "force_exclude_paths": [],
+      "force_order_paths": [],
+      "notes": "Favor chemistry/application guidance for solution-focused category."
+    },
+    {
+      "category_url": "/cleaning-with-flammable-solvents/",
+      "force_include_paths": [
+        "/blog/11850/explosion-proof-ultrasonic-cleaners/flammable-solutions-in-an-ultrasonic-cleaner/",
+        "/blog/27841/explosion-proof-ultrasonic-cleaners/ultimate-resource-ultrasonic-cleaning-flammable-solvents/"
+      ],
+      "force_exclude_paths": [],
+      "force_order_paths": [],
+      "notes": "Use safety-first solvent resources for parent flammable category."
+    },
+    {
+      "category_url": "/flammable-solvent-cleaning/",
+      "force_include_paths": [
+        "/blog/11850/explosion-proof-ultrasonic-cleaners/flammable-solutions-in-an-ultrasonic-cleaner/",
+        "/blog/27841/explosion-proof-ultrasonic-cleaners/ultimate-resource-ultrasonic-cleaning-flammable-solvents/"
+      ],
+      "force_exclude_paths": [],
+      "force_order_paths": [],
+      "notes": "Fallback alias if parent URL is migrated"
+    },
+    {
+      "category_url": "/flammable-solvent-cleaning/sol-xp/",
+      "force_include_paths": [
+        "/blog/11850/explosion-proof-ultrasonic-cleaners/flammable-solutions-in-an-ultrasonic-cleaner/",
+        "/blog/27841/explosion-proof-ultrasonic-cleaners/ultimate-resource-ultrasonic-cleaning-flammable-solvents/"
+      ],
+      "force_exclude_paths": [],
+      "force_order_paths": [],
+      "notes": "Keep solvent safety resources pinned for SOL XP product-line category."
+    },
+    {
+      "category_url": "/flammable-solvent-cleaning/elmasolvex/",
+      "force_include_paths": [
+        "/blog/11850/explosion-proof-ultrasonic-cleaners/flammable-solutions-in-an-ultrasonic-cleaner/",
+        "/blog/27841/explosion-proof-ultrasonic-cleaners/ultimate-resource-ultrasonic-cleaning-flammable-solvents/"
+      ],
+      "force_exclude_paths": [],
+      "force_order_paths": [],
+      "notes": "Pin solvent handling resources for Elmasolvex visitors."
+    },
+    {
+      "category_url": "/flammable-solvent-cleaning/beaker-kits/",
+      "force_include_paths": [
+        "/blog/11850/explosion-proof-ultrasonic-cleaners/flammable-solutions-in-an-ultrasonic-cleaner/",
+        "/blog/27841/explosion-proof-ultrasonic-cleaners/ultimate-resource-ultrasonic-cleaning-flammable-solvents/"
+      ],
+      "force_exclude_paths": [],
+      "force_order_paths": [],
+      "notes": "Pin solvent safety/how-to resources for beaker kit category."
+    }
+  ]
+}
