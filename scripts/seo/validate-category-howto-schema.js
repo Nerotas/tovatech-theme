@@ -14,7 +14,7 @@ const DEFAULTS = {
   skipUrlCheck: false,
   failOnError: false,
   outJson: `../../exports/category-howto-validation-${today}.json`,
-  outMd: `../../reports/CATEGORY-HOWTO-VALIDATION-${today}.md`,
+  outMd: `../../reports/category/CATEGORY-HOWTO-VALIDATION-${today}.md`,
 };
 
 const STRICT_CHECK_URLS = [
@@ -513,4 +513,3 @@ async function main() {
 }
 
 main();
-

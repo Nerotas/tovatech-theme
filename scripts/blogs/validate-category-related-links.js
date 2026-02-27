@@ -11,7 +11,7 @@ const DEFAULTS = {
   mapTemplate: "../../tovatech-theme/templates/components/category/related-articles-map.html",
   categoryTemplate: "../../tovatech-theme/templates/pages/category.html",
   outJson: `../../exports/category-related-links-validation-${today}.json`,
-  outMd: `../../reports/CATEGORY-RELATED-LINKS-VALIDATION-${today}.md`,
+  outMd: `../../reports/category/CATEGORY-RELATED-LINKS-VALIDATION-${today}.md`,
   failOnError: false,
 };
 

@@ -11,7 +11,7 @@ const DEFAULTS = {
   limit: 250,
   outJson: `../../exports/category-related-links-${today}.json`,
   outCsv: `../../exports/category-related-links-${today}.csv`,
-  outMd: `../../reports/CATEGORY-RELATED-LINKS-${today}.md`,
+  outMd: `../../reports/category/CATEGORY-RELATED-LINKS-${today}.md`,
   outTemplate: "../../tovatech-theme/templates/components/category/related-articles-map.html",
   gradingJson: "",
   categoriesJson: "",

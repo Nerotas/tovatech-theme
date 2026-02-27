@@ -14,7 +14,7 @@ const DEFAULTS = {
   concurrency: 8,
   checkDestinations: true,
   outJson: `../../exports/url-redirect-validation-${today}.json`,
-  outMd: `../../reports/REDIRECT-VALIDATION-${today}.md`,
+  outMd: `../../reports/launch/REDIRECT-VALIDATION-${today}.md`,
   failOnError: false,
 };
 

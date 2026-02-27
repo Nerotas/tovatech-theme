@@ -35,6 +35,8 @@
     "blog:sync:wp:bc:apply": "node scripts/blogs/sync-wp-manifest-to-bc-blogs.js --apply",
     "blog:compare:wp": "node scripts/blogs/compare-wp-vs-local-blogs.js",
     "blog:compare:wp:gate": "node scripts/blogs/compare-wp-vs-local-blogs.js --fail-on-mismatch",
+    "blog:links:map": "node scripts/blogs/generate-blog-product-link-mapping.js",
+    "blog:links:actions": "node scripts/blogs/generate-blog-product-link-action-items.js",
     "category:blogs:build": "node scripts/blogs/generate-category-related-links.js",
     "category:blogs:validate": "node scripts/blogs/validate-category-related-links.js",
     "category:blogs:refresh": "npm run category:blogs:build && npm run category:blogs:validate"

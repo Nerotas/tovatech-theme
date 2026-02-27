@@ -67,12 +67,12 @@ function main() {
   const redirectCsv = `exports/url-redirect-map-${date}.csv`;
   const retiredCsv = `exports/url-retired-410-${date}.csv`;
   const redirectCoverageJson = `exports/url-redirect-coverage-${date}.json`;
-  const redirectCoverageMd = `reports/REDIRECT-COVERAGE-${date}.md`;
+  const redirectCoverageMd = `reports/launch/REDIRECT-COVERAGE-${date}.md`;
   const redirectValidationJson = `exports/url-redirect-validation-${date}.json`;
-  const redirectValidationMd = `reports/REDIRECT-VALIDATION-${date}.md`;
+  const redirectValidationMd = `reports/launch/REDIRECT-VALIDATION-${date}.md`;
   const linkBase = `exports/link-check-report-launch-${date}`;
   const linkSummaryJson = `${linkBase}.summary.json`;
-  const launchGateMd = `reports/LAUNCH-GATE-${date}.md`;
+  const launchGateMd = `reports/launch/LAUNCH-GATE-${date}.md`;
   const launchGateJson = `exports/launch-gate-${date}.json`;
   const pipelineJson = `exports/launch-gate-pipeline-${date}.json`;
 

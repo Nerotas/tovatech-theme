@@ -6,7 +6,7 @@ const path = require("path");
 const DEFAULTS = {
   in: "../../exports/live-vs-local-seo-aeo-comparison-2026-02-24.csv",
   outCsv: "../../exports/lowest-scored-pages-2026-02-24.csv",
-  outMd: "../../reports/LOWEST-SCORED-PAGES-2026-02-24.md",
+  outMd: "../../reports/seo/LOWEST-SCORED-PAGES-2026-02-24.md",
   limit: 20,
   includeUtility: false,
 };

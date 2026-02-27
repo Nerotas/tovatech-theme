@@ -42,7 +42,7 @@ Targets Met: **5/6 (83.3%)**
 - Exact-path pages: 9
 - Money pages evaluated: 10/10
 - Technical scope: exact (9 pages crawled)
-- Internal links checked: 130
+- Internal links checked: 132
 
 ## Broken Internal Links
 - `/blog/27841/ultrasonic-cleaner-blogs/ultimate-resource-ultrasonic-cleaning-flammable-solvents/` (status 404)

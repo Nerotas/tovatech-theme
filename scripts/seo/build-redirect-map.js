@@ -18,7 +18,7 @@ const DEFAULTS = {
   maxSitemaps: 40,
   outRedirectCsv: `../../exports/url-redirect-map-${today}.csv`,
   outRetiredCsv: `../../exports/url-retired-410-${today}.csv`,
-  outReportMd: `../../reports/REDIRECT-COVERAGE-${today}.md`,
+  outReportMd: `../../reports/launch/REDIRECT-COVERAGE-${today}.md`,
   outJson: `../../exports/url-redirect-coverage-${today}.json`,
 };
 
@@ -439,6 +439,10 @@ async function main() {
 
   const redirectRows = [];
   for (const [from, entry] of byFrom.entries()) {
+    // If the source path exists on the new site unchanged, do not force a redirect.
+    // This avoids false conflict-driven coverage drops for URLs that are still valid.
+    if (newPaths.has(from)) continue;
+
     const toList = [...entry.toSet];
     if (toList.length !== 1) {
       conflicts.push({
@@ -479,7 +483,8 @@ async function main() {
 
   const chainCount = redirectRows.filter((row) => redirectFromSet.has(normalizePath(row.to_path))).length;
   const loopCount = detectCycles(redirectRows);
-  const changedCandidateCount = byFrom.size;
+  const redirectNeededCandidateCount = [...byFrom.keys()].filter((from) => !newPaths.has(normalizePath(from))).length;
+  const changedCandidateCount = redirectNeededCandidateCount;
   const mappedCount = redirectRows.length;
   const unmappedCount = changedCandidateCount - mappedCount;
   const coveragePct = changedCandidateCount > 0 ? (mappedCount / changedCandidateCount) * 100 : 100;

@@ -11,7 +11,7 @@ const DEFAULTS = {
   templatesRoot: "../../tovatech-theme/templates",
   outJson: `../../exports/category-howto-scan-${today}.json`,
   outCsv: `../../exports/category-howto-scan-${today}.csv`,
-  outMd: `../../reports/CATEGORY-HOWTO-SCAN-${today}.md`,
+  outMd: `../../reports/category/CATEGORY-HOWTO-SCAN-${today}.md`,
 };
 
 function parseArgs() {

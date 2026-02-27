@@ -14,7 +14,7 @@ const defaults = {
   manifestPath: path.resolve(exportsDir, `wp-blog-export-manifest-${today}.json`),
   tagsPath: path.resolve(repoRoot, "gitignorethis/blogs/migration/blog-tags.new.json"),
   outJson: path.resolve(exportsDir, `wp-to-bc-blog-sync-${today}.json`),
-  outMd: path.resolve(repoRoot, `reports/WP-TO-BC-BLOG-SYNC-REPORT-${today}.md`),
+  outMd: path.resolve(repoRoot, `reports/blogs/WP-TO-BC-BLOG-SYNC-REPORT-${today}.md`),
   apply: false,
   publish: true,
   author: "Tovatech",

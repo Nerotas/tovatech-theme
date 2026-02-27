@@ -20,7 +20,7 @@ const DEFAULTS = {
   maxPosts: null,
   outJson: path.resolve(exportsDir, `blog-grading-${today}.json`),
   outCsv: path.resolve(exportsDir, `blog-grading-${today}.csv`),
-  outMd: path.resolve(repoRoot, `reports/BLOG-GRADING-REPORT-${today}.md`),
+  outMd: path.resolve(repoRoot, `reports/blogs/BLOG-GRADING-REPORT-${today}.md`),
 };
 
 const INTERNAL_DOMAINS = new Set([

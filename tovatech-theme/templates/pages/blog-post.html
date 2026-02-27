@@ -205,7 +205,7 @@
   {{> components/common/breadcrumbs breadcrumbs=breadcrumbs}}
   {{#any blog.post.tags name="tovatech"}}
     {{> components/blog/post-post post=blog.post show_tags=true use_h1=true}}
-    {{> components/blog/blog-cta}}
+    {{> components/blog/blog-sales-cta post=blog.post}}
   {{else}}
     <p class="blog-post-body">This blog post is not available in this channel.</p>
   {{/any}}

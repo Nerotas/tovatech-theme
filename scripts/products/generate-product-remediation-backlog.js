@@ -15,7 +15,7 @@ function parseArgs() {
   const opts = {
     in: "",
     outCsv: `../../exports/product-channel-remediation-backlog-${date}.csv`,
-    outMd: `../../reports/PRODUCT-CHANNEL-REMEDIATION-PLAN-${date}.md`,
+    outMd: `../../reports/products/PRODUCT-CHANNEL-REMEDIATION-PLAN-${date}.md`,
     expected404: "../config/expected-404-products.json",
   };
   const args = process.argv.slice(2);

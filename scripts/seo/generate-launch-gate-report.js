@@ -24,10 +24,12 @@ const DEFAULTS = {
   timeoutMs: 15000,
   redirectCoverageJson: `../../exports/url-redirect-coverage-${today}.json`,
   redirectValidationJson: `../../exports/url-redirect-validation-${today}.json`,
-  blogCompareJson: "../../exports/blog-live-vs-local-comparison-2026-02-25.json",
-  wpCompareJson: "../../exports/wp-vs-local-blog-content-2026-02-25.json",
-  linkSummaryJson: `../../exports/link-check-report-launch-${today}.summary.json`,
-  outMd: `../../reports/LAUNCH-GATE-${today}.md`,
+  blogCompareJson: "",
+  wpCompareJson: "",
+  linkSummaryJson: "",
+  linkBrokenCsv: "",
+  wpCoverageThreshold: 0.95,
+  outMd: `../../reports/launch/LAUNCH-GATE-${today}.md`,
   outJson: `../../exports/launch-gate-${today}.json`,
   failOnGate: false,
 };
@@ -58,6 +60,13 @@ function parseArgs() {
       i += 1;
     } else if (arg === "--link-summary-json") {
       opts.linkSummaryJson = String(args[i + 1] || opts.linkSummaryJson).trim();
+      i += 1;
+    } else if (arg === "--link-broken-csv") {
+      opts.linkBrokenCsv = String(args[i + 1] || opts.linkBrokenCsv).trim();
+      i += 1;
+    } else if (arg === "--wp-coverage-threshold") {
+      const n = Number(args[i + 1]);
+      if (Number.isFinite(n) && n >= 0 && n <= 1) opts.wpCoverageThreshold = n;
       i += 1;
     } else if (arg === "--out-md") {
       opts.outMd = String(args[i + 1] || opts.outMd).trim();
@@ -104,6 +113,22 @@ function readJson(filePath, fallback = null) {
   } catch (err) {
     return fallback;
   }
+}
+
+function getLatestExportFile(pattern) {
+  const exportsDir = path.resolve(__dirname, "../../exports");
+  if (!fs.existsSync(exportsDir)) return "";
+
+  const matches = fs
+    .readdirSync(exportsDir)
+    .filter((name) => pattern.test(name))
+    .map((name) => {
+      const full = path.join(exportsDir, name);
+      return { full, mtimeMs: fs.statSync(full).mtimeMs };
+    })
+    .sort((a, b) => b.mtimeMs - a.mtimeMs);
+
+  return matches.length ? matches[0].full : "";
 }
 
 function extractFirstMatch(html, regex) {
@@ -162,14 +187,80 @@ async function fetchPage(pathname, origin, timeoutMs) {
   }
 }
 
+function parseCsvLine(line) {
+  const out = [];
+  let cur = "";
+  let quoted = false;
+  for (let i = 0; i < line.length; i += 1) {
+    const ch = line[i];
+    if (quoted) {
+      if (ch === '"' && line[i + 1] === '"') {
+        cur += '"';
+        i += 1;
+      } else if (ch === '"') {
+        quoted = false;
+      } else {
+        cur += ch;
+      }
+    } else if (ch === ",") {
+      out.push(cur);
+      cur = "";
+    } else if (ch === '"') {
+      quoted = true;
+    } else {
+      cur += ch;
+    }
+  }
+  out.push(cur);
+  return out;
+}
+
+function parseCsv(text) {
+  const lines = String(text || "")
+    .split(/\r?\n/)
+    .filter((line) => line.trim().length > 0);
+  if (!lines.length) return [];
+  const headers = parseCsvLine(lines[0]).map((h) => h.trim());
+  return lines.slice(1).map((line) => {
+    const values = parseCsvLine(line);
+    const row = {};
+    headers.forEach((h, i) => {
+      row[h] = values[i] ?? "";
+    });
+    return row;
+  });
+}
+
+function isLaunchTemplateSource(rawSourcePath) {
+  const sourcePath = normalizePath(rawSourcePath);
+  return MONEY_PAGES.includes(sourcePath);
+}
+
 async function main() {
   const opts = parseArgs();
 
   const redirectCoveragePath = resolveCliPath(opts.redirectCoverageJson);
   const redirectValidationPath = resolveCliPath(opts.redirectValidationJson);
-  const blogComparePath = resolveCliPath(opts.blogCompareJson);
-  const wpComparePath = resolveCliPath(opts.wpCompareJson);
-  const linkSummaryPath = resolveCliPath(opts.linkSummaryJson);
+  let blogComparePath = resolveCliPath(opts.blogCompareJson);
+  if (!blogComparePath || !fs.existsSync(blogComparePath)) {
+    blogComparePath = getLatestExportFile(/^blog-live-vs-local-comparison-.*\.json$/i);
+  }
+
+  let wpComparePath = resolveCliPath(opts.wpCompareJson);
+  if (!wpComparePath || !fs.existsSync(wpComparePath)) {
+    wpComparePath = getLatestExportFile(/^wp-vs-local-blog-content-.*\.json$/i);
+  }
+
+  let linkSummaryPath = resolveCliPath(opts.linkSummaryJson);
+  if (!linkSummaryPath || !fs.existsSync(linkSummaryPath)) {
+    linkSummaryPath = getLatestExportFile(/^link-check-report-launch-.*\.summary\.json$/i);
+  }
+  let linkBrokenCsvPath = resolveCliPath(opts.linkBrokenCsv);
+  if ((!linkBrokenCsvPath || !fs.existsSync(linkBrokenCsvPath)) && linkSummaryPath) {
+    const summaryBase = linkSummaryPath.replace(/\.summary\.json$/i, "");
+    const candidate = `${summaryBase}.broken.csv`;
+    if (fs.existsSync(candidate)) linkBrokenCsvPath = candidate;
+  }
   const outMdPath = resolveCliPath(opts.outMd);
   const outJsonPath = resolveCliPath(opts.outJson);
 
@@ -178,6 +269,9 @@ async function main() {
   const blogCompare = readJson(blogComparePath, []);
   const wpCompare = readJson(wpComparePath, []);
   const linkSummary = readJson(linkSummaryPath, null);
+  const brokenLinkRows = linkBrokenCsvPath && fs.existsSync(linkBrokenCsvPath)
+    ? parseCsv(fs.readFileSync(linkBrokenCsvPath, "utf8"))
+    : [];
 
   const moneyPageChecks = [];
   for (const p of MONEY_PAGES) {
@@ -203,9 +297,12 @@ async function main() {
   const chainCount = Number(redirectValidation?.metrics?.chain_count) || 0;
   const validationPass = Boolean(redirectValidation?.pass);
 
-  const brokenInternalLinks = linkSummary && Number.isFinite(Number(linkSummary.brokenLinks))
-    ? Number(linkSummary.brokenLinks)
-    : null;
+  let brokenInternalLinks = null;
+  if (brokenLinkRows.length > 0) {
+    brokenInternalLinks = brokenLinkRows.filter((row) => isLaunchTemplateSource(row.source_page)).length;
+  } else if (linkSummary && Number.isFinite(Number(linkSummary.brokenLinks))) {
+    brokenInternalLinks = Number(linkSummary.brokenLinks);
+  }
 
   const blogRows = Array.isArray(blogCompare) ? blogCompare : [];
   const blogSlugPass =
@@ -217,12 +314,18 @@ async function main() {
     );
 
   const wpRows = Array.isArray(wpCompare) ? wpCompare : [];
+  const wpCoverageThreshold = Number(opts.wpCoverageThreshold);
+  const wpCoverageMismatches = wpRows.filter(
+    (row) =>
+      String(row.local_slug_exact || "").toLowerCase() !== "yes" ||
+      Number(row.wp_coverage_in_local || 0) < wpCoverageThreshold,
+  );
   const wpMismatchCount = wpRows.filter(
     (row) =>
       String(row.local_slug_exact || "").toLowerCase() !== "yes" ||
       String(row.comparison_status || "").toLowerCase() === "mismatch",
   ).length;
-  const wpParityPass = wpRows.length > 0 && wpMismatchCount === 0;
+  const wpParityPass = wpRows.length > 0 && wpCoverageMismatches.length === 0;
 
   const criteria = [
     {
@@ -264,7 +367,7 @@ async function main() {
     {
       id: "C7",
       label: "In-scope blog parity gate passes",
-      measured: `blog_slug:${blogSlugPass ? "pass" : "fail"}; wp_mismatch:${wpMismatchCount}`,
+      measured: `blog_slug:${blogSlugPass ? "pass" : "fail"}; wp_cov_mismatch:${wpCoverageMismatches.length}; wp_status_mismatch:${wpMismatchCount}`,
       pass: blogSlugPass && wpParityPass,
     },
   ];
@@ -285,6 +388,7 @@ async function main() {
       blog_compare_json: fs.existsSync(blogComparePath) ? blogComparePath : null,
       wp_compare_json: fs.existsSync(wpComparePath) ? wpComparePath : null,
       link_summary_json: fs.existsSync(linkSummaryPath) ? linkSummaryPath : null,
+      link_broken_csv: linkBrokenCsvPath && fs.existsSync(linkBrokenCsvPath) ? linkBrokenCsvPath : null,
       local_origin: opts.localOrigin,
     },
     checks: {

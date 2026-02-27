@@ -5,7 +5,7 @@ const path = require("path");
 
 const DEFAULTS = {
   csvIn: "../../exports/live-vs-local-seo-aeo-comparison-2026-02-24.csv",
-  outMd: "../../reports/FINDABILITY-GATE-2026-02-24.md",
+  outMd: "../../reports/seo/FINDABILITY-GATE-2026-02-24.md",
   localOrigin: "http://localhost:3000",
   timeoutMs: 12000,
   maxInternalLinksToCheck: 500,

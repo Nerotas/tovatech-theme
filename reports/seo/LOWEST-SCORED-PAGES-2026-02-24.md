@@ -27,8 +27,8 @@ Total pages ranked: 67
 | 16 | `/ultrasonic-cleaners/benchtop/l-r-quantrex/` | 82 | 60 | 22 | no-live-match | - | no_faq_schema |
 | 17 | `/ultrasonic-cleaners/benchtop/sharpertek/` | 82 | 60 | 22 | no-live-match | - | no_faq_schema |
 | 18 | `/blog/` | 85 | 60 | 25 | exact | - | no_faq_schema |
-| 19 | `/moisture-analyzers/` | 85 | 60 | 25 | exact | - | no_faq_schema |
-| 20 | `/ultrasonic-cleaners/benchtop/elmasonic-e-plus/` | 85 | 60 | 25 | mapped | - | no_faq_schema |
+| 19 | `/ultrasonic-cleaners/benchtop/elmasonic-e-plus/` | 85 | 60 | 25 | mapped | - | no_faq_schema |
+| 20 | `/ultrasonic-cleaners/benchtop/elmasonic-p/` | 85 | 60 | 25 | mapped | - | no_faq_schema |
 
 ## Context Legend
 - `exact`: Same path exists on live site.

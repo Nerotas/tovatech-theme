@@ -8353,3 +8353,28 @@ header.header {
     }
   }
 }
+
+.blog-cta__actions {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0.5rem;
+}
+
+.blog-cta__secondary {
+  color: #f4c7a0;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-align: center;
+  text-decoration: underline;
+}
+
+.blog-cta__secondary:hover {
+  color: #f6d3b2;
+}
+
+@media (max-width: 800px) {
+  .blog-cta__actions {
+    width: 100%;
+  }
+}

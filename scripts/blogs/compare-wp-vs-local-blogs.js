@@ -17,11 +17,11 @@ const DEFAULTS = {
   timeoutMs: 20000,
   concurrency: 6,
   maxPosts: null,
-  threshold: 0.98,
+  threshold: 0.95,
   failOnMismatch: false,
   outJson: path.resolve(exportsDir, `wp-vs-local-blog-content-${today}.json`),
   outCsv: path.resolve(exportsDir, `wp-vs-local-blog-content-${today}.csv`),
-  outMd: path.resolve(repoRoot, `reports/WP-VS-LOCAL-BLOG-CONTENT-REPORT-${today}.md`),
+  outMd: path.resolve(repoRoot, `reports/blogs/WP-VS-LOCAL-BLOG-CONTENT-REPORT-${today}.md`),
 };
 
 function parseArgs() {

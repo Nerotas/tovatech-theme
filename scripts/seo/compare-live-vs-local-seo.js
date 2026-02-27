@@ -23,7 +23,7 @@ const DEFAULTS = {
   concurrency: 4,
   minMatchScore: 0.24,
   outCsv: "../../exports/live-vs-local-seo-aeo-comparison-2026-02-24.csv",
-  outMd: "../../reports/LIVE-VS-LOCAL-SEO-AEO-REPORT-2026-02-24.md",
+  outMd: "../../reports/seo/LIVE-VS-LOCAL-SEO-AEO-REPORT-2026-02-24.md",
 };
 
 const MANUAL_LIVE_PATH_MAP = {

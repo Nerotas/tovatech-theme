@@ -95,7 +95,7 @@ node scripts/seo/check-pages-seo.js --fail-on-missing
 Builds migration redirect artifacts in prep mode only (no API writes):
 - `exports/url-redirect-map-<date>.csv`
 - `exports/url-retired-410-<date>.csv`
-- `reports/REDIRECT-COVERAGE-<date>.md`
+- `reports/launch/REDIRECT-COVERAGE-<date>.md`
 - `exports/url-redirect-coverage-<date>.json`
 
 Policy implemented:
@@ -134,7 +134,7 @@ node scripts/seo/validate-redirect-map.js --fail-on-error
 ### seo/generate-launch-gate-report.js
 
 Produces the hard launch gate decision report:
-- `reports/LAUNCH-GATE-<date>.md`
+- `reports/launch/LAUNCH-GATE-<date>.md`
 - `exports/launch-gate-<date>.json`
 
 Checks:
@@ -172,7 +172,7 @@ Scans router-bound category templates and classifies `HowTo` eligibility using s
 Outputs:
 - `exports/category-howto-scan-<date>.json`
 - `exports/category-howto-scan-<date>.csv`
-- `reports/CATEGORY-HOWTO-SCAN-<date>.md`
+- `reports/category/CATEGORY-HOWTO-SCAN-<date>.md`
 
 ```bash
 node scripts/seo/scan-category-howto-opportunities.js
@@ -190,7 +190,7 @@ Validates category `HowTo` rollout rules:
 
 Outputs:
 - `exports/category-howto-validation-<date>.json`
-- `reports/CATEGORY-HOWTO-VALIDATION-<date>.md`
+- `reports/category/CATEGORY-HOWTO-VALIDATION-<date>.md`
 
 ```bash
 node scripts/seo/validate-category-howto-schema.js
@@ -210,7 +210,7 @@ node scripts/blogs/grade-blog-posts.js --origin http://localhost:3000
 node scripts/blogs/grade-blog-posts.js --max-posts 25
 node scripts/blogs/grade-blog-posts.js --include-unpublished
 node scripts/blogs/grade-blog-posts.js --origin https://tovatech-1785306.mybigcommerce.com --cookie "SHOP_SESSION_TOKEN=...; STORESUITE_CP_TOKEN=..."
-node scripts/blogs/grade-blog-posts.js --out-md ./reports/BLOG-GRADING-REPORT.md
+node scripts/blogs/grade-blog-posts.js --out-md ./reports/blogs/BLOG-GRADING-REPORT.md
 ```
 
 ### blogs/compare-live-vs-local-blogs.js
@@ -241,7 +241,7 @@ Fetch legacy WordPress blog posts via REST API and export them to a local HTML r
 node scripts/blogs/sync-wp-blog-repository.js --replace --out-dir ./sandbox-for-page-builder/blogs
 node scripts/blogs/sync-wp-blog-repository.js --wp-origin https://tovatech.com --replace
 node scripts/blogs/sync-wp-blog-repository.js --max-posts 20
-node scripts/blogs/sync-wp-blog-repository.js --out-json ./reports/wp-blog-export-manifest.json --out-csv ./reports/wp-blog-export-manifest.csv
+node scripts/blogs/sync-wp-blog-repository.js --out-json ./reports/blogs/wp-blog-export-manifest.json --out-csv ./reports/blogs/wp-blog-export-manifest.csv
 ```
 
 ### blogs/sync-wp-manifest-to-bc-blogs.js
@@ -277,7 +277,7 @@ Builds first-wave category `Related Articles` mappings using hybrid auto-scoring
 Outputs:
 - `exports/category-related-links-<date>.json`
 - `exports/category-related-links-<date>.csv`
-- `reports/CATEGORY-RELATED-LINKS-<date>.md`
+- `reports/category/CATEGORY-RELATED-LINKS-<date>.md`
 - `tovatech-theme/templates/components/category/related-articles-map.html` (render map partial)
 
 Rules:
@@ -324,7 +324,7 @@ Checks:
 
 Outputs:
 - `exports/category-related-links-validation-<date>.json`
-- `reports/CATEGORY-RELATED-LINKS-VALIDATION-<date>.md`
+- `reports/category/CATEGORY-RELATED-LINKS-VALIDATION-<date>.md`
 
 ```bash
 node scripts/blogs/validate-category-related-links.js

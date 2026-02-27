@@ -26,7 +26,7 @@ const DEFAULTS = {
   failOnLowerOverall: false,
   outJson: path.resolve(exportsDir, `blog-live-vs-local-comparison-${today}.json`),
   outCsv: path.resolve(exportsDir, `blog-live-vs-local-comparison-${today}.csv`),
-  outMd: path.resolve(repoRoot, `reports/BLOG-LIVE-VS-LOCAL-REPORT-${today}.md`),
+  outMd: path.resolve(repoRoot, `reports/blogs/BLOG-LIVE-VS-LOCAL-REPORT-${today}.md`),
 };
 
 const INTERNAL_DOMAINS = new Set([

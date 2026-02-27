@@ -21,7 +21,7 @@ function parseArgs() {
     includeHidden: false,
     outJson: `../../exports/product-channel-audit-${dateStamp}.json`,
     outCsv: `../../exports/product-channel-audit-${dateStamp}.csv`,
-    outMd: `../../reports/PRODUCT-CHANNEL-AUDIT-REPORT-${dateStamp}.md`,
+    outMd: `../../reports/products/PRODUCT-CHANNEL-AUDIT-REPORT-${dateStamp}.md`,
   };
 
   const args = process.argv.slice(2);
