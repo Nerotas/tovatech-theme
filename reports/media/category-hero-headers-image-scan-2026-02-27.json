@@ -1,0 +1,121 @@
+{
+  "summary": {
+    "files_scanned": 22,
+    "urls_checked": 12,
+    "broken_count": 0,
+    "unresolved_count": 0
+  },
+  "broken": [],
+  "unresolved": [],
+  "results": [
+    {
+      "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/header-flowcal-flowmeter.jpg",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "files": [
+        "/home/rerotas/projects/BigCommerceStencil/sandbox-for-page-builder/category-hero-headers/hplc-flow-meters.html"
+      ]
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/348/images/470/1003278_Accessory_PlasticCover_10_oblique_isolated__71966__19815.1732280656.386.513.jpg?c=1",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "files": [
+        "/home/rerotas/projects/BigCommerceStencil/sandbox-for-page-builder/category-hero-headers/lids.html"
+      ]
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/69779d034412b-ultrasonic-cleaner-with-acid-resistant-plastic-tub.jpg",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "files": [
+        "/home/rerotas/projects/BigCommerceStencil/sandbox-for-page-builder/category-hero-headers/solid-pans-and-tubs.html"
+      ]
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/beaker-holders.jpeg",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "files": [
+        "/home/rerotas/projects/BigCommerceStencil/sandbox-for-page-builder/category-hero-headers/ultrasonic-cleaners/accessories/beakers-and-supports.html"
+      ]
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/ElmaDry_120_front_isolated.jpg",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "files": [
+        "/home/rerotas/projects/BigCommerceStencil/sandbox-for-page-builder/category-hero-headers/ultrasonic-cleaners/accessories/drying-units.html"
+      ]
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/a-silicon-nap-mat-for-an-ultrasonic-cleaner.jpg",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "files": [
+        "/home/rerotas/projects/BigCommerceStencil/sandbox-for-page-builder/category-hero-headers/ultrasonic-cleaners/accessories/mats.html"
+      ]
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/Accessory_Mutebox_ML_open.jpeg",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "files": [
+        "/home/rerotas/projects/BigCommerceStencil/sandbox-for-page-builder/category-hero-headers/ultrasonic-cleaners/accessories/mute-boxes.html"
+      ]
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/product_images/s/accessories__62154.jpg",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "files": [
+        "/home/rerotas/projects/BigCommerceStencil/sandbox-for-page-builder/category-hero-headers/ultrasonic-cleaners/accessories/other.html"
+      ]
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/elma-baskets-v2.jpeg",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "files": [
+        "/home/rerotas/projects/BigCommerceStencil/sandbox-for-page-builder/category-hero-headers/ultrasonic-cleaners/accessories/stainless-steel-baskets.html"
+      ]
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/3-year-warranty.png",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "files": [
+        "/home/rerotas/projects/BigCommerceStencil/sandbox-for-page-builder/category-hero-headers/ultrasonic-cleaners/industrial.html"
+      ]
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/393/images/872/lr-gun-cleaning-kit__91683.1741545892.386.513.png?c=1",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "files": [
+        "/home/rerotas/projects/BigCommerceStencil/sandbox-for-page-builder/category-hero-headers/ultrasonic-cleaners/kits/gun-cleaning-kits.html"
+      ]
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/418/images/1018/LiposomalEP10Kit-v2__60667.1752245488.1280.1280__44308.1752248034.386.513.jpg?c=1",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "files": [
+        "/home/rerotas/projects/BigCommerceStencil/sandbox-for-page-builder/category-hero-headers/ultrasonic-cleaners/kits/liposomal-vitamin-c.html",
+        "/home/rerotas/projects/BigCommerceStencil/sandbox-for-page-builder/category-hero-headers/ultrasonic-cleaners/kits.html"
+      ]
+    }
+  ]
+}

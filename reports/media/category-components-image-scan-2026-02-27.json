@@ -1,0 +1,497 @@
+{
+  "summary": {
+    "files_scanned": 45,
+    "urls_checked": 52,
+    "broken_count": 0,
+    "unresolved_count": 0
+  },
+  "broken": [],
+  "unresolved": [],
+  "results": [
+    {
+      "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/ultrasonic-cleaner-with-acid-resistant-plastic-tub.jpg",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "files": [
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/templates/components/category/accessories/acid-tubs.html"
+      ]
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/elma-baskets-v2.jpeg",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "files": [
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/templates/components/category/accessories/baskets-pins.html"
+      ]
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/beaker-holders.jpeg",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "files": [
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/templates/components/category/accessories/beakers-and-supports.html"
+      ]
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/beakers.jpg",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "files": [
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/templates/components/category/accessories/beakers.html"
+      ]
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/ElmaDry_120_front_isolated.jpg",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "files": [
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/templates/components/category/accessories/drying-units.html"
+      ]
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/easy-10-h-lid-on-left-angle-ko-bkgd.jpg",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "files": [
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/templates/components/category/accessories/lids.html"
+      ]
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/a-silicon-nap-mat-for-an-ultrasonic-cleaner.jpg",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "files": [
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/templates/components/category/accessories/mats.html"
+      ]
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/Accessory_Mutebox_ML_open.jpeg",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "files": [
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/templates/components/category/accessories/mute-boxes.html"
+      ]
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/img_radior_coils.jpg",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "files": [
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/templates/components/category/accessories/others.html"
+      ]
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/logo-tovatech-portrait-v2.png",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "files": [
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/templates/components/category/digital-scales.html",
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/templates/components/category/optical.html"
+      ]
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/analytical-balance-abs-120-4n.jpeg",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "files": [
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/templates/components/category/digital-scales.html"
+      ]
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/kern-pes-a.jpeg",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "files": [
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/templates/components/category/digital-scales.html"
+      ]
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/kern-platform-scale.jpg",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "files": [
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/templates/components/category/digital-scales.html"
+      ]
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/kern-hanging-scale-v2.jpg",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "files": [
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/templates/components/category/digital-scales.html"
+      ]
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/kern-logo.png",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "files": [
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/templates/components/category/digital-scales.html",
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/templates/components/category/optical.html"
+      ]
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/elmasonic-easyplus-group-front.jpg?t=1765903219",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "files": [
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/templates/components/category/elmasonic-e-plus.html"
+      ]
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/elmasonic-easy-300h-ultrasound.jpg?t=1771429408",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "files": [
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/templates/components/category/elmasonic-e-plus.html",
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/templates/components/category/ultrasonic-cleaners.html"
+      ]
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/1280x1280/products/179/1101/P30H_in_lab_setting_chatgpt__54443.1771437503.png?c=1",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "files": [
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/templates/components/category/elmasonic-pline.html",
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/templates/components/category/ultrasonic-cleaners.html"
+      ]
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/2-year-warranty.png",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "files": [
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/templates/components/category/elmasonic-pline.html",
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/templates/components/category/elmasonic-select.html",
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/templates/components/category/shiraclean.html"
+      ]
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/select-300-lab.png?t=1771439158",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "files": [
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/templates/components/category/elmasonic-select.html",
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/templates/components/category/ultrasonic-cleaners.html"
+      ]
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/elmasonic-s50r-sieve-cleaner.jpg?t=1767815013",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "files": [
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/templates/components/category/elmasonic-sieve-cleaning.html"
+      ]
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/407/images/984/Elmasonic_Easy_350R_front__44063.1733042659.386.513.jpg?c=1",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "files": [
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/templates/components/category/elmasonic-sieve-cleaning.html"
+      ]
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/header-elma-xtra-st-v3.jpg?t=1765903696",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "files": [
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/templates/components/category/elmasonic-xtra-st.html"
+      ]
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/237/images/766/Xtra-ST-2500H-Oblique-Lid__23982__49562.1730653295.386.513.jpg?c=1",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "files": [
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/templates/components/category/elmasonic-xtra-st.html",
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/templates/components/category/ultrasonic-cleaners.html"
+      ]
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/img-elma-xtra-tt-group-v1-1.jpeg?t=1765903697",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "files": [
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/templates/components/category/elmasonic-xtra-tt.html"
+      ]
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/343/images/477/elma-elmasonic-xtra-tt-ultrasonic-cleaning-unit-200-h-115-v__71835__18467.1732199794.386.513.jpg?c=1",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "files": [
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/templates/components/category/elmasonic-xtra-tt.html"
+      ]
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/web-banner-elmasonic-xtra-1600x500px-neutral.jpg?t=1765903695",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "files": [
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/templates/components/category/elmasonic-xtra.html"
+      ]
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/413/images/999/product-shots-xtra-300-oblique__88685.1745240001.386.513.jpg?c=1",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "files": [
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/templates/components/category/elmasonic-xtra.html",
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/templates/components/category/ultrasonic-cleaners.html"
+      ]
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/solxp-remote-panel-reference.jpg?t=1771947796",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "files": [
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/templates/components/category/flammable-solvents/sol-xp.html"
+      ]
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/flowmeter-allparts.jpg",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "files": [
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/templates/components/category/hplc-flow-meters.html"
+      ]
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/liquid_flowmeter_hero.jpg",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "files": [
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/templates/components/category/hplc-flow-meters.html"
+      ]
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/flowcal-flowmeter-printer-0523.jpg",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "files": [
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/templates/components/category/hplc-flow-meters.html"
+      ]
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/ultrasonic-industrial-tovapro.jpeg",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "files": [
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/templates/components/category/shiraclean.html",
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/templates/components/category/ultrasonic-cleaners.html"
+      ]
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/393/images/872/lr-gun-cleaning-kit__91683.1741545892.386.513.png?c=1",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "files": [
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/templates/components/category/ultrasonic-cleaners/gun-cleaning-kits.html",
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/templates/components/category/ultrasonic-cleaners/kits.html"
+      ]
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/401/images/926/LG3606_Ultrasonic_Gun_Cleaner_cropped-2__39209.1733029566.386.513.jpg?c=1",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "files": [
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/templates/components/category/ultrasonic-cleaners/gun-cleaning-kits.html",
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/templates/components/category/ultrasonic-cleaners/kits.html"
+      ]
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/397/images/885/sharpertek-gun-cleaner-single__22322.1733005613.386.513.jpg?c=1",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "files": [
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/templates/components/category/ultrasonic-cleaners/gun-cleaning-kits.html",
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/templates/components/category/ultrasonic-cleaners/kits.html"
+      ]
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/398/images/889/sharpertek-gun-cleaner-double__40387.1724265721.386.513.jpg?c=1",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "files": [
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/templates/components/category/ultrasonic-cleaners/gun-cleaning-kits.html",
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/templates/components/category/ultrasonic-cleaners/kits.html"
+      ]
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/417/images/1016/LiposomalEP30Kit-v2__67279.1752245125.1280.1280__48975.1754121895.386.513.jpg?c=1",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "files": [
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/templates/components/category/ultrasonic-cleaners/kits.html",
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/templates/components/category/ultrasonic-cleaners/liposomal-kits.html"
+      ]
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/418/images/1018/LiposomalEP10Kit-v2__60667.1752245488.1280.1280__44308.1752248034.386.513.jpg?c=1",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "files": [
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/templates/components/category/ultrasonic-cleaners/kits.html",
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/templates/components/category/ultrasonic-cleaners/liposomal-kits.html"
+      ]
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/419/images/1021/LiposomalP30SEKit-v2__91852__17068.1752246193.1280.1280__72799.1761817628.386.513.jpg?c=1",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "files": [
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/templates/components/category/ultrasonic-cleaners/kits.html",
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/templates/components/category/ultrasonic-cleaners/liposomal-kits.html"
+      ]
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/3d-printed-engine-prototype.jpg",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "files": [
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/templates/components/category/ultrasonic-cleaners.html"
+      ]
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/aerospace-parts-clean-bench-.jpg",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "files": [
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/templates/components/category/ultrasonic-cleaners.html"
+      ]
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/automotive-clean-carburetor.png",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "files": [
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/templates/components/category/ultrasonic-cleaners.html"
+      ]
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/pcb-cleanroom-02.jpg",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "files": [
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/templates/components/category/ultrasonic-cleaners.html"
+      ]
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/gun-parts-cleaning.png",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "files": [
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/templates/components/category/ultrasonic-cleaners.html"
+      ]
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/industrial-mro-temp.png",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "files": [
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/templates/components/category/ultrasonic-cleaners.html"
+      ]
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/sample-preparation-laboratory.jpg",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "files": [
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/templates/components/category/ultrasonic-cleaners.html"
+      ]
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/medical-equip-manufactoring.png",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "files": [
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/templates/components/category/ultrasonic-cleaners.html"
+      ]
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/header-pharmaceutical-production.jpg",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "files": [
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/templates/components/category/ultrasonic-cleaners.html"
+      ]
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/injection-molds-require-careful-cleaning.jpg",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "files": [
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/templates/components/category/ultrasonic-cleaners.html"
+      ]
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/create-an-image-of-a-metal-worker-using-a-ultrasonic-cleaning-machine-in-a-shop.jpg",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "files": [
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/templates/components/category/ultrasonic-cleaners.html"
+      ]
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/optics-hero.png",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "files": [
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/templates/components/category/ultrasonic-cleaners.html"
+      ]
+    }
+  ]
+}

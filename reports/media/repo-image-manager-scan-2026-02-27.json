@@ -1,0 +1,19 @@
+{
+  "checked": 90,
+  "broken": [
+    {
+      "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/photomicrograph-of-an-imploding-cavitation-bubble.jpg\\",
+      "status": 404,
+      "files": [
+        "sandbox-for-page-builder/LearningCenter/ultrasonic-cleaners-faq.html"
+      ]
+    },
+    {
+      "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/cavitation-erosion.png\\",
+      "status": 404,
+      "files": [
+        "sandbox-for-page-builder/LearningCenter/ultrasonic-cleaners-faq.html"
+      ]
+    }
+  ]
+}
