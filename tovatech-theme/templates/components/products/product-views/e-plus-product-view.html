@@ -266,6 +266,20 @@
             </div>
 
         </dl>
+        {{#if product.call_for_price}}
+            <p class="productView-price">
+                <span>{{product.call_for_price}}</span>
+            </p>
+        {{/if}}
+        <div class="productView-price">
+            {{#or customer (unless settings.hide_price_from_guests)}}
+                {{> components/products/price price=product.price schema_org=schema}}
+            {{else}}
+                {{> components/common/login-for-pricing}}
+            {{/or}}
+        </div>
+        {{{region name="product_below_price"}}}
+        {{product.detail_messages}}
         <div class="productView-options">
             {{#if product.release_date }}
                 <p>{{product.release_date}}</p>

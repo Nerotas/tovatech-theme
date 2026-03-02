@@ -111,6 +111,9 @@ export default class ProductDetails extends ProductDetailsBase {
       );
     } else {
       this.updateProductAttributes(productAttributesData);
+      // Apply initial attribute payload (price/stock/SKU) even when no option
+      // change request occurs, so sale pricing renders on first paint.
+      this.updateView(productAttributesData);
       bannerUtils.dispatchProductBannerEvent(productAttributesData);
       // Ensure title is updated/logged even when no options are present
       this.updatePageTitle();
