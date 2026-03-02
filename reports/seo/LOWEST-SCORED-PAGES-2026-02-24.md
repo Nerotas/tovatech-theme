@@ -63,5 +63,5 @@ Total pages ranked: 67
 - `/ultrasonic-cleaners/benchtop/crest-powersonic/` (score 82)
 - `/ultrasonic-cleaners/benchtop/l-r-quantrex/` (score 82)
 - `/ultrasonic-cleaners/benchtop/sharpertek/` (score 82)
-- `/ultrasonic-cleaners/ultrasonic-cleaning-solutions/` (score 85)
+- `/ultrasonic-cleaners/ultrasonic-cleaning-solutions/` (score 97)
 - `/optical/` (score 100)
