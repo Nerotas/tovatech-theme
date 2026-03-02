@@ -36,7 +36,6 @@ We offer the manufacturer’s warranty.  Warranty terms vary by manufacturer and
 
 Can I clean different parts in the same tank?
 Yes, as long as the parts share compatible materials and cleaning chemistry. Avoid mixing parts that could cause cross-contamination or require different solutions. Note that staining, discoloration, and corrosion can occur when dissimilar metals (e.g., aluminum and stainless steel, or copper and steel) are cleaned together in the same bath. This phenomenon, often called galvanic corrosion or "plating out," occurs because the ultrasonic bath acts as an electrolyte, creating a battery-like reaction between the metals. Learn about solution selection →
-
 Ultrasonic Cleaners
 How do ultrasonic cleaners work and what is cavitation?
 Transducers vibrate the tank to create high-frequency pressure waves. These form and collapse microscopic bubbles (cavitation) that scrub surfaces, including crevices, without abrasion.
@@ -86,7 +85,6 @@ Periodically verify with a wattmeter and a foil test: stable power draw and unif
 
 How often should I change the cleaning solution?
 Change when visibly dirty, oily, or when results are less than optimum. Skim oils, filter out particulates, and refresh to maintain performance. If cleaning dental or medical instruments, solution should be changed daily.
-
 Benchtop
 Which Elma line should I pick?
 Choose E Plus for routine work, Select for programmable recipes, P for dual-frequency control and variable power, and Xtra or xtra TT for heavy-duty cleaning or shift operation (cleaning 6-8 hours/day).
@@ -121,25 +119,27 @@ Industrial Ultrasonic Cleaner FAQs
 
 
 Which line should I start with?
-Use xtra TT for benchtop duty, xtra ST for portable floor tanks and dual frequency, xtra for power at 37 kHz, Shiraclean for filtered large tanks, and SOL XP for volatile solvents.
+For small batches where a benchtop model is sufficient, use Xtra or xtra TT benchtop. For large parts or large batches use xtra ST portable floor models with optional particle filtration.  Where both particle filtration and oil skimming are needed, use Shiraclean. For cleaning with volatile solvents, use SOL XP.
 
 
 How do I size the tank?
-Fit your largest part in a basket with clearance above the fill line. For batches, size for throughput and include drains and filtration when soils are oily.
+Your largest part should fit inside the basket and be completely submerged in the liquid. For batches, size for throughput. For Shiraclean models, large parts can rest on the bottom rack inside the tank, should not contact the inside walls, and should have a height less than the working depth of the tank.
 
 
 What duty cycle can these run?
-xtra TT handles up to 8 hours/day; xtra ST and Shiraclean are built for daily industrial duty; consult us for continuous or multi-shift use.
+Xtra benchtop handles up to 6 hours of continuous operation; xtra TT and xtra ST handle up to 8 hours/day or single shift operation; Shiraclean is built for daily industrial duty.
 
 
 Can I run flammable solvents?
-Use SOL XP, which is nitrogen inerted and ETL listed. Standard aqueous units must not be used with low flash point solvents.
+Use SOL XP, which is explosion proof and NRTL certified. Standard aqueous units must not be used with solvents that have flash points.
 
 
 Do I need filtration?
-If oils or particulates build up, add filtration or choose Shiraclean with weir and spray bar to extend bath life and maintain performance.
+For removal of particulates, add filtration to an xtra ST tank or choose Shiraclean to extend bath life and maintain performance.
 
 
+What is a weir and do I need one?
+A weir is a skimming ledge leading to an additional tank or section.  A spray bar is used to push liquid on the surface of the main ultrasonic tank over the ledge.  This removes oil floating on the surface of the cleaning solution.  Floating oil that comes off oily parts can recoat the parts when they are removed from the tank.  A weir and spray bar keep the liquid surface free of oil and are helpful when cleaning oily parts.
 What about warranty and support?
 Elma industrial tanks carry up to a 3-year tank warranty (xtra TT, Xtra, and xtra ST); SOL XP transducers carry 10 years. Our team supports sizing, installation, and service.
 Ultrasonic Cleaner Products
@@ -207,7 +207,7 @@ Key features
 * Basket and other accessories sold separately
 E Plus - Unheated
 This 37 kHz Elmasonic E Plus ultrasonic cleaner (unheated version) delivers powerful, uniform ultrasonic cleaning for applications that do not require tank heating. It is ideal for temperature-sensitive parts and for cleaning or mixing in solvent-containing beakers.
-Designed for industrial and laboratory use, the Elmasonic E Plus thoroughly cleans metal, glass, and plastic components with digitally controlled ultrasonic performance. Sweep frequency with automatic power tracking maintains consistent cavitation across the tank, even with varying loads, ensuring reproducible cleaning results.
+Designed for industrial and laboratory use, the Elmasonic E Plus thoroughly cleans metal, glass, and plastic components. Sweep frequency with automatic power tracking maintains consistent cavitation across the tank, even with varying loads, ensuring reproducible cleaning results.
 Two optimized operating modes let you tailor the cleaning action to your process:
 * Dynamic mode delivers high-power ultrasonic bursts for fast removal of stubborn contaminants, degassing of fresh solutions, and effective mixing, dissolving, and dispersing of samples.
 * Eco mode provides reduced-power, low-noise Sweep frequency operation for gentle cleaning of delicate parts.
@@ -229,7 +229,7 @@ For P30SE:
 No drain ensures uniform ultrasonic power distribution
 
 
-* 80hz second to 37hz in order
+* 80kHz second to 37kHz in order
 * Power over volume
 *
 
@@ -278,7 +278,7 @@ FAQs: Ultrasonic Cleaning Solutions
 
 
 What ultrasonic cleaning solution should I use?
-Choose by material and contaminant. Match chemistry to what is on the part (oil, carbon, oxide, flux, biological residue) and verify compatibility with the substrate.
+Choose by material of composition and contaminant. Match chemistry to what is on the part (oil, carbon, oxide, flux, biological residue) and verify compatibility with the substrate.
 
 
 Can I use plain water in an ultrasonic cleaner?
@@ -320,7 +320,7 @@ FAQs: Flammable Solvents and Ultrasonics
 
 
 Can I run flammable solvent in a standard ultrasonic cleaner?
-No. Open tanks and non-rated controls can ignite solvent vapors. Use explosion-proof systems with sealed vessels and proper ventilation.
+No. Open tanks with non-rated controls can ignite solvent vapors. Use explosion-proof systems with proper ventilation.
 
 
 When do I need an explosion-proof unit?
