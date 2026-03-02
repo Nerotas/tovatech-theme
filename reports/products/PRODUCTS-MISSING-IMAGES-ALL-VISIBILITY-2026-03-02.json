@@ -1,0 +1,259 @@
+{
+  "generated_at": "2026-03-02T16:19:12.886Z",
+  "total_products": 355,
+  "missing_images_count": 25,
+  "visible_missing_images_count": 0,
+  "hidden_missing_images_count": 25,
+  "rows": [
+    {
+      "id": 387,
+      "sku": "100 90300",
+      "name": "Stainless Steel Basket for 500  Elmasonic Models",
+      "is_visible": false,
+      "availability": "available",
+      "inventory_level": 0,
+      "categories_count": 3,
+      "custom_url": "/stainless-steel-basket-for-500-elmasonic-models/"
+    },
+    {
+      "id": 451,
+      "sku": "104 5648",
+      "name": "Drain sieve",
+      "is_visible": false,
+      "availability": "disabled",
+      "inventory_level": 0,
+      "categories_count": 1,
+      "custom_url": "/drain-sieve/"
+    },
+    {
+      "id": 453,
+      "sku": "110 0292",
+      "name": "Hinged lid for Select 900",
+      "is_visible": false,
+      "availability": "disabled",
+      "inventory_level": 0,
+      "categories_count": 1,
+      "custom_url": "/hinged-lid-for-select-900/"
+    },
+    {
+      "id": 454,
+      "sku": "110 0349",
+      "name": "Hinged lid for Select 500",
+      "is_visible": false,
+      "availability": "disabled",
+      "inventory_level": 0,
+      "categories_count": 1,
+      "custom_url": "/hinged-lid-for-select-500/"
+    },
+    {
+      "id": 455,
+      "sku": "111 1906",
+      "name": "Insert cover to hold 4 beakers, Elmasonic 80 (not in salesforce)",
+      "is_visible": false,
+      "availability": "disabled",
+      "inventory_level": 0,
+      "categories_count": 1,
+      "custom_url": "/insert-cover-to-hold-4-beakers-elmasonic-80/"
+    },
+    {
+      "id": 456,
+      "sku": "111 1909",
+      "name": "Insert cover to hold 4 beakers in Elmasonic 100/120 (no safety stock)",
+      "is_visible": false,
+      "availability": "disabled",
+      "inventory_level": 0,
+      "categories_count": 1,
+      "custom_url": "/insert-cover-to-hold-4-beakers-in-elmasonic-100-120/"
+    },
+    {
+      "id": 457,
+      "sku": "111 1921",
+      "name": "Insert cover to hold 4 beakers in Elmasonic 180 (no safety stock)",
+      "is_visible": false,
+      "availability": "disabled",
+      "inventory_level": 0,
+      "categories_count": 1,
+      "custom_url": "/insert-cover-to-hold-4-beakers-in-elmasonic-180/"
+    },
+    {
+      "id": 458,
+      "sku": "111 1973",
+      "name": "Test tube holder, 16 mm tubes, for Elmasonic 30,40,60,80",
+      "is_visible": false,
+      "availability": "disabled",
+      "inventory_level": 0,
+      "categories_count": 1,
+      "custom_url": "/test-tube-holder-16-mm-tubes-for-elmasonic-30-40-60-80/"
+    },
+    {
+      "id": 459,
+      "sku": "111 2084",
+      "name": "Test tube holder, 16 & 25 mm tubes, for Elmasonic 100,120",
+      "is_visible": false,
+      "availability": "disabled",
+      "inventory_level": 0,
+      "categories_count": 1,
+      "custom_url": "/test-tube-holder-16-25-mm-tubes-for-elmasonic-100-120/"
+    },
+    {
+      "id": 460,
+      "sku": "111 2123",
+      "name": "Test tube holder, 16 & 25 mm tubes, for Elmasonic 150,180,300",
+      "is_visible": false,
+      "availability": "disabled",
+      "inventory_level": 0,
+      "categories_count": 1,
+      "custom_url": "/test-tube-holder-16-25-mm-tubes-for-elmasonic-150-180-300/"
+    },
+    {
+      "id": 461,
+      "sku": "111 3839",
+      "name": "Elma Sink Size S (not in salesforce)",
+      "is_visible": false,
+      "availability": "disabled",
+      "inventory_level": 0,
+      "categories_count": 1,
+      "custom_url": "/elma-sink-size-s/"
+    },
+    {
+      "id": 462,
+      "sku": "111 3840",
+      "name": "Elma Sink Size M (not in salesforce)",
+      "is_visible": false,
+      "availability": "disabled",
+      "inventory_level": 0,
+      "categories_count": 1,
+      "custom_url": "/elma-sink-size-m/"
+    },
+    {
+      "id": 463,
+      "sku": "111 3841",
+      "name": "Elma Sink Size L (not in salesforce)",
+      "is_visible": false,
+      "availability": "disabled",
+      "inventory_level": 0,
+      "categories_count": 1,
+      "custom_url": "/elma-sink-size-l/"
+    },
+    {
+      "id": 464,
+      "sku": "111 3843",
+      "name": "Elma Sink Size XL (not safety stock)",
+      "is_visible": false,
+      "availability": "disabled",
+      "inventory_level": 0,
+      "categories_count": 1,
+      "custom_url": "/elma-sink-size-xl/"
+    },
+    {
+      "id": 465,
+      "sku": "111 7632",
+      "name": "Beaker, 600 mL, fits 207 052 0000",
+      "is_visible": false,
+      "availability": "disabled",
+      "inventory_level": 0,
+      "categories_count": 1,
+      "custom_url": "/beaker-600-ml-fits-207-052-0000/"
+    },
+    {
+      "id": 466,
+      "sku": "111 7991",
+      "name": "Silicone mat insert, size 300-900 (not in salesforce)",
+      "is_visible": false,
+      "availability": "disabled",
+      "inventory_level": 0,
+      "categories_count": 1,
+      "custom_url": "/silicone-mat-insert-size-300-900/"
+    },
+    {
+      "id": 479,
+      "sku": "112 5220",
+      "name": "Dividing wall set Size S low",
+      "is_visible": false,
+      "availability": "disabled",
+      "inventory_level": 0,
+      "categories_count": 1,
+      "custom_url": "/dividing-wall-set-size-s-low/"
+    },
+    {
+      "id": 481,
+      "sku": "112 5222",
+      "name": "Dividing wall set Size L low (not in salesforce)",
+      "is_visible": false,
+      "availability": "disabled",
+      "inventory_level": 0,
+      "categories_count": 1,
+      "custom_url": "/dividing-wall-set-size-l-low/"
+    },
+    {
+      "id": 483,
+      "sku": "112 5224",
+      "name": "Dividing wall set Size L high",
+      "is_visible": false,
+      "availability": "disabled",
+      "inventory_level": 0,
+      "categories_count": 1,
+      "custom_url": "/dividing-wall-set-size-l-high/"
+    },
+    {
+      "id": 485,
+      "sku": "112 5227",
+      "name": "Level Set Modular Basket system Size L",
+      "is_visible": false,
+      "availability": "disabled",
+      "inventory_level": 0,
+      "categories_count": 1,
+      "custom_url": "/level-set-modular-basket-system-size-l/"
+    },
+    {
+      "id": 486,
+      "sku": "112 5228",
+      "name": "Level Set Modular Basket system Size XL (not in salesforce)",
+      "is_visible": false,
+      "availability": "disabled",
+      "inventory_level": 0,
+      "categories_count": 1,
+      "custom_url": "/level-set-modular-basket-system-size-xl/"
+    },
+    {
+      "id": 487,
+      "sku": "207 038 0000",
+      "name": "Immersion basket, hostalen,round",
+      "is_visible": false,
+      "availability": "disabled",
+      "inventory_level": 0,
+      "categories_count": 1,
+      "custom_url": "/immersion-basket-hostalen-round/"
+    },
+    {
+      "id": 488,
+      "sku": "207 039 0000",
+      "name": "Hostal tub for Elmasonic 15/20 (No safety stock)",
+      "is_visible": false,
+      "availability": "disabled",
+      "inventory_level": 0,
+      "categories_count": 2,
+      "custom_url": "/hostal-tub-for-elmasonic-15-20/"
+    },
+    {
+      "id": 489,
+      "sku": "207 060 0000",
+      "name": "Hostal tub for Elmasonic 40 (Not in salesforce)",
+      "is_visible": false,
+      "availability": "disabled",
+      "inventory_level": 0,
+      "categories_count": 2,
+      "custom_url": "/hostal-tub-for-elmasonic-40/"
+    },
+    {
+      "id": 490,
+      "sku": "207 078 0000",
+      "name": "Acid resistant tub with lid, for 500  (No safety stock)",
+      "is_visible": false,
+      "availability": "disabled",
+      "inventory_level": 0,
+      "categories_count": 2,
+      "custom_url": "/acid-resistant-tub-with-lid-for-500/"
+    }
+  ]
+}
