@@ -33,16 +33,14 @@ const CATEGORY_HEADER_WIDGET_OVERRIDES = {
   "beaker-kits": { widgetUuid: "594215a4-3cbb-4d98-ad74-48c347cd69c4" },
   "cleaning-with-flammable-solvents": { widgetUuid: "f4cc876a-f66f-4ac0-935c-31eea016551b" },
   "elmasolvex": { widgetUuid: "a05b89fa-409d-4d61-b8c4-314db2ceb118" },
-  // Line pages are now pinned to the visible Page Builder widgets so sync updates
-  // the same blocks currently rendered on the storefront.
+  // Line pages are pinned to the active Tovatech channel widgets.
   "elmasonic-e-plus": { widgetUuid: "5848de02-4ebc-4f02-8f9e-5ae3a5741989" },
-  "elmasonic-p": { widgetUuid: "70cc187a-5237-4f21-9940-62ef468e54fd" },
-  "elmasonic-select": { widgetUuid: "42662448-383b-4994-a791-7d6ded4febd4" },
-  "elmasonic-sieve-cleaners": { widgetUuid: "f9348dc3-111a-4c71-9862-9ad3f5caa4d7" },
-  "elmasonic-xtra": { widgetUuid: "60bb23a4-54c8-4405-9949-7287b74eaa75" },
-  // Keep URL mapping until a dedicated Page Builder test widget exists for this line.
-  "elmasonic-xtra-tt": { categoryUrl: "/ultrasonic-cleaners/benchtop/elmasonic-xtra-tt/" },
-  "elmasonic-xtra-st": { widgetUuid: "f0a51053-a0b5-4d10-b5f8-7df6f40972fa" },
+  "elmasonic-p": { widgetUuid: "7fa60fa2-703e-4204-ad6d-c7c0ef01ce4b" },
+  "elmasonic-select": { widgetUuid: "d6db2f73-b63d-4321-be64-eacb14b23520" },
+  "elmasonic-sieve-cleaners": { widgetUuid: "9ce8879f-3e16-4a85-9aa9-95697a2644f8" },
+  "elmasonic-xtra": { widgetUuid: "5ee01741-2259-4400-bebf-291dfeb7ac2b" },
+  "elmasonic-xtra-tt": { widgetUuid: "63dd1bd0-34d4-45f2-be48-1fa1f5303cfc" },
+  "elmasonic-xtra-st": { widgetUuid: "774651e5-cd52-45a9-ace0-52e5fc881a1b" },
   // The active channel renders this page via a custom category template.
   "ultrasonic-cleaners": {
     widgetUuid: "c8132cf2-656a-423b-977f-c5b652ce0d17",
