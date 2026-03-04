@@ -88,6 +88,10 @@ P1: Add OG/Twitter meta in base layout.
 
 SEO-STATUS-SUMMARY
 
+P1: Replace Elmasonic Xtra category hero image with a more accurate line visual.
+
+Note: current image should be reviewed and replaced with an Elmasonic Xtra ST visual (preferred) or a multi-unit Xtra family shot so the category header reflects the actual line being sold.
+
 P1–P2 (pre-migration/launch): If consolidating iUltrasonic, finalize full redirect map, QA redirects in staging, prepare Change of Address, and set up the monitoring dashboard and rollback thresholds.
 
 Consolidating iultrasonic.com i…

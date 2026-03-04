@@ -1,4 +1,72 @@
-{{!--
-  Placeholder partial to prevent missing-template errors.
-  The generated line Offer/Product schema map will be wired here.
---}}
+{{#if category.products}}
+<script type="application/ld+json" nonce="{{nonce}}">
+{
+  "@context": "https://schema.org",
+  "@type": "ProductGroup",
+  "@id": "{{settings.secure_base_url}}{{category.url}}#line-product-group",
+  "name": {{{JSONstringify category.name}}},
+  "url": "{{settings.secure_base_url}}{{category.url}}",
+  "category": "Ultrasonic Cleaners",
+  "offers": {
+    "@type": "AggregateOffer",
+    "url": "{{settings.secure_base_url}}{{category.url}}",
+    "offerCount": "{{category.products.length}}",
+    "priceCurrency": "{{currency_selector.active_currency_code}}",
+    "seller": {
+      "@type": "Organization",
+      "name": "Tovatech"
+    }
+  },
+  "hasVariant": [
+    {{#each category.products}}
+      {{#if sku}}
+        {{assignVar "lineSchemaProductKey" (encodeURI sku)}}
+      {{else}}
+        {{assignVar "lineSchemaProductKey" id}}
+      {{/if}}
+      {{assignVar "lineSchemaProductId" (concat (concat ../settings.secure_base_url url) (concat "#product-" (getVar "lineSchemaProductKey")))}}
+      {{assignVar "lineSchemaOfferId" (concat (concat ../settings.secure_base_url url) (concat "#offer-" (getVar "lineSchemaProductKey")))}}
+      {
+        "@type": "Product",
+        "@id": "{{getVar "lineSchemaProductId"}}",
+        "name": {{{JSONstringify name}}},
+        {{#if sku}}"sku": "{{sku}}",{{/if}}
+        "url": "{{../settings.secure_base_url}}{{url}}",
+        {{#if brand.name}}
+        "brand": {
+          "@type": "Brand",
+          "name": {{{JSONstringify brand.name}}}
+        },
+        {{/if}}
+        {{#if image}}
+        "image": "{{getImage image "zoom_size" (cdn ../theme_settings.default_image_product)}}",
+        {{/if}}
+        "offers": {
+          "@id": "{{getVar "lineSchemaOfferId"}}",
+          {{#if price.price_range}}
+          "@type": "AggregateOffer",
+          "lowPrice": "{{#if price.price_range.min.with_tax}}{{price.price_range.min.with_tax.value}}{{else}}{{price.price_range.min.without_tax.value}}{{/if}}",
+          "highPrice": "{{#if price.price_range.max.with_tax}}{{price.price_range.max.with_tax.value}}{{else}}{{price.price_range.max.without_tax.value}}{{/if}}",
+          {{else}}
+          "@type": "Offer",
+          "price": "{{#if price.with_tax}}{{price.with_tax.value}}{{else}}{{price.without_tax.value}}{{/if}}",
+          {{/if}}
+          "priceCurrency": "{{../currency_selector.active_currency_code}}",
+          "itemCondition": "https://schema.org/{{#if condition}}{{condition}}{{else}}New{{/if}}Condition",
+          "availability": "https://schema.org/{{#if pre_order}}PreOrder{{else if out_of_stock}}OutOfStock{{else if can_purchase '===' false}}OutOfStock{{else}}InStock{{/if}}",
+          "url": "{{../settings.secure_base_url}}{{url}}",
+          "itemOffered": {
+            "@id": "{{getVar "lineSchemaProductId"}}"
+          },
+          "seller": {
+            "@type": "Organization",
+            "name": "Tovatech"
+          },
+          "priceValidUntil": "{{moment (moment add='31536000000') "YYYY-MM-DD" }}"
+        }
+      }{{#unless @last}},{{/unless}}
+    {{/each}}
+  ]
+}
+</script>
+{{/if}}
