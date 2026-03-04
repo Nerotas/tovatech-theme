@@ -7,17 +7,11 @@ function normalizeText(value) {
 }
 
 function sendQuoteEvent(payload) {
-  if (typeof window.gtag === "function") {
-    window.gtag("event", QUOTE_CLICK_EVENT, payload);
-    return;
-  }
-
-  if (Array.isArray(window.dataLayer)) {
-    window.dataLayer.push({
-      event: QUOTE_CLICK_EVENT,
-      ...payload,
-    });
-  }
+  window.dataLayer = window.dataLayer || [];
+  window.dataLayer.push({
+    event: QUOTE_CLICK_EVENT,
+    ...payload,
+  });
 }
 
 function onQuoteCtaClick(event) {

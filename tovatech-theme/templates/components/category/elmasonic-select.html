@@ -143,6 +143,18 @@
     background: linear-gradient(145deg, #dce9fb 0%, #edf4ff 42%, #ffffff 100%);
     box-shadow: 0 12px 26px rgba(2, 51, 115, 0.12);
   }
+  .select-faq .faq-inline-cta {
+    display: inline-block;
+    margin-top: 0.35rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #0f376f;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+  .select-faq .faq-inline-cta:hover {
+    color: #023373;
+  }
   @media (max-width: 880px) {
     .select-hero-features h3 {
       font-size: 1.2rem;
@@ -281,8 +293,10 @@
         <tr><td><a href="/elmasonic-select-900-ultrasonic-cleaner/">Select 900</a></td><td>23.5</td><td>23.6 x 19.7 x 11.2</td></tr>
       </tbody>
     </table>
-  </div>
 </div>
+</div>
+
+{{> components/category/line-offers-map line_family="elmasonic-select"}}
 
   <h3 id="downloads">Downloads & Resources</h3>
 <div class="select-section">
@@ -301,3 +315,77 @@
     </div>
   </div>
 </div>
+
+  <h3 id="faq">Frequently Asked Questions</h3>
+<div class="select-section select-faq">
+  <details>
+    <summary>What operations is Elmasonic Select built for?</summary>
+    <p>Elmasonic Select is built for teams that need programmable cycles and repeatable recipes across operators, shifts, and validation-driven workflows.</p>
+  </details>
+  <details>
+    <summary>What does Dynamic mode do in Select systems?</summary>
+    <p>Dynamic combines Sweep and Pulse behavior to improve contaminant removal consistency on mixed soil loads.</p>
+  </details>
+  <details>
+    <summary>Can I save cleaning programs on Elmasonic Select?</summary>
+    <p>Yes. Select models support stored programs so your validated process settings can be recalled quickly.</p>
+  </details>
+  <details>
+    <summary>Do I still need the right chemistry with Select?</summary>
+    <p>Yes. Mode control improves repeatability, but chemistry must still match soil type and substrate compatibility.</p>
+  </details>
+  <details>
+    <summary>How do I select the right Select model size?</summary>
+    <p>Measure the largest part you need to clean (L x W x H), then compare it to each model's usable basket and tank dimensions. If you are cleaning multiple parts per cycle, choose the next size up to maintain spacing and consistent cavitation.</p>
+    <p><a class="faq-inline-cta" href="/ultrasonic-cleaners/accessories/stainless-steel-baskets/">Need a basket? Shop stainless steel baskets &rarr;</a></p>
+  </details>
+</div>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "{{settings.secure_base_url}}{{category.url}}#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What operations is Elmasonic Select built for?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Elmasonic Select is built for teams that need programmable cycles and repeatable recipes across operators, shifts, and validation-driven workflows."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What does Dynamic mode do in Select systems?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Dynamic combines Sweep and Pulse behavior to improve contaminant removal consistency on mixed soil loads."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I save cleaning programs on Elmasonic Select?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Select models support stored programs so your validated process settings can be recalled quickly."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I still need the right chemistry with Select?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Mode control improves repeatability, but chemistry must still match soil type and substrate compatibility. See our ultrasonic cleaning solutions page for chemistry options by soil type."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I select the right Select model size?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Measure the largest part you need to clean (L x W x H), then compare it to each model's usable basket and tank dimensions. If you are cleaning multiple parts per cycle, choose the next size up to maintain spacing and consistent cavitation."
+      }
+    }
+  ]
+}
+</script>

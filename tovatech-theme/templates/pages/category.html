@@ -423,6 +423,108 @@ category:
     /* Accordion affordance */
     #accordion h3 svg.accordion-chevron {transition: transform 0.2s ease;}
     #accordion h3.is-open svg.accordion-chevron {transform: rotate(90deg);}
+
+    /* Line-page FAQ affordance (match landing-page clarity) */
+    .eplus-faq details,
+    .pline-faq details,
+    .select-faq details,
+    .xtra-faq details,
+    .easyr-faq details {
+        padding: 12px 0;
+        border-bottom: 1px solid #d7d9e0;
+    }
+
+    .eplus-faq details:last-of-type,
+    .pline-faq details:last-of-type,
+    .select-faq details:last-of-type,
+    .xtra-faq details:last-of-type,
+    .easyr-faq details:last-of-type {
+        border-bottom: none;
+    }
+
+    .eplus-faq summary,
+    .pline-faq summary,
+    .select-faq summary,
+    .xtra-faq summary,
+    .easyr-faq summary {
+        cursor: pointer;
+        font-weight: 600;
+        color: #0f376f;
+        list-style: none;
+        position: relative;
+        padding-right: 1.4rem;
+    }
+
+    .eplus-faq summary::-webkit-details-marker,
+    .pline-faq summary::-webkit-details-marker,
+    .select-faq summary::-webkit-details-marker,
+    .xtra-faq summary::-webkit-details-marker,
+    .easyr-faq summary::-webkit-details-marker {
+        display: none;
+    }
+
+    .eplus-faq summary::after,
+    .pline-faq summary::after,
+    .select-faq summary::after,
+    .xtra-faq summary::after,
+    .easyr-faq summary::after {
+        content: "\25B8";
+        position: absolute;
+        right: 0;
+        top: 0;
+        font-size: 0.95rem;
+        color: #335a8c;
+        transition: transform 0.2s ease;
+    }
+
+    .eplus-faq details[open] summary::after,
+    .pline-faq details[open] summary::after,
+    .select-faq details[open] summary::after,
+    .xtra-faq details[open] summary::after,
+    .easyr-faq details[open] summary::after {
+        transform: rotate(90deg);
+    }
+
+    .eplus-faq summary:focus-visible,
+    .pline-faq summary:focus-visible,
+    .select-faq summary:focus-visible,
+    .xtra-faq summary:focus-visible,
+    .easyr-faq summary:focus-visible {
+        outline: 3px solid #ffb300;
+        outline-offset: 2px;
+        border-radius: 4px;
+    }
+
+    .eplus-faq p,
+    .pline-faq p,
+    .select-faq p,
+    .xtra-faq p,
+    .easyr-faq p {
+        margin-top: 8px;
+        color: #475569;
+    }
+
+    .faq-inline-cta {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.25rem;
+        margin-top: 4px;
+        font-size: 0.9rem;
+        font-weight: 600;
+        color: #023373;
+        text-decoration: underline;
+        text-underline-offset: 2px;
+    }
+
+    .faq-inline-cta:hover {
+        color: #0d5f4a;
+    }
+
+    .faq-inline-cta:focus-visible {
+        outline: 3px solid #ffb300;
+        outline-offset: 2px;
+        border-radius: 4px;
+    }
 </style>
 
 <script>
@@ -732,7 +834,7 @@ category:
                           {{#contains category.name 'Optical'}}
               {{> components/category/optical}}
           {{/contains}}
-                                {{#contains category.name 'SOL XP'}}
+                {{#contains category.name 'SOL XP'}}
                 {{> components/category/flammable-solvents/sol-xp}}
             {{/contains}}
                 {{#if category.products}}
@@ -745,7 +847,7 @@ category:
             {{#contains category.name 'Benchtop'}}
               {{> components/category/ultrasonic-cleaners/benchtop}}
           {{/contains}}
-                              {{#contains category.name 'Industrial'}}
+            {{#contains category.name 'Industrial'}}
               {{> components/category/ultrasonic-cleaners/industrial}}
           {{/contains}}
           {{#contains category.name 'Elmasonic P'}}
@@ -837,7 +939,9 @@ category:
             {{#contains category.name 'Elmasonic Sieve Cleaners'}}
                 {{> components/category/elmasonic-sieve-cleaning}}
             {{/contains}}
-
+            {{#contains category.name 'Elmasonic Easy R'}}
+                {{> components/category/elmasonic-sieve-cleaning}}
+            {{/contains}}
             {{#contains category.name 'Mute Boxes'}}
                 {{> components/category/accessories/mute-boxes}}
             {{/contains}}

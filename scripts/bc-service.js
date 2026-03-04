@@ -3,6 +3,8 @@ const path = require("path");
 const https = require("https");
 
 let cachedConfig = null;
+const TOVATECH_STORE_HASH = "ladgb845w3";
+const TOVATECH_CHANNEL_ID = 1785306;
 
 function loadEnvFile(filePath) {
   if (!fs.existsSync(filePath)) return;
@@ -52,6 +54,24 @@ function loadConfig() {
     if (!cfg[key]) {
       throw new Error(`Missing ${key} - check .env file or environment variables`);
     }
+  }
+
+  // Safety guard: this repository is restricted to Tovatech.
+  if (String(cfg.storeHash).trim() !== TOVATECH_STORE_HASH) {
+    throw new Error(
+      `Safety check failed: BC_STORE_HASH=${cfg.storeHash}. This repo is restricted to Tovatech store ${TOVATECH_STORE_HASH}.`
+    );
+  }
+
+  // Enforce Tovatech channel for all API activity in this repo.
+  if (!Number.isFinite(cfg.channelId)) {
+    cfg.channelId = TOVATECH_CHANNEL_ID;
+    process.env.BC_CHANNEL_ID = String(TOVATECH_CHANNEL_ID);
+  }
+  if (Number(cfg.channelId) !== TOVATECH_CHANNEL_ID) {
+    throw new Error(
+      `Safety check failed: BC_CHANNEL_ID=${cfg.channelId}. This repo is restricted to Tovatech channel ${TOVATECH_CHANNEL_ID}.`
+    );
   }
 
   cachedConfig = cfg;
@@ -197,7 +217,29 @@ async function getCategoryTreeCategories(treeId, limit = 250) {
 }
 
 // Fetch all categories with pagination
-async function getAllCategories(limit = 250) {
+async function getAllCategories(limit = 250, options = {}) {
+  const cfg = loadConfig();
+  const channelId = Number.isFinite(options.channelId) ? Number(options.channelId) : Number(cfg.channelId);
+  const batchSize = Number.isFinite(options.batchSize) ? Number(options.batchSize) : 20;
+  const scoped =
+    typeof options.channelScoped === "boolean" ? options.channelScoped : true;
+
+  // Default behavior is channel-scoped so callers only receive Tovatech categories.
+  if (scoped && Number.isFinite(channelId)) {
+    const treeId = await getCategoryTreeIdForChannel(channelId);
+    const treeCategories = await getCategoryTreeCategories(treeId, limit);
+    const categoryIds = collectCategoryIdsFromTreeNodes(treeCategories).sort((a, b) => a - b);
+    const categories = [];
+
+    for (let i = 0; i < categoryIds.length; i += batchSize) {
+      const batch = categoryIds.slice(i, i + batchSize);
+      const chunk = await Promise.all(batch.map((id) => getCategoryById(id)));
+      categories.push(...chunk.filter(Boolean));
+    }
+    return categories;
+  }
+
+  // Legacy fallback (unscoped) if a caller explicitly asks for it.
   let page = 1;
   const items = [];
   while (true) {

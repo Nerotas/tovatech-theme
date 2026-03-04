@@ -33,6 +33,16 @@ const CATEGORY_HEADER_WIDGET_OVERRIDES = {
   "beaker-kits": { widgetUuid: "594215a4-3cbb-4d98-ad74-48c347cd69c4" },
   "cleaning-with-flammable-solvents": { widgetUuid: "f4cc876a-f66f-4ac0-935c-31eea016551b" },
   "elmasolvex": { widgetUuid: "a05b89fa-409d-4d61-b8c4-314db2ceb118" },
+  // Line pages are now pinned to the visible Page Builder widgets so sync updates
+  // the same blocks currently rendered on the storefront.
+  "elmasonic-e-plus": { widgetUuid: "5848de02-4ebc-4f02-8f9e-5ae3a5741989" },
+  "elmasonic-p": { widgetUuid: "70cc187a-5237-4f21-9940-62ef468e54fd" },
+  "elmasonic-select": { widgetUuid: "42662448-383b-4994-a791-7d6ded4febd4" },
+  "elmasonic-sieve-cleaners": { widgetUuid: "f9348dc3-111a-4c71-9862-9ad3f5caa4d7" },
+  "elmasonic-xtra": { widgetUuid: "60bb23a4-54c8-4405-9949-7287b74eaa75" },
+  // Keep URL mapping until a dedicated Page Builder test widget exists for this line.
+  "elmasonic-xtra-tt": { categoryUrl: "/ultrasonic-cleaners/benchtop/elmasonic-xtra-tt/" },
+  "elmasonic-xtra-st": { widgetUuid: "f0a51053-a0b5-4d10-b5f8-7df6f40972fa" },
   // The active channel renders this page via a custom category template.
   "ultrasonic-cleaners": {
     widgetUuid: "c8132cf2-656a-423b-977f-c5b652ce0d17",
@@ -53,6 +63,7 @@ const CATEGORY_HEADER_WIDGET_OVERRIDES = {
 const defaults = {
   headersDir: path.resolve(repoRoot, "sandbox-for-page-builder/category-hero-headers"),
   templateFile: "pages/category",
+  region: null,
   dryRun: true,
   mode: "pull",
   categoryUrl: null,
@@ -62,6 +73,7 @@ const defaults = {
   matchFile: null,
   writeAll: false,
   force: false,
+  createMissing: false,
   batchMode: null,
 };
 
@@ -75,6 +87,9 @@ function parseArgs() {
       i += 1;
     } else if (arg === "--template-file") {
       opts.templateFile = args[i + 1];
+      i += 1;
+    } else if (arg === "--region") {
+      opts.region = args[i + 1];
       i += 1;
     } else if (arg === "--category-url") {
       opts.categoryUrl = args[i + 1];
@@ -103,9 +118,15 @@ function parseArgs() {
       opts.writeAll = true;
     } else if (arg === "--force") {
       opts.force = true;
+    } else if (arg === "--create-missing") {
+      opts.createMissing = true;
+    } else if (arg === "--no-create-missing") {
+      opts.createMissing = false;
     } else if (arg === "--headers") {
       opts.batchMode = "headers";
       opts.mode = "push";
+      opts.createMissing = true;
+      opts.region = "category_below_header";
     } else if (arg === "--home") {
       opts.batchMode = "home";
       opts.mode = "push";
@@ -180,6 +201,112 @@ function isHtmlWidget(widget) {
   if (typeof cfg.content === "string") return true;
   if (typeof cfg.body === "string") return true;
   return false;
+}
+
+function withUpdatedHtmlConfig(widget, localHtml) {
+  const updatedConfig = { ...getWidgetConfig(widget) };
+  if (typeof updatedConfig.html === "string") {
+    updatedConfig.html = localHtml;
+  } else if (typeof updatedConfig.htmlCode === "string") {
+    updatedConfig.htmlCode = localHtml;
+  } else if (typeof updatedConfig.content === "string") {
+    updatedConfig.content = localHtml;
+  } else if (typeof updatedConfig.body === "string") {
+    updatedConfig.body = localHtml;
+  } else {
+    updatedConfig.htmlCode = localHtml;
+  }
+  return updatedConfig;
+}
+
+function clearPlacementCacheForTemplate(cache, templateFile, entityId) {
+  if (!cache) return;
+  cache.delete(`${templateFile}|${entityId || ""}`);
+  cache.delete(`${templateFile}|`);
+}
+
+async function createMissingHeaderWidgetPlacement({
+  opts,
+  categoryId,
+  categoryUrl,
+  outputPath,
+  widgets,
+  log,
+}) {
+  const localHtml = fs.readFileSync(outputPath, "utf8");
+  const source = widgets.find(
+    (entry) =>
+      entry &&
+      entry.widget &&
+      entry.widget.widget_template &&
+      entry.widget.widget_template.uuid &&
+      entry.placement
+  );
+  if (!source) {
+    throw new Error("Unable to auto-create missing placement: no reusable HTML widget template was found.");
+  }
+
+  const sourceWidget = source.widget;
+  const sourcePlacement = source.placement || {};
+  const widgetConfig = withUpdatedHtmlConfig(sourceWidget, localHtml);
+
+  let categoryName = "";
+  try {
+    if (Number.isFinite(categoryId) && categoryId > 0) {
+      const category = await getCategoryById(categoryId);
+      categoryName = category && category.name ? String(category.name) : "";
+    }
+  } catch (e) {
+    // Best effort only; keep fallback label below.
+  }
+  const label = categoryName || categoryUrl || `category-${categoryId}`;
+
+  const widgetPayload = {
+    name: `Category Header - ${label}`,
+    widget_configuration: widgetConfig,
+    widget_template_uuid: sourceWidget.widget_template.uuid,
+  };
+  if (sourceWidget.description) {
+    widgetPayload.description = sourceWidget.description;
+  }
+
+  const placementPayload = {
+    template_file: opts.templateFile,
+    widget_uuid: null,
+    entity_id: String(categoryId),
+    region:
+      typeof opts.region === "string" && opts.region.length
+        ? opts.region
+        : typeof sourcePlacement.region === "string"
+          ? sourcePlacement.region
+          : "",
+    sort_order: Number.isFinite(sourcePlacement.sort_order) ? sourcePlacement.sort_order : 0,
+    status: "active",
+  };
+
+  if (opts.dryRun) {
+    log(`Would create missing category header widget/placement for entity ${categoryId} (${label}).`);
+    log(`Source file: ${outputPath}`);
+    log(`Template: ${opts.templateFile}, region: "${placementPayload.region || "(default)"}"`);
+    return { status: "would-create", outputPath };
+  }
+
+  const widgetResp = await apiRequest("POST", "/v3/content/widgets", widgetPayload);
+  const createdWidget = widgetResp && widgetResp.data ? widgetResp.data : widgetResp;
+  if (!createdWidget || !createdWidget.uuid) {
+    throw new Error("Widget creation succeeded but no widget UUID was returned.");
+  }
+
+  placementPayload.widget_uuid = createdWidget.uuid;
+  await apiRequest("POST", "/v3/content/placements", placementPayload);
+
+  if (opts._widgetCache) {
+    opts._widgetCache.set(createdWidget.uuid, createdWidget);
+  }
+  clearPlacementCacheForTemplate(opts._placementsCache, opts.templateFile, categoryId);
+
+  log(`Created missing category header widget ${createdWidget.uuid} and placement for entity ${categoryId}.`);
+  return { status: "created", outputPath, widgetUuid: createdWidget.uuid };
 }
 
 async function fetchAllPlacements(templateFile, entityId, limit = 250, cache = null) {
@@ -352,6 +479,10 @@ async function runSingle(opts, { silent = false } = {}) {
     250,
     opts._placementsCache
   );
+  const hasEntityPlacements =
+    Number.isFinite(categoryId) && categoryId > 0
+      ? placements.some((p) => String(p.entity_id) === String(categoryId))
+      : placements.length > 0;
   if (Number.isFinite(categoryId) && categoryId > 0) {
     placements = placements.filter((p) => String(p.entity_id) === String(categoryId));
   }
@@ -389,16 +520,65 @@ async function runSingle(opts, { silent = false } = {}) {
     throw new Error("No HTML widgets found for this category page.");
   }
 
+  const canCreateMissingWithoutMatchFailure =
+    opts.mode === "push" &&
+    opts.createMissing &&
+    !opts.widgetUuid &&
+    Number.isFinite(categoryId) &&
+    categoryId > 0 &&
+    outputPath &&
+    fs.existsSync(outputPath) &&
+    !hasEntityPlacements;
+  if (canCreateMissingWithoutMatchFailure) {
+    return createMissingHeaderWidgetPlacement({
+      opts,
+      categoryId,
+      categoryUrl,
+      outputPath,
+      widgets,
+      log,
+    });
+  }
+
   let matchHtml = null;
   if (matchPath && fs.existsSync(matchPath)) {
     matchHtml = normalizeHtml(fs.readFileSync(matchPath, "utf8"));
   }
 
-  const { picked, reason } = pickWidget({
-    htmlWidgets: widgets,
-    matchHtml,
-    widgetUuid: opts.widgetUuid,
-  });
+  let picked;
+  let reason;
+  try {
+    const selection = pickWidget({
+      htmlWidgets: widgets,
+      matchHtml,
+      widgetUuid: opts.widgetUuid,
+    });
+    picked = selection.picked;
+    reason = selection.reason;
+  } catch (err) {
+    const canCreateMissing =
+      opts.mode === "push" &&
+      opts.createMissing &&
+      !opts.widgetUuid &&
+      Number.isFinite(categoryId) &&
+      categoryId > 0 &&
+      outputPath &&
+      fs.existsSync(outputPath) &&
+      !hasEntityPlacements &&
+      String(err && err.message ? err.message : "").startsWith("Unable to identify the header widget");
+
+    if (canCreateMissing) {
+      return createMissingHeaderWidgetPlacement({
+        opts,
+        categoryId,
+        categoryUrl,
+        outputPath,
+        widgets,
+        log,
+      });
+    }
+    throw err;
+  }
 
   const widgetInfo = picked.widget;
   const html = picked.html;
@@ -458,18 +638,7 @@ async function runSingle(opts, { silent = false } = {}) {
       return { status: "unchanged", widgetUuid: widgetInfo.uuid, outputPath };
     }
 
-    const updatedConfig = { ...getWidgetConfig(widgetInfo) };
-    if (typeof updatedConfig.html === "string") {
-      updatedConfig.html = localHtml;
-    } else if (typeof updatedConfig.htmlCode === "string") {
-      updatedConfig.htmlCode = localHtml;
-    } else if (typeof updatedConfig.content === "string") {
-      updatedConfig.content = localHtml;
-    } else if (typeof updatedConfig.body === "string") {
-      updatedConfig.body = localHtml;
-    } else {
-      updatedConfig.htmlCode = localHtml;
-    }
+    const updatedConfig = withUpdatedHtmlConfig(widgetInfo, localHtml);
 
     if (opts.dryRun) {
       log(`Would update widget ${widgetInfo.uuid} (${widgetInfo.name || "unnamed"})`);
@@ -497,10 +666,16 @@ async function runSingle(opts, { silent = false } = {}) {
 
 function summarizeBatch(title, results, dryRun) {
   const updated = results.filter((r) => r.status === (dryRun ? "would-update" : "updated"));
+  const created = results.filter((r) => r.status === (dryRun ? "would-create" : "created"));
   const unchanged = results.filter((r) => r.status === "unchanged");
   const errors = results.filter((r) => r.status === "error");
 
   console.log(`${title} ${dryRun ? "(dry-run)" : ""}`);
+  console.log(`Created: ${created.length}`);
+  created.forEach((r) => {
+    const extra = r.widgetUuid ? ` widget=${r.widgetUuid}` : "";
+    console.log(`  - ${r.label}${extra}`);
+  });
   console.log(`Updated: ${updated.length}`);
   updated.forEach((r) => {
     const extra = r.widgetUuid ? ` widget=${r.widgetUuid}` : "";

@@ -42,17 +42,11 @@ function getFaqSection(summaryEl) {
 }
 
 function sendFaqEvent(payload) {
-  if (typeof window.gtag === "function") {
-    window.gtag("event", FAQ_CLICK_EVENT, payload);
-    return;
-  }
-
-  if (Array.isArray(window.dataLayer)) {
-    window.dataLayer.push({
-      event: FAQ_CLICK_EVENT,
-      ...payload,
-    });
-  }
+  window.dataLayer = window.dataLayer || [];
+  window.dataLayer.push({
+    event: FAQ_CLICK_EVENT,
+    ...payload,
+  });
 }
 
 function onFaqSummaryClick(event) {

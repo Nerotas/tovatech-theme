@@ -120,6 +120,30 @@ node scripts/products/generate-basket-unit-map.js
 node scripts/products/generate-basket-unit-map.js --catalog "exports/Tovatech Product Content.csv" --products exports/products-2026-02-25.csv --out scripts/config/basket-unit-map.json
 ```
 
+### categories/sync-category-header-widgets.js
+
+Syncs category header HTML widgets between local sandbox files and BigCommerce content widgets.
+Batch mode (`--headers`) now auto-creates missing widget placements for mapped categories.
+
+```bash
+# Dry run: show unchanged/updated/created actions
+node scripts/categories/sync-category-header-widgets.js --headers
+
+# Apply: push all header updates and create missing placements
+node scripts/categories/sync-category-header-widgets.js --headers --apply
+
+# Optional explicit control
+node scripts/categories/sync-category-header-widgets.js --headers --no-create-missing
+node scripts/categories/sync-category-header-widgets.js --headers --create-missing
+```
+
+NPM shortcuts:
+
+```bash
+npm run category:headers:sync
+npm run category:headers:sync:apply
+```
+
 ### seo/validate-redirect-map.js
 
 Validates generated redirect CSV for loops/chains/conflicts and verifies destination 200 responses.

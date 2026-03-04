@@ -17,6 +17,7 @@ import loadingProgressBar from "./global/loading-progress-bar";
 import svgInjector from "./global/svg-injector";
 import faqClickTracking from "./global/faq-click-tracking";
 import quoteClickTracking from "./global/quote-click-tracking";
+import lineCtaClickTracking from "./global/line-cta-click-tracking";
 
 export default class Global extends PageManager {
   onReady() {
@@ -53,5 +54,6 @@ export default class Global extends PageManager {
     svgInjector();
     faqClickTracking();
     quoteClickTracking();
+    lineCtaClickTracking();
   }
 }

@@ -1,0 +1,107 @@
+<style>
+  .line-conversion-cta-strip {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    margin: 1rem 0 1.5rem;
+    padding: 1rem;
+    border: 1px solid #d6dee8;
+    border-radius: 10px;
+    background: #f8fafc;
+  }
+
+  .line-conversion-cta-strip__qualifier {
+    margin: 0;
+    color: #334155;
+    font-size: 0.95rem;
+    line-height: 1.5;
+  }
+
+  .line-conversion-cta-strip__buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem;
+  }
+
+  .line-conversion-cta-strip__button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 0.55rem 1rem;
+    border-radius: 8px;
+    border: 1px solid transparent;
+    background: #023373;
+    color: #ffffff;
+    font-weight: 600;
+    text-decoration: none;
+  }
+
+  .line-conversion-cta-strip__button:hover {
+    background: #0d4f9a;
+    color: #ffffff;
+  }
+
+  .line-conversion-cta-strip__button--secondary {
+    background: #0f172a;
+  }
+
+  .line-conversion-cta-strip__button--secondary:hover {
+    background: #1e293b;
+  }
+
+  .line-conversion-cta-strip__button--outline {
+    background: #ffffff;
+    border-color: #023373;
+    color: #023373;
+  }
+
+  .line-conversion-cta-strip__button--outline:hover {
+    background: #eef4ff;
+    color: #023373;
+  }
+</style>
+
+<div class="line-conversion-cta-strip" data-line-family="{{line_family}}">
+  <p class="line-conversion-cta-strip__qualifier">Pricing and availability are shown on each model page.</p>
+  <div class="line-conversion-cta-strip__buttons">
+    <a
+      class="line-conversion-cta-strip__button"
+      href="#{{models_anchor_id}}"
+      data-line-cta
+      data-line-cta-type="shop_models"
+      data-line-family="{{line_family}}"
+      data-cta-position="hero_top"
+      data-cta-label="Shop Models"
+    >
+      {{#if shop_label}}{{shop_label}}{{else}}Shop Models{{/if}}
+    </a>
+    <a
+      class="line-conversion-cta-strip__button line-conversion-cta-strip__button--secondary"
+      href="/contact-us/?utm_source=onsite&amp;utm_medium=quote_cta&amp;utm_campaign=line_page_quote&amp;utm_content={{line_family}}&amp;quote_source=line_page&amp;quote_context={{quote_context}}"
+      data-line-cta
+      data-line-cta-type="request_quote"
+      data-line-family="{{line_family}}"
+      data-cta-position="hero_top"
+      data-cta-label="Request Quote"
+      data-quote-cta
+      data-quote-source="line_page"
+      data-quote-product-name="{{line_family}}"
+      data-quote-product-path="{{category.url}}"
+      data-quote-context="{{quote_context}}"
+    >
+      {{#if quote_label}}{{quote_label}}{{else}}Request Quote{{/if}}
+    </a>
+    <a
+      class="line-conversion-cta-strip__button line-conversion-cta-strip__button--outline"
+      href="tel:1-877-868-2832"
+      data-line-cta
+      data-line-cta-type="talk_specialist"
+      data-line-family="{{line_family}}"
+      data-cta-position="hero_top"
+      data-cta-label="Talk to Product Specialist"
+    >
+      {{#if talk_label}}{{talk_label}}{{else}}Talk to Product Specialist{{/if}}
+    </a>
+  </div>
+</div>

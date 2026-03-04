@@ -46,6 +46,8 @@
     "blog:links:actions": "node scripts/blogs/generate-blog-product-link-action-items.js",
     "category:blogs:build": "node scripts/blogs/generate-category-related-links.js",
     "category:blogs:validate": "node scripts/blogs/validate-category-related-links.js",
-    "category:blogs:refresh": "npm run category:blogs:build && npm run category:blogs:validate"
+    "category:blogs:refresh": "npm run category:blogs:build && npm run category:blogs:validate",
+    "category:headers:sync": "node scripts/categories/sync-category-header-widgets.js --headers",
+    "category:headers:sync:apply": "node scripts/categories/sync-category-header-widgets.js --headers --apply"
   }
 }
