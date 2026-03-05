@@ -682,6 +682,13 @@ category:
 {{inject "categoryProductsPerPage" theme_settings.categorypage_products_per_page}}
 {{inject "graphQLToken" settings.storefront_api.token}}
 {{#partial "head"}}
+    {{assignVar "categoryCanonicalUrl" category.url}}
+    {{#contains category.url '://'}}
+        {{assignVar "categoryCanonicalUrl" category.url}}
+    {{else}}
+        {{assignVar "categoryCanonicalUrl" (concat settings.secure_base_url category.url)}}
+    {{/contains}}
+
     {{#if pagination.category.previous}}
         <link rel="prev" href="{{pagination.category.previous}}">
     {{/if}}
@@ -696,23 +703,29 @@ category:
       "@graph": [
         {
           "@type": ["WebPage", "CollectionPage"],
-          "@id": "{{settings.secure_base_url}}{{category.url}}#webpage",
-          "url": "{{settings.secure_base_url}}{{category.url}}",
+          "@id": "{{getVar 'categoryCanonicalUrl'}}#webpage",
+          "url": "{{getVar 'categoryCanonicalUrl'}}",
           "name": "{{category.name}} | Tovatech",
           "description": "{{#if category.metaDescription}}{{category.metaDescription}}{{else}}Shop {{category.name}} at Tovatech. Industrial and lab equipment for precision cleaning and processing.{{/if}}",
           "isPartOf": { "@id": "{{settings.secure_base_url}}/#website" },
-          "breadcrumb": { "@id": "{{settings.secure_base_url}}{{category.url}}#breadcrumb" },
+          "breadcrumb": { "@id": "{{getVar 'categoryCanonicalUrl'}}#breadcrumb" },
           "inLanguage": "en-US"
         },
         {
           "@type": "BreadcrumbList",
-          "@id": "{{settings.secure_base_url}}{{category.url}}#breadcrumb",
+          "@id": "{{getVar 'categoryCanonicalUrl'}}#breadcrumb",
           "itemListElement": [
             {{#each breadcrumbs}}
-            {{#if @first}}
-            { "@type": "ListItem", "position": {{add @index 1}}, "name": "{{name}}", "item": "{{../settings.secure_base_url}}{{url}}" }
+            {{assignVar "breadcrumbItemUrl" url}}
+            {{#contains url '://'}}
+                {{assignVar "breadcrumbItemUrl" url}}
             {{else}}
-            ,{ "@type": "ListItem", "position": {{add @index 1}}, "name": "{{name}}", "item": "{{../settings.secure_base_url}}{{url}}" }
+                {{assignVar "breadcrumbItemUrl" (concat ../settings.secure_base_url url)}}
+            {{/contains}}
+            {{#if @first}}
+            { "@type": "ListItem", "position": {{add @index 1}}, "name": "{{name}}", "item": "{{getVar 'breadcrumbItemUrl'}}" }
+            {{else}}
+            ,{ "@type": "ListItem", "position": {{add @index 1}}, "name": "{{name}}", "item": "{{getVar 'breadcrumbItemUrl'}}" }
             {{/if}}
             {{/each}}
           ]
