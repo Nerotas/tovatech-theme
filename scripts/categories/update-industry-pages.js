@@ -2,6 +2,7 @@
 
 const fs = require("fs");
 const path = require("path");
+const crypto = require("crypto");
 const { apiRequest } = require("../bc-service");
 
 const repoRoot = path.resolve(__dirname, "../..");
@@ -29,6 +30,7 @@ const defaults = {
   backupDir: path.resolve(repoRoot, "gitignorethis/page-backups/industries"),
   pagesIndexPath: null,
   only: null,
+  showChecksums: false,
 };
 
 function normalizeHtml(html) {
@@ -38,6 +40,10 @@ function normalizeHtml(html) {
     .map((line) => line.replace(/\s+$/g, ""))
     .join("\n")
     .trim();
+}
+
+function sha256(value) {
+  return crypto.createHash("sha256").update(String(value || ""), "utf8").digest("hex");
 }
 
 function parseArgs() {
@@ -64,6 +70,8 @@ function parseArgs() {
     } else if (arg === "--only") {
       opts.only = args[i + 1];
       i += 1;
+    } else if (arg === "--show-checksums") {
+      opts.showChecksums = true;
     }
   }
   return opts;
@@ -158,13 +166,18 @@ async function main() {
     const payload = full && full.data ? full.data : full;
     const remoteBody = payload && typeof payload.body === "string" ? payload.body : "";
 
-    if (normalizeHtml(body) === normalizeHtml(remoteBody)) {
-      results.unchanged.push({ ...entry, id: page.id });
+    const localNormalized = normalizeHtml(body);
+    const remoteNormalized = normalizeHtml(remoteBody);
+    const localChecksum = sha256(localNormalized);
+    const remoteChecksum = sha256(remoteNormalized);
+
+    if (localChecksum === remoteChecksum) {
+      results.unchanged.push({ ...entry, id: page.id, localChecksum, remoteChecksum });
       continue;
     }
 
     if (opts.dryRun) {
-      results.updated.push({ ...entry, id: page.id, dryRun: true });
+      results.updated.push({ ...entry, id: page.id, dryRun: true, localChecksum, remoteChecksum });
       continue;
     }
 
@@ -180,12 +193,18 @@ async function main() {
       body,
     });
 
-    results.updated.push({ ...entry, id: page.id, backup: backupFile });
+    results.updated.push({ ...entry, id: page.id, backup: backupFile, localChecksum, remoteChecksum });
   }
 
   console.log(`Channel ${opts.channelId} industry pages update ${opts.dryRun ? "(dry-run)" : ""}`);
   console.log(`Updated: ${results.updated.length}`);
   console.log(`Unchanged: ${results.unchanged.length}`);
+  if (opts.showChecksums && results.updated.length) {
+    console.log("Checksum mismatches:");
+    results.updated.forEach((e) =>
+      console.log(`  - ${e.url} local=${e.localChecksum} remote=${e.remoteChecksum}`)
+    );
+  }
   if (results.unchanged.length) {
     results.unchanged.forEach((e) => console.log(`  - ${e.url} (${e.file})`));
   }
