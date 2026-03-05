@@ -48,11 +48,15 @@
     <meta property="og:title" content="{{getVar 'socialTitle'}}">
     <meta property="og:description" content="{{getVar 'socialDescription'}}">
     <meta property="og:site_name" content="{{settings.store_name}}">
-    {{#if settings.secure_base_url}}
-        <meta property="og:url" content="{{settings.secure_base_url}}{{getVar 'socialUrl'}}">
-    {{else}}
+    {{#contains (getVar 'socialUrl') '://'}}
         <meta property="og:url" content="{{getVar 'socialUrl'}}">
-    {{/if}}
+    {{else}}
+        {{#if settings.secure_base_url}}
+            <meta property="og:url" content="{{settings.secure_base_url}}{{getVar 'socialUrl'}}">
+        {{else}}
+            <meta property="og:url" content="{{getVar 'socialUrl'}}">
+        {{/if}}
+    {{/contains}}
 
     {{#if category.image}}
         <meta property="og:image" content="{{getImage category.image 'zoom_size'}}">

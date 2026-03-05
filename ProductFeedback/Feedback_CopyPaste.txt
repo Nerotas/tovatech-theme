@@ -224,6 +224,25 @@ Key features
 * Basket and other accessories sold separately
 
 
+E Plus FAQ
+When is Elmasonic E Plus the right fit?
+Choose E Plus for reliable daily cleaning when you need straightforward controls, repeatable results, and strong long-term value in routine lab and production workflows.
+
+
+Can E Plus clean delicate components safely?
+Yes. Use correct basket spacing, and validated chemistry to clean delicate parts while maintaining consistent cavitation coverage.
+
+
+Do all E Plus models include heating and drain valves?
+All heated models include temperature control. Drain valves are available on larger heated units; review each model page for exact drain configuration.
+
+
+What chemistry should I run in an E Plus cleaner?
+Use ultrasonic-safe detergents matched to your soil and substrate. Avoid incompatible chemistry and follow concentration and temperature guidance from the cleaner supplier.
+
+
+How do I size the right E Plus model?
+Match your largest part to basket dimensions and required throughput. If you share part dimensions and batch targets, we can recommend the best-fit model.
 P Line
 For P30SE:
 No drain ensures uniform ultrasonic power distribution
@@ -252,16 +271,117 @@ For safety purposes the unit will turn off automatically after 12 hours of conti
 
 
 NEEDS: Separate from timer.
-Shiraclean
 
 
+________________
+
+
+
+What applications is Elmasonic P built for?
+Elmasonic P is built for precision cleaning and lab workflows that require dual frequency, adjustable power, and tighter process control for sensitive materials.
+
+
+What is the benefit of 80 kHz operation?
+The 80 kHz setting produces finer cavitation for delicate surfaces, capillaries, and precision components where gentler cleaning is required.
+
+
+Can I tune power for fragile parts?
+Yes. Variable power control allows you to lower intensity and reduce risk of surface damage while still improving cleaning consistency.
+
+
+Does Elmasonic P support sample preparation tasks?
+Yes. P line units are frequently used for degassing, dissolving, dispersing, and other prep tasks in technical and R&D environments.
+
+
+How do I pick the right P model size?
+Use your largest basket requirement and throughput targets. We can help map part geometry, chemistry, and run time to the best model.
+Sieve Cleaning
+Why use round-tank Easy R units for sieve cleaning?
+The round geometry promotes uniform cavitation around mesh surfaces, which helps improve cleaning consistency and reduce cross-contamination risk.
+
+
+Can Easy R replace manual sieve brushing?
+Yes, for most lab workflows it significantly reduces manual handling while improving repeatability and protecting fine mesh integrity.
+
+
+How do I size the right Easy R model?
+Select based on sieve diameter, batch volume, and throughput targets. Use the model table to match tank dimensions to your largest sieve.
+
+
+Do I need special chemistry for sieve cleaning?
+Use lab-approved ultrasonic detergents compatible with your mesh material and contamination type, then validate rinse and drying steps.
+
+
+Is Easy R suitable for GLP-oriented labs?
+Yes. Easy R supports repeatable process parameters and can be integrated into documented lab cleaning procedures.
 Select
+Key Features & Benefits
+* Sweep, Pulse, Dynamic, Eco, and Degas modes
+* Programmable presets with up to 4 stored programs
+* Timer 1 minute–6 hours; heat 25°C–80°C (or °F)
+* Power boost for stubborn soils; Eco for quiet gentle cleaning
+* Side-controlled drains on 60–300; valve + drain on 500/900
 
 
+
+
+
+
+
+
+* 5 ultrasonic modes: Sweep, Pulse, Dynamic, Eco, and Degas
+* Stores up to 4 programs for quick recall
+* Timer: 1 minute to 6 hours with auto shut-off
+* Temperature: 25°C to 80°C (switchable to °F)
+* Extra-large digital display shows all parameters
+* Power tracking for reproducible results
+* Lid Included
+* Basket sold separately
+
+
+
+
+What operations is Elmasonic Select built for?
+Elmasonic Select is built for teams that need programmable cycles and repeatable recipes across operators, shifts, and validation-driven workflows.
+
+
+What does Dynamic mode do in Select systems?
+Dynamic combines Sweep and Pulse behavior to improve contaminant removal consistency on mixed soil loads.
+
+
+Can I save cleaning programs on Elmasonic Select?
+Yes. Select models support stored programs so your validated process settings can be recalled quickly.
+
+
+Do I still need the right chemistry with Select?
+Yes. Mode control improves repeatability, but chemistry must still match soil type and substrate compatibility.
+
+
+How do I select the right Select model size?
+Base sizing on part envelope, basket loading, and required throughput. We can help match capacity and feature set to your process.
 Xtra
+What workloads is Elmasonic Xtra built for?
+Elmasonic Xtra is built for industrial benchtop cleaning workloads that require longer duty cycles, robust tank construction, and repeatable daily operation.
 
 
+What is the difference between Dynamic and Eco mode?
+Dynamic increases cleaning intensity for stubborn soils, while Eco reduces power for gentler, quieter cleaning on lighter contamination.
+
+
+Can Xtra run continuously in production settings?
+Yes. Xtra units are designed for extended daily operation; use proper process controls and maintenance intervals for best performance.
+
+
+Do I need accessories with Xtra tanks?
+Yes. Use baskets, lids, and compatible chemistry to protect transducers, improve part handling, and stabilize cleaning outcomes.
+
+
+How do I size the right Xtra model?
+Match basket dimensions to your largest parts and throughput. We can help determine capacity and workflow fit before purchase.
 xtra ST
+
+
+Shiraclean
 
 
 Kits
@@ -316,11 +436,82 @@ No. Flammable solvents require properly rated systems, containment, ventilation,
 How should spent ultrasonic solution be handled?
 Treat disposal as a compliance task. Follow SDS guidance plus site, local, and federal disposal requirements based on both chemistry and removed contaminants.
 Flammable Solvent
+Shop Explosion-Proof Equipment
+Cleaning with volatile solvent leaves no residue. Three paths depending on part size, throughput, and EHS requirements.
+
+
+SOL XP Tanks
+Explosion-proof units with NRTL certification for use with flammable solvents.
+
+
+Fast and thorough cleaning of larger parts and batches
+Fully compliant with Class I Division 1 code
+Ideal for regulated cleaning processes that must use solvent
+Common applications: medical device and electronics manufacturing
+
+
+Beaker Kits
+Use covered beakers inside a water bath to minimize vapor release.
+
+
+Great for labs and R&D with small batches
+Lower cost alternative to explosion-proof system
+Swap solvents quickly without draining the tank
+Operate inside fume hood or with local exhaust system
+
+
+Elmasolvex VA
+Explosion-proof wash, rinse, vacuum-dry small parts in single chamber.
+
+
+Designed for micro precision parts and watchmaking
+NRTL-certified explosion-proof for solvents with flashpoint ≧12℃
+Combines ultrasonic and vacuum technology with oscillation and rotation
+Cleans, rinses, and dries difficult to access places
+Fully automated with programmable cycles
+Dual frequency 40/80 kHz optimizes cleaning and rinsing
+Integrated particle filter extends solvent lifetime
+
+
+
+
+
+
+Key safety practices
+Beaker kits should be operated inside a fume hood or with a local exhaust system.
+Operation of SOL XP system creates Class I Division 1 hazardous area.  Keep ignition sources outside the classified area.
+
+
+Chemistry matters
+Use only approved solvents and water-based alternatives. See our ultrasonic chemicals or ask us to match chemistry to your soil and materials.
+
+
+Selecting the Right Path
+Match the approach to part size, throughput, and EHS requirements.
+
+
+Lower volume or R&D
+Beaker kits are used to treat samples or clean small parts in 1-liter or 600 mL beakers.
+
+
+Production with flammables
+SOL XP tanks provide classified-area controls and rugged uptime for daily shifts.
+
+
+Precision assemblies
+Elmasolvex VA automates agitation and filtration, removing lubricants, greases, oils, oxidation, and graphites from micro mechanical precision parts.
+
+
+Helpful Resources
+Explosion-proof ultrasonic overview
+Ultimate guide: cleaning with flammable solvents
+Ultrasonic cleaning solutions (solvent and aqueous)
+Ask an ultrasonic specialist
+
+
 FAQs: Flammable Solvents and Ultrasonics
-
-
-Can I run flammable solvent in a standard ultrasonic cleaner?
-No. Open tanks with non-rated controls can ignite solvent vapors. Use explosion-proof systems with proper ventilation.
+Can I fill a standard ultrasonic cleaner with flammable solvent?
+No. Open tanks with non-rated controls can ignite solvent vapors. Use explosion-proof systems with proper ventilation. Alternatively, use a beaker kit.
 
 
 When do I need an explosion-proof unit?
@@ -328,20 +519,72 @@ Any time you use flammable or combustible solvents, or when your EHS, NFPA, or i
 
 
 How do beaker kits make solvents safer?
-Solvent stays inside sealed beakers with lids while ultrasonic energy couples through a water bath. Vapors remain contained and solvent volume is minimized.
+Solvent is placed inside covered beakers while ultrasonic energy couples through a water bath. Vapor release is minimized and proper ventilation keeps vapor away from the ultrasonic generator.  Note that beaker kits do not have explosion proof certification.
 
 
 What makes SOL XP different?
-SOL XP tanks add explosion-proof controls, grounded fixtures, sealed lids, and ventilation connections so you can process larger solvent volumes with compliance in mind.
+SOL XP tanks comply with ETL/Intertek safety certification using the following methods: Remote location of the electrical panel and generator outside the hazardous duty area, intrinsically safe circuits on tanks, nitrogen-purged transducer enclosure, and self-closing lid for fire protection. These features enable you to process large solvent volumes while maintaining compliance.
 
 
 Can I reclaim or filter solvent?
-Elmasolvex systems include filtration and closed-loop handling. For other setups, plan for safe solvent change-out, storage, and disposal per your safety program.
+Elmasolvex VA systems include filtration. SOL XP offers an optional solvent purification system which includes activated carbon, deionization media, desiccant, and particulate filtration. Filter media can be customized for your application. For other setups, plan for safe solvent change-out, storage, and disposal per your safety program.
 
 
 Do I still need ventilation?
-Yes. Use local exhaust or a hood to keep vapors below LEL. Follow your facility safety officer's guidance for airflow, monitoring, and classification.
+Yes. These are not closed loop systems. Use local exhaust or a hood to keep vapors below LEL. Elmasolvex VA offers an optional activated carbon-based absorber unit to extract solvent vapors instead of discharging them to an exhaust or open air. Follow your facility safety officer's guidance for airflow, monitoring, and classification.
 sol xp
+SOL XP control enclosure with remote service disconnect configuration.
+Built for Flammable Solvents
+SOL XP tanks add explosion-proof controls, sealed lids, grounding, and ventilation hookups so you can clean with flammables under an EHS program.
+
+
+⚠️ Safety Critical Setup
+Using SOL XP with flammable solvents requires proper installation, ventilation, grounding, and EHS compliance. Improper setup can pose serious safety hazards. We strongly recommend calling us before installation to ensure your system is configured correctly and safely for your application.
+
+
+Contact us for setup guidance →
+Ignition protection
+Rated enclosures, switches, and wiring help keep sparks out of the vapor space.
+
+
+Vapor management
+Sealed lid with porting for vent lines; connect to house exhaust per your safety plan.
+
+
+Grounded fixtures
+Bond and ground the tank, baskets, and fixtures to avoid static discharge.
+
+
+Applications
+Industrial maintenance
+Degreasing, refurb, and turnaround cleaning where flammable solvents are specified.
+
+
+Precision production
+Parts requiring solvent cleaning before coating, bonding, or assembly.
+
+
+Repair and overhaul
+MRO cells that need repeatable solvent cleaning with controls that satisfy safety audits.
+
+
+Site Prep Checklist
+Power and classification
+Install per the unit rating; keep controls in the correct classified area or outside the hazard zone.
+Ventilation
+Plumb the lid port to local exhaust; verify airflow keeps vapors below LEL.
+Bonding and grounding
+Ground the tank, plumbing, and fixtures; verify continuity regularly.
+Chemistry handling
+Store and label solvents, set change-out schedules, and keep spill response on hand.
+Process validation
+Document cycle times, temperature, frequency, and inspection steps for repeatability.
+Resources
+📥 SOL XP Price List (2026)
+Flammable solvent safety guide
+Beaker kits for small volumes
+Ultrasonic cleaning solutions
+Ask an ultrasonic specialist
 FAQs
 When do I need SOL XP instead of beaker kits?
 Choose SOL XP when solvent volumes are larger, throughput is higher, or your safety program requires explosion-proof controls and venting.
@@ -362,6 +605,50 @@ Use only approved solvents per your EHS guidance. Confirm compatibility with sea
 What documentation is available?
 We can provide installation guidance and a process checklist; contact us for application-specific SOL support.
 Elmsolvex
+Why Elmasolvex
+For small precision parts and validated processes, Elmasolvex combines sealed solvent handling, programmable cycles, and tabletop convenience.
+
+
+Sealed process
+Closed chamber, vapor containment, and filtration keep solvent where it belongs.
+
+
+Programmable cycles
+Set time, agitation, and sequences for repeatable cleaning and rinsing.
+
+
+Tabletop footprint
+Fits labs and service benches that need solvent cleaning without a floor unit.
+
+
+How it Works
+1) Load basket and solvent
+Place parts in the basket and fill the chamber with approved solvent per spec.
+2) Program the cycle
+Select agitation, timing, and drying steps to match your parts and soil.
+3) Run sealed
+The chamber contains vapors while the unit agitates, filters, and cycles solvent.
+4) Drain and reclaim
+Use built-in filtration and drains to manage solvent change-out safely.
+Best For
+Watch and micro parts
+Fine mechanisms that need solvent cleaning without open-tank exposure.
+
+
+Medical and optics assemblies
+Delicate components that require controlled solvent handling.
+
+
+Validation-heavy workflows
+Documented cycles, filtration, and repeatable recipes for regulated environments.
+
+
+Resources
+Elmasolvex product page
+Flammable solvent safety guide
+Ultrasonic cleaning solutions
+Ask an ultrasonic specialist
+FAQs
 What makes Elmasolvex explosion-proof?
 It uses sealed chambers, rated controls, and vapor handling to isolate flammable solvent during cleaning.
 
@@ -382,18 +669,81 @@ Do I still need ventilation?
 Use per your EHS plan. Even with containment, ensure ventilation keeps vapors below limits and follow facility policies.
 Beaker Kits
 Why Beaker Kits
-For labs and light production that handle ounces of flammable solvent, sealed beaker kits isolate vapor while still giving you ultrasonic performance.
+For labs and light production that handle ounces of flammable solvent, beaker kits minimize  vapor while still giving you ultrasonic performance.
 
+
+Safer solvent handling
+Solvent stays inside capped glass beakers; only water fills the main tank.
+
+
+Flexible chemistry swaps
+Change solvents by swapping beakers; keep the bath water and tank in place.
+
+
+Great for small batches
+Ideal when you clean small parts, prototypes, or R&D samples with flammable solvents.
+
+
+What is in the Kit
+2 x Glass beakers
+2 x Polypropylene lids to contain vapor
+2 x Rubber rings to position beaker height in liquid
+1 x Stainless steel tank cover with 2 holes to support beakers
+1 x Ultrasonic cleaner
+
+
+Holds beakers upright in the water bath
+Transfers ultrasonic energy evenly to each beaker
+Easy in/out for chemistry changes
+Ultrasonic energy passes through water, beaker walls, and solvent
+Keeps solvent volume low and contained
+
+
+How to Clean Parts in a Beaker Kit
+1) Put the rubber rings on the beakers.  You may need to wet the outside of the beaker with soapy water; the rings are tight but they will go on.
+2) Fill the beakers with solvent and cover with supplied lids.
+3) Fill the tank with water.  Add a small amount of surfactant to the water to enhance cavitation.
+4) Place the stainless steel cover on the tank and position the beakers in the holes.  Adjust the rubber rings to a suitable height. Beakers should be partially submerged in the water.
+5) Run the ultrasound for about 10 minutes to degas the water and solvent. (Use Degas mode if available.)
+6) Add the parts to the beakers and cover.
+7) Set time, ultrasonic mode and frequency.  If the tank has a heater, do not activate the heater.
+8) Start cleaning.
+
+
+Best Fits
+Labs and R&D
+Small volumes, frequent chemistry changes, and limited budget.
+
+
+Precision parts
+Optics, electronics, medical components, and watch parts that need solvent cleaning.
+
+
+Bridge to larger systems
+Validate solvent effectiveness before scaling to SOL XP systems.
+
+
+Resources
+Flammable solvent beaker kits (2026 PDF)
+Beaker kit overview
+Flammable solvent safety guide
+Ultrasonic cleaning solutions
+Ask an ultrasonic specialist
+FAQs
 Why use beaker kits for flammable solvents?
-They isolate solvent inside sealed beakers while the tank holds only water, reducing vapor exposure and ignition risk.
+They isolate solvent inside covered beakers while the tank holds only water, reducing vapor exposure and ignition risk.
 
 
 Do I need a flammable-solvent-cleaning tank with beakers?
-Follow your EHS requirements. Beakers reduce risk, but classified areas may still require a flammable-solvent-cleaning rated unit.
+Follow your EHS requirements. Beakers reduce risk, but classified hazardous areas may still require a flammable-solvent-cleaning rated unit.
 
 
 How much solvent can I run?
-Typically ounces per beaker. Keep volumes low, lids on, and match water level to solvent height.
+Kits are limited to 2 x 1-liter beakers. We do not recommend using larger beakers or a larger number of beakers. This would increase the amount of solvent vapor produced during operation.  A larger vapor cloud has increased risk of contacting an ignitable spark from the generator on the bottom of the tank.
+
+
+Why can’t I use the heater on the tank?
+Heating the solvent will increase the rate of evaporation and the risk that solvent vapor will come into contact with a spark from the generator on the bottom of the tank.
 
 
 Can I run different solvents at once?
@@ -401,7 +751,7 @@ Yes—separate beakers allow different chemistries in the same water bath. Label
 
 
 How often should I change the water bath?
-Refresh when cloudy, oily, or after heavy use. Keep the bath clean to maintain ultrasonic coupling.
+Keep using the same bath as long as the water looks clear.
 Accessories
 
 
