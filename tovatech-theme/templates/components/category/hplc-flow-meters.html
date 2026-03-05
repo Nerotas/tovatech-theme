@@ -258,7 +258,7 @@ document.addEventListener('DOMContentLoaded', function() {
   {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "@id": "{{settings.secure_base_url}}{{category.url}}#faq",
+    "@id": "{{getVar 'categoryCanonicalUrl'}}#faq",
     "mainEntity": [
       {
         "@type": "Question",
@@ -316,7 +316,7 @@ document.addEventListener('DOMContentLoaded', function() {
   {
     "@context": "https://schema.org",
     "@type": "HowTo",
-    "@id": "{{settings.secure_base_url}}{{category.url}}#howto",
+    "@id": "{{getVar 'categoryCanonicalUrl'}}#howto",
     "name": "How to recalibrate an HPLC flow meter",
     "description": "Standard annual recalibration workflow for HPLC flow meters.",
     "step": [

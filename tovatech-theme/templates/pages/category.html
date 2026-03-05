@@ -681,14 +681,14 @@ category:
 
 {{inject "categoryProductsPerPage" theme_settings.categorypage_products_per_page}}
 {{inject "graphQLToken" settings.storefront_api.token}}
-{{#partial "head"}}
+{{assignVar "categoryCanonicalUrl" category.url}}
+{{#contains category.url '://'}}
     {{assignVar "categoryCanonicalUrl" category.url}}
-    {{#contains category.url '://'}}
-        {{assignVar "categoryCanonicalUrl" category.url}}
-    {{else}}
-        {{assignVar "categoryCanonicalUrl" (concat settings.secure_base_url category.url)}}
-    {{/contains}}
+{{else}}
+    {{assignVar "categoryCanonicalUrl" (concat settings.secure_base_url category.url)}}
+{{/contains}}
 
+{{#partial "head"}}
     {{#if pagination.category.previous}}
         <link rel="prev" href="{{pagination.category.previous}}">
     {{/if}}

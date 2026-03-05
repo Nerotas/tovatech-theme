@@ -149,7 +149,7 @@ document.addEventListener('DOMContentLoaded', function() {
 	{
 		"@context": "https://schema.org",
 		"@type": "FAQPage",
-		"@id": "{{settings.secure_base_url}}{{category.url}}#faq",
+		"@id": "{{getVar 'categoryCanonicalUrl'}}#faq",
 		"mainEntity": [
 			{"@type": "Question","name": "When do I need SOL XP instead of beaker kits?","acceptedAnswer": {"@type": "Answer","text": "Choose SOL XP when solvent volumes are larger, throughput is higher, or your safety program requires explosion-proof controls and venting."}},
 			{"@type": "Question","name": "Do I still need ventilation?","acceptedAnswer": {"@type": "Answer","text": "Yes. Connect the lid port to local exhaust and confirm airflow keeps vapors below LEL."}},
@@ -163,7 +163,7 @@ document.addEventListener('DOMContentLoaded', function() {
 	{
 		"@context": "https://schema.org",
 		"@type": "HowTo",
-		"@id": "{{settings.secure_base_url}}{{category.url}}#howto",
+		"@id": "{{getVar 'categoryCanonicalUrl'}}#howto",
 		"name": "How to set up SOL XP for compliant operation",
 		"description": "Follow this setup checklist before operating SOL XP ultrasonic cleaners with flammable solvents.",
 		"step": [

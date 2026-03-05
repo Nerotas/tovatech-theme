@@ -156,7 +156,7 @@ document.addEventListener('DOMContentLoaded', function() {
 	{
 		"@context": "https://schema.org",
 		"@type": "FAQPage",
-		"@id": "{{settings.secure_base_url}}{{category.url}}#faq",
+		"@id": "{{getVar 'categoryCanonicalUrl'}}#faq",
 		"mainEntity": [
 			{"@type": "Question","name": "Why use beaker kits for flammable solvents?","acceptedAnswer": {"@type": "Answer","text": "They isolate solvent inside sealed beakers while the tank holds only water, reducing vapor exposure and ignition risk."}},
 			{"@type": "Question","name": "Do I need a flammable-solvent-cleaning tank with beakers?","acceptedAnswer": {"@type": "Answer","text": "Follow your EHS requirements. Beakers reduce risk, but classified areas may still require a flammable-solvent-cleaning rated unit."}},
@@ -171,7 +171,7 @@ document.addEventListener('DOMContentLoaded', function() {
 	{
 		"@context": "https://schema.org",
 		"@type": "HowTo",
-		"@id": "{{settings.secure_base_url}}{{category.url}}#howto",
+		"@id": "{{getVar 'categoryCanonicalUrl'}}#howto",
 		"name": "How to run a flammable-solvent beaker kit",
 		"description": "Step-by-step process for operating a flammable-solvent beaker kit in an ultrasonic cleaning workflow.",
 		"step": [

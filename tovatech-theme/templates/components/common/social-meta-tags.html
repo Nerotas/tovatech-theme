@@ -39,6 +39,17 @@
 {{/if}}
 
 {{#if page_type '!==' 'product'}}
+    {{assignVar "socialAbsoluteUrl" (getVar 'socialUrl')}}
+    {{#contains (getVar 'socialUrl') '://'}}
+        {{assignVar "socialAbsoluteUrl" (getVar 'socialUrl')}}
+    {{else}}
+        {{#if settings.secure_base_url}}
+            {{assignVar "socialAbsoluteUrl" (concat settings.secure_base_url (getVar 'socialUrl'))}}
+        {{else}}
+            {{assignVar "socialAbsoluteUrl" (getVar 'socialUrl')}}
+        {{/if}}
+    {{/contains}}
+
     <meta property="og:locale" content="en_US">
     {{#if page_type '===' 'blog_post'}}
         <meta property="og:type" content="article">
@@ -48,15 +59,7 @@
     <meta property="og:title" content="{{getVar 'socialTitle'}}">
     <meta property="og:description" content="{{getVar 'socialDescription'}}">
     <meta property="og:site_name" content="{{settings.store_name}}">
-    {{#contains (getVar 'socialUrl') '://'}}
-        <meta property="og:url" content="{{getVar 'socialUrl'}}">
-    {{else}}
-        {{#if settings.secure_base_url}}
-            <meta property="og:url" content="{{settings.secure_base_url}}{{getVar 'socialUrl'}}">
-        {{else}}
-            <meta property="og:url" content="{{getVar 'socialUrl'}}">
-        {{/if}}
-    {{/contains}}
+    <meta property="og:url" content="{{getVar 'socialAbsoluteUrl'}}">
 
     {{#if category.image}}
         <meta property="og:image" content="{{getImage category.image 'zoom_size'}}">

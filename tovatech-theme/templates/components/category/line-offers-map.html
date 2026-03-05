@@ -13,16 +13,6 @@
   "name": {{{JSONstringify category.name}}},
   "url": "{{getVar "lineGroupUrl"}}",
   "category": "Ultrasonic Cleaners",
-  "offers": {
-    "@type": "AggregateOffer",
-    "url": "{{getVar "lineGroupUrl"}}",
-    "offerCount": "{{category.products.length}}",
-    "priceCurrency": "{{currency_selector.active_currency_code}}",
-    "seller": {
-      "@type": "Organization",
-      "name": "Tovatech"
-    }
-  },
   "hasVariant": [
     {{#each category.products}}
       {{assignVar "lineVariantUrl" url}}
@@ -59,10 +49,17 @@
           "@type": "AggregateOffer",
           "lowPrice": "{{#if price.price_range.min.with_tax}}{{price.price_range.min.with_tax.value}}{{else}}{{price.price_range.min.without_tax.value}}{{/if}}",
           "highPrice": "{{#if price.price_range.max.with_tax}}{{price.price_range.max.with_tax.value}}{{else}}{{price.price_range.max.without_tax.value}}{{/if}}",
+          "offerCount": "1",
+          "priceCurrency": "{{../currency_selector.active_currency_code}}",
+          "availability": "https://schema.org/{{#if pre_order}}PreOrder{{else if out_of_stock}}OutOfStock{{else if can_purchase '===' false}}OutOfStock{{else}}InStock{{/if}}",
+          "url": "{{getVar "lineVariantUrl"}}",
+          "seller": {
+            "@type": "Organization",
+            "name": "Tovatech"
+          }
           {{else}}
           "@type": "Offer",
           "price": "{{#if price.with_tax}}{{price.with_tax.value}}{{else}}{{price.without_tax.value}}{{/if}}",
-          {{/if}}
           "priceCurrency": "{{../currency_selector.active_currency_code}}",
           "itemCondition": "https://schema.org/{{#if condition}}{{condition}}{{else}}New{{/if}}Condition",
           "availability": "https://schema.org/{{#if pre_order}}PreOrder{{else if out_of_stock}}OutOfStock{{else if can_purchase '===' false}}OutOfStock{{else}}InStock{{/if}}",
@@ -75,6 +72,7 @@
             "name": "Tovatech"
           },
           "priceValidUntil": "{{moment (moment add='31536000000') "YYYY-MM-DD" }}"
+          {{/if}}
         }
       }{{#unless @last}},{{/unless}}
     {{/each}}
