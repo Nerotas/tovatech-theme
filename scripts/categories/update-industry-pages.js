@@ -154,7 +154,7 @@ async function main() {
 
     const body = fs.readFileSync(filePath, "utf8");
 
-    const full = await apiRequest("GET", `/v3/content/pages/${page.id}`);
+    const full = await apiRequest("GET", `/v3/content/pages/${page.id}?include=body`);
     const payload = full && full.data ? full.data : full;
     const remoteBody = payload && typeof payload.body === "string" ? payload.body : "";
 

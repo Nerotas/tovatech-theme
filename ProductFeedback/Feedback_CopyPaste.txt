@@ -436,6 +436,18 @@ No. Flammable solvents require properly rated systems, containment, ventilation,
 How should spent ultrasonic solution be handled?
 Treat disposal as a compliance task. Follow SDS guidance plus site, local, and federal disposal requirements based on both chemistry and removed contaminants.
 Flammable Solvent
+Explosion-Proof Ultrasonic Cleaners
+Handle flammable solvents safely with sealed vessels, vapor capture, and ignition protection.
+Never run flammable solvents in an open ultrasonic tank. Use explosion-proof systems and the correct chemistry routing.
+Ultrasonic Cleaners for Flammable Solvents
+We offer several ways to handle flammable solvents safely.
+
+
+
+
+Never run flammable solvents in an open ultrasonic tank. Use explosion-proof systems and the correct chemistry routing.
+
+
 Shop Explosion-Proof Equipment
 Cleaning with volatile solvent leaves no residue. Three paths depending on part size, throughput, and EHS requirements.
 
@@ -461,7 +473,7 @@ Operate inside fume hood or with local exhaust system
 
 
 Elmasolvex VA
-Explosion-proof wash, rinse, vacuum-dry small parts in single chamber.
+Explosion-proof wash, rinse, vacuum-dry small parts in a single chamber.
 
 
 Designed for micro precision parts and watchmaking
@@ -605,34 +617,63 @@ Use only approved solvents per your EHS guidance. Confirm compatibility with sea
 What documentation is available?
 We can provide installation guidance and a process checklist; contact us for application-specific SOL support.
 Elmsolvex
-Why Elmasolvex
-For small precision parts and validated processes, Elmasolvex combines sealed solvent handling, programmable cycles, and tabletop convenience.
+Elmasolvex VA
+Elmasolvex VA Explosion Proof Tabletop Cleaner
 
 
-Sealed process
-Closed chamber, vapor containment, and filtration keep solvent where it belongs.
+Automated system cleans and rinses with solvent, then vacuum-dries precision parts in single chamber.
+
+
+For safe use with flammable solvent, an ultrasonic cleaner must be explosion-proof. Ex-certified Elmasolvex VA keeps vapors contained and controls ignition sources in a compact footprint.
+
+
+Closed-loop solvent cleaning with agitation, filtration, and vapor containment for precision parts.
+
+
+Why Elmasolvex VA
+Elmasolvex VA is a compact, completely automated solvent cleaning system for very small precision parts.
+
+
+Explosion-proof certified
+NRTL safety-certified for use with solvents with flashpoint ≧12℃.
+
+
+Controlled vapor discharge
+Solvent vapors are extracted via exhaust tubes or absorbed in optional activated carbon unit.
 
 
 Programmable cycles
-Set time, agitation, and sequences for repeatable cleaning and rinsing.
+Comes with predefined standard cleaning programs.  Additional programs are freely definable by the user. Set time, ultrasonic frequency, and rotation/oscillation speed for repeatable 4-stage cleaning and rinsing sequences.
+
+
+Vacuum aids cleaning, rinsing, and drying
+Cleaning with vacuum technology enables the solvent to access otherwise not accessible areas of geometrically complicated parts.
+
+
+Solvent filtration
+Solvent is filtered when transferred from media tank to cleaning chamber.  This prevents particulates from contaminating the cleaning chamber enhancing cleaning performance and extending useful lifetime of solvent.
 
 
 Tabletop footprint
-Fits labs and service benches that need solvent cleaning without a floor unit.
+Fits labs and service benches that need solvent cleaning for very small parts.
 
 
 How it Works
-1) Load basket and solvent
-Place parts in the basket and fill the chamber with approved solvent per spec.
-2) Program the cycle
-Select agitation, timing, and drying steps to match your parts and soil.
-3) Run sealed
-The chamber contains vapors while the unit agitates, filters, and cycles solvent.
-4) Drain and reclaim
-Use built-in filtration and drains to manage solvent change-out safely.
+1) Fill tanks
+Fill the 4 media tanks with cleaning and rinsing solutions
+2) Load basket
+Place parts in the basket and load into the cleaning chamber.  Close the chamber.
+3) Program the cycle
+Select a standard program or define a custom program for agitation, timing, and drying steps to match your parts and soil.
+4) Run the program
+Press Start.  The remaining cleaning time is displayed.  An ascending tone signals the end of the sequence.
+
+
+
+
 Best For
-Watch and micro parts
-Fine mechanisms that need solvent cleaning without open-tank exposure.
+Watch and micro-machined precision parts
+Fine mechanisms that need ultrasonic solvent cleaning. Wide range of parts holders available.
 
 
 Medical and optics assemblies
@@ -646,11 +687,12 @@ Documented cycles, filtration, and repeatable recipes for regulated environments
 Resources
 Elmasolvex product page
 Flammable solvent safety guide
-Ultrasonic cleaning solutions
 Ask an ultrasonic specialist
 FAQs
-What makes Elmasolvex explosion-proof?
-It uses sealed chambers, rated controls, and vapor handling to isolate flammable solvent during cleaning.
+
+
+What makes Elmasolvex VA explosion-proof?
+The cleaning is performed under vacuum; without oxygen the solvent vapor cannot ignite. The unit uses sealed chambers, safety interlocks, rated controls, and vapor extraction for further protection.
 
 
 Is it for production or lab use?
@@ -662,12 +704,35 @@ Yes. Built-in filtration helps extend solvent life; follow your change-out sched
 
 
 What parts fit well?
-Small precision parts such as watch components, optics, connectors, and medical subassemblies.
+Small precision parts such as watch components, optics components, connectors, and medical device subassemblies.
 
 
 Do I still need ventilation?
-Use per your EHS plan. Even with containment, ensure ventilation keeps vapors below limits and follow facility policies.
+Ventilation is needed for filling and emptying the media tanks.  Operation of the unit does not need ventilation because it discharges solvent vapor directly to an exhaust system or to the outside. Use per your EHS plan.
+
+
+What solvents can be used in the Elmasolvex VA?
+Cleaning media must have a flashpoint ≧12℃. Rinsing media must have a boiling point not exceeding 170℃ for successful drying.  Examples of solvents acceptable for cleaning and rinsing include aliphatic C8-C11 hydrocarbons and C3 or higher alkyl compounds. Ethers should not be used. Special solvent formulations are available for optimized cleaning.
+
+
+
+
+
+
 Beaker Kits
+Flammable Solvent Beaker Kits
+Keep flammable solvents inside beakers while the ultrasonic bath delivers the energy.
+
+
+Never directly fill a conventional ultrasonic cleaner with flammable solvents. Use a secondary containment method such as beaker kits.
+
+
+CTA Buttons:
+Talk to a specialist
+
+
+
+
 Why Beaker Kits
 For labs and light production that handle ounces of flammable solvent, beaker kits minimize  vapor while still giving you ultrasonic performance.
 
@@ -724,11 +789,11 @@ Validate solvent effectiveness before scaling to SOL XP systems.
 
 
 Resources
-Flammable solvent beaker kits (2026 PDF)
-Beaker kit overview
-Flammable solvent safety guide
-Ultrasonic cleaning solutions
+Flammable solvent beaker kits
+Consider Non-flammable solvent
 Ask an ultrasonic specialist
+
+
 FAQs
 Why use beaker kits for flammable solvents?
 They isolate solvent inside covered beakers while the tank holds only water, reducing vapor exposure and ignition risk.
