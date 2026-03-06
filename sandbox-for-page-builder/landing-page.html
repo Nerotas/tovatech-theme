@@ -58,7 +58,7 @@
 
     .tova-hero {
         display: grid;
-        gap: 24px;
+        gap: 18px;
         padding: 28px;
         border-radius: 20px;
         background: linear-gradient(135deg, #f7fdf9 0%, #f3eefb 60%, #f8f8ff 100%);
@@ -83,14 +83,14 @@
     .tova-lead {
         font-size: 1.05rem;
         color: var(--muted);
-        margin-bottom: 18px;
+        margin-bottom: 14px;
     }
 
     .tova-hero-actions {
         display: flex;
         flex-wrap: wrap;
-        gap: 12px;
-        margin-bottom: 16px;
+        gap: 10px;
+        margin-bottom: 12px;
     }
 
     .tova-button {
@@ -135,7 +135,7 @@
         overflow: hidden;
         border: 1px solid var(--line);
         background: #eef6f1;
-        min-height: 240px;
+        min-height: 210px;
     }
 
     .tova-hero-media img {
@@ -143,6 +143,11 @@
         height: 100%;
         object-fit: cover;
         display: block;
+    }
+    .tova-hero-media img.tova-hero-image--contain {
+        object-fit: contain;
+        padding: 10px;
+        background: #ffffff;
     }
 
     .tova-hero-badge {
@@ -170,10 +175,16 @@
         font-size: 0.95rem;
     }
 
+    .tova-hero-visual {
+        display: grid;
+        gap: 12px;
+        align-self: stretch;
+    }
+
     .tova-proof {
         display: grid;
         gap: 16px;
-        margin: 24px 0;
+        margin: 18px 0;
     }
 
     @media (min-width: 860px) {
@@ -282,6 +293,12 @@
         box-shadow: 0 10px 18px rgba(31, 38, 48, 0.08);
     }
 
+    #featured-categories,
+    #industries-we-serve,
+    #learning-center-blog {
+        scroll-margin-top: 120px;
+    }
+
     .tova-section-head {
         display: grid;
         gap: 8px;
@@ -326,6 +343,13 @@
     height: 100%;
     object-fit: cover;
     display: block;
+  }
+  .tova-category-media--contain {
+    background: #ffffff;
+  }
+  .tova-category-media--contain img {
+    object-fit: contain;
+    padding: 10px;
   }
 
     .tova-category-card:hover {
@@ -582,11 +606,57 @@
 
     @media (max-width: 720px) {
         .tova-landing-greenpurple {
-            padding: 18px;
+            padding: 16px;
         }
 
         .tova-hero {
-            padding: 20px;
+            padding: 18px;
+            gap: 16px;
+        }
+
+        .tova-lead {
+            margin-bottom: 12px;
+            font-size: 1rem;
+        }
+
+        .tova-hero-actions {
+            margin-bottom: 10px;
+        }
+
+        .tova-hero-media {
+            min-height: 190px;
+        }
+
+        .tova-hero-media img.tova-hero-image--contain {
+            padding: 8px;
+        }
+
+        .tova-hero-badge {
+            left: 10px;
+            right: 10px;
+            bottom: 10px;
+            padding: 10px 12px;
+        }
+
+        .tova-hero-badge strong {
+            font-size: 0.96rem;
+            margin-bottom: 2px;
+        }
+
+        .tova-hero-badge span {
+            font-size: 0.86rem;
+            line-height: 1.35;
+        }
+
+    }
+
+    @media (max-width: 420px) {
+        .tova-pill--optional {
+            display: none;
+        }
+
+        .tova-hero-actions .tova-button {
+            width: 100%;
         }
     }
 </style>
@@ -601,20 +671,21 @@
                 right ultrasonic frequency, tank size, baskets, and chemistry.</p>
             <div class="tova-hero-actions">
                 <a class="tova-button" style="color:#fff" href="/contact-us/">Talk to an applications specialist</a>
-                <a class="tova-button tova-button--ghost" href="/ultrasonic-cleaners/">Shop ultrasonic cleaners</a>
             </div>
             <div class="tova-pill-row">
                 <span class="tova-pill">Same-day guidance</span>
-                <span class="tova-pill">Product and process fit</span>
+                <span class="tova-pill tova-pill--optional">Product and process fit</span>
             </div>
         </div>
-        <div class="tova-hero-media">
-            <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/elmasonic-easy-300h-ultrasound.jpg?t=1771429408"
-                alt="Ultrasonic cleaning system in use">
-            <div class="tova-hero-badge">
-                <strong>Free applications consult</strong>
-                <span>Share your part size, materials, and cleaning goals. We will map a safe, repeatable
-                    process.</span>
+        <div class="tova-hero-visual">
+            <div class="tova-hero-media">
+                <img class="tova-hero-image--contain" src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/elmasonic-select-in-use-2.png?t=1772819151"
+                    alt="Ultrasonic cleaning system in use">
+                <div class="tova-hero-badge">
+                    <strong>Free applications consult</strong>
+                    <span>Share your part size, materials, and cleaning goals. We will map a safe, repeatable
+                        process.</span>
+                </div>
             </div>
         </div>
     </section>
@@ -636,7 +707,7 @@
     </section>
 
     <!-- Featured categories -->
-    <section class="tova-surface" aria-label="Featured categories">
+    <section id="featured-categories" class="tova-surface" aria-label="Featured categories">
         <div class="tova-section-head">
             <p class="tova-eyebrow">Featured Categories</p>
             <h2>Shop equipment, accessories, and supplies</h2>
@@ -658,7 +729,7 @@
             </a>
       <a class="tova-category-card" href="/ultrasonic-cleaners/accessories/">
         <div class="tova-category-media">
-          <img src="https://iultrasonic.com/product_images/uploaded_images/elmabasketslineup.jpg" alt="Ultrasonic cleaning accessories and baskets">
+          <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/all-elma-baskets-two-rows.png?t=1772815102" alt="Ultrasonic cleaning accessories and baskets">
         </div>
         <div class="tova-card-tags">
           <span class="tova-card-tag tova-card-tag--green">Baskets and lids</span>
@@ -694,7 +765,7 @@
                 <span class="tova-card-link">Explore explosion proof options &rarr;</span>
             </a>
       <a class="tova-category-card" href="/digital-scales/">
-        <div class="tova-category-media">
+        <div class="tova-category-media tova-category-media--contain">
           <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/the-plt-precision-balance-with-draft-shield.jpg" alt="Precision digital scale control panel">
         </div>
         <div class="tova-card-tags">
@@ -706,7 +777,7 @@
                 <span class="tova-card-link">Shop digital scales &rarr;</span>
             </a>
       <a class="tova-category-card" href="/moisture-analyzers/">
-        <div class="tova-category-media">
+        <div class="tova-category-media tova-category-media--contain">
           <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/ms70_moisture_analyzer.jpg" alt="Laboratory sample preparation workspace">
         </div>
         <div class="tova-card-tags">
@@ -721,7 +792,7 @@
     </section>
 
     <!-- Industries -->
-    <section class="tova-surface" aria-label="Industries we serve">
+    <section id="industries-we-serve" class="tova-surface" aria-label="Industries we serve">
         <div class="tova-section-head">
             <p class="tova-eyebrow">Industries</p>
             <h2>Solutions matched to your industry</h2>
@@ -842,7 +913,7 @@
     </section>
 
     <!-- Learning center and blog -->
-    <section class="tova-surface" aria-label="Learning center and blog">
+    <section id="learning-center-blog" class="tova-surface" aria-label="Learning center and blog">
         <div class="tova-section-head">
             <p class="tova-eyebrow">Learn</p>
             <h2>Resources for beginners and experts</h2>

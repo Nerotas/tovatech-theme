@@ -1,0 +1,68 @@
+<script nonce="{{nonce}}">
+    (function () {
+        function getConsentPolicyHref() {
+            var fallback = '/privacy-policy/';
+            try {
+                if (typeof window.consentManagerStoreConfig === 'function') {
+                    var cfg = window.consentManagerStoreConfig();
+                    if (cfg && typeof cfg.privacyPolicyUrl === 'string' && cfg.privacyPolicyUrl.trim()) {
+                        return cfg.privacyPolicyUrl.trim();
+                    }
+                }
+            } catch (e) {
+                // Ignore and use fallback
+            }
+            return fallback;
+        }
+
+        function patchConsentBannerAnchor() {
+            var anchor = document.querySelector('#consent-manager-update-banner a');
+            if (!anchor) return false;
+
+            if (!anchor.getAttribute('href')) {
+                anchor.setAttribute('href', getConsentPolicyHref());
+            }
+            if (!anchor.getAttribute('role')) {
+                anchor.setAttribute('role', 'button');
+            }
+
+            if (anchor.dataset.crawlableConsentPatched === 'true') return true;
+
+            anchor.addEventListener('click', function (event) {
+                event.preventDefault();
+                event.stopPropagation();
+                if (window.consentManager && typeof window.consentManager.openConsentManager === 'function') {
+                    window.consentManager.openConsentManager();
+                }
+            });
+
+            anchor.dataset.crawlableConsentPatched = 'true';
+            return true;
+        }
+
+        function observeForBanner() {
+            if (!window.MutationObserver) return;
+            var observer = new MutationObserver(function () {
+                if (patchConsentBannerAnchor()) {
+                    observer.disconnect();
+                }
+            });
+            observer.observe(document.documentElement, { childList: true, subtree: true });
+            setTimeout(function () {
+                observer.disconnect();
+            }, 45000);
+        }
+
+        function init() {
+            if (!patchConsentBannerAnchor()) {
+                observeForBanner();
+            }
+        }
+
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', init);
+        } else {
+            init();
+        }
+    })();
+</script>

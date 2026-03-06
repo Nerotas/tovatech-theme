@@ -10,6 +10,105 @@
       width: 100%;
       height: auto;
     }
+    .tova-graphic-tabs {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      margin: 12px 0 0;
+      padding: 0 10px;
+      overflow-x: auto;
+      white-space: nowrap;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: thin;
+    }
+    .tova-graphic-tabs__link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 10px 16px;
+      border-radius: 999px;
+      border: 1px solid #d6dee6;
+      background: #ffffff;
+      color: #15366a;
+      font: 600 0.95rem/1.2 Arial, sans-serif;
+      text-decoration: none;
+      transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+    }
+    .tova-graphic-tabs__link:hover {
+      background: #eef4ff;
+      border-color: #b9cae6;
+      color: #0d2b5c;
+      text-decoration: none;
+    }
+    .tova-graphic-tabs__link:focus-visible {
+      outline: 3px solid #f1a718;
+      outline-offset: 2px;
+    }
+    .tova-graphic-tabs__link--primary {
+      background: #15366a;
+      border-color: #15366a;
+      color: #ffffff;
+      font-weight: 700;
+    }
+    .tova-graphic-tabs__link--primary:hover {
+      background: #0f2a52;
+      border-color: #0f2a52;
+      color: #ffffff;
+    }
+    .tova-graphic-tabs__link--blue {
+      background: #edf4ff;
+      border-color: #c8d9f6;
+      color: #123274;
+    }
+    .tova-graphic-tabs__link--blue:hover {
+      background: #dfeeff;
+      border-color: #b5cdef;
+      color: #0f2a62;
+    }
+    .tova-graphic-tabs__link--green {
+      background: #edf8f4;
+      border-color: #bfe2d6;
+      color: #0d5f4a;
+    }
+    .tova-graphic-tabs__link--green:hover {
+      background: #e1f2eb;
+      border-color: #add8c8;
+      color: #0a4d3c;
+    }
+    .tova-graphic-tabs__link--gold {
+      background: #fff8e8;
+      border-color: #f0ddb1;
+      color: #704b00;
+    }
+    .tova-graphic-tabs__link--gold:hover {
+      background: #fff1d3;
+      border-color: #e6ce94;
+      color: #5d3f00;
+    }
+    .tova-graphic-tabs__link--contact {
+      background: #f3eefb;
+      border-color: #cdbce9;
+      color: #4c2d7d;
+      font-weight: 700;
+    }
+    .tova-graphic-tabs__link--contact:hover {
+      background: #e8def8;
+      border-color: #bba2e2;
+      color: #3e2466;
+    }
+    @media (max-width: 640px) {
+      .tova-graphic-tabs {
+        justify-content: flex-start;
+        gap: 8px;
+        padding: 0 8px;
+      }
+      .tova-graphic-tabs__link {
+        padding: 10px 14px;
+        font-size: 0.9rem;
+      }
+    }
   </style>
 
   <video
@@ -24,9 +123,19 @@
     <!-- single source is fine; the browser will fetch when it decides to (we’ll trigger below) -->
   </video>
 
+  <nav class="tova-graphic-tabs" aria-label="Home quick navigation">
+    <a class="tova-graphic-tabs__link tova-graphic-tabs__link--primary" href="/ultrasonic-cleaners/">Shop Ultrasonic Cleaners</a>
+    <a class="tova-graphic-tabs__link tova-graphic-tabs__link--blue" href="#featured-categories">Featured Categories</a>
+    <a class="tova-graphic-tabs__link tova-graphic-tabs__link--green" href="#industries-we-serve">Industries</a>
+    <a class="tova-graphic-tabs__link tova-graphic-tabs__link--gold" href="#learning-center-blog">Learning Center</a>
+    <a class="tova-graphic-tabs__link tova-graphic-tabs__link--contact" href="/contact-us/">Contact Us</a>
+  </nav>
+
   <script>
     (function () {
-      const video = document.currentScript.previousElementSibling; // the <video> above
+      const root = document.currentScript.closest(".tova-motion-graphic");
+      const video = root ? root.querySelector(".tova-motion-video") : null;
+      const webm = "https://cdn11.bigcommerce.com/s-ladgb845w3/content/video/tovatech_intro.webm";
       const mp4 = "https://cdn11.bigcommerce.com/s-ladgb845w3/content/video/tovatech_intro.mp4";
 
       // Load the video AFTER initial page load (reduces LCP impact)
@@ -34,10 +143,15 @@
         if (!video || video.dataset.loaded) return;
         video.dataset.loaded = "1";
 
-        const src = document.createElement("source");
-        src.src = mp4;
-        src.type = "video/mp4";
-        video.appendChild(src);
+        const srcWebm = document.createElement("source");
+        srcWebm.src = webm;
+        srcWebm.type = "video/webm";
+        video.appendChild(srcWebm);
+
+        const srcMp4 = document.createElement("source");
+        srcMp4.src = mp4;
+        srcMp4.type = "video/mp4";
+        video.appendChild(srcMp4);
 
         video.load();
         const p = video.play();
