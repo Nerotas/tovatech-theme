@@ -126,9 +126,28 @@ function fmt(n, d = 1) {
   return Number.isFinite(n) ? n.toFixed(d) : "0.0";
 }
 
+function fmtSigned(n, d = 1) {
+  if (!Number.isFinite(n)) return "0.0";
+  const v = n.toFixed(d);
+  return n > 0 ? `+${v}` : v;
+}
+
 function avg(arr) {
   if (!arr.length) return 0;
   return arr.reduce((a, b) => a + b, 0) / arr.length;
+}
+
+function weightedAvg(values, valueSelector, weightSelector) {
+  let weightedSum = 0;
+  let totalWeight = 0;
+  for (const value of values) {
+    const v = Number(valueSelector(value));
+    const w = Number(weightSelector(value));
+    if (!Number.isFinite(v) || !Number.isFinite(w) || w <= 0) continue;
+    weightedSum += v * w;
+    totalWeight += w;
+  }
+  return totalWeight > 0 ? weightedSum / totalWeight : 0;
 }
 
 function parseLinks(html, origin) {
@@ -256,6 +275,72 @@ async function main() {
   const compared = rows.filter((r) => r.status !== "Unmatched");
   const exact = compared.filter((r) => r.match_type === "exact");
   const avgTotalScore = avg(compared.map((r) => Number(r.local_total_score || 0)));
+  const avgLiveTotalScore = avg(compared.map((r) => Number(r.live_total_score || 0)));
+  const avgLocalSeoScore = avg(compared.map((r) => Number(r.local_seo_score || 0)));
+  const avgLiveSeoScore = avg(compared.map((r) => Number(r.live_seo_score || 0)));
+  const avgLocalAeoScore = avg(compared.map((r) => Number(r.local_aeo_score || 0)));
+  const avgLiveAeoScore = avg(compared.map((r) => Number(r.live_aeo_score || 0)));
+
+  const confidenceWeightedDelta = weightedAvg(
+    compared,
+    (r) => Number(r.delta_total_score || 0),
+    (r) => {
+      const w = Number(r.confidence_weight);
+      return Number.isFinite(w) && w > 0 ? w : 1;
+    },
+  );
+  const confidenceWeightedLocalScore = weightedAvg(
+    compared,
+    (r) => Number(r.local_total_score || 0),
+    (r) => {
+      const w = Number(r.confidence_weight);
+      return Number.isFinite(w) && w > 0 ? w : 1;
+    },
+  );
+  const confidenceWeightedLiveScore = weightedAvg(
+    compared,
+    (r) => Number(r.live_total_score || 0),
+    (r) => {
+      const w = Number(r.confidence_weight);
+      return Number.isFinite(w) && w > 0 ? w : 1;
+    },
+  );
+  const businessWeightedDelta = weightedAvg(
+    compared,
+    (r) => Number(r.delta_total_score || 0),
+    (r) => {
+      const c = Number(r.confidence_weight);
+      const t = Number(r.traffic_weight);
+      const confidence = Number.isFinite(c) && c > 0 ? c : 1;
+      const traffic = Number.isFinite(t) && t > 0 ? t : 1;
+      return confidence * traffic;
+    },
+  );
+  const businessWeightedLocalScore = weightedAvg(
+    compared,
+    (r) => Number(r.local_total_score || 0),
+    (r) => {
+      const c = Number(r.confidence_weight);
+      const t = Number(r.traffic_weight);
+      const confidence = Number.isFinite(c) && c > 0 ? c : 1;
+      const traffic = Number.isFinite(t) && t > 0 ? t : 1;
+      return confidence * traffic;
+    },
+  );
+  const businessWeightedLiveScore = weightedAvg(
+    compared,
+    (r) => Number(r.live_total_score || 0),
+    (r) => {
+      const c = Number(r.confidence_weight);
+      const t = Number(r.traffic_weight);
+      const confidence = Number.isFinite(c) && c > 0 ? c : 1;
+      const traffic = Number.isFinite(t) && t > 0 ? t : 1;
+      return confidence * traffic;
+    },
+  );
+  const improvedCount = compared.filter((r) => r.status === "Improved").length;
+  const neutralCount = compared.filter((r) => r.status === "Neutral").length;
+  const regressedCount = compared.filter((r) => r.status === "Regressed").length;
 
   const exactSeoDelta =
     avg(exact.map((r) => Number(r.local_seo_score || 0))) -
@@ -375,6 +460,32 @@ async function main() {
   lines.push("");
   lines.push("Mode: **Target Tracking** (non-blocking)");
   lines.push(`Targets Met: **${targetsMet}/${totalTargets} (${fmt(targetsMetPct, 1)}%)**`);
+  lines.push("");
+  lines.push("## Executive Scorecard");
+  lines.push("| Category | New Site | Live Site | Delta |");
+  lines.push("|---|---:|---:|---:|");
+  lines.push(
+    `| Overall Site Score (Avg Total) | ${fmt(avgTotalScore, 1)} | ${fmt(avgLiveTotalScore, 1)} | ${fmtSigned(avgTotalScore - avgLiveTotalScore, 1)} |`,
+  );
+  lines.push(
+    `| SEO Score (Avg) | ${fmt(avgLocalSeoScore, 1)} | ${fmt(avgLiveSeoScore, 1)} | ${fmtSigned(avgLocalSeoScore - avgLiveSeoScore, 1)} |`,
+  );
+  lines.push(
+    `| AEO Score (Avg) | ${fmt(avgLocalAeoScore, 1)} | ${fmt(avgLiveAeoScore, 1)} | ${fmtSigned(avgLocalAeoScore - avgLiveAeoScore, 1)} |`,
+  );
+  lines.push(
+    `| Confidence-Weighted Site Score | ${fmt(confidenceWeightedLocalScore, 2)} | ${fmt(
+      confidenceWeightedLiveScore,
+      2,
+    )} | ${fmtSigned(confidenceWeightedDelta, 2)} |`,
+  );
+  lines.push(
+    `| Business-Weighted Site Score | ${fmt(businessWeightedLocalScore, 2)} | ${fmt(
+      businessWeightedLiveScore,
+      2,
+    )} | ${fmtSigned(businessWeightedDelta, 2)} |`,
+  );
+  lines.push(`| Improved / Neutral / Regressed | ${improvedCount} / ${neutralCount} / ${regressedCount} | - | - |`);
   lines.push("");
   lines.push("## Gate Targets");
   lines.push("| Metric | Target | Measured | Status |");

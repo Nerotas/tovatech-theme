@@ -1,0 +1,219 @@
+{
+  "scanned_files": 736,
+  "refs_found": 894,
+  "broken_unique": 7,
+  "broken": [
+    {
+      "type": "local",
+      "url": "../img/hero-carousel-image-load-error.svg",
+      "status": null,
+      "error": null,
+      "refs": [
+        {
+          "file": "tovatech-theme/assets/scss/components/stencil/heroCarousel/_heroCarousel.scss",
+          "line": 112,
+          "kind": "css-url"
+        }
+      ],
+      "candidates": [
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/assets/scss/components/stencil/img/hero-carousel-image-load-error.svg"
+      ]
+    },
+    {
+      "type": "local",
+      "url": "../img/vendor/jstree/32px.png",
+      "status": null,
+      "error": null,
+      "refs": [
+        {
+          "file": "tovatech-theme/assets/scss/vendor/jstree/style.scss",
+          "line": 403,
+          "kind": "css-url"
+        },
+        {
+          "file": "tovatech-theme/assets/scss/vendor/jstree/style.scss",
+          "line": 511,
+          "kind": "css-url"
+        },
+        {
+          "file": "tovatech-theme/assets/scss/vendor/jstree/style.scss",
+          "line": 514,
+          "kind": "css-url"
+        },
+        {
+          "file": "tovatech-theme/assets/scss/vendor/jstree/style.scss",
+          "line": 526,
+          "kind": "css-url"
+        },
+        {
+          "file": "tovatech-theme/assets/scss/vendor/jstree/style.scss",
+          "line": 576,
+          "kind": "css-url"
+        },
+        {
+          "file": "tovatech-theme/assets/scss/vendor/jstree/style.scss",
+          "line": 684,
+          "kind": "css-url"
+        },
+        {
+          "file": "tovatech-theme/assets/scss/vendor/jstree/style.scss",
+          "line": 687,
+          "kind": "css-url"
+        },
+        {
+          "file": "tovatech-theme/assets/scss/vendor/jstree/style.scss",
+          "line": 699,
+          "kind": "css-url"
+        },
+        {
+          "file": "tovatech-theme/assets/scss/vendor/jstree/style.scss",
+          "line": 749,
+          "kind": "css-url"
+        },
+        {
+          "file": "tovatech-theme/assets/scss/vendor/jstree/style.scss",
+          "line": 857,
+          "kind": "css-url"
+        },
+        {
+          "file": "tovatech-theme/assets/scss/vendor/jstree/style.scss",
+          "line": 860,
+          "kind": "css-url"
+        },
+        {
+          "file": "tovatech-theme/assets/scss/vendor/jstree/style.scss",
+          "line": 872,
+          "kind": "css-url"
+        }
+      ],
+      "candidates": [
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/assets/scss/vendor/img/vendor/jstree/32px.png"
+      ]
+    },
+    {
+      "type": "local",
+      "url": "../img/vendor/jstree/40px.png",
+      "status": null,
+      "error": null,
+      "refs": [
+        {
+          "file": "tovatech-theme/assets/scss/vendor/jstree/style.scss",
+          "line": 907,
+          "kind": "css-url"
+        },
+        {
+          "file": "tovatech-theme/assets/scss/vendor/jstree/style.scss",
+          "line": 912,
+          "kind": "css-url"
+        },
+        {
+          "file": "tovatech-theme/assets/scss/vendor/jstree/style.scss",
+          "line": 931,
+          "kind": "css-url"
+        },
+        {
+          "file": "tovatech-theme/assets/scss/vendor/jstree/style.scss",
+          "line": 1033,
+          "kind": "css-url"
+        },
+        {
+          "file": "tovatech-theme/assets/scss/vendor/jstree/style.scss",
+          "line": 1055,
+          "kind": "css-url"
+        },
+        {
+          "file": "tovatech-theme/assets/scss/vendor/jstree/style.scss",
+          "line": 1059,
+          "kind": "css-url"
+        }
+      ],
+      "candidates": [
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/assets/scss/vendor/img/vendor/jstree/40px.png"
+      ]
+    },
+    {
+      "type": "local",
+      "url": "../img/vendor/jstree/throbber.gif",
+      "status": null,
+      "error": null,
+      "refs": [
+        {
+          "file": "tovatech-theme/assets/scss/vendor/jstree/style.scss",
+          "line": 508,
+          "kind": "css-url"
+        },
+        {
+          "file": "tovatech-theme/assets/scss/vendor/jstree/style.scss",
+          "line": 681,
+          "kind": "css-url"
+        },
+        {
+          "file": "tovatech-theme/assets/scss/vendor/jstree/style.scss",
+          "line": 854,
+          "kind": "css-url"
+        }
+      ],
+      "candidates": [
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/assets/scss/vendor/img/vendor/jstree/throbber.gif"
+      ]
+    },
+    {
+      "type": "remote",
+      "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/product_images/i/xtra-st-2500h-hauptaufnahme-frontal-mit-deckel-b__94704.jpg",
+      "status": 404,
+      "error": null,
+      "refs": [
+        {
+          "file": "sandbox-for-page-builder/category-hero-headers/ultrasonic-cleaners/benchtop/elmasonic-xtra.html",
+          "line": 30,
+          "kind": "src"
+        },
+        {
+          "file": "tovatech-theme/templates/components/category/elmasonic-xtra.html",
+          "line": 165,
+          "kind": "src"
+        }
+      ],
+      "candidates": []
+    },
+    {
+      "type": "remote",
+      "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/237/images/766/Xtra-ST-2500H-Oblique-Lid__23982__49562.1730653295.386.513.jpg?c=1",
+      "status": 404,
+      "error": null,
+      "refs": [
+        {
+          "file": "tovatech-theme/templates/components/category/elmasonic-xtra-st.html",
+          "line": 188,
+          "kind": "src"
+        },
+        {
+          "file": "tovatech-theme/templates/components/category/ultrasonic-cleaners.html",
+          "line": 575,
+          "kind": "src"
+        }
+      ],
+      "candidates": []
+    },
+    {
+      "type": "remote",
+      "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/413/images/999/product-shots-xtra-300-oblique__88685.1745240001.386.513.jpg?c=1",
+      "status": 404,
+      "error": null,
+      "refs": [
+        {
+          "file": "tovatech-theme/templates/components/category/elmasonic-xtra.html",
+          "line": 192,
+          "kind": "src"
+        },
+        {
+          "file": "tovatech-theme/templates/components/category/ultrasonic-cleaners.html",
+          "line": 565,
+          "kind": "src"
+        }
+      ],
+      "candidates": []
+    }
+  ],
+  "generated_at": "2026-03-06T18:25:39.816Z"
+}

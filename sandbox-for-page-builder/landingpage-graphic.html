@@ -135,8 +135,34 @@
     (function () {
       const root = document.currentScript.closest(".tova-motion-graphic");
       const video = root ? root.querySelector(".tova-motion-video") : null;
+      const tabLinks = root ? root.querySelectorAll('.tova-graphic-tabs__link[href^="#"]') : [];
       const webm = "https://cdn11.bigcommerce.com/s-ladgb845w3/content/video/tovatech_intro.webm";
       const mp4 = "https://cdn11.bigcommerce.com/s-ladgb845w3/content/video/tovatech_intro.mp4";
+
+      function enableSmoothTabScroll() {
+        if (!tabLinks.length) return;
+        tabLinks.forEach((link) => {
+          link.addEventListener("click", (event) => {
+            const hash = link.getAttribute("href");
+            if (!hash || hash.length < 2) return;
+
+            const target = document.getElementById(hash.slice(1));
+            if (!target) return;
+
+            event.preventDefault();
+            const behavior = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches
+              ? "auto"
+              : "smooth";
+            target.scrollIntoView({ behavior, block: "start" });
+
+            if (window.history && typeof window.history.pushState === "function") {
+              window.history.pushState(null, "", hash);
+            } else {
+              window.location.hash = hash;
+            }
+          });
+        });
+      }
 
       // Load the video AFTER initial page load (reduces LCP impact)
       function attachAndPlay() {
@@ -166,6 +192,8 @@
           setTimeout(attachAndPlay, 1500);
         }
       });
+
+      enableSmoothTabScroll();
     })();
   </script>
 </div>

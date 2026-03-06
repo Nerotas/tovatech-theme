@@ -1,0 +1,427 @@
+{
+  "scanned_files": 846,
+  "extracted_refs": 896,
+  "broken_count": 30,
+  "broken": [
+    {
+      "type": "local",
+      "url": "../img/hero-carousel-image-load-error.svg",
+      "tried": [
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/assets/scss/components/stencil/img/hero-carousel-image-load-error.svg"
+      ],
+      "refs": [
+        {
+          "file": "tovatech-theme/assets/scss/components/stencil/heroCarousel/_heroCarousel.scss",
+          "line": 112,
+          "kind": "style-url"
+        }
+      ]
+    },
+    {
+      "type": "local",
+      "url": "../img/vendor/jstree/32px.png",
+      "tried": [
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/assets/scss/vendor/img/vendor/jstree/32px.png"
+      ],
+      "refs": [
+        {
+          "file": "tovatech-theme/assets/scss/vendor/jstree/style.scss",
+          "line": 403,
+          "kind": "style-url"
+        }
+      ]
+    },
+    {
+      "type": "local",
+      "url": "../img/vendor/jstree/throbber.gif",
+      "tried": [
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/assets/scss/vendor/img/vendor/jstree/throbber.gif"
+      ],
+      "refs": [
+        {
+          "file": "tovatech-theme/assets/scss/vendor/jstree/style.scss",
+          "line": 508,
+          "kind": "style-url"
+        }
+      ]
+    },
+    {
+      "type": "local",
+      "url": "../img/vendor/jstree/32px.png",
+      "tried": [
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/assets/scss/vendor/img/vendor/jstree/32px.png"
+      ],
+      "refs": [
+        {
+          "file": "tovatech-theme/assets/scss/vendor/jstree/style.scss",
+          "line": 511,
+          "kind": "style-url"
+        }
+      ]
+    },
+    {
+      "type": "local",
+      "url": "../img/vendor/jstree/32px.png",
+      "tried": [
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/assets/scss/vendor/img/vendor/jstree/32px.png"
+      ],
+      "refs": [
+        {
+          "file": "tovatech-theme/assets/scss/vendor/jstree/style.scss",
+          "line": 514,
+          "kind": "style-url"
+        }
+      ]
+    },
+    {
+      "type": "local",
+      "url": "../img/vendor/jstree/32px.png",
+      "tried": [
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/assets/scss/vendor/img/vendor/jstree/32px.png"
+      ],
+      "refs": [
+        {
+          "file": "tovatech-theme/assets/scss/vendor/jstree/style.scss",
+          "line": 526,
+          "kind": "style-url"
+        }
+      ]
+    },
+    {
+      "type": "local",
+      "url": "../img/vendor/jstree/32px.png",
+      "tried": [
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/assets/scss/vendor/img/vendor/jstree/32px.png"
+      ],
+      "refs": [
+        {
+          "file": "tovatech-theme/assets/scss/vendor/jstree/style.scss",
+          "line": 576,
+          "kind": "style-url"
+        }
+      ]
+    },
+    {
+      "type": "local",
+      "url": "../img/vendor/jstree/throbber.gif",
+      "tried": [
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/assets/scss/vendor/img/vendor/jstree/throbber.gif"
+      ],
+      "refs": [
+        {
+          "file": "tovatech-theme/assets/scss/vendor/jstree/style.scss",
+          "line": 681,
+          "kind": "style-url"
+        }
+      ]
+    },
+    {
+      "type": "local",
+      "url": "../img/vendor/jstree/32px.png",
+      "tried": [
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/assets/scss/vendor/img/vendor/jstree/32px.png"
+      ],
+      "refs": [
+        {
+          "file": "tovatech-theme/assets/scss/vendor/jstree/style.scss",
+          "line": 684,
+          "kind": "style-url"
+        }
+      ]
+    },
+    {
+      "type": "local",
+      "url": "../img/vendor/jstree/32px.png",
+      "tried": [
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/assets/scss/vendor/img/vendor/jstree/32px.png"
+      ],
+      "refs": [
+        {
+          "file": "tovatech-theme/assets/scss/vendor/jstree/style.scss",
+          "line": 687,
+          "kind": "style-url"
+        }
+      ]
+    },
+    {
+      "type": "local",
+      "url": "../img/vendor/jstree/32px.png",
+      "tried": [
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/assets/scss/vendor/img/vendor/jstree/32px.png"
+      ],
+      "refs": [
+        {
+          "file": "tovatech-theme/assets/scss/vendor/jstree/style.scss",
+          "line": 699,
+          "kind": "style-url"
+        }
+      ]
+    },
+    {
+      "type": "local",
+      "url": "../img/vendor/jstree/32px.png",
+      "tried": [
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/assets/scss/vendor/img/vendor/jstree/32px.png"
+      ],
+      "refs": [
+        {
+          "file": "tovatech-theme/assets/scss/vendor/jstree/style.scss",
+          "line": 749,
+          "kind": "style-url"
+        }
+      ]
+    },
+    {
+      "type": "local",
+      "url": "../img/vendor/jstree/throbber.gif",
+      "tried": [
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/assets/scss/vendor/img/vendor/jstree/throbber.gif"
+      ],
+      "refs": [
+        {
+          "file": "tovatech-theme/assets/scss/vendor/jstree/style.scss",
+          "line": 854,
+          "kind": "style-url"
+        }
+      ]
+    },
+    {
+      "type": "local",
+      "url": "../img/vendor/jstree/32px.png",
+      "tried": [
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/assets/scss/vendor/img/vendor/jstree/32px.png"
+      ],
+      "refs": [
+        {
+          "file": "tovatech-theme/assets/scss/vendor/jstree/style.scss",
+          "line": 857,
+          "kind": "style-url"
+        }
+      ]
+    },
+    {
+      "type": "local",
+      "url": "../img/vendor/jstree/32px.png",
+      "tried": [
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/assets/scss/vendor/img/vendor/jstree/32px.png"
+      ],
+      "refs": [
+        {
+          "file": "tovatech-theme/assets/scss/vendor/jstree/style.scss",
+          "line": 860,
+          "kind": "style-url"
+        }
+      ]
+    },
+    {
+      "type": "local",
+      "url": "../img/vendor/jstree/32px.png",
+      "tried": [
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/assets/scss/vendor/img/vendor/jstree/32px.png"
+      ],
+      "refs": [
+        {
+          "file": "tovatech-theme/assets/scss/vendor/jstree/style.scss",
+          "line": 872,
+          "kind": "style-url"
+        }
+      ]
+    },
+    {
+      "type": "local",
+      "url": "../img/vendor/jstree/40px.png",
+      "tried": [
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/assets/scss/vendor/img/vendor/jstree/40px.png"
+      ],
+      "refs": [
+        {
+          "file": "tovatech-theme/assets/scss/vendor/jstree/style.scss",
+          "line": 907,
+          "kind": "style-url"
+        }
+      ]
+    },
+    {
+      "type": "local",
+      "url": "../img/vendor/jstree/40px.png",
+      "tried": [
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/assets/scss/vendor/img/vendor/jstree/40px.png"
+      ],
+      "refs": [
+        {
+          "file": "tovatech-theme/assets/scss/vendor/jstree/style.scss",
+          "line": 912,
+          "kind": "style-url"
+        }
+      ]
+    },
+    {
+      "type": "local",
+      "url": "../img/vendor/jstree/40px.png",
+      "tried": [
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/assets/scss/vendor/img/vendor/jstree/40px.png"
+      ],
+      "refs": [
+        {
+          "file": "tovatech-theme/assets/scss/vendor/jstree/style.scss",
+          "line": 931,
+          "kind": "style-url"
+        }
+      ]
+    },
+    {
+      "type": "local",
+      "url": "../img/vendor/jstree/40px.png",
+      "tried": [
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/assets/scss/vendor/img/vendor/jstree/40px.png"
+      ],
+      "refs": [
+        {
+          "file": "tovatech-theme/assets/scss/vendor/jstree/style.scss",
+          "line": 1033,
+          "kind": "style-url"
+        }
+      ]
+    },
+    {
+      "type": "local",
+      "url": "../img/vendor/jstree/40px.png",
+      "tried": [
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/assets/scss/vendor/img/vendor/jstree/40px.png"
+      ],
+      "refs": [
+        {
+          "file": "tovatech-theme/assets/scss/vendor/jstree/style.scss",
+          "line": 1055,
+          "kind": "style-url"
+        }
+      ]
+    },
+    {
+      "type": "local",
+      "url": "../img/vendor/jstree/40px.png",
+      "tried": [
+        "/home/rerotas/projects/BigCommerceStencil/tovatech-theme/assets/scss/vendor/img/vendor/jstree/40px.png"
+      ],
+      "refs": [
+        {
+          "file": "tovatech-theme/assets/scss/vendor/jstree/style.scss",
+          "line": 1059,
+          "kind": "style-url"
+        }
+      ]
+    },
+    {
+      "type": "remote",
+      "status": 404,
+      "error": "",
+      "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/237/images/766/Xtra-ST-2500H-Oblique-Lid__23982__49562.1730653295.386.513.jpg?c=1",
+      "checked": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/237/images/766/Xtra-ST-2500H-Oblique-Lid__23982__49562.1730653295.386.513.jpg?c=1",
+      "refs": [
+        {
+          "file": "tovatech-theme/templates/components/category/elmasonic-xtra-st.html",
+          "line": 188,
+          "kind": "src"
+        }
+      ]
+    },
+    {
+      "type": "remote",
+      "status": 404,
+      "error": "",
+      "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/product_images/i/xtra-st-2500h-hauptaufnahme-frontal-mit-deckel-b__94704.jpg",
+      "checked": "https://cdn11.bigcommerce.com/s-ladgb845w3/product_images/i/xtra-st-2500h-hauptaufnahme-frontal-mit-deckel-b__94704.jpg",
+      "refs": [
+        {
+          "file": "tovatech-theme/templates/components/category/elmasonic-xtra.html",
+          "line": 165,
+          "kind": "src"
+        }
+      ]
+    },
+    {
+      "type": "remote",
+      "status": 404,
+      "error": "",
+      "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/413/images/999/product-shots-xtra-300-oblique__88685.1745240001.386.513.jpg?c=1",
+      "checked": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/413/images/999/product-shots-xtra-300-oblique__88685.1745240001.386.513.jpg?c=1",
+      "refs": [
+        {
+          "file": "tovatech-theme/templates/components/category/elmasonic-xtra.html",
+          "line": 192,
+          "kind": "src"
+        }
+      ]
+    },
+    {
+      "type": "remote",
+      "status": 404,
+      "error": "",
+      "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/413/images/999/product-shots-xtra-300-oblique__88685.1745240001.386.513.jpg?c=1",
+      "checked": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/413/images/999/product-shots-xtra-300-oblique__88685.1745240001.386.513.jpg?c=1",
+      "refs": [
+        {
+          "file": "tovatech-theme/templates/components/category/ultrasonic-cleaners.html",
+          "line": 565,
+          "kind": "src"
+        }
+      ]
+    },
+    {
+      "type": "remote",
+      "status": 404,
+      "error": "",
+      "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/237/images/766/Xtra-ST-2500H-Oblique-Lid__23982__49562.1730653295.386.513.jpg?c=1",
+      "checked": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/237/images/766/Xtra-ST-2500H-Oblique-Lid__23982__49562.1730653295.386.513.jpg?c=1",
+      "refs": [
+        {
+          "file": "tovatech-theme/templates/components/category/ultrasonic-cleaners.html",
+          "line": 575,
+          "kind": "src"
+        }
+      ]
+    },
+    {
+      "type": "local",
+      "url": "\\\"https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/photomicrograph-of-an-imploding-cavitation-bubble.jpg\\",
+      "tried": [
+        "/home/rerotas/projects/BigCommerceStencil/sandbox-for-page-builder/LearningCenter/\\\"https:/cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/photomicrograph-of-an-imploding-cavitation-bubble.jpg\\"
+      ],
+      "refs": [
+        {
+          "file": "sandbox-for-page-builder/LearningCenter/ultrasonic-cleaners-faq.html",
+          "line": 232,
+          "kind": "src"
+        }
+      ]
+    },
+    {
+      "type": "local",
+      "url": "\\\"https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/cavitation-erosion.png\\",
+      "tried": [
+        "/home/rerotas/projects/BigCommerceStencil/sandbox-for-page-builder/LearningCenter/\\\"https:/cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/cavitation-erosion.png\\"
+      ],
+      "refs": [
+        {
+          "file": "sandbox-for-page-builder/LearningCenter/ultrasonic-cleaners-faq.html",
+          "line": 432,
+          "kind": "src"
+        }
+      ]
+    },
+    {
+      "type": "remote",
+      "status": 404,
+      "error": "",
+      "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/product_images/i/xtra-st-2500h-hauptaufnahme-frontal-mit-deckel-b__94704.jpg",
+      "checked": "https://cdn11.bigcommerce.com/s-ladgb845w3/product_images/i/xtra-st-2500h-hauptaufnahme-frontal-mit-deckel-b__94704.jpg",
+      "refs": [
+        {
+          "file": "sandbox-for-page-builder/category-hero-headers/ultrasonic-cleaners/benchtop/elmasonic-xtra.html",
+          "line": 30,
+          "kind": "src"
+        }
+      ]
+    }
+  ]
+}

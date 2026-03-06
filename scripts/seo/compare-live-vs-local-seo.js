@@ -22,6 +22,9 @@ const DEFAULTS = {
   requestTimeoutMs: 20000,
   concurrency: 4,
   minMatchScore: 0.24,
+  maxRedirects: 8,
+  trafficCsv: "",
+  trafficWeightColumn: "",
   outCsv: "../../exports/live-vs-local-seo-aeo-comparison-2026-02-24.csv",
   outMd: "../../reports/seo/LIVE-VS-LOCAL-SEO-AEO-REPORT-2026-02-24.md",
 };
@@ -88,6 +91,41 @@ const TOKEN_STOPWORDS = new Set([
   "tovatech",
 ]);
 
+const TRAFFIC_WEIGHT_COLUMN_PRIORITY = [
+  "business_weight",
+  "revenue",
+  "orders",
+  "transactions",
+  "conversions",
+  "sessions",
+  "clicks",
+  "impressions",
+];
+
+const TRAFFIC_PATH_COLUMN_CANDIDATES = [
+  "path",
+  "url",
+  "page",
+  "landing_page",
+  "landing page",
+  "pathname",
+];
+
+const SCHEMA_REQUIRED_FIELDS = {
+  FAQPage: ["mainEntity"],
+  HowTo: ["name", "step"],
+  Product: ["name", "description", "image", "offers"],
+  CollectionPage: ["name"],
+  ItemList: ["itemListElement"],
+  BreadcrumbList: ["itemListElement"],
+  WebSite: ["name", "url"],
+  WebPage: ["name", "url"],
+  Organization: ["name", "url"],
+  Article: ["headline", "datePublished"],
+  BlogPosting: ["headline", "datePublished"],
+  NewsArticle: ["headline", "datePublished"],
+};
+
 function parseArgs() {
   const args = process.argv.slice(2);
   const opts = { ...DEFAULTS };
@@ -113,6 +151,16 @@ function parseArgs() {
       const n = Number(args[i + 1]);
       if (Number.isFinite(n) && n >= 0 && n <= 1) opts.minMatchScore = n;
       i += 1;
+    } else if (a === "--max-redirects") {
+      const n = Number(args[i + 1]);
+      if (Number.isFinite(n) && n >= 0 && n <= 20) opts.maxRedirects = n;
+      i += 1;
+    } else if (a === "--traffic-csv") {
+      opts.trafficCsv = args[i + 1] || "";
+      i += 1;
+    } else if (a === "--traffic-weight-column") {
+      opts.trafficWeightColumn = args[i + 1] || "";
+      i += 1;
     } else if (a === "--out-csv") {
       opts.outCsv = args[i + 1];
       i += 1;
@@ -126,6 +174,10 @@ function parseArgs() {
 
 function sleep(ms) {
   return new Promise((resolve) => setTimeout(resolve, ms));
+}
+
+function clamp(n, min, max) {
+  return Math.max(min, Math.min(max, n));
 }
 
 function decodeHtmlEntities(text) {
@@ -245,36 +297,296 @@ function parseXmlLocs(xml) {
   return out;
 }
 
-async function fetchUrl(url, timeoutMs, acceptHeader = "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8") {
-  const controller = new AbortController();
-  const t = setTimeout(() => controller.abort(), timeoutMs);
+function parseCsvRows(text) {
+  const rows = [];
+  let row = [];
+  let cell = "";
+  let inQuote = false;
+
+  for (let i = 0; i < text.length; i += 1) {
+    const ch = text[i];
+    if (inQuote) {
+      if (ch === '"') {
+        if (text[i + 1] === '"') {
+          cell += '"';
+          i += 1;
+        } else {
+          inQuote = false;
+        }
+      } else {
+        cell += ch;
+      }
+      continue;
+    }
+
+    if (ch === '"') {
+      inQuote = true;
+    } else if (ch === ",") {
+      row.push(cell);
+      cell = "";
+    } else if (ch === "\n") {
+      row.push(cell);
+      rows.push(row);
+      row = [];
+      cell = "";
+    } else if (ch !== "\r") {
+      cell += ch;
+    }
+  }
+
+  if (cell.length > 0 || row.length > 0) {
+    row.push(cell);
+    rows.push(row);
+  }
+  return rows;
+}
+
+function parseTrafficValue(raw) {
+  if (raw === null || raw === undefined) return 0;
+  const cleaned = String(raw).replace(/[$,%\s]/g, "").replace(/,/g, "");
+  const n = Number(cleaned);
+  if (!Number.isFinite(n)) return 0;
+  return n > 0 ? n : 0;
+}
+
+function normalizeTrafficPath(value) {
+  if (!value) return "";
+  const raw = String(value).trim();
+  if (!raw) return "";
+
   try {
-    const res = await fetch(url, {
-      redirect: "follow",
-      signal: controller.signal,
-      headers: {
-        "User-Agent": "Mozilla/5.0 (compatible; SEOAuditBot/1.0; +https://tovatech.com)",
-        Accept: acceptHeader,
-      },
-    });
-    const body = await res.text();
+    const asUrl = new URL(raw);
+    return normalizePath(asUrl.pathname || "/");
+  } catch (err) {
+    // Not a full URL.
+  }
+
+  const cleaned = raw.split("?")[0].split("#")[0];
+  if (!cleaned) return "";
+  return normalizePath(cleaned);
+}
+
+function loadTrafficWeights(opts, repoRoot) {
+  const sourceFile = opts.trafficCsv ? path.resolve(process.cwd(), opts.trafficCsv) : "";
+  if (!sourceFile || !fs.existsSync(sourceFile)) {
     return {
-      ok: res.ok,
-      status: res.status,
-      finalUrl: res.url,
-      html: body,
-      error: null,
+      byPath: new Map(),
+      sourceFile: "",
+      pathColumn: "",
+      weightColumn: "",
+      loadedRows: 0,
     };
+  }
+
+  try {
+    const raw = fs.readFileSync(sourceFile, "utf8");
+    const parsed = parseCsvRows(raw);
+    if (!parsed.length) {
+      return {
+        byPath: new Map(),
+        sourceFile: path.relative(repoRoot, sourceFile),
+        pathColumn: "",
+        weightColumn: "",
+        loadedRows: 0,
+      };
+    }
+
+    const header = parsed[0].map((h) => String(h || "").trim());
+    const headerLc = header.map((h) => h.toLowerCase());
+
+    let pathIdx = -1;
+    for (const candidate of TRAFFIC_PATH_COLUMN_CANDIDATES) {
+      const idx = headerLc.indexOf(candidate);
+      if (idx >= 0) {
+        pathIdx = idx;
+        break;
+      }
+    }
+    if (pathIdx < 0) {
+      return {
+        byPath: new Map(),
+        sourceFile: path.relative(repoRoot, sourceFile),
+        pathColumn: "",
+        weightColumn: "",
+        loadedRows: 0,
+      };
+    }
+
+    const requested = (opts.trafficWeightColumn || "").trim().toLowerCase();
+    let weightIdx = -1;
+    if (requested) weightIdx = headerLc.indexOf(requested);
+    if (weightIdx < 0) {
+      for (const candidate of TRAFFIC_WEIGHT_COLUMN_PRIORITY) {
+        const idx = headerLc.indexOf(candidate);
+        if (idx >= 0) {
+          weightIdx = idx;
+          break;
+        }
+      }
+    }
+    if (weightIdx < 0) {
+      return {
+        byPath: new Map(),
+        sourceFile: path.relative(repoRoot, sourceFile),
+        pathColumn: header[pathIdx] || "",
+        weightColumn: "",
+        loadedRows: 0,
+      };
+    }
+
+    const byPath = new Map();
+    let loadedRows = 0;
+
+    for (let i = 1; i < parsed.length; i += 1) {
+      const row = parsed[i];
+      if (!row || !row.length) continue;
+      const p = normalizeTrafficPath(row[pathIdx] || "");
+      if (!p) continue;
+      const w = parseTrafficValue(row[weightIdx]);
+      if (!Number.isFinite(w) || w <= 0) continue;
+      byPath.set(p, (byPath.get(p) || 0) + w);
+      loadedRows += 1;
+    }
+
+    return {
+      byPath,
+      sourceFile: path.relative(repoRoot, sourceFile),
+      pathColumn: header[pathIdx] || "",
+      weightColumn: header[weightIdx] || "",
+      loadedRows,
+    };
+  } catch (err) {
+    return {
+      byPath: new Map(),
+      sourceFile: path.relative(repoRoot, sourceFile),
+      pathColumn: "",
+      weightColumn: "",
+      loadedRows: 0,
+    };
+  }
+}
+
+function headersToObject(headers) {
+  const out = {};
+  headers.forEach((value, key) => {
+    out[String(key).toLowerCase()] = String(value || "");
+  });
+  return out;
+}
+
+function isRedirectStatus(status) {
+  return status === 301 || status === 302 || status === 303 || status === 307 || status === 308;
+}
+
+async function fetchUrl(
+  url,
+  timeoutMs,
+  acceptHeader = "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+  maxRedirects = DEFAULTS.maxRedirects,
+) {
+  const redirectChain = [];
+  let currentUrl = url;
+  let redirectHops = 0;
+  const seen = new Set();
+
+  try {
+    while (true) {
+      const controller = new AbortController();
+      const t = setTimeout(() => controller.abort(), timeoutMs);
+
+      let res;
+      try {
+        res = await fetch(currentUrl, {
+          redirect: "manual",
+          signal: controller.signal,
+          headers: {
+            "User-Agent": "Mozilla/5.0 (compatible; SEOAuditBot/1.0; +https://tovatech.com)",
+            Accept: acceptHeader,
+          },
+        });
+      } finally {
+        clearTimeout(t);
+      }
+
+      const headers = headersToObject(res.headers);
+      const location = headers.location || "";
+      if (isRedirectStatus(res.status) && location) {
+        if (redirectHops >= maxRedirects) {
+          return {
+            ok: false,
+            status: res.status,
+            finalUrl: currentUrl,
+            html: "",
+            error: `Redirect limit exceeded (${maxRedirects})`,
+            headers,
+            redirectHops,
+            redirectChain,
+          };
+        }
+
+        let nextUrl = "";
+        try {
+          nextUrl = new URL(location, currentUrl).toString();
+        } catch (err) {
+          return {
+            ok: false,
+            status: res.status,
+            finalUrl: currentUrl,
+            html: "",
+            error: `Invalid redirect location: ${location}`,
+            headers,
+            redirectHops,
+            redirectChain,
+          };
+        }
+
+        if (seen.has(nextUrl)) {
+          return {
+            ok: false,
+            status: res.status,
+            finalUrl: currentUrl,
+            html: "",
+            error: `Redirect loop detected at ${nextUrl}`,
+            headers,
+            redirectHops,
+            redirectChain,
+          };
+        }
+
+        redirectChain.push({
+          from: currentUrl,
+          status: res.status,
+          to: nextUrl,
+        });
+        seen.add(nextUrl);
+        currentUrl = nextUrl;
+        redirectHops += 1;
+        continue;
+      }
+
+      const body = await res.text();
+      return {
+        ok: res.ok,
+        status: res.status,
+        finalUrl: currentUrl,
+        html: body,
+        error: null,
+        headers,
+        redirectHops,
+        redirectChain,
+      };
+    }
   } catch (err) {
     return {
       ok: false,
       status: 0,
-      finalUrl: url,
+      finalUrl: currentUrl,
       html: "",
       error: err.message || String(err),
+      headers: {},
+      redirectHops,
+      redirectChain,
     };
-  } finally {
-    clearTimeout(t);
   }
 }
 
@@ -320,7 +632,7 @@ async function crawlLocalPaths(opts) {
     const results = await Promise.all(
       batch.map(async (item) => {
         const url = `${LOCAL_ORIGIN}${item.path}`;
-        const data = await fetchUrl(url, opts.requestTimeoutMs);
+        const data = await fetchUrl(url, opts.requestTimeoutMs, undefined, opts.maxRedirects);
         return { item, data };
       }),
     );
@@ -353,38 +665,55 @@ async function crawlLocalPaths(opts) {
   };
 }
 
-async function getLiveSitemapPaths(opts) {
-  const sitemapIndexUrl = `${LIVE_ORIGIN}/sitemap_index.xml`;
-  const indexResp = await fetchUrl(sitemapIndexUrl, opts.requestTimeoutMs, "application/xml,text/xml,*/*;q=0.8");
-  if (!indexResp.html || indexResp.status !== 200) return [];
+function looksLikeSitemapUrl(urlString) {
+  try {
+    const u = new URL(urlString);
+    return /sitemap/i.test(u.pathname) || /\.xml$/i.test(u.pathname);
+  } catch (err) {
+    return false;
+  }
+}
 
-  const sitemapUrls = parseXmlLocs(indexResp.html)
-    .filter((u) => /sitemap\.xml$/i.test(u))
-    .slice(0, 12);
+async function getSitemapPaths(origin, opts, seedPaths = []) {
+  const host = new URL(origin).hostname;
+  const queue = [
+    `${origin}/sitemap_index.xml`,
+    `${origin}/sitemap.xml`,
+  ];
+  const visitedSitemaps = new Set();
+  const collected = new Set(seedPaths.map((p) => normalizePath(p)));
 
-  const collected = new Set();
-  for (const sm of sitemapUrls) {
-    const resp = await fetchUrl(sm, opts.requestTimeoutMs, "application/xml,text/xml,*/*;q=0.8");
-    if (resp.status !== 200 || !resp.html) continue;
+  while (queue.length > 0 && visitedSitemaps.size < 20) {
+    const sitemapUrl = queue.shift();
+    if (!sitemapUrl || visitedSitemaps.has(sitemapUrl)) continue;
+    visitedSitemaps.add(sitemapUrl);
+
+    const resp = await fetchUrl(
+      sitemapUrl,
+      opts.requestTimeoutMs,
+      "application/xml,text/xml,*/*;q=0.8",
+      opts.maxRedirects,
+    );
+    if (resp.status !== 200 || !resp.html || !/<loc>/i.test(resp.html)) continue;
+
     const locs = parseXmlLocs(resp.html);
     for (const loc of locs) {
       try {
         const u = new URL(loc);
-        if (u.hostname !== new URL(LIVE_ORIGIN).hostname) continue;
-        const p = normalizePath(u.pathname);
-        if (!shouldSkipPath(p)) collected.add(p);
+        if (u.hostname !== host) continue;
+        const normalizedPath = normalizePath(u.pathname);
+        if (looksLikeSitemapUrl(loc)) {
+          if (!visitedSitemaps.has(u.toString()) && queue.length + visitedSitemaps.size < 40) {
+            queue.push(u.toString());
+          }
+          continue;
+        }
+        if (!shouldSkipPath(normalizedPath)) collected.add(normalizedPath);
       } catch (err) {
         // Ignore malformed URL.
       }
     }
   }
-
-  // Add a few guaranteed roots even if not in sitemap.
-  collected.add("/");
-  collected.add("/ultrasonic-cleaners/");
-  collected.add("/ultrasonic-cleaners/benchtop/");
-  collected.add("/ultrasonic-cleaners/accessories/");
-  collected.add("/ultrasonic-cleaners/industrial/");
 
   return [...collected].sort();
 }
@@ -503,6 +832,14 @@ function parseJsonLdBlocks(html) {
   return blocks;
 }
 
+function getSchemaTypeList(node) {
+  if (!node || typeof node !== "object") return [];
+  const t = node["@type"];
+  if (typeof t === "string") return [t];
+  if (Array.isArray(t)) return t.filter((v) => typeof v === "string");
+  return [];
+}
+
 function collectSchemaTypes(node, out) {
   if (!node) return;
   if (Array.isArray(node)) {
@@ -511,20 +848,211 @@ function collectSchemaTypes(node, out) {
   }
   if (typeof node !== "object") return;
 
-  const t = node["@type"];
-  if (typeof t === "string") out.add(t);
-  else if (Array.isArray(t)) {
-    for (const tt of t) if (typeof tt === "string") out.add(tt);
-  }
-
+  for (const t of getSchemaTypeList(node)) out.add(t);
   for (const v of Object.values(node)) collectSchemaTypes(v, out);
 }
 
-function analyzeHtml(html, origin, pathName) {
+function collectSchemaEntities(node, out) {
+  if (!node) return;
+  if (Array.isArray(node)) {
+    for (const n of node) collectSchemaEntities(n, out);
+    return;
+  }
+  if (typeof node !== "object") return;
+
+  if (getSchemaTypeList(node).length) out.push(node);
+  for (const v of Object.values(node)) collectSchemaEntities(v, out);
+}
+
+function hasMeaningfulSchemaValue(value) {
+  if (value === null || value === undefined) return false;
+  if (typeof value === "string") return value.trim().length > 0;
+  if (typeof value === "number" || typeof value === "boolean") return true;
+  if (Array.isArray(value)) return value.some((item) => hasMeaningfulSchemaValue(item));
+  if (typeof value === "object") return Object.keys(value).length > 0;
+  return false;
+}
+
+function evaluateSchemaQuality(schemaEntities) {
+  let requiredTotal = 0;
+  let requiredPresent = 0;
+  let qualityIssueCount = 0;
+  let entitiesChecked = 0;
+
+  for (const entity of schemaEntities) {
+    const types = getSchemaTypeList(entity);
+    for (const type of types) {
+      const required = SCHEMA_REQUIRED_FIELDS[type];
+      if (!required || !required.length) continue;
+
+      entitiesChecked += 1;
+      let presentForType = 0;
+      for (const field of required) {
+        requiredTotal += 1;
+        if (hasMeaningfulSchemaValue(entity[field])) {
+          requiredPresent += 1;
+          presentForType += 1;
+        }
+      }
+      if (presentForType < required.length) qualityIssueCount += 1;
+    }
+  }
+
+  const coverage = requiredTotal > 0 ? requiredPresent / requiredTotal : 1;
+  return {
+    entitiesChecked,
+    requiredTotal,
+    requiredPresent,
+    requiredCoverage: coverage,
+    qualityIssueCount,
+  };
+}
+
+function directiveHasNoindex(value) {
+  const text = String(value || "").toLowerCase();
+  return /(?:^|[,\s;])noindex(?:$|[,\s;])/.test(text) || /(?:^|[,\s;])none(?:$|[,\s;])/.test(text);
+}
+
+function resolveCanonicalUrl(canonical, baseUrl) {
+  if (!canonical) return "";
+  try {
+    return new URL(canonical, baseUrl).toString();
+  } catch (err) {
+    return "";
+  }
+}
+
+function getNormalizedPathFromUrl(rawUrl, fallback = "/") {
+  try {
+    const u = new URL(rawUrl);
+    return normalizePath(u.pathname || "/");
+  } catch (err) {
+    return normalizePath(fallback);
+  }
+}
+
+function parseRobotsTxt(content) {
+  if (!content) return [];
+  const groups = [];
+  let current = { agents: [], rules: [] };
+
+  const lines = content.split(/\r?\n/);
+  for (const rawLine of lines) {
+    const line = rawLine.replace(/#.*$/, "").trim();
+    if (!line) continue;
+    const sep = line.indexOf(":");
+    if (sep < 0) continue;
+    const key = line.slice(0, sep).trim().toLowerCase();
+    const value = line.slice(sep + 1).trim();
+    if (!value && key !== "disallow") continue;
+
+    if (key === "user-agent") {
+      if (current.agents.length > 0 && current.rules.length > 0) {
+        groups.push(current);
+        current = { agents: [], rules: [] };
+      }
+      current.agents.push(value.toLowerCase());
+      continue;
+    }
+
+    if (key === "allow" || key === "disallow") {
+      if (!current.agents.length) continue;
+      current.rules.push({
+        type: key,
+        pattern: value,
+      });
+    }
+  }
+
+  if (current.agents.length > 0) groups.push(current);
+  return groups;
+}
+
+function getUserAgentMatchLen(agentToken, ua) {
+  if (!agentToken) return -1;
+  if (agentToken === "*") return 0;
+  return ua.includes(agentToken) ? agentToken.length : -1;
+}
+
+function robotsPatternMatches(pathname, pattern) {
+  if (pattern === undefined || pattern === null) return false;
+  if (pattern === "") return false;
+  const raw = String(pattern);
+  const hasEndAnchor = raw.endsWith("$");
+  const core = hasEndAnchor ? raw.slice(0, -1) : raw;
+  const escaped = core
+    .replace(/[.+?^${}()|[\]\\]/g, "\\$&")
+    .replace(/\*/g, ".*");
+  const withAnchor = hasEndAnchor ? `${escaped}$` : `${escaped}.*`;
+  const re = new RegExp(`^${withAnchor}`);
+  return re.test(pathname);
+}
+
+function buildRobotsChecker(robotsTxt) {
+  const groups = parseRobotsTxt(robotsTxt);
+  if (!groups.length) return null;
+
+  return {
+    isAllowed(pathname, userAgent = "SEOAuditBot") {
+      const ua = String(userAgent || "").toLowerCase();
+      const pathToCheck = normalizePath(pathname || "/");
+
+      let bestAgentLen = -1;
+      const candidateRules = [];
+      for (const group of groups) {
+        let matchLen = -1;
+        for (const token of group.agents) {
+          const len = getUserAgentMatchLen(token, ua);
+          if (len > matchLen) matchLen = len;
+        }
+        if (matchLen < 0) continue;
+        if (matchLen > bestAgentLen) {
+          bestAgentLen = matchLen;
+          candidateRules.length = 0;
+        }
+        if (matchLen === bestAgentLen) candidateRules.push(...group.rules);
+      }
+
+      if (!candidateRules.length) return true;
+
+      let winner = null;
+      for (const rule of candidateRules) {
+        if (!robotsPatternMatches(pathToCheck, rule.pattern)) continue;
+        const specificity = String(rule.pattern || "").length;
+        if (!winner) {
+          winner = { ...rule, specificity };
+          continue;
+        }
+        if (specificity > winner.specificity) {
+          winner = { ...rule, specificity };
+          continue;
+        }
+        if (specificity === winner.specificity && winner.type === "disallow" && rule.type === "allow") {
+          winner = { ...rule, specificity };
+        }
+      }
+
+      if (!winner) return true;
+      return winner.type === "allow";
+    },
+  };
+}
+
+function analyzeHtml(html, origin, pathName, pageContext = {}) {
+  const response = pageContext.response || {};
+  const robotsChecker = pageContext.robotsChecker || null;
+  const sitemapSet = pageContext.sitemapSet || null;
+  const ignoreRobotsTxt = Boolean(pageContext.ignoreRobotsTxt);
+
+  const finalUrl = response.finalUrl || `${origin}${normalizePath(pathName)}`;
+  const finalPath = getNormalizedPathFromUrl(finalUrl, pathName);
   const title = extractFirstMatch(html, /<title[^>]*>([\s\S]*?)<\/title>/i);
   const metaDescription = extractMeta(html, "description");
   const robots = extractMeta(html, "robots").toLowerCase();
+  const xRobotsTag = String((response.headers && response.headers["x-robots-tag"]) || "");
   const canonical = extractCanonical(html);
+  const canonicalResolved = resolveCanonicalUrl(canonical, finalUrl || origin);
+  const canonicalPath = canonicalResolved ? getNormalizedPathFromUrl(canonicalResolved, finalPath) : "";
 
   const h1Count = (html.match(/<h1\b/gi) || []).length;
   const h2Count = (html.match(/<h2\b/gi) || []).length;
@@ -537,16 +1065,20 @@ function analyzeHtml(html, origin, pathName) {
 
   const jsonLdBlocks = parseJsonLdBlocks(html);
   const schemaTypes = new Set();
+  const schemaEntities = [];
   let parsedJsonLd = 0;
   for (const b of jsonLdBlocks) {
     try {
       const parsed = JSON.parse(b);
       parsedJsonLd += 1;
       collectSchemaTypes(parsed, schemaTypes);
+      collectSchemaEntities(parsed, schemaEntities);
     } catch (err) {
       // Ignore invalid JSON-LD blocks.
     }
   }
+  const schemaQuality = evaluateSchemaQuality(schemaEntities);
+  const invalidJsonLdBlocks = Math.max(0, jsonLdBlocks.length - parsedJsonLd);
 
   const hasFaqHeading = /frequently asked questions|faq|common questions/i.test(html);
   const qaPairs = (
@@ -554,13 +1086,21 @@ function analyzeHtml(html, origin, pathName) {
     []
   ).length;
 
+  const metaNoindex = directiveHasNoindex(robots);
+  const headerNoindex = directiveHasNoindex(xRobotsTag);
+  const robotsTxtAllowed = robotsChecker ? robotsChecker.isAllowed(finalPath, "SEOAuditBot") : true;
+  const indexable = !metaNoindex && !headerNoindex && robotsTxtAllowed;
+  const indexableForScoring = !metaNoindex && !headerNoindex && (ignoreRobotsTxt || robotsTxtAllowed);
+  const inSitemap = sitemapSet instanceof Set ? sitemapSet.has(finalPath) : false;
+  const canonicalIsSelf = Boolean(canonicalPath) && canonicalPath === finalPath;
+
   let seoScore = 0;
   if (title) seoScore += title.length >= 35 && title.length <= 65 ? 10 : 5;
   if (metaDescription) seoScore += metaDescription.length >= 120 && metaDescription.length <= 160 ? 10 : 5;
   if (h1Count === 1) seoScore += 8;
   else if (h1Count > 0) seoScore += 4;
   if (canonical) seoScore += 8;
-  if (!robots.includes("noindex")) seoScore += 6;
+  if (indexableForScoring) seoScore += 6;
   if (wordCount >= 250) seoScore += 6;
   if (internalLinks >= 10) seoScore += 6;
   if (jsonLdBlocks.length > 0) seoScore += 6;
@@ -583,7 +1123,21 @@ function analyzeHtml(html, origin, pathName) {
     metaDescriptionLen: metaDescription.length,
     hasCanonical: Boolean(canonical),
     canonical,
-    indexable: !robots.includes("noindex"),
+    canonicalResolved,
+    canonicalPath,
+    canonicalIsSelf,
+    robotsMeta: robots,
+    xRobotsTag,
+    metaNoindex,
+    headerNoindex,
+    robotsTxtAllowed,
+    ignoreRobotsTxt,
+    inSitemap,
+    finalUrl,
+    finalPath,
+    redirectHops: Number(response.redirectHops || 0),
+    indexable,
+    indexableForScoring,
     h1Count,
     h2Count,
     firstH1,
@@ -591,7 +1145,13 @@ function analyzeHtml(html, origin, pathName) {
     internalLinks,
     jsonLdBlockCount: jsonLdBlocks.length,
     parsedJsonLdCount: parsedJsonLd,
+    invalidJsonLdBlocks,
     schemaTypes: [...schemaTypes].sort(),
+    schemaEntitiesChecked: schemaQuality.entitiesChecked,
+    schemaRequiredTotal: schemaQuality.requiredTotal,
+    schemaRequiredPresent: schemaQuality.requiredPresent,
+    schemaRequiredCoverage: schemaQuality.requiredCoverage,
+    schemaQualityIssueCount: schemaQuality.qualityIssueCount,
     hasFaqHeading,
     qaPairs,
     seoScore,
@@ -627,10 +1187,94 @@ function fmt(n, d = 1) {
   return n.toFixed(d);
 }
 
+function fmtSigned(n, d = 1) {
+  if (!Number.isFinite(n)) return "0.0";
+  const v = n.toFixed(d);
+  return n > 0 ? `+${v}` : v;
+}
+
 function classifyDelta(d) {
   if (d >= 8) return "Improved";
   if (d <= -8) return "Regressed";
   return "Neutral";
+}
+
+function weightedAvg(values, valueSelector, weightSelector) {
+  let weightedSum = 0;
+  let totalWeight = 0;
+  for (const item of values) {
+    const value = Number(valueSelector(item));
+    const weight = Number(weightSelector(item));
+    if (!Number.isFinite(value) || !Number.isFinite(weight) || weight <= 0) continue;
+    weightedSum += value * weight;
+    totalWeight += weight;
+  }
+  return totalWeight > 0 ? weightedSum / totalWeight : 0;
+}
+
+function getConfidenceWeight(matchType, mappingSource, matchScore) {
+  if (matchType === "exact") return 1;
+  if (matchType !== "mapped") return 0;
+  if (mappingSource === "manual") return 0.9;
+  const score = Number(matchScore);
+  if (!Number.isFinite(score)) return 0.35;
+  return clamp(0.25 + score * 0.65, 0.25, 0.9);
+}
+
+async function loadRobotsChecker(origin, opts, fetchCached) {
+  try {
+    const robotsUrl = `${origin}/robots.txt`;
+    const resp = await fetchCached(robotsUrl, "text/plain,*/*;q=0.8");
+    if (resp.status < 200 || resp.status >= 400 || !resp.html) {
+      return { checker: null, status: resp.status || 0 };
+    }
+    return {
+      checker: buildRobotsChecker(resp.html),
+      status: resp.status || 0,
+    };
+  } catch (err) {
+    return { checker: null, status: 0 };
+  }
+}
+
+async function evaluateCanonicalTarget(metrics, fetchCached) {
+  if (!metrics || !metrics.canonicalResolved) {
+    return {
+      targetStatus: "",
+      targetFinalUrl: "",
+      targetRedirectHops: "",
+      targetIndexable: "",
+      targetNoindex: "",
+    };
+  }
+
+  const resp = await fetchCached(metrics.canonicalResolved);
+  if (!resp || !Number.isFinite(resp.status) || resp.status <= 0) {
+    return {
+      targetStatus: resp && Number.isFinite(resp.status) ? resp.status : 0,
+      targetFinalUrl: resp && resp.finalUrl ? resp.finalUrl : metrics.canonicalResolved,
+      targetRedirectHops: resp && Number.isFinite(resp.redirectHops) ? resp.redirectHops : "",
+      targetIndexable: "no",
+      targetNoindex: "",
+    };
+  }
+
+  const xRobots = String((resp.headers && resp.headers["x-robots-tag"]) || "");
+  let metaRobotsNoindex = false;
+  if (resp.html && /<html/i.test(resp.html)) {
+    const robotsMeta = extractMeta(resp.html, "robots").toLowerCase();
+    metaRobotsNoindex = directiveHasNoindex(robotsMeta);
+  }
+  const headerNoindex = directiveHasNoindex(xRobots);
+  const targetIndexable = resp.status >= 200 && resp.status < 300 && !metaRobotsNoindex && !headerNoindex;
+
+  return {
+    targetStatus: resp.status,
+    targetFinalUrl: resp.finalUrl || metrics.canonicalResolved,
+    targetRedirectHops: Number(resp.redirectHops || 0),
+    targetIndexable: targetIndexable ? "yes" : "no",
+    targetNoindex: metaRobotsNoindex || headerNoindex ? "yes" : "no",
+  };
 }
 
 async function mapWithConcurrency(items, concurrency, worker) {
@@ -665,6 +1309,9 @@ function buildMdReport({
   exactMatchCount,
   mappedMatchCount,
   errors,
+  trafficWeights,
+  localRobotsStatus,
+  liveRobotsStatus,
   csvDisplayPath,
   mdDisplayPath,
 }) {
@@ -674,6 +1321,45 @@ function buildMdReport({
   const liveSeo = comparedRows.map((r) => Number(r.live_seo_score));
   const localAeo = comparedRows.map((r) => Number(r.local_aeo_score));
   const liveAeo = comparedRows.map((r) => Number(r.live_aeo_score));
+  const exactOnlyRows = comparedRows.filter((r) => r.match_type === "exact");
+
+  const confidenceWeightedDelta = weightedAvg(
+    comparedRows,
+    (r) => Number(r.delta_total_score || 0),
+    (r) => Number(r.confidence_weight || 0),
+  );
+  const confidenceWeightedLocalTotal = weightedAvg(
+    comparedRows,
+    (r) => Number(r.local_total_score || 0),
+    (r) => Number(r.confidence_weight || 0),
+  );
+  const confidenceWeightedLiveTotal = weightedAvg(
+    comparedRows,
+    (r) => Number(r.live_total_score || 0),
+    (r) => Number(r.confidence_weight || 0),
+  );
+
+  const exactOnlyDelta = avg(exactOnlyRows.map((r) => Number(r.delta_total_score || 0)));
+  const exactOnlyLocalTotal = avg(exactOnlyRows.map((r) => Number(r.local_total_score || 0)));
+  const exactOnlyLiveTotal = avg(exactOnlyRows.map((r) => Number(r.live_total_score || 0)));
+
+  const businessWeightedDelta = weightedAvg(
+    comparedRows,
+    (r) => Number(r.delta_total_score || 0),
+    (r) => Number(r.traffic_weight || 0) * Number(r.confidence_weight || 0),
+  );
+  const businessWeightedLocalTotal = weightedAvg(
+    comparedRows,
+    (r) => Number(r.local_total_score || 0),
+    (r) => Number(r.traffic_weight || 0) * Number(r.confidence_weight || 0),
+  );
+  const businessWeightedLiveTotal = weightedAvg(
+    comparedRows,
+    (r) => Number(r.live_total_score || 0),
+    (r) => Number(r.traffic_weight || 0) * Number(r.confidence_weight || 0),
+  );
+  const trafficWeightedRows = comparedRows.filter((r) => Number(r.traffic_weight || 0) > 0);
+  const trafficCoverageCount = comparedRows.filter((r) => r.traffic_weight_source === "csv").length;
 
   const improved = comparedRows.filter((r) => r.status === "Improved");
   const neutral = comparedRows.filter((r) => r.status === "Neutral");
@@ -726,12 +1412,97 @@ function buildMdReport({
     .sort();
   const expectedNewOnlyUnmatchedUnique = [...new Set(expectedNewOnlyUnmatched)];
 
+  const localIndexablePages = comparedRows.filter((r) => r.local_indexable_effective === "yes").length;
+  const liveIndexablePages = comparedRows.filter((r) => r.live_indexable_effective === "yes").length;
+  const localIndexableScoring = comparedRows.filter((r) => r.local_indexable_scoring === "yes").length;
+  const liveIndexableScoring = comparedRows.filter((r) => r.live_indexable_scoring === "yes").length;
+  const localRobotsBlocked = comparedRows.filter((r) => r.local_robots_txt_allowed === "no").length;
+  const liveRobotsBlocked = comparedRows.filter((r) => r.live_robots_txt_allowed === "no").length;
+  const localXRobotsNoindex = comparedRows.filter((r) => r.local_x_robots_noindex === "yes").length;
+  const liveXRobotsNoindex = comparedRows.filter((r) => r.live_x_robots_noindex === "yes").length;
+  const localInSitemap = comparedRows.filter((r) => r.local_in_sitemap === "yes").length;
+  const liveInSitemap = comparedRows.filter((r) => r.live_in_sitemap === "yes").length;
+
+  const localCanonicalSelf = comparedRows.filter((r) => r.local_canonical_self === "yes").length;
+  const liveCanonicalSelf = comparedRows.filter((r) => r.live_canonical_self === "yes").length;
+  const localCanonicalTargetIndexable = comparedRows.filter(
+    (r) => r.local_canonical_target_indexable === "yes",
+  ).length;
+  const liveCanonicalTargetIndexable = comparedRows.filter(
+    (r) => r.live_canonical_target_indexable === "yes",
+  ).length;
+  const localRedirectAvg = avg(comparedRows.map((r) => Number(r.local_redirect_hops || 0)));
+  const liveRedirectAvg = avg(comparedRows.map((r) => Number(r.live_redirect_hops || 0)));
+
+  const localSchemaCoverage = avg(comparedRows.map((r) => Number(r.local_schema_required_coverage || 0)));
+  const liveSchemaCoverage = avg(comparedRows.map((r) => Number(r.live_schema_required_coverage || 0)));
+  const localSchemaIssues = comparedRows.reduce(
+    (sum, r) => sum + Number(r.local_schema_quality_issues || 0),
+    0,
+  );
+  const liveSchemaIssues = comparedRows.reduce(
+    (sum, r) => sum + Number(r.live_schema_quality_issues || 0),
+    0,
+  );
+  const localInvalidJsonLd = comparedRows.reduce(
+    (sum, r) => sum + Number(r.local_invalid_jsonld_blocks || 0),
+    0,
+  );
+  const liveInvalidJsonLd = comparedRows.reduce(
+    (sum, r) => sum + Number(r.live_invalid_jsonld_blocks || 0),
+    0,
+  );
+
+  const topSalesImpact = [...comparedRows]
+    .filter((r) => Number(r.weighted_impact_score || 0) !== 0)
+    .sort((a, b) => Number(b.weighted_impact_score || 0) - Number(a.weighted_impact_score || 0))
+    .slice(0, 12);
+
+  const topSalesRisk = [...comparedRows]
+    .filter((r) => Number(r.weighted_impact_score || 0) < 0)
+    .sort((a, b) => Number(a.weighted_impact_score || 0) - Number(b.weighted_impact_score || 0))
+    .slice(0, 10);
+
   const lines = [];
   lines.push("# Live vs New Site SEO/AEO/AI Comparison Report");
   lines.push("");
   lines.push("Date: 2026-02-24");
   lines.push(`Live site: \`${LIVE_ORIGIN}\``);
   lines.push(`New site: \`${LOCAL_ORIGIN}\``);
+  lines.push("");
+  lines.push("## Executive Scorecard");
+  lines.push("| Category | New Site | Live Site | Delta |");
+  lines.push("|---|---:|---:|---:|");
+  lines.push(
+    `| Overall Site Score (Avg Total) | ${fmt(avg(localTotals), 1)} | ${fmt(avg(liveTotals), 1)} | ${fmtSigned(avg(localTotals) - avg(liveTotals), 1)} |`,
+  );
+  lines.push(
+    `| SEO Score (Avg) | ${fmt(avg(localSeo), 1)} | ${fmt(avg(liveSeo), 1)} | ${fmtSigned(avg(localSeo) - avg(liveSeo), 1)} |`,
+  );
+  lines.push(
+    `| AEO Score (Avg) | ${fmt(avg(localAeo), 1)} | ${fmt(avg(liveAeo), 1)} | ${fmtSigned(avg(localAeo) - avg(liveAeo), 1)} |`,
+  );
+  lines.push(
+    `| Confidence-Weighted Site Score | ${fmt(confidenceWeightedLocalTotal, 2)} | ${fmt(
+      confidenceWeightedLiveTotal,
+      2,
+    )} | ${fmtSigned(confidenceWeightedDelta, 2)} |`,
+  );
+  lines.push(
+    `| Exact-Path-Only Site Score | ${fmt(exactOnlyLocalTotal, 2)} | ${fmt(
+      exactOnlyLiveTotal,
+      2,
+    )} | ${fmtSigned(exactOnlyDelta, 2)} |`,
+  );
+  lines.push(
+    `| Business-Weighted Site Score | ${fmt(businessWeightedLocalTotal, 2)} | ${fmt(
+      businessWeightedLiveTotal,
+      2,
+    )} | ${fmtSigned(businessWeightedDelta, 2)} |`,
+  );
+  lines.push(
+    `| Improved / Neutral / Regressed | ${improved.length} / ${neutral.length} / ${regressed.length} | - | - |`,
+  );
   lines.push("");
   lines.push("## Scope and Method");
   lines.push(
@@ -744,6 +1515,14 @@ function buildMdReport({
   lines.push("- If exact path was unavailable, matched to live sitemap URL by slug/token similarity (scored). ");
   lines.push("- Some pages are intentionally new on the new site and may remain unmatched against live.");
   lines.push("- Scoring: SEO (title/meta/h1/canonical/indexability/content/schema) + AEO/AI extractability (FAQ/HowTo/schema/QA readiness).");
+  lines.push("- Added diagnostics: redirect/final URL behavior, robots/meta/x-robots indexability, canonical target checks, sitemap inclusion, schema required-field coverage.");
+  if (trafficWeights && trafficWeights.byPath && trafficWeights.byPath.size > 0) {
+    lines.push(
+      `- Traffic weighting enabled from \`${trafficWeights.sourceFile}\` using column \`${trafficWeights.weightColumn}\` (matched rows: ${trafficCoverageCount}/${comparedRows.length}).`,
+    );
+  } else {
+    lines.push("- Traffic weighting not provided (all rows use default weight 1.0).");
+  }
   lines.push("- Classification: `Improved` >= +8, `Regressed` <= -8 total score delta.");
   lines.push("");
   lines.push("## Coverage");
@@ -757,6 +1536,7 @@ function buildMdReport({
   lines.push(`- Unmatched new-site pages: **${unmatchedRows.length}**`);
   lines.push(`- Expected unmatched new-only pages: **${expectedNewOnlyUnmatchedUnique.length}**`);
   lines.push(`- Fetch/analyze errors: **${errors}**`);
+  lines.push(`- Robots.txt fetch status: local **${localRobotsStatus || 0}**, live **${liveRobotsStatus || 0}**`);
   lines.push("");
   lines.push("## Confidence Bands");
   lines.push(`- High confidence: **${exactMatchCount} exact-path comparisons**.`);
@@ -790,11 +1570,34 @@ function buildMdReport({
   lines.push(
     `- Avg AEO score: new site **${fmt(avg(localAeo))}** vs live **${fmt(avg(liveAeo))}** (delta **${fmt(avg(localAeo) - avg(liveAeo))}**)`,
   );
+  lines.push(`- Confidence-weighted avg total delta: **${fmt(confidenceWeightedDelta, 2)}**`);
+  lines.push(`- Exact-path-only avg total delta: **${fmt(exactOnlyDelta, 2)}**`);
+  lines.push(`- Business-weighted avg total delta: **${fmt(businessWeightedDelta, 2)}**`);
+  lines.push(`- Rows with business weight > 0: **${trafficWeightedRows.length}**`);
+  lines.push("");
+  lines.push("## Crawl + Indexability Snapshot");
+  lines.push(`- Effective indexable pages: local **${localIndexablePages}** vs live **${liveIndexablePages}**`);
+  lines.push(
+    `- Indexable-for-scoring pages: local **${localIndexableScoring}** vs live **${liveIndexableScoring}**`,
+  );
+  lines.push(`- Robots.txt blocked pages: local **${localRobotsBlocked}** vs live **${liveRobotsBlocked}**`);
+  lines.push(`- X-Robots noindex pages: local **${localXRobotsNoindex}** vs live **${liveXRobotsNoindex}**`);
+  lines.push(`- In sitemap: local **${localInSitemap}** vs live **${liveInSitemap}**`);
+  lines.push("");
+  lines.push("## Canonical + Redirect Snapshot");
+  lines.push(`- Avg redirect hops: local **${fmt(localRedirectAvg, 2)}** vs live **${fmt(liveRedirectAvg, 2)}**`);
+  lines.push(`- Self-referencing canonicals: local **${localCanonicalSelf}** vs live **${liveCanonicalSelf}**`);
+  lines.push(
+    `- Canonical target indexable: local **${localCanonicalTargetIndexable}** vs live **${liveCanonicalTargetIndexable}**`,
+  );
   lines.push("");
   lines.push("## Structured Data Snapshot (Compared Set)");
   lines.push(`- Pages with JSON-LD: new site **${localSchema}** vs live **${liveSchema}**`);
   lines.push(`- Pages with FAQPage schema: new site **${localFaq}** vs live **${liveFaq}**`);
   lines.push(`- Pages with HowTo schema: new site **${localHowTo}** vs live **${liveHowTo}**`);
+  lines.push(`- Avg required-field schema coverage: local **${fmt(localSchemaCoverage, 1)}%** vs live **${fmt(liveSchemaCoverage, 1)}%**`);
+  lines.push(`- Invalid JSON-LD blocks: local **${localInvalidJsonLd}** vs live **${liveInvalidJsonLd}**`);
+  lines.push(`- Schema quality issues (missing required fields): local **${localSchemaIssues}** vs live **${liveSchemaIssues}**`);
   lines.push("");
   const landingRows = comparedRows
     .filter((r) => r.path === "/" || r.path === "/ultrasonic-cleaners/")
@@ -844,6 +1647,32 @@ function buildMdReport({
     );
     lines.push("");
   }
+  lines.push("## Sales-Weighted Impact");
+  if (!topSalesImpact.length) {
+    lines.push("- No weighted impact rows were available.");
+  } else {
+    lines.push("| Path | Match Type | Confidence | Traffic Weight | Delta | Weighted Impact |");
+    lines.push("|---|---|---:|---:|---:|---:|");
+    for (const r of topSalesImpact) {
+      lines.push(
+        `| \`${r.path}\` | ${r.match_type} | ${r.confidence_weight} | ${r.traffic_weight} | ${r.delta_total_score} | ${r.weighted_impact_score} |`,
+      );
+    }
+  }
+  lines.push("");
+  lines.push("## Sales-Weighted Risks");
+  if (!topSalesRisk.length) {
+    lines.push("- No weighted regression risks were detected.");
+  } else {
+    lines.push("| Path | Match Type | Confidence | Traffic Weight | Delta | Weighted Impact |");
+    lines.push("|---|---|---:|---:|---:|---:|");
+    for (const r of topSalesRisk) {
+      lines.push(
+        `| \`${r.path}\` | ${r.match_type} | ${r.confidence_weight} | ${r.traffic_weight} | ${r.delta_total_score} | ${r.weighted_impact_score} |`,
+      );
+    }
+  }
+  lines.push("");
   lines.push("## Regressed Paths (Review)");
   if (!topRegressed.length) {
     lines.push("- No meaningful regressions in this run.");
@@ -877,6 +1706,7 @@ function buildMdReport({
   lines.push("## Notes");
   lines.push("- This is a rendered HTML comparison, not an organic rank report.");
   lines.push("- Mapped-url rows are useful for migration benchmarking but carry lower certainty than exact path matches.");
+  lines.push("- Use confidence-weighted and sales-weighted impact rows to prioritize pages most likely to affect ultrasonic cleaner traffic and revenue.");
 
   return lines.join("\n");
 }
@@ -894,7 +1724,7 @@ async function main() {
   function fetchCached(url, accept = undefined) {
     const k = `${url}::${accept || "default"}`;
     if (!fetchCache.has(k)) {
-      fetchCache.set(k, fetchUrl(url, opts.requestTimeoutMs, accept));
+      fetchCache.set(k, fetchUrl(url, opts.requestTimeoutMs, accept, opts.maxRedirects));
     }
     return fetchCache.get(k);
   }
@@ -905,11 +1735,35 @@ async function main() {
   console.log(`Discovered paths: ${crawl.discovered}`);
   console.log(`Candidate HTML paths: ${candidatePaths.length}`);
 
-  console.log("Loading live sitemap paths...");
-  const liveSitemapPaths = await getLiveSitemapPaths(opts);
+  console.log("Loading sitemap paths...");
+  const liveSitemapPaths = await getSitemapPaths(LIVE_ORIGIN, opts, [
+    "/",
+    "/ultrasonic-cleaners/",
+    "/ultrasonic-cleaners/benchtop/",
+    "/ultrasonic-cleaners/accessories/",
+    "/ultrasonic-cleaners/industrial/",
+  ]);
+  const localSitemapPaths = await getSitemapPaths(LOCAL_ORIGIN, opts, ["/", "/ultrasonic-cleaners/"]);
   const liveSitemapSet = new Set(liveSitemapPaths);
+  const localSitemapSet = new Set(localSitemapPaths);
   const liveEntries = buildLiveEntries(liveSitemapPaths);
   console.log(`Live sitemap paths: ${liveSitemapPaths.length}`);
+  console.log(`Local sitemap paths: ${localSitemapPaths.length}`);
+
+  console.log("Loading robots policies...");
+  const localRobots = await loadRobotsChecker(LOCAL_ORIGIN, opts, fetchCached);
+  const liveRobots = await loadRobotsChecker(LIVE_ORIGIN, opts, fetchCached);
+  console.log(`Local robots.txt status: ${localRobots.status || 0}`);
+  console.log(`Live robots.txt status: ${liveRobots.status || 0}`);
+
+  const trafficWeights = loadTrafficWeights(opts, repoRoot);
+  if (trafficWeights.byPath.size > 0) {
+    console.log(
+      `Loaded traffic weights: ${trafficWeights.byPath.size} paths from ${trafficWeights.sourceFile} (${trafficWeights.weightColumn})`,
+    );
+  } else if (opts.trafficCsv) {
+    console.log(`No usable traffic weights found from ${opts.trafficCsv}; using unweighted defaults.`);
+  }
 
   console.log("Comparing pages...");
   let errors = 0;
@@ -922,7 +1776,14 @@ async function main() {
     if (localResp.status === 0) errors += 1;
 
     const localIsHtml = localResp.status >= 200 && localResp.status < 300 && /<html/i.test(localResp.html);
-    const localMetrics = localIsHtml ? analyzeHtml(localResp.html, LOCAL_ORIGIN, localPath) : null;
+    const localMetrics = localIsHtml
+      ? analyzeHtml(localResp.html, LOCAL_ORIGIN, localPath, {
+          response: localResp,
+          robotsChecker: localRobots.checker,
+          sitemapSet: localSitemapSet,
+          ignoreRobotsTxt: true,
+        })
+      : null;
 
     // Always test exact live path first.
     const liveExactResp = await fetchCached(exactLiveUrl);
@@ -986,8 +1847,15 @@ async function main() {
 
     const liveMetrics =
       liveResp && liveResp.status >= 200 && liveResp.status < 300 && /<html/i.test(liveResp.html)
-        ? analyzeHtml(liveResp.html, LIVE_ORIGIN, localPath)
+        ? analyzeHtml(liveResp.html, LIVE_ORIGIN, liveMatchedPath || localPath, {
+            response: liveResp,
+            robotsChecker: liveRobots.checker,
+            sitemapSet: liveSitemapSet,
+          })
         : null;
+
+    const localCanonical = localMetrics ? await evaluateCanonicalTarget(localMetrics, fetchCached) : null;
+    const liveCanonical = liveMetrics ? await evaluateCanonicalTarget(liveMetrics, fetchCached) : null;
 
     return {
       path: localPath,
@@ -1000,34 +1868,83 @@ async function main() {
       mapping_source: mappingSource,
       local_metrics: localMetrics,
       live_metrics: liveMetrics,
+      local_canonical: localCanonical,
+      live_canonical: liveCanonical,
     };
   });
 
   const rows = [];
   const comparedRows = [];
   const unmatchedRows = [];
+  const hasTrafficWeights = trafficWeights.byPath.size > 0;
 
   for (const r of analyzed) {
     const lm = r.local_metrics;
     const vm = r.live_metrics;
+    const localCanonical = r.local_canonical;
+    const liveCanonical = r.live_canonical;
+    const confidenceWeight = getConfidenceWeight(r.match_type, r.mapping_source, r.match_score);
+    const trafficWeight = hasTrafficWeights ? Number(trafficWeights.byPath.get(r.path) || 0) : 1;
+    const trafficWeightSource = hasTrafficWeights
+      ? (trafficWeights.byPath.has(r.path) ? "csv" : "none")
+      : "default";
+    const deltaTotal = lm && vm ? lm.totalScore - vm.totalScore : "";
+    const weightedImpactScore =
+      lm && vm ? Number((deltaTotal * confidenceWeight * trafficWeight).toFixed(4)) : "";
 
     const row = {
       path: r.path,
       match_type: r.match_type,
       match_score: r.match_score,
+      confidence_weight: Number(confidenceWeight.toFixed(3)),
       mapping_source: r.mapping_source,
+      traffic_weight: Number(trafficWeight.toFixed(4)),
+      traffic_weight_source: trafficWeightSource,
+      weighted_impact_score: weightedImpactScore,
       live_matched_path: r.live_matched_path,
       local_status: r.local_status,
       live_exact_status: r.live_exact_status,
       live_matched_status: r.live_matched_status,
+      local_final_url: lm ? lm.finalUrl : "",
+      live_final_url: vm ? vm.finalUrl : "",
+      local_redirect_hops: lm ? lm.redirectHops : "",
+      live_redirect_hops: vm ? vm.redirectHops : "",
       local_total_score: lm ? lm.totalScore : "",
       live_total_score: vm ? vm.totalScore : "",
-      delta_total_score: lm && vm ? lm.totalScore - vm.totalScore : "",
-      status: lm && vm ? classifyDelta(lm.totalScore - vm.totalScore) : "Unmatched",
+      delta_total_score: deltaTotal,
+      status: lm && vm ? classifyDelta(deltaTotal) : "Unmatched",
       local_seo_score: lm ? lm.seoScore : "",
       live_seo_score: vm ? vm.seoScore : "",
       local_aeo_score: lm ? lm.aeoScore : "",
       live_aeo_score: vm ? vm.aeoScore : "",
+      local_robots_txt_allowed: lm ? (lm.robotsTxtAllowed ? "yes" : "no") : "",
+      live_robots_txt_allowed: vm ? (vm.robotsTxtAllowed ? "yes" : "no") : "",
+      local_x_robots_noindex: lm ? (lm.headerNoindex ? "yes" : "no") : "",
+      live_x_robots_noindex: vm ? (vm.headerNoindex ? "yes" : "no") : "",
+      local_meta_noindex: lm ? (lm.metaNoindex ? "yes" : "no") : "",
+      live_meta_noindex: vm ? (vm.metaNoindex ? "yes" : "no") : "",
+      local_indexable_effective: lm ? (lm.indexable ? "yes" : "no") : "",
+      live_indexable_effective: vm ? (vm.indexable ? "yes" : "no") : "",
+      local_indexable_scoring: lm ? (lm.indexableForScoring ? "yes" : "no") : "",
+      live_indexable_scoring: vm ? (vm.indexableForScoring ? "yes" : "no") : "",
+      local_in_sitemap: lm ? (lm.inSitemap ? "yes" : "no") : "",
+      live_in_sitemap: vm ? (vm.inSitemap ? "yes" : "no") : "",
+      local_canonical: lm ? lm.canonical : "",
+      live_canonical: vm ? vm.canonical : "",
+      local_canonical_resolved: lm ? lm.canonicalResolved : "",
+      live_canonical_resolved: vm ? vm.canonicalResolved : "",
+      local_canonical_self: lm ? (lm.canonicalIsSelf ? "yes" : "no") : "",
+      live_canonical_self: vm ? (vm.canonicalIsSelf ? "yes" : "no") : "",
+      local_canonical_target_status: localCanonical ? localCanonical.targetStatus : "",
+      live_canonical_target_status: liveCanonical ? liveCanonical.targetStatus : "",
+      local_canonical_target_url: localCanonical ? localCanonical.targetFinalUrl : "",
+      live_canonical_target_url: liveCanonical ? liveCanonical.targetFinalUrl : "",
+      local_canonical_target_indexable: localCanonical ? localCanonical.targetIndexable : "",
+      live_canonical_target_indexable: liveCanonical ? liveCanonical.targetIndexable : "",
+      local_canonical_target_noindex: localCanonical ? localCanonical.targetNoindex : "",
+      live_canonical_target_noindex: liveCanonical ? liveCanonical.targetNoindex : "",
+      local_canonical_target_redirect_hops: localCanonical ? localCanonical.targetRedirectHops : "",
+      live_canonical_target_redirect_hops: liveCanonical ? liveCanonical.targetRedirectHops : "",
       local_title_len: lm ? lm.titleLen : "",
       live_title_len: vm ? vm.titleLen : "",
       local_meta_desc_len: lm ? lm.metaDescriptionLen : "",
@@ -1042,6 +1959,18 @@ async function main() {
       live_internal_links: vm ? vm.internalLinks : "",
       local_jsonld_blocks: lm ? lm.jsonLdBlockCount : "",
       live_jsonld_blocks: vm ? vm.jsonLdBlockCount : "",
+      local_invalid_jsonld_blocks: lm ? lm.invalidJsonLdBlocks : "",
+      live_invalid_jsonld_blocks: vm ? vm.invalidJsonLdBlocks : "",
+      local_schema_required_total: lm ? lm.schemaRequiredTotal : "",
+      live_schema_required_total: vm ? vm.schemaRequiredTotal : "",
+      local_schema_required_present: lm ? lm.schemaRequiredPresent : "",
+      live_schema_required_present: vm ? vm.schemaRequiredPresent : "",
+      local_schema_required_coverage: lm ? Number((lm.schemaRequiredCoverage * 100).toFixed(1)) : "",
+      live_schema_required_coverage: vm ? Number((vm.schemaRequiredCoverage * 100).toFixed(1)) : "",
+      local_schema_entities_checked: lm ? lm.schemaEntitiesChecked : "",
+      live_schema_entities_checked: vm ? vm.schemaEntitiesChecked : "",
+      local_schema_quality_issues: lm ? lm.schemaQualityIssueCount : "",
+      live_schema_quality_issues: vm ? vm.schemaQualityIssueCount : "",
       local_has_faq_schema: lm && lm.schemaTypes.includes("FAQPage") ? "yes" : "no",
       live_has_faq_schema: vm && vm.schemaTypes.includes("FAQPage") ? "yes" : "no",
       local_has_howto_schema: lm && lm.schemaTypes.includes("HowTo") ? "yes" : "no",
@@ -1076,6 +2005,9 @@ async function main() {
     exactMatchCount,
     mappedMatchCount,
     errors,
+    trafficWeights,
+    localRobotsStatus: localRobots.status,
+    liveRobotsStatus: liveRobots.status,
     csvDisplayPath,
     mdDisplayPath,
   });
