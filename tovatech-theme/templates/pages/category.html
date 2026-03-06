@@ -841,17 +841,17 @@ category:
                 {{#contains category.name 'Digital Scales'}}
               {{> components/category/digital-scales}}
           {{/contains}}
-                    {{#contains category.name 'HPLC Flow Meters'}}
+                {{#contains category.name 'HPLC Flow Meters'}}
               {{> components/category/hplc-flow-meters}}
           {{/contains}}
                           {{#contains category.name 'Optical'}}
               {{> components/category/optical}}
           {{/contains}}
-                {{#contains category.name 'SOL XP'}}
-                {{> components/category/flammable-solvents/sol-xp}}
-            {{/contains}}
                 {{#if category.products}}
                                     {{> components/category/product-listing settings=../settings}}
+          {{#contains category.name 'SOL XP'}}
+              {{> components/category/flammable-solvents/sol-xp}}
+          {{/contains}}
 {{!-- <div>{{category.name }}</div> --}}
           {{!-- Custom content per ultrasonic line (similar to product router) --}}
           {{#contains category.name 'Ultrasonic Cleaners'}}
@@ -960,6 +960,9 @@ category:
             {{/contains}}
 
 {{else}}
+                    {{#contains category.name 'SOL XP'}}
+                        {{> components/category/flammable-solvents/sol-xp}}
+                    {{/contains}}
                     <p class="category-no-products">{{lang 'categories.no_products'}}</p>
                 {{/if}}
         {{> components/category/related-articles}}

@@ -545,9 +545,15 @@ Elmasolvex VA systems include filtration. SOL XP offers an optional solvent puri
 Do I still need ventilation?
 Yes. These are not closed loop systems. Use local exhaust or a hood to keep vapors below LEL. Elmasolvex VA offers an optional activated carbon-based absorber unit to extract solvent vapors instead of discharging them to an exhaust or open air. Follow your facility safety officer's guidance for airflow, monitoring, and classification.
 sol xp
-SOL XP control enclosure with remote service disconnect configuration.
+SOL XP Explosion-Proof Ultrasonic Cleaners
+Ultrasonic tanks with NRTL certification for flammable solvents.
+Do not run flammable solvents in non-rated tanks. SOL XP units are fully compliant with Class I Division 1 hazardous duty area requirements..
+
+
+
+
 Built for Flammable Solvents
-SOL XP tanks add explosion-proof controls, sealed lids, grounding, and ventilation hookups so you can clean with flammables under an EHS program.
+SOL XP Series bench top ultrasonic cleaners are fast, efficient and safe to use with flammable solvents such as isopropyl alcohol or acetone in the tank. Our table-top units provide the ultrasonic power density of the largest industrial systems. Fully nitrogen inerted for fire protection. Designed for use in Class I Division 1 hazardous areas.
 
 
 ⚠️ Safety Critical Setup
@@ -555,16 +561,16 @@ Using SOL XP with flammable solvents requires proper installation, ventilation, 
 
 
 Contact us for setup guidance →
+Remote generator
+Electrical panel and generator are located outside the hazardous duty area.  When this is not possible, an explosion-proof purged panel can be installed.
+
+
 Ignition protection
-Rated enclosures, switches, and wiring help keep sparks out of the vapor space.
+Nitrogen purged transducer enclosure and intrinsically safe circuits with interlocks contribute to safety compliance.
 
 
-Vapor management
-Sealed lid with porting for vent lines; connect to house exhaust per your safety plan.
-
-
-Grounded fixtures
-Bond and ground the tank, baskets, and fixtures to avoid static discharge.
+Optional accessories
+Containment pan for spills, cooling jacket to reduce solvent evaporation and extend ultrasonic run time, and solvent purification system.
 
 
 Applications
@@ -573,49 +579,57 @@ Degreasing, refurb, and turnaround cleaning where flammable solvents are specifi
 
 
 Precision production
-Parts requiring solvent cleaning before coating, bonding, or assembly.
+Parts requiring solvent cleaning before coating, bonding, assembly, or packaging.
 
 
 Repair and overhaul
 MRO cells that need repeatable solvent cleaning with controls that satisfy safety audits.
 
 
-Site Prep Checklist
-Power and classification
-Install per the unit rating; keep controls in the correct classified area or outside the hazard zone.
+Custom Facility and Equipment Checklist
+Rated area
+Class I Division 1 area or suitable fume hood
+Power
+120V 20 amp power hard wired to remote panel
 Ventilation
-Plumb the lid port to local exhaust; verify airflow keeps vapors below LEL.
-Bonding and grounding
-Ground the tank, plumbing, and fixtures; verify continuity regularly.
+Ventilation system, 650 CFM minimum
+Connection between tank and remote panel
+“Y” sealed rigid conduit
+Purge gas
+Nitrogen, 5 CFM at 33 psi. Significant flow required only at start up.
 Chemistry handling
 Store and label solvents, set change-out schedules, and keep spill response on hand.
-Process validation
-Document cycle times, temperature, frequency, and inspection steps for repeatability.
+
+
 Resources
 📥 SOL XP Price List (2026)
-Flammable solvent safety guide
+SOL XP brochure
+Ultimate guide: cleaning with flammable solvents
 Beaker kits for small volumes
-Ultrasonic cleaning solutions
 Ask an ultrasonic specialist
 FAQs
 When do I need SOL XP instead of beaker kits?
-Choose SOL XP when solvent volumes are larger, throughput is higher, or your safety program requires explosion-proof controls and venting.
+Choose SOL XP when parts are too large for 1-liter beakers, solvent volumes are larger, throughput is higher, or your safety program requires explosion-proof certification.
 
 
 Do I still need ventilation?
-Yes. Connect the lid port to local exhaust and confirm airflow keeps vapors below LEL. A fume hood is recommended for additional safety.
+Yes. The SOL XP is not a closed system and will release solvent vapor into the air.  A suitable exhaust system is a necessity.
 
 
 How do I ground the system?
-Bond and ground the tank, plumbing, and fixtures to a verified ground point; check continuity on a schedule.
+System includes electrostatic discharge (ESD) ground strap hookup.  Periodically check ground straps for loose connections or breakage. Caution: ALWAYS CONNECT A WRIST STRAP TO THE GROUND PLUG BEFORE OPENING INNER LID AND PLACING PARTS IN THE MACHINE.
 
 
 Can I use any solvent?
-Use only approved solvents per your EHS guidance. Confirm compatibility with seals, baskets, and parts.
+System has been approved for use with isopropyl alcohol (IPA), ethanol, and acetone.
 
 
 What documentation is available?
-We can provide installation guidance and a process checklist; contact us for application-specific SOL support.
+We can provide installation guidance and a process checklist; contact us for application-specific SOL XP support.
+
+
+Are units available with certification for Canada?
+Yes, specify Canadian NRTL certification when placing order.
 Elmsolvex
 Elmasolvex VA
 Elmasolvex VA Explosion Proof Tabletop Cleaner
@@ -764,17 +778,6 @@ Ultrasonic energy passes through water, beaker walls, and solvent
 Keeps solvent volume low and contained
 
 
-How to Clean Parts in a Beaker Kit
-1) Put the rubber rings on the beakers.  You may need to wet the outside of the beaker with soapy water; the rings are tight but they will go on.
-2) Fill the beakers with solvent and cover with supplied lids.
-3) Fill the tank with water.  Add a small amount of surfactant to the water to enhance cavitation.
-4) Place the stainless steel cover on the tank and position the beakers in the holes.  Adjust the rubber rings to a suitable height. Beakers should be partially submerged in the water.
-5) Run the ultrasound for about 10 minutes to degas the water and solvent. (Use Degas mode if available.)
-6) Add the parts to the beakers and cover.
-7) Set time, ultrasonic mode and frequency.  If the tank has a heater, do not activate the heater.
-8) Start cleaning.
-
-
 Best Fits
 Labs and R&D
 Small volumes, frequent chemistry changes, and limited budget.
@@ -817,6 +820,20 @@ Yes—separate beakers allow different chemistries in the same water bath. Label
 
 How often should I change the water bath?
 Keep using the same bath as long as the water looks clear.
+How To use a Beaker Kit
+
+
+How to Clean Parts in a Beaker Kit
+1) Put the rubber rings on the beakers.  You may need to wet the outside of the beaker with soapy water; the rings are tight but they will go on.
+2) Fill the beakers with solvent and cover with supplied lids.
+3) Fill the tank with water.  Add a small amount of surfactant to the water to enhance cavitation.
+4) Place the stainless steel cover on the tank and position the beakers in the holes.  Adjust the rubber rings to a suitable height. Beakers should be partially submerged in the water.
+5) Run the ultrasound for about 10 minutes to degas the water and solvent. (Use Degas mode if available.)
+6) Add the parts to the beakers and cover.
+7) Set time, ultrasonic mode and frequency.  If the tank has a heater, do not activate the heater.
+8) Start cleaning.
+
+
 Accessories
 
 

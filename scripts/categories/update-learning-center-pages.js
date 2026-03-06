@@ -13,6 +13,7 @@ const LEARNING_CENTER_PAGES = [
   { file: "ultrasonic-cleaners-faq.html", url: "/learning-center/ultrasonic-cleaners-faq/" },
   { file: "glossary.html", url: "/learning-center/glossary" },
   { file: "video-tutorials.html", url: "/learning-center/video-tutorials" },
+  { file: "how-to-use-a-beaker-kit.html", url: "/how-to-use-a-beaker-kit/" },
 ];
 
 const defaults = {

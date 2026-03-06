@@ -33,6 +33,10 @@ const CATEGORY_HEADER_WIDGET_OVERRIDES = {
   "beaker-kits": { widgetUuid: "594215a4-3cbb-4d98-ad74-48c347cd69c4" },
   "cleaning-with-flammable-solvents": { widgetUuid: "f4cc876a-f66f-4ac0-935c-31eea016551b" },
   "elmasolvex": { widgetUuid: "a05b89fa-409d-4d61-b8c4-314db2ceb118" },
+  "sol-xp": {
+    widgetUuid: "f7f842b5-5d2c-4125-bc5d-e0944eaccea9",
+    categoryUrl: "/flammable-solvent-cleaning/sol-xp/",
+  },
   // Line pages are pinned to the active Tovatech channel widgets.
   "elmasonic-e-plus": { widgetUuid: "5848de02-4ebc-4f02-8f9e-5ae3a5741989" },
   "elmasonic-p": { widgetUuid: "7fa60fa2-703e-4204-ad6d-c7c0ef01ce4b" },
