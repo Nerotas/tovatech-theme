@@ -17,6 +17,32 @@ Targets Met: **5/6 (83.3%)**
 | Business-Weighted Site Score | 96.46 | 75.12 | +21.35 |
 | Improved / Neutral / Regressed | 32 / 1 / 0 | - | - |
 
+## Score Definitions
+### Overall Site Score (Avg Total)
+- What it is: The average of each page's `total_score` across all compared rows in the input CSV.
+- How it is scored: `total_score = seo_score + aeo_score` per page, then averaged.
+- Why it is valuable: It gives one clear KPI for whether the new site quality is actually higher than live.
+
+### SEO Score (Avg)
+- What it is: Average classic SEO quality score over the compared set.
+- How it is scored: Per page, max 60 points from title, meta description, H1, canonical, indexability, content depth, internal links, and structured data presence.
+- Why it is valuable: It tracks baseline search-engine readiness that supports sustainable ranking growth.
+
+### AEO Score (Avg)
+- What it is: Average answer-engine optimization score over the compared set.
+- How it is scored: Per page, max 40 points from FAQ/HowTo/Product/ItemList-style schema and answer-extractability patterns.
+- Why it is valuable: It measures how well your content can win AI answers and rich result opportunities.
+
+### Confidence-Weighted Site Score
+- What it is: Site score adjusted for match confidence between local and live pages.
+- How it is scored: Weighted average using `confidence_weight` from the comparison CSV (exact and stronger mappings contribute more).
+- Why it is valuable: It limits distortion from low-confidence URL mappings.
+
+### Business-Weighted Site Score
+- What it is: Site score adjusted by confidence and business traffic weight.
+- How it is scored: Weighted average using `confidence_weight * traffic_weight`; when no traffic file is supplied, weight defaults to `1.0`.
+- Why it is valuable: It focuses decisions on pages that matter most for traffic and ultrasonic-cleaner sales.
+
 ## Gate Targets
 | Metric | Target | Measured | Status |
 |---|---|---|---|

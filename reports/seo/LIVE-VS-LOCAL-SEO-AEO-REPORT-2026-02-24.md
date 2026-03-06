@@ -15,6 +15,37 @@ New site: `http://localhost:3000`
 | Business-Weighted Site Score | 96.46 | 75.12 | +21.35 |
 | Improved / Neutral / Regressed | 32 / 1 / 0 | - | - |
 
+## Score Definitions
+### Overall Site Score (Avg Total)
+- What it is: The average of each page's `total_score` for all compared pages.
+- How it is scored: `total_score = seo_score + aeo_score` per page, then averaged across the compared set.
+- Why it is valuable: It is the clearest single quality KPI for migration-readiness across the whole site.
+
+### SEO Score (Avg)
+- What it is: The average technical/on-page SEO score across compared pages.
+- How it is scored: Per page, max 60 points from title length, meta description length, H1 usage, canonical, indexability, content depth, internal links, and structured-data presence.
+- Why it is valuable: It reflects crawl/index and relevance fundamentals needed for stable organic rankings.
+
+### AEO Score (Avg)
+- What it is: The average answer-engine optimization score across compared pages.
+- How it is scored: Per page, max 40 points from FAQ/HowTo/Product/ItemList-style schema signals plus FAQ/QA and heading extractability patterns.
+- Why it is valuable: It indicates how well pages are structured for AI/search answer extraction and richer SERP visibility.
+
+### Confidence-Weighted Site Score
+- What it is: Average site score adjusted by comparison confidence.
+- How it is scored: Weighted average using `confidence_weight` where exact matches are `1.0`, manual mappings are `0.9`, and heuristic mappings scale from `0.25` to `0.9` by `match_score`.
+- Why it is valuable: It reduces overconfidence from weak URL matches and gives a more defensible migration signal.
+
+### Exact-Path-Only Site Score
+- What it is: Average score using only exact path matches between new and live.
+- How it is scored: Simple averages on the exact-match subset only (no mapped rows).
+- Why it is valuable: It is the highest-confidence apples-to-apples benchmark.
+
+### Business-Weighted Site Score
+- What it is: Average score adjusted by confidence and business traffic weight.
+- How it is scored: Weighted average using `confidence_weight * traffic_weight`; if no traffic CSV is provided, weights default to `1.0`.
+- Why it is valuable: It prioritizes performance where SEO changes most affect ultrasonic-cleaner traffic and revenue.
+
 ## Scope and Method
 - Crawled new-site links from `/` + sitemap seeds up to depth 5 with max 320 discovered paths.
 - For each new-site page, checked exact path on live site first.

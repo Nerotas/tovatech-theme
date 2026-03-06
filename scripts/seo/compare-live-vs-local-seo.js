@@ -1504,6 +1504,37 @@ function buildMdReport({
     `| Improved / Neutral / Regressed | ${improved.length} / ${neutral.length} / ${regressed.length} | - | - |`,
   );
   lines.push("");
+  lines.push("## Score Definitions");
+  lines.push("### Overall Site Score (Avg Total)");
+  lines.push("- What it is: The average of each page's `total_score` for all compared pages.");
+  lines.push("- How it is scored: `total_score = seo_score + aeo_score` per page, then averaged across the compared set.");
+  lines.push("- Why it is valuable: It is the clearest single quality KPI for migration-readiness across the whole site.");
+  lines.push("");
+  lines.push("### SEO Score (Avg)");
+  lines.push("- What it is: The average technical/on-page SEO score across compared pages.");
+  lines.push("- How it is scored: Per page, max 60 points from title length, meta description length, H1 usage, canonical, indexability, content depth, internal links, and structured-data presence.");
+  lines.push("- Why it is valuable: It reflects crawl/index and relevance fundamentals needed for stable organic rankings.");
+  lines.push("");
+  lines.push("### AEO Score (Avg)");
+  lines.push("- What it is: The average answer-engine optimization score across compared pages.");
+  lines.push("- How it is scored: Per page, max 40 points from FAQ/HowTo/Product/ItemList-style schema signals plus FAQ/QA and heading extractability patterns.");
+  lines.push("- Why it is valuable: It indicates how well pages are structured for AI/search answer extraction and richer SERP visibility.");
+  lines.push("");
+  lines.push("### Confidence-Weighted Site Score");
+  lines.push("- What it is: Average site score adjusted by comparison confidence.");
+  lines.push("- How it is scored: Weighted average using `confidence_weight` where exact matches are `1.0`, manual mappings are `0.9`, and heuristic mappings scale from `0.25` to `0.9` by `match_score`.");
+  lines.push("- Why it is valuable: It reduces overconfidence from weak URL matches and gives a more defensible migration signal.");
+  lines.push("");
+  lines.push("### Exact-Path-Only Site Score");
+  lines.push("- What it is: Average score using only exact path matches between new and live.");
+  lines.push("- How it is scored: Simple averages on the exact-match subset only (no mapped rows).");
+  lines.push("- Why it is valuable: It is the highest-confidence apples-to-apples benchmark.");
+  lines.push("");
+  lines.push("### Business-Weighted Site Score");
+  lines.push("- What it is: Average score adjusted by confidence and business traffic weight.");
+  lines.push("- How it is scored: Weighted average using `confidence_weight * traffic_weight`; if no traffic CSV is provided, weights default to `1.0`.");
+  lines.push("- Why it is valuable: It prioritizes performance where SEO changes most affect ultrasonic-cleaner traffic and revenue.");
+  lines.push("");
   lines.push("## Scope and Method");
   lines.push(
     `- Crawled new-site links from \`/\` + sitemap seeds up to depth ${opts.maxDepth} with max ${opts.maxPages} discovered paths.`,
