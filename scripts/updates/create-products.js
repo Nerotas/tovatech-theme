@@ -8,6 +8,21 @@ const {
 
 const CHANNEL_ID = 1785306;
 
+function assertTovatechChannelContext() {
+  const raw = process.env.BC_CHANNEL_ID;
+  const id = Number(raw);
+  if (!raw || !Number.isFinite(id)) {
+    throw new Error(
+      `Safety check failed: BC_CHANNEL_ID is missing or invalid. Expected ${CHANNEL_ID}.`
+    );
+  }
+  if (id !== CHANNEL_ID) {
+    throw new Error(
+      `Safety check failed: BC_CHANNEL_ID=${id}. This script is restricted to Tovatech channel ${CHANNEL_ID}.`
+    );
+  }
+}
+
 function parseCategoryIds(rawCategories) {
   if (!rawCategories) return [];
 
@@ -69,6 +84,9 @@ function buildCustomFields(sourceProduct) {
 function mapProductData(sourceProduct) {
   const categoryIds = parseCategoryIds(sourceProduct.categories);
   const customFields = buildCustomFields(sourceProduct);
+  const imageUrl =
+    typeof sourceProduct.image_url === "string" ? sourceProduct.image_url.trim() : "";
+
   const bcProduct = {
     // Required fields
     name: sourceProduct.name,
@@ -82,12 +100,26 @@ function mapProductData(sourceProduct) {
     is_featured: sourceProduct.is_featured !== undefined ? sourceProduct.is_featured : false,
     description: sourceProduct.description || "",
     availability: sourceProduct.availability || "available",
+    availability_description: sourceProduct.availability_description || "",
+    is_price_hidden: Boolean(sourceProduct.is_price_hidden),
+    price_hidden_label: sourceProduct.price_hidden_label || "",
 
     // Dimensions (only include if present and not empty)
     ...(sourceProduct.width && { width: parseFloat(sourceProduct.width) }),
     ...(sourceProduct.height && { height: parseFloat(sourceProduct.height) }),
     ...(sourceProduct.depth && { depth: parseFloat(sourceProduct.depth) }),
     ...(categoryIds.length ? { categories: categoryIds } : {}),
+    ...(imageUrl
+      ? {
+          images: [
+            {
+              image_url: imageUrl,
+              is_thumbnail: true,
+              sort_order: 0,
+            },
+          ],
+        }
+      : {}),
     ...(customFields.length ? { custom_fields: customFields } : {}),
   };
 
@@ -131,7 +163,7 @@ function loadProducts(filePath) {
     ? path.isAbsolute(filePath)
       ? filePath
       : path.join(__dirname, filePath)
-    : path.join(__dirname, "../../ignorethis/productData/SolXP/solxp-upload.json");
+    : path.join(__dirname, "../../gitignorethis/productData/SolXP/solxp-upload.json");
 
   if (!fs.existsSync(resolved)) {
     throw new Error(`File not found: ${resolved}`);
@@ -143,6 +175,7 @@ function loadProducts(filePath) {
 // Main upload function
 async function uploadProducts(options = {}) {
   const { dryRun = false, file } = options;
+  assertTovatechChannelContext();
 
   console.log(`\n${"=".repeat(70)}`);
   console.log(`  BigCommerce Product Upload - Tovatech Channel ${CHANNEL_ID}`);

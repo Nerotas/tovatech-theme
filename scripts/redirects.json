@@ -1,5 +1,10 @@
 [
   {
+    "from_path": "/ultrasonic-cleaners/tovatech-sol-xp-series-explosion-proof-ultrasonic-cleaner",
+    "site_id": 0,
+    "to": { "type": "category", "entity_id": 130 }
+  },
+  {
     "from_path": "/ultrasonic-cleaners/industrial/elmasonic-xtra-st/",
     "site_id": 0,
     "to": { "type": "url", "url": "/ultrasonic-cleaners/elmasonic-xtra-st/" }
