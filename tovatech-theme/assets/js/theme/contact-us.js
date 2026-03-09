@@ -24,11 +24,25 @@ ${skuLine}`;
   }
 
   buildTemplatePrefill(templateKey, productLabel) {
-    if (templateKey !== "elmasonic_e_plus_specialist") return "";
+    const specialistTemplateMap = {
+      elmasonic_e_plus_specialist: "Elmasonic E Plus",
+      elmasonic_p_specialist: "Elmasonic P Line",
+      elmasonic_select_specialist: "Elmasonic Select",
+      elmasonic_xtra_specialist: "Elmasonic Xtra",
+      elmasonic_xtra_st_specialist: "Elmasonic Xtra ST",
+      elmasonic_xtra_tt_specialist: "Elmasonic Xtra TT",
+      shiraclean_specialist: "Shiraclean",
+      sol_xp_specialist: "SOL XP",
+      elma_dry_specialist: "Elma Dry",
+    };
+    const lineName = specialistTemplateMap[templateKey];
+    if (!lineName) return "";
+
+    const lineLabel = productLabel && productLabel !== "this product" ? productLabel : lineName;
 
     return `Hi Tovatech team,
 
-I'm interested in ${productLabel} and would like help choosing the best setup.
+I'm interested in ${lineLabel} and would like help choosing the best setup.
 
 Q: What are you cleaning?
 A:
@@ -48,7 +62,7 @@ A:
 Q: Any required accessories (basket, beaker setup, lid, etc.)?
 A:
 
-Please recommend the best-fit E Plus model(s), required accessories/chemistry, and current pricing + lead time.`;
+Please recommend the best-fit ${lineName} setup, required accessories/chemistry, and current pricing + lead time.`;
   }
 
   prefillQuoteContext() {
