@@ -5,17 +5,17 @@ Input comparison CSV: `exports/live-vs-local-seo-aeo-comparison-2026-02-24.csv`
 New site origin: `http://localhost:3000`
 
 Mode: **Target Tracking** (non-blocking)
-Targets Met: **5/6 (83.3%)**
+Targets Met: **6/6 (100.0%)**
 
 ## Executive Scorecard
 | Category | New Site | Live Site | Delta |
 |---|---:|---:|---:|
-| Overall Site Score (Avg Total) | 97.1 | 75.0 | +22.0 |
-| SEO Score (Avg) | 59.7 | 58.5 | +1.2 |
-| AEO Score (Avg) | 37.4 | 16.5 | +20.8 |
-| Confidence-Weighted Site Score | 96.46 | 75.12 | +21.35 |
-| Business-Weighted Site Score | 96.46 | 75.12 | +21.35 |
-| Improved / Neutral / Regressed | 32 / 1 / 0 | - | - |
+| Overall Site Score (Avg Total) | 93.7 | 74.1 | +19.6 |
+| SEO Score (Avg) | 59.8 | 58.0 | +1.7 |
+| AEO Score (Avg) | 34.0 | 16.1 | +17.8 |
+| Confidence-Weighted Site Score | 92.66 | 74.05 | +18.62 |
+| Business-Weighted Site Score | 92.66 | 74.05 | +18.62 |
+| Improved / Neutral / Regressed | 37 / 4 / 0 | - | - |
 
 ## Score Definitions
 ### Overall Site Score (Avg Total)
@@ -46,9 +46,9 @@ Targets Met: **5/6 (83.3%)**
 ## Gate Targets
 | Metric | Target | Measured | Status |
 |---|---|---|---|
-| T0 Average New-Site Score | avg local total score >= 80.0 | avg 97.1 | **On Target** |
-| G1 Exact-Path SEO Average Delta | new-site exact avg SEO >= live +1.0 | delta 1.43 | **On Target** |
-| G2 Meta Description Compliance | exact-path 100% in 120-160 and overall >= 95% | exact 100.0%, overall 93.9% | **Below Target** |
+| T0 Average New-Site Score | avg local total score >= 80.0 | avg 93.7 | **On Target** |
+| G1 Exact-Path SEO Average Delta | new-site exact avg SEO >= live +1.0 | delta 2.22 | **On Target** |
+| G2 Meta Description Compliance | exact-path 100% in 120-160 and overall >= 95% | exact 100.0%, overall 95.1% | **On Target** |
 | G3 H1 Compliance | single H1 >= 98% overall and 100% on money pages | overall 100.0%, money-page 100%=yes | **On Target** |
 | G4 Technical Crawlability | 0 missing canonical, 0 noindex, 0 broken internal links | missing canonical 0, noindex 0, broken links 0 | **On Target** |
 | G5 Landing Page Wins | `/` and `/ultrasonic-cleaners/` both score above live | / 97 vs 74; /ultrasonic-cleaners/ 100 vs 88 | **On Target** |
@@ -74,9 +74,9 @@ Targets Met: **5/6 (83.3%)**
 - Known limits: It is a pre-launch quality proxy and should be paired with post-launch GSC/analytics outcomes.
 
 ## Coverage
-- Compared pages: 33
-- Exact-path pages: 7
+- Compared pages: 41
+- Exact-path pages: 9
 - Money pages evaluated: 10/10
-- Technical scope: exact (7 pages crawled)
-- Internal links checked: 126
+- Technical scope: exact (9 pages crawled)
+- Internal links checked: 133
 

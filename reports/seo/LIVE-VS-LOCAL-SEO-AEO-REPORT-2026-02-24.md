@@ -7,13 +7,13 @@ New site: `http://localhost:3000`
 ## Executive Scorecard
 | Category | New Site | Live Site | Delta |
 |---|---:|---:|---:|
-| Overall Site Score (Avg Total) | 97.1 | 75.0 | +22.0 |
-| SEO Score (Avg) | 59.7 | 58.5 | +1.2 |
-| AEO Score (Avg) | 37.4 | 16.5 | +20.8 |
-| Confidence-Weighted Site Score | 96.46 | 75.12 | +21.35 |
-| Exact-Path-Only Site Score | 98.00 | 78.71 | +19.29 |
-| Business-Weighted Site Score | 96.46 | 75.12 | +21.35 |
-| Improved / Neutral / Regressed | 32 / 1 / 0 | - | - |
+| Overall Site Score (Avg Total) | 93.7 | 74.1 | +19.6 |
+| SEO Score (Avg) | 59.8 | 58.0 | +1.7 |
+| AEO Score (Avg) | 34.0 | 16.1 | +17.8 |
+| Confidence-Weighted Site Score | 92.66 | 74.05 | +18.62 |
+| Exact-Path-Only Site Score | 94.56 | 76.56 | +18.00 |
+| Business-Weighted Site Score | 92.66 | 74.05 | +18.62 |
+| Improved / Neutral / Regressed | 37 / 4 / 0 | - | - |
 
 ## Score Definitions
 ### Overall Site Score (Avg Total)
@@ -59,71 +59,79 @@ New site: `http://localhost:3000`
 
 ## Coverage
 - New-site paths discovered: **320**
-- Candidate new-site HTML paths: **48**
-- Compared pages (new site + matched live): **33**
-- Exact path matches: **7**
-- Mapped URL matches: **26**
-- Manual mapped comparisons: **3**
-- Similarity mapped comparisons: **23**
-- Unmatched new-site pages: **15**
-- Expected unmatched new-only pages: **9**
+- Candidate new-site HTML paths: **68**
+- Compared pages (new site + matched live): **41**
+- Exact path matches: **9**
+- Mapped URL matches: **32**
+- Manual mapped comparisons: **8**
+- Similarity mapped comparisons: **24**
+- Unmatched new-site pages: **27**
+- Expected unmatched new-only pages: **17**
 - Fetch/analyze errors: **0**
 - Robots.txt fetch status: local **200**, live **200**
 
 ## Confidence Bands
-- High confidence: **7 exact-path comparisons**.
-- Medium confidence: **3 mapped comparisons** using curated path mappings.
-- Medium confidence: **23 mapped comparisons** using slug/token similarity.
+- High confidence: **9 exact-path comparisons**.
+- Medium confidence: **8 mapped comparisons** using curated path mappings.
+- Medium confidence: **24 mapped comparisons** using slug/token similarity.
 - Low confidence: unmatched new-site paths are listed but not force-matched to unrelated live URLs.
 
 ## Expected New-Only Pages
 - These paths are expected to be unmatched because they do not exist on the live site.
 - `/aerospace/`
 - `/automotive-industry/`
+- `/crest/`
 - `/electronics-industry/`
 - `/firearms-industry/`
 - `/industrial-mro/`
 - `/industries/`
+- `/l-r/`
 - `/laboratory-industry/`
 - `/medical-device-manufacturing-industry/`
+- `/medical-instrument-cleaning/`
+- `/optics-industry/`
+- `/pharmaceutical-and-biotech/`
+- `/plastics-injection-molding-industry/`
+- `/precision-machining-and-tooling/`
 - `/sonicator/`
+- `/tovatech/`
 
 ## Mapping Quality
-- High-confidence mapped rows (score >= 0.80): **10**
+- High-confidence mapped rows (score >= 0.80): **16**
 - Medium-confidence mapped rows (0.50 - 0.79): **8**
 - Low-confidence mapped rows (< 0.50): **8**
 
 ## Headline Result
-- Improved: **32**
-- Neutral: **1**
+- Improved: **37**
+- Neutral: **4**
 - Regressed: **0**
-- Avg total score: new site **97.1** vs live **75.0** (delta **22.0**)
-- Avg SEO score: new site **59.7** vs live **58.5** (delta **1.2**)
-- Avg AEO score: new site **37.4** vs live **16.5** (delta **20.8**)
-- Confidence-weighted avg total delta: **21.35**
-- Exact-path-only avg total delta: **19.29**
-- Business-weighted avg total delta: **21.35**
-- Rows with business weight > 0: **33**
+- Avg total score: new site **93.7** vs live **74.1** (delta **19.6**)
+- Avg SEO score: new site **59.8** vs live **58.0** (delta **1.7**)
+- Avg AEO score: new site **34.0** vs live **16.1** (delta **17.8**)
+- Confidence-weighted avg total delta: **18.62**
+- Exact-path-only avg total delta: **18.00**
+- Business-weighted avg total delta: **18.62**
+- Rows with business weight > 0: **41**
 
 ## Crawl + Indexability Snapshot
-- Effective indexable pages: local **0** vs live **33**
-- Indexable-for-scoring pages: local **33** vs live **33**
-- Robots.txt blocked pages: local **33** vs live **0**
+- Effective indexable pages: local **0** vs live **41**
+- Indexable-for-scoring pages: local **41** vs live **41**
+- Robots.txt blocked pages: local **41** vs live **0**
 - X-Robots noindex pages: local **0** vs live **0**
-- In sitemap: local **2** vs live **33**
+- In sitemap: local **2** vs live **41**
 
 ## Canonical + Redirect Snapshot
-- Avg redirect hops: local **0.00** vs live **0.00**
-- Self-referencing canonicals: local **33** vs live **33**
-- Canonical target indexable: local **33** vs live **33**
+- Avg redirect hops: local **0.07** vs live **0.00**
+- Self-referencing canonicals: local **41** vs live **41**
+- Canonical target indexable: local **41** vs live **41**
 
 ## Structured Data Snapshot (Compared Set)
-- Pages with JSON-LD: new site **33** vs live **33**
-- Pages with FAQPage schema: new site **30** vs live **0**
+- Pages with JSON-LD: new site **41** vs live **41**
+- Pages with FAQPage schema: new site **31** vs live **1**
 - Pages with HowTo schema: new site **5** vs live **0**
-- Avg required-field schema coverage: local **93.1%** vs live **100.0%**
+- Avg required-field schema coverage: local **92.3%** vs live **100.0%**
 - Invalid JSON-LD blocks: local **0** vs live **0**
-- Schema quality issues (missing required fields): local **119** vs live **0**
+- Schema quality issues (missing required fields): local **136** vs live **0**
 
 ## Landing Page Snapshot
 | Path | New Site | Live | Delta | Match Type |
@@ -139,7 +147,9 @@ New site: `http://localhost:3000`
 | `/` | 97 | 74 | 23 | Improved |
 | `/digital-scales/` | 100 | 82 | 18 | Improved |
 | `/ultrasonic-cleaners/accessories/` | 100 | 82 | 18 | Improved |
+| `/blog/` | 85 | 69 | 16 | Improved |
 | `/ultrasonic-cleaners/` | 100 | 88 | 12 | Improved |
+| `/learning-center/` | 80 | 69 | 11 | Improved |
 | `/moisture-analyzers/` | 89 | 80 | 9 | Improved |
 
 ## Top Improved Paths
@@ -159,7 +169,7 @@ New site: `http://localhost:3000`
 | `/ultrasonic-cleaners/benchtop/elmasonic-select/` | `/ultrasonic-cleaners/elmasonic-select-ultrasonic-cleaner/` | mapped | 1 | 97 | 74 | 23 |
 | `/ultrasonic-cleaners/benchtop/elmasonic-xtra/` | `/ultrasonic-cleaners/elma-xtra/` | mapped | 0.883 | 97 | 74 | 23 |
 | `/ultrasonic-cleaners/industrial/elmasonic-xtra-st/` | `/ultrasonic-cleaners/xtra-st-ulrasonic-cleaners/` | mapped | 0.6 | 97 | 74 | 23 |
-| `/ultrasonic-cleaners/industrial/shiraclean/` | `/ultrasonic-cleaners/shiraclean/` | mapped | 1 | 94 | 74 | 20 |
+| `/ultrasonic-cleaners/industrial/shiraclean/` | `/ultrasonic-cleaners/shiraclean/` | mapped | 1 | 97 | 74 | 23 |
 | `/flammable-solvent-cleaning/elmasolvex/` | `/ultrasonic-cleaners/elmasolvex-va-explosion-proof-tabletop-ultrasonic-cleaner/` | mapped | 1 | 93 | 74 | 19 |
 | `/digital-scales/` | `/digital-scales/` | exact | 1 | 100 | 82 | 18 |
 | `/ultrasonic-cleaners/accessories/` | `/ultrasonic-cleaners/accessories/` | exact | 1 | 100 | 82 | 18 |
@@ -178,11 +188,11 @@ Low-confidence mapped improvements (score < 0.50) were excluded from the table: 
 | `/` | exact | 1 | 1 | 23 | 23 |
 | `/flammable-solvent-cleaning/sol-xp/` | mapped | 0.9 | 1 | 25 | 22.5 |
 | `/ultrasonic-cleaners/benchtop/elmasonic-select/` | mapped | 0.9 | 1 | 23 | 20.7 |
+| `/ultrasonic-cleaners/industrial/shiraclean/` | mapped | 0.9 | 1 | 23 | 20.7 |
 | `/ultrasonic-cleaners/accessories/drying-units/` | mapped | 0.731 | 1 | 26 | 19.006 |
 | `/ultrasonic-cleaners/benchtop/elmasonic-xtra/` | mapped | 0.824 | 1 | 23 | 18.9509 |
 | `/ultrasonic-cleaners/kits/` | mapped | 0.601 | 1 | 31 | 18.631 |
 | `/ultrasonic-cleaners/benchtop/elmasonic-sieve-cleaners/` | mapped | 0.64 | 1 | 29 | 18.56 |
-| `/ultrasonic-cleaners/benchtop/elmasonic-p/` | mapped | 0.796 | 1 | 23 | 18.308 |
 
 ## Sales-Weighted Risks
 - No weighted regression risks were detected.
@@ -191,17 +201,29 @@ Low-confidence mapped improvements (score < 0.50) were excluded from the table: 
 - No meaningful regressions in this run.
 
 ## Unmatched New-Site Paths
+- `/about-us/`
+- `/about-us/founders/`
 - `/aerospace/`
 - `/automotive-industry/`
+- `/crest/`
 - `/electronics-industry/`
 - `/firearms-industry/`
+- `/how-to-use-a-beaker-kit/`
 - `/industrial-mro/`
 - `/industries/`
+- `/l-r/`
 - `/laboratory-industry/`
 - `/medical-device-manufacturing-industry/`
+- `/medical-instrument-cleaning/`
 - `/optical/`
+- `/optics-industry/`
+- `/pharmaceutical-and-biotech/`
+- `/plastics-injection-molding-industry/`
+- `/precision-machining-and-tooling/`
+- `/sharpertek/`
 - `/sitemap.php`
 - `/sonicator/`
+- `/tovatech/`
 - `/ultrasonic-cleaners/benchtop/crest-powersonic/`
 - `/ultrasonic-cleaners/benchtop/l-r-quantrex/`
 - `/ultrasonic-cleaners/benchtop/sharpertek/`

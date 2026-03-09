@@ -9,9 +9,9 @@ Total pages ranked: 67
 ## Bottom 20
 | Rank | Path | Total | SEO | AEO | Comparison | Live Equivalent | Key Issues |
 |---|---|---:|---:|---:|---|---|---|
-| 1 | `/about-us/` | 74 | 60 | 14 | no-live-match | - | no_faq_schema |
-| 2 | `/about-us/founders/` | 74 | 60 | 14 | no-live-match | - | no_faq_schema |
-| 3 | `/branson/` | 74 | 60 | 14 | no-live-match | - | no_faq_schema |
+| 1 | `/how-to-use-a-beaker-kit/` | 62 | 41 | 21 | no-live-match | - | title_len=23; meta_len=0; h1_count=2; no_faq_schema |
+| 2 | `/about-us/` | 74 | 60 | 14 | no-live-match | - | no_faq_schema |
+| 3 | `/about-us/founders/` | 74 | 60 | 14 | no-live-match | - | no_faq_schema |
 | 4 | `/clearance-units/` | 74 | 60 | 14 | mapped | `/discount-ultrasonic-cleaners/` | no_faq_schema |
 | 5 | `/contact-us/` | 74 | 60 | 14 | mapped | `/contact/` | no_faq_schema |
 | 6 | `/crest/` | 74 | 60 | 14 | new-only | - | no_faq_schema |
@@ -27,8 +27,8 @@ Total pages ranked: 67
 | 16 | `/ultrasonic-cleaners/benchtop/l-r-quantrex/` | 82 | 60 | 22 | no-live-match | - | no_faq_schema |
 | 17 | `/ultrasonic-cleaners/benchtop/sharpertek/` | 82 | 60 | 22 | no-live-match | - | no_faq_schema |
 | 18 | `/blog/` | 85 | 60 | 25 | exact | - | no_faq_schema |
-| 19 | `/ultrasonic-cleaners/benchtop/elmasonic-e-plus/` | 85 | 60 | 25 | mapped | - | no_faq_schema |
-| 20 | `/ultrasonic-cleaners/benchtop/elmasonic-p/` | 85 | 60 | 25 | mapped | - | no_faq_schema |
+| 19 | `/ultrasonic-cleaners/benchtop/elmasonic-xtra-tt/` | 85 | 60 | 25 | mapped | - | no_faq_schema |
+| 20 | `/automotive-industry/` | 86 | 60 | 26 | new-only | - | none |
 
 ## Context Legend
 - `exact`: Same path exists on live site.
@@ -56,9 +56,9 @@ Total pages ranked: 67
 - `/sonicator/` (score 100)
 
 ## Unmatched Paths To Review
+- `/how-to-use-a-beaker-kit/` (score 62)
 - `/about-us/` (score 74)
 - `/about-us/founders/` (score 74)
-- `/branson/` (score 74)
 - `/sharpertek/` (score 74)
 - `/ultrasonic-cleaners/benchtop/crest-powersonic/` (score 82)
 - `/ultrasonic-cleaners/benchtop/l-r-quantrex/` (score 82)
