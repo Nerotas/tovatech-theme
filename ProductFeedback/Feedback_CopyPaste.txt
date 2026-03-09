@@ -1080,7 +1080,7 @@ Shop by accessory type
 Beakers
 Glass and plastic beakers sized for Elmasonic baskets and holders.
 Shop beakers
-Beaker Holders & Supports
+Beaker & Supports
 Clamps, rings, pins, and dividers to secure beakers off the tank walls.
 Shop holders & supports
 Lids
@@ -1315,7 +1315,7 @@ Nee
 
 
 Beakers & Supports
-Beaker Holders & Supports
+Beaker & Supports
 Secure beakers, flasks, and tubes so they stay off the tank walls and deliver consistent cavitation.
 
 

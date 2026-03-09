@@ -1,31 +1,70 @@
 <tr><th>Part Number</th><td>{{product.sku}}</td></tr>
+{{assignVar 'isDryingUnit' '0'}}
+{{#contains product.category 'Ultrasonic Cleaners/Accessories/Drying Units'}}
+  {{assignVar 'isDryingUnit' '1'}}
+{{/contains}}
+{{#contains product.sku '108 2662'}}
+  {{assignVar 'isDryingUnit' '1'}}
+{{/contains}}
+{{#contains product.sku '108 2664'}}
+  {{assignVar 'isDryingUnit' '1'}}
+{{/contains}}
+{{#contains product.sku '108 2666'}}
+  {{assignVar 'isDryingUnit' '1'}}
+{{/contains}}
+
+{{assignVar 'dryDeviceExtDimensions' ''}}
+{{assignVar 'dryTankIntDimensions' ''}}
+{{assignVar 'dryBasketLabel' ''}}
+{{assignVar 'dryBasketUrl' ''}}
+
 {{#each product.custom_fields}}
   {{#if name '===' 'line'}}
     <tr><td>Product Line</td><td>{{value}}</td></tr>
   {{/if}}
-{{/each}}
-{{#each product.custom_fields}}
-  {{#if name '===' 'model'}}
-    <tr><td>Compatible Models</td><td>{{value}}</td></tr>
-  {{/if}}
-{{/each}}
-{{#each product.custom_fields}}
   {{#if name '===' 'material'}}
     <tr><td>Material</td><td>{{value}}</td></tr>
   {{/if}}
-{{/each}}
-{{#each product.custom_fields}}
-  {{#if name '===' 'dimension_length'}}
-    <tr><td>Length</td><td>{{value}}</td></tr>
+  {{#if name '===' 'device_ext_dimensions_w_d_h_in'}}
+    {{assignVar 'dryDeviceExtDimensions' value}}
+  {{/if}}
+  {{#if name '===' 'tank_int_dimensions_w1_d1_h1_in'}}
+    {{assignVar 'dryTankIntDimensions' value}}
+  {{/if}}
+  {{#if name '===' 'compatible_basket_label'}}
+    {{assignVar 'dryBasketLabel' value}}
+  {{/if}}
+  {{#if name '===' 'compatible_basket_url'}}
+    {{assignVar 'dryBasketUrl' value}}
   {{/if}}
 {{/each}}
-{{#each product.custom_fields}}
-  {{#if name '===' 'dimension_width'}}
-    <tr><td>Width</td><td>{{value}}</td></tr>
+
+{{#if (getVar 'isDryingUnit') '===' '1'}}
+  {{#if (getVar 'dryDeviceExtDimensions') '!=' ''}}
+    <tr><td>Device ext. dimensions W / D / H</td><td>{{getVar 'dryDeviceExtDimensions'}}</td></tr>
   {{/if}}
-{{/each}}
-{{#each product.custom_fields}}
-  {{#if name '===' 'dimension_height'}}
-    <tr><td>Height</td><td>{{value}}</td></tr>
+  {{#if (getVar 'dryTankIntDimensions') '!=' ''}}
+    <tr><td>Tank int. dimensions W / D / H</td><td>{{getVar 'dryTankIntDimensions'}}</td></tr>
   {{/if}}
-{{/each}}
+  {{#if (getVar 'dryBasketUrl') '!=' ''}}
+    <tr><td>Compatible basket</td><td><a href="{{getVar 'dryBasketUrl'}}">{{getVar 'dryBasketLabel'}}</a></td></tr>
+  {{/if}}
+{{/if}}
+
+{{#if (getVar 'isDryingUnit') '!==' '1'}}
+  {{#each product.custom_fields}}
+    {{#if name '===' 'dimension_length'}}
+      <tr><td>Length</td><td>{{value}}</td></tr>
+    {{/if}}
+  {{/each}}
+  {{#each product.custom_fields}}
+    {{#if name '===' 'dimension_width'}}
+      <tr><td>Width</td><td>{{value}}</td></tr>
+    {{/if}}
+  {{/each}}
+  {{#each product.custom_fields}}
+    {{#if name '===' 'dimension_height'}}
+      <tr><td>Height</td><td>{{value}}</td></tr>
+    {{/if}}
+  {{/each}}
+{{/if}}

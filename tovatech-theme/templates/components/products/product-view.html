@@ -62,6 +62,32 @@
                 {{/or}}
             </div>
             {{{region name="product_below_price"}}}
+
+            {{assignVar 'showDryingUnitKeyFeatures' '0'}}
+            {{#contains product.category 'Ultrasonic Cleaners/Accessories/Drying Units'}}
+                {{assignVar 'showDryingUnitKeyFeatures' '1'}}
+            {{/contains}}
+            {{#contains product.sku '108 2662'}}
+                {{assignVar 'showDryingUnitKeyFeatures' '1'}}
+            {{/contains}}
+            {{#contains product.sku '108 2664'}}
+                {{assignVar 'showDryingUnitKeyFeatures' '1'}}
+            {{/contains}}
+            {{#contains product.sku '108 2666'}}
+                {{assignVar 'showDryingUnitKeyFeatures' '1'}}
+            {{/contains}}
+            {{#if (getVar 'showDryingUnitKeyFeatures') '===' '1'}}
+                <div class="desc_table">
+                    <h3>Key Features</h3>
+                    <ul>
+                        <li>Switch between hot air at 70&deg;C (158 &deg;F) and ambient air for sensitive parts.</li>
+                        <li>Auto shutoff helps prevent overheating during longer runs.</li>
+                        <li>Three sizes match common Elmasonic basket footprints (30, 120, and 300).</li>
+                        <li>Simple controls keep operation fast and repeatable.</li>
+                        <li>A replaceable intake filter helps keep incoming air clean.</li>
+                    </ul>
+                </div>
+            {{/if}}
             {{product.detail_messages}}
 
         </div>
