@@ -74,13 +74,82 @@ function runTask(task, dryRun) {
   const runFlag = dryRun ? "--dry-run" : "--apply";
   const args = [task.script, ...task.args, runFlag];
   console.log(`\n== ${task.label} ==`);
-  const result = spawnSync(process.execPath, args, { stdio: "inherit" });
-  return result.status === 0;
+  const result = spawnSync(process.execPath, args, {
+    stdio: ["inherit", "pipe", "pipe"],
+    encoding: "utf8",
+  });
+
+  if (result.stdout) process.stdout.write(result.stdout);
+  if (result.stderr) process.stderr.write(result.stderr);
+
+  return {
+    ok: result.status === 0,
+    output: `${result.stdout || ""}\n${result.stderr || ""}`,
+  };
+}
+
+function collectUpdatedItems(taskKey, output) {
+  const lines = String(output || "").split(/\r?\n/);
+  const items = [];
+  let captureBullets = false;
+  let awaitingAboutSourcePath = false;
+
+  for (const rawLine of lines) {
+    const line = rawLine.trimEnd();
+
+    if (/^Would update widget\s+/i.test(line)) {
+      awaitingAboutSourcePath = taskKey === "about";
+      continue;
+    }
+    if (awaitingAboutSourcePath) {
+      const sourceMatch = line.match(/^Source file:\s+(.+)$/i);
+      if (sourceMatch) {
+        items.push(sourceMatch[1].trim());
+      }
+      if (line.trim()) awaitingAboutSourcePath = false;
+    }
+
+    const singleUpdateMatch = line.match(/^Updated widget\s+[a-f0-9-]+\s+from\s+(.+)\.$/i);
+    if (singleUpdateMatch) {
+      items.push(singleUpdateMatch[1].trim());
+      continue;
+    }
+
+    if (/^Updated pages:/i.test(line) || /^Updated:\s*\d+/i.test(line) || /^Created:\s*\d+/i.test(line)) {
+      captureBullets = true;
+      continue;
+    }
+
+    if (/^(Unchanged|Errors|Missing pages|Missing files|Filtered out|Checksum mismatches):/i.test(line)) {
+      captureBullets = false;
+      continue;
+    }
+
+    const bulletMatch = line.match(/^\s*-\s+(.+)$/);
+    if (captureBullets && bulletMatch) {
+      items.push(bulletMatch[1].trim());
+    }
+  }
+
+  return [...new Set(items)];
+}
+
+function printUpdatedPagesSummary(updatedEntries, dryRun) {
+  const heading = dryRun ? "Pages that would be updated" : "Updated pages";
+  console.log(`\n${heading}:`);
+  if (!updatedEntries.length) {
+    console.log("  - none");
+    return;
+  }
+  updatedEntries.forEach((entry) => {
+    console.log(`  - [${entry.section}] ${entry.item}`);
+  });
 }
 
 function main() {
   const opts = parseArgs();
   const failures = [];
+  const updatedEntries = [];
 
   for (const key of opts.sections) {
     const task = TASKS[key];
@@ -89,9 +158,15 @@ function main() {
       failures.push(key);
       continue;
     }
-    const ok = runTask(task, opts.dryRun);
-    if (!ok) failures.push(key);
+    const result = runTask(task, opts.dryRun);
+    const updates = collectUpdatedItems(key, result.output);
+    updates.forEach((item) => {
+      updatedEntries.push({ section: task.label, item });
+    });
+    if (!result.ok) failures.push(key);
   }
+
+  printUpdatedPagesSummary(updatedEntries, opts.dryRun);
 
   if (failures.length) {
     console.error(`\nMaster push finished with errors in: ${failures.join(", ")}`);

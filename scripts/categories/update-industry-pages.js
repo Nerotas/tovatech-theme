@@ -198,6 +198,10 @@ async function main() {
 
   console.log(`Channel ${opts.channelId} industry pages update ${opts.dryRun ? "(dry-run)" : ""}`);
   console.log(`Updated: ${results.updated.length}`);
+  if (results.updated.length) {
+    console.log("Updated pages:");
+    results.updated.forEach((e) => console.log(`  - ${e.url} (${e.file})`));
+  }
   console.log(`Unchanged: ${results.unchanged.length}`);
   if (opts.showChecksums && results.updated.length) {
     console.log("Checksum mismatches:");

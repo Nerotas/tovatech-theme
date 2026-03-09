@@ -2,43 +2,84 @@
 .line-header-hero {
   position: relative;
   margin: 0 0 1.5rem;
-  min-height: 300px;
   padding: 2rem 1.25rem;
+  background: linear-gradient(135deg, #f7faff, #eef4ff 42%, #e8f1ff);
+  border: 1px solid #d8e4f5;
   border-radius: 12px;
   overflow: hidden;
-  display: flex;
-  align-items: center;
-  color: #ffffff;
 }
-.line-header-media {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center;
-}
-.line-header-hero::after {
+.line-header-hero::before {
   content: "";
   position: absolute;
-  inset: 0;
-  background: linear-gradient(120deg, rgba(15, 23, 42, 0.58), rgba(2, 51, 115, 0.52));
+  top: -110px;
+  right: -120px;
+  width: 340px;
+  height: 340px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(2, 51, 115, 0.18), rgba(2, 51, 115, 0));
 }
-.line-header-shell { position: relative; z-index: 2; max-width: 1080px; margin: 0 auto; width: 100%; }
+.line-header-shell {
+  position: relative;
+  z-index: 2;
+  max-width: 1080px;
+  margin: 0 auto;
+  width: 100%;
+}
+.line-header-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(280px, 0.92fr);
+  gap: 1.25rem;
+  align-items: center;
+}
 .line-header-panel {
-  max-width: 780px;
-  background: rgba(15, 23, 42, 0.62);
-  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid #d9e3f0;
   border-radius: 10px;
-  padding: 1rem 1.1rem;
+  padding: 1.1rem 1.2rem 1.2rem;
+  box-shadow: 0 12px 24px rgba(15, 23, 42, 0.08);
 }
-.line-header-panel h2 { margin: 0 0 0.35rem; color: #ffffff; font-size: 1.85rem; }
-.line-header-panel p { margin: 0; color: rgba(255, 255, 255, 0.95); }
+.line-header-eyebrow {
+  display: inline-block;
+  margin: 0 0 0.45rem;
+  color: #1e4f8f;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.line-header-panel h2 {
+  margin: 0 0 0.45rem;
+  color: #0f172a;
+  font-size: 1.9rem;
+  line-height: 1.15;
+}
+.line-header-panel p {
+  margin: 0;
+  color: #334155;
+  max-width: 46ch;
+}
+.line-header-specs {
+  list-style: none;
+  margin: 0.8rem 0 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.line-header-specs li {
+  background: #f8fbff;
+  border: 1px solid #d6e3f6;
+  border-radius: 999px;
+  padding: 0.28rem 0.62rem;
+  color: #1e3a66;
+  font-size: 0.83rem;
+  font-weight: 600;
+}
 .line-header-cta-row {
   display: flex;
   flex-wrap: wrap;
   gap: 0.6rem;
-  margin-top: 0.9rem;
+  margin-top: 0.95rem;
 }
 .line-header-cta {
   display: inline-flex;
@@ -54,62 +95,110 @@
   font-weight: 600;
   line-height: 1.2;
 }
-.line-header-cta:hover { background: #0d4f9a; color: #ffffff; }
-.line-header-cta--secondary { background: #0f172a; }
-.line-header-cta--secondary:hover { background: #1e293b; }
-.line-header-cta--outline { background: #ffffff; color: #023373; border-color: #023373; }
-.line-header-cta--outline:hover { background: #eef4ff; color: #023373; }
+.line-header-cta:hover {
+  background: #0d4f9a;
+  color: #ffffff;
+}
+.line-header-cta--secondary {
+  background: #0f172a;
+}
+.line-header-cta--secondary:hover {
+  background: #1e293b;
+}
+.line-header-cta--outline {
+  background: #ffffff;
+  color: #023373;
+  border-color: #9eb8dc;
+}
+.line-header-cta--outline:hover {
+  background: #eef4ff;
+  color: #023373;
+}
+.line-header-media-frame {
+  border-radius: 12px;
+  border: 1px solid #d5e2f4;
+  background: linear-gradient(155deg, #ffffff, #eff5ff);
+  padding: 0.65rem;
+  box-shadow: 0 14px 30px rgba(15, 23, 42, 0.12);
+}
+.line-header-media {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  border-radius: 8px;
+}
+@media (max-width: 900px) {
+  .line-header-grid {
+    grid-template-columns: 1fr;
+  }
+}
 @media (max-width: 700px) {
-  .line-header-panel h2 { font-size: 1.55rem; }
+  .line-header-hero {
+    padding: 1.2rem 0.95rem;
+  }
+  .line-header-panel h2 {
+    font-size: 1.58rem;
+  }
 }
 </style>
 
 <section class="line-header-hero" aria-label="Elmasonic E Plus header">
-  <img
-    class="line-header-media"
-    src="https://cdn11.bigcommerce.com/s-ladgb845w3/product_images/s/tovatech_easyplus_group_front__90429.jpg"
-    alt="Elmasonic E Plus benchtop ultrasonic cleaners"
-    loading="eager"
-    fetchpriority="high"
-  />
   <div class="line-header-shell">
-    <div class="line-header-panel">
-      <h2>Elmasonic E Plus</h2>
-      <p>Daily-use 37 kHz benchtop cleaning with reliable controls and repeatable results.</p>
-      <div class="line-header-cta-row">
-        <a
-          class="line-header-cta"
-          href="#elmasonic-e-plus-models"
-          data-line-cta
-          data-line-cta-type="shop_models"
-          data-line-family="elmasonic-e-plus"
-          data-cta-position="header_widget"
-          data-cta-label="Shop Models"
-        >Shop Models</a>
-        <a
-          class="line-header-cta line-header-cta--secondary"
-          href="/contact-us/?utm_source=onsite&amp;utm_medium=quote_cta&amp;utm_campaign=line_page_quote&amp;utm_content=elmasonic-e-plus&amp;quote_source=line_page&amp;quote_context=elmasonic-e-plus"
-          data-line-cta
-          data-line-cta-type="request_quote"
-          data-line-family="elmasonic-e-plus"
-          data-cta-position="header_widget"
-          data-cta-label="Request Quote"
-          data-quote-cta
-          data-quote-source="line_page"
-          data-quote-product-name="elmasonic-e-plus"
-          data-quote-product-path="/ultrasonic-cleaners/benchtop/elmasonic-e-plus/"
-          data-quote-context="elmasonic-e-plus"
-        >Request Quote</a>
-        <a
-          class="line-header-cta line-header-cta--outline"
-          href="tel:1-877-868-2832"
-          data-line-cta
-          data-line-cta-type="talk_specialist"
-          data-line-family="elmasonic-e-plus"
-          data-cta-position="header_widget"
-          data-cta-label="Talk to Product Specialist"
-        >Talk to Product Specialist</a>
+    <div class="line-header-grid">
+      <div class="line-header-panel">
+        <p class="line-header-eyebrow">Benchtop Ultrasonic Cleaners</p>
+        <h2>Elmasonic E Plus</h2>
+        <p>Daily-use 37 kHz benchtop cleaning with clear digital controls and repeatable cleaning results.</p>
+        <ul class="line-header-specs" aria-label="Elmasonic E Plus highlights">
+          <li>37 kHz frequency</li>
+          <li>Digital timer + heat</li>
+          <li>2-year warranty</li>
+        </ul>
       </div>
+      <div class="line-header-media-frame">
+        <img
+          class="line-header-media"
+          src="https://cdn11.bigcommerce.com/s-ladgb845w3/product_images/s/tovatech_easyplus_group_front__90429.jpg"
+          alt="Elmasonic E Plus benchtop ultrasonic cleaners"
+          loading="eager"
+          fetchpriority="high"
+        />
+      </div>
+    </div>
+    <div class="line-header-cta-row">
+      <a
+        class="line-header-cta"
+        href="#elmasonic-e-plus-models"
+        data-line-cta
+        data-line-cta-type="shop_models"
+        data-line-family="elmasonic-e-plus"
+        data-cta-position="header_widget"
+        data-cta-label="Shop Models"
+      >Shop Models</a>
+      <a
+        class="line-header-cta line-header-cta--secondary"
+        href="/contact-us/?utm_source=onsite&amp;utm_medium=quote_cta&amp;utm_campaign=line_page_quote&amp;utm_content=elmasonic-e-plus&amp;quote_source=line_page&amp;quote_context=elmasonic-e-plus"
+        data-line-cta
+        data-line-cta-type="request_quote"
+        data-line-family="elmasonic-e-plus"
+        data-cta-position="header_widget"
+        data-cta-label="Request Quote"
+        data-quote-cta
+        data-quote-source="line_page"
+        data-quote-product-name="elmasonic-e-plus"
+        data-quote-product-path="/ultrasonic-cleaners/benchtop/elmasonic-e-plus/"
+        data-quote-context="elmasonic-e-plus"
+      >Request Quote</a>
+      <a
+        class="line-header-cta line-header-cta--outline"
+        href="tel:1-877-868-2832"
+        data-line-cta
+        data-line-cta-type="talk_specialist"
+        data-line-family="elmasonic-e-plus"
+        data-cta-position="header_widget"
+        data-cta-label="Talk to Product Specialist"
+      >Talk to Product Specialist</a>
     </div>
   </div>
 </section>
