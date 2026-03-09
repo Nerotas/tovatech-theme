@@ -3,6 +3,12 @@
     margin: 0 0 1.85rem;
     padding: 0;
   }
+  .cat-header-title {
+    max-width: 1080px;
+    margin: 0 auto 0.8rem;
+    line-height: 1.2;
+    color: #0f172a;
+  }
   .cat-header-card {
     max-width: 1080px;
     margin: 0 auto;
@@ -13,22 +19,63 @@
   }
   .cat-header-media {
     display: block;
-    width: min(100%, 760px);
+    width: auto;
+    max-width: 100%;
     height: auto;
     margin: 0 auto;
   }
   .cat-header-content {
     padding: 1.15rem 1.2rem;
   }
-  .cat-header-content h2 {
+  .cat-header-chips {
+    list-style: none;
     margin: 0;
-    line-height: 1.2;
-    color: #0f172a;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
   }
-  .cat-header-content p {
-    margin: 0.75rem 0 0;
-    color: #334155;
-    max-width: 70ch;
+  .cat-header-chips li {
+    background: #f8fbff;
+    border: 1px solid #d6e3f6;
+    border-radius: 999px;
+    padding: 0.28rem 0.62rem;
+    color: #1e3a66;
+    font-size: 0.83rem;
+    font-weight: 600;
+  }
+  .cat-header-cta-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    margin-top: 0.95rem;
+  }
+  .cat-header-cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 42px;
+    padding: 0.52rem 0.95rem;
+    border-radius: 8px;
+    border: 1px solid transparent;
+    background: #023373;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    line-height: 1.2;
+  }
+  .cat-header-cta:hover {
+    background: #0d4f9a;
+    color: #ffffff;
+  }
+  .cat-header-cta--outline {
+    background: #ffffff;
+    color: #023373;
+    border-color: #9eb8dc;
+  }
+  .cat-header-cta--outline:hover {
+    background: #eef4ff;
+    color: #023373;
   }
   @media (max-width: 700px) {
     .cat-header-content {
@@ -38,11 +85,18 @@
 </style>
 
 <section class="cat-header-hero" aria-label="Steam jet cleaners header">
+  <h2 class="cat-header-title">Precision steam cleaning for medical instruments, precision parts, and industrial applications.</h2>
   <div class="cat-header-card">
     <img class="cat-header-media" src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/elmasteam45-basic-motive2-ind-fn.jpg?t=1770324228" alt="Elmasteam steam jet cleaner" loading="eager" fetchpriority="high" />
     <div class="cat-header-content">
-      <h2>Elmasteam Steam Jet Cleaners</h2>
-      <p>Precision steam cleaning for medical instruments, precision parts, and industrial applications.</p>
+      <ul class="cat-header-chips" aria-label="Category highlights">
+        <li>Precision steam cleaning for medical instruments</li>
+        <li>precision parts</li>
+        <li>industrial applications</li>
+      </ul>
+      <div class="cat-header-cta-row">
+        <a class="cat-header-cta" href="/contact-us/">Contact a Specialist</a>
+      </div>
     </div>
   </div>
 </section>
