@@ -1,73 +1,48 @@
 <style>
-  .kithdr-banner {
-    background: linear-gradient(135deg, #0f172a 0%, #1d4ed8 100%);
-    color: #ffffff;
-    padding: 2.5rem 1.5rem;
-    border-radius: 12px;
-    margin: 0 0 2rem;
+  .cat-header-hero {
+    margin: 0 0 1.85rem;
+    padding: 0;
   }
-  .kithdr-inner {
-    max-width: 1100px;
+  .cat-header-card {
+    max-width: 1080px;
     margin: 0 auto;
-    display: grid;
-    gap: 1.25rem;
-    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-    align-items: center;
-  }
-  .kithdr-banner h2 {
-    margin: 0 0 0.6rem;
-    color: #ffffff;
-    font-size: 2rem;
-    line-height: 1.1;
-  }
-  .kithdr-banner p {
-    margin: 0 0 1rem;
-    color: #ffffff;
-    opacity: 0.96;
-    line-height: 1.55;
-  }
-  .kithdr-cta {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.65rem;
-  }
-  .kithdr-cta a {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    padding: 0.7rem 1rem;
-    border-radius: 999px;
-    text-decoration: none;
-    font-weight: 700;
-    border: 1px solid rgba(255, 255, 255, 0.7);
     background: #ffffff;
+    border-radius: 14px;
+    box-shadow: 0 12px 28px rgba(15, 23, 42, 0.09);
+    overflow: hidden;
+  }
+  .cat-header-media {
+    display: block;
+    width: min(100%, 760px);
+    height: auto;
+    margin: 0 auto;
+  }
+  .cat-header-content {
+    padding: 1.15rem 1.2rem;
+  }
+  .cat-header-content h2 {
+    margin: 0;
+    line-height: 1.2;
     color: #0f172a;
   }
-  .kithdr-cta a.secondary {
-    background: transparent;
-    color: #ffffff;
+  .cat-header-content p {
+    margin: 0.75rem 0 0;
+    color: #334155;
+    max-width: 70ch;
   }
-  .kithdr-media {
-    width: 100%;
-    max-width: 360px;
-    justify-self: center;
-    border-radius: 10px;
-    background: #ffffff;
-    border: 1px solid rgba(255, 255, 255, 0.45);
-    box-shadow: 0 10px 22px rgba(0, 0, 0, 0.2);
+  @media (max-width: 700px) {
+    .cat-header-content {
+      padding: 1rem;
+    }
   }
 </style>
 
-<section class="kithdr-banner">
-  <div class="kithdr-inner">
-    <div>
+<section class="cat-header-hero" aria-label="Gun cleaning kits header">
+  <div class="cat-header-card">
+    <img class="cat-header-media" src="https://cdn11.bigcommerce.com/s-ladgb845w3/products/393/images/872/lr-gun-cleaning-kit__91683.1741545892.386.513.png?c=1" alt="Ultrasonic gun cleaning kit image" loading="eager" fetchpriority="high" />
+    <div class="cat-header-content">
       <h2>Ultrasonic Gun Cleaning Kits</h2>
-      <p>Complete firearm cleaning and lubricating systems for benches, armories, and pro shops. Ultrasonic cavitation reaches tight channels and small parts with less scrubbing.</p>
-      <div class="kithdr-cta">
-        <a href="/contact-us/">Talk to an ultrasonic specialist</a>
-        <a class="secondary" href="/ultrasonic-cleaners/kits/">View all kits</a>
-      </div>
+      <p>Complete firearm cleaning and lubricating systems for benches, armories, and pro shops.</p>
     </div>
-    <img class="kithdr-media" src="https://cdn11.bigcommerce.com/s-ladgb845w3/products/393/images/872/lr-gun-cleaning-kit__91683.1741545892.386.513.png?c=1" alt="Ultrasonic gun cleaning kit image" loading="lazy">
   </div>
 </section>
