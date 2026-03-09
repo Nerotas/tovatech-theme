@@ -15,26 +15,68 @@ export default class ContactUs extends PageManager {
       .trim();
   }
 
+  buildDefaultQuotePrefill(productLabel, quoteProductSku) {
+    const skuLine = quoteProductSku ? `\n\nSKU: ${quoteProductSku}` : "";
+    return `Hi Tovatech team,
+
+I'm interested in a quote for ${productLabel}. Could you please share pricing, lead time, and the recommended setup for my application?
+${skuLine}`;
+  }
+
+  buildTemplatePrefill(templateKey, productLabel) {
+    if (templateKey !== "elmasonic_e_plus_specialist") return "";
+
+    return `Hi Tovatech team,
+
+I'm interested in ${productLabel} and would like help choosing the best setup.
+
+Q: What are you cleaning?
+A:
+
+Q: What soils/contaminants are you removing?
+A:
+
+Q: Largest part dimensions (L x W x H)?
+A:
+
+Q: Batch size or daily throughput target?
+A:
+
+Q: Do you need heated cleaning cycles?
+A:
+
+Q: Any required accessories (basket, beaker setup, lid, etc.)?
+A:
+
+Please recommend the best-fit E Plus model(s), required accessories/chemistry, and current pricing + lead time.`;
+  }
+
   prefillQuoteContext() {
     if (typeof window === "undefined" || typeof URLSearchParams === "undefined") return;
 
     const params = new URLSearchParams(window.location.search);
     const quoteProductSku = this.readQueryParam(params, "quote_product_sku");
-    const quoteProductName = this.readQueryParam(params, "quote_product_name");
-    if (!quoteProductName && !quoteProductSku) return;
+    const quoteProductName =
+      this.readQueryParam(params, "quote_product_name") ||
+      this.readQueryParam(params, "product_name");
 
     const textarea = document.querySelector(
       'form[data-contact-form] textarea[name="contact_question"]'
     );
     if (!textarea || textarea.value.trim()) return;
 
+    const prefillTemplate = this.readQueryParam(params, "prefill_template").toLowerCase();
+    const explicitQuestion =
+      this.readQueryParam(params, "contact_question") ||
+      this.readQueryParam(params, "prefill_question");
+
     const productLabel = quoteProductName || quoteProductSku || "this product";
-    const skuLine = quoteProductSku ? `\n\nSKU: ${quoteProductSku}` : "";
+    const templateQuestion = this.buildTemplatePrefill(prefillTemplate, productLabel);
+    const fallbackQuestion = this.buildDefaultQuotePrefill(productLabel, quoteProductSku);
+    const questionText = explicitQuestion || templateQuestion || fallbackQuestion;
+    if (!questionText) return;
 
-    textarea.value = `Hi Tovatech team,
-
-I'm interested in a quote for ${productLabel}. Could you please share pricing, lead time, and the recommended setup for my application?
-${skuLine}`;
+    textarea.value = questionText;
   }
 
   registerContactFormValidation() {
