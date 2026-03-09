@@ -40,6 +40,69 @@ document.addEventListener('DOMContentLoaded', function() {
 		if (noProductsMsg) {
 				noProductsMsg.remove();
 		}
+
+		// SOL XP catalog can include US/Canada duplicates with identical cards.
+		// Normalize labels and keep one card per size to reduce repetition.
+		const cards = Array.from(document.querySelectorAll('.productGrid > .product'));
+		if (!cards.length) return;
+
+		function detectRegion(rawName) {
+				const name = String(rawName || '');
+				if (/\bcanada|canadian\b/i.test(name)) return 'canada';
+				if (/\b(?:us|u\.s\.|united states)\b/i.test(name)) return 'us';
+				return 'neutral';
+		}
+
+		function normalizeName(rawName) {
+				return String(rawName || '')
+						.replace(/\((?:\s*(?:us|u\.s\.|united states|canada|canadian)\s*)\)/gi, '')
+						.replace(/\s*[-–]\s*(?:us|u\.s\.|united states|canada|canadian)\b/gi, '')
+						.replace(/\s{2,}/g, ' ')
+						.trim();
+		}
+
+		function normalizeKey(name) {
+				return String(name || '')
+						.toLowerCase()
+						.replace(/[^a-z0-9]+/g, ' ')
+						.trim();
+		}
+
+		const rank = { neutral: 3, us: 2, canada: 1 };
+		const seen = new Map();
+
+		cards.forEach((card) => {
+				const titleLink = card.querySelector('.card-title a');
+				const titleNode = titleLink || card.querySelector('.card-title');
+				if (!titleNode) return;
+
+				const originalName = titleNode.textContent.trim();
+				if (!originalName) return;
+
+				const cleanedName = normalizeName(originalName);
+				const key = normalizeKey(cleanedName);
+				const region = detectRegion(originalName);
+
+				if (cleanedName && cleanedName !== originalName) {
+						titleNode.textContent = cleanedName;
+				}
+
+				if (!key) return;
+
+				if (!seen.has(key)) {
+						seen.set(key, { card, region });
+						return;
+				}
+
+				const existing = seen.get(key);
+				if ((rank[region] || 0) > (rank[existing.region] || 0)) {
+						existing.card.style.display = 'none';
+						seen.set(key, { card, region });
+						return;
+				}
+
+				card.style.display = 'none';
+		});
 });
 </script>
 

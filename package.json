@@ -33,6 +33,7 @@
     "master:push": "node scripts/automation/master-push.js",
     "master:push:apply": "node scripts/automation/master-push.js --apply",
     "seo:grade": "npm run seo:require-local && npm run seo:compare && npm run seo:gate && npm run seo:lowest",
+    "analytics:click2purchase": "node scripts/analytics/score-click-to-purchase.js",
     "redirect:build": "node scripts/seo/build-redirect-map.js",
     "redirect:validate": "node scripts/seo/validate-redirect-map.js",
     "launch:gate": "node scripts/seo/run-launch-gate.js",
