@@ -1,24 +1,237 @@
 <h2>Shiraclean Industrial Ultrasonic Cleaners with Filtration</h2>
-<div class="hero">
-  <div class="hero-row" style="justify-content:center; text-align:center;">
-        <div class="col" style="text-align:center;">
-      <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/ultrasonic-industrial-tovapro.jpeg" alt="Shiraclean Industrial Ultrasonic Cleaners" loading="lazy" />
+<style>
+  .shira-hero {
+    margin: 18px 0 24px;
+    padding: clamp(16px, 2vw, 28px);
+    border: 1px solid #d7e3f5;
+    border-radius: 16px;
+    background: linear-gradient(135deg, #f7fbff 0%, #eef5ff 45%, #f8f9fb 100%);
+    box-shadow: 0 12px 26px rgba(2, 51, 115, 0.08);
+  }
+
+  .shira-hero-shell {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: stretch;
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .shira-hero-features {
+    border: 1px solid #dce5f1;
+    border-radius: 14px;
+    background: #ffffff;
+    padding: 18px 20px;
+    box-shadow: 0 6px 14px rgba(2, 51, 115, 0.08);
+  }
+
+  .shira-hero-features h3 {
+    margin: 0 0 10px;
+    color: #0f376f;
+    font-size: 1.35rem;
+    line-height: 1.25;
+  }
+
+  .shira-feature-list {
+    margin: 0;
+    padding-left: 1.1rem;
+  }
+
+  .shira-feature-list li {
+    margin-bottom: 0.45rem;
+  }
+
+  .shira-hero-right {
+    flex: 1 1 54%;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    min-width: 280px;
+  }
+
+  .shira-hero-visual {
+    border: 1px solid #dce5f1;
+    border-radius: 14px;
+    background: #ffffff;
+    padding: 14px;
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.85);
+  }
+
+  .shira-hero-visual img {
+    display: block;
+    width: 100%;
+    max-width: 620px;
+    margin: 0 auto;
+    height: auto;
+  }
+
+  .shira-hero-badges {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 12px;
+  }
+
+  .shira-hero-badges span {
+    display: inline-block;
+    padding: 6px 10px;
+    border-radius: 999px;
+    border: 1px solid #cad9ef;
+    background: #ecf2fb;
+    color: #173f73;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.2;
+  }
+
+  .shira-hero-copy {
+    flex: 1 1 42%;
+    min-width: 280px;
+    border: 1px solid #dce5f1;
+    border-radius: 14px;
+    background: #ffffff;
+    padding: 18px 20px;
+    box-shadow: 0 6px 14px rgba(2, 51, 115, 0.08);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 12px;
+  }
+
+  .shira-copy-media {
+    border: 1px solid #dce5f1;
+    border-radius: 10px;
+    padding: 8px;
+    background: #f8fbff;
+  }
+
+  .shira-copy-media img {
+    display: block;
+    width: 100%;
+    max-width: 360px;
+    margin: 0 auto;
+    height: auto;
+    border-radius: 8px;
+  }
+
+  .shira-kicker {
+    margin: 0 0 6px;
+    color: #2a5b97;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  .shira-question {
+    margin: 0;
+    color: #0f376f;
+    font-size: 1rem;
+    line-height: 1.4;
+  }
+
+  .shira-hero-summary {
+    margin: 0;
+    color: #334155;
+    line-height: 1.62;
+  }
+
+  .shira-section {
+    margin: 0 0 22px;
+    padding: 16px 18px;
+    border: 1px solid #dce5f1;
+    border-radius: 14px;
+    background: linear-gradient(145deg, #dce9fb 0%, #edf4ff 42%, #ffffff 100%);
+    box-shadow: 0 12px 26px rgba(2, 51, 115, 0.12);
+  }
+
+  .shira-faq details {
+    margin-bottom: 0.85rem;
+  }
+
+  .shira-faq details:last-child {
+    margin-bottom: 0;
+  }
+
+  .shira-faq summary {
+    font-weight: 700;
+    color: #0f172a;
+    cursor: pointer;
+  }
+
+  .shira-faq p {
+    margin: 0.5rem 0 0;
+    line-height: 1.55;
+    color: #334155;
+  }
+
+  @media (max-width: 880px) {
+    .shira-hero-features h3 {
+      font-size: 1.2rem;
+    }
+  }
+</style>
+
+<div class="hero shira-hero">
+  <div class="shira-hero-shell">
+    <div class="shira-hero-right">
+      <div class="shira-hero-visual">
+        {{#if category.image}}
+          {{> components/common/responsive-img
+              image=category.image
+              class="shira-hero-image"
+              fallback_size=theme_settings.zoom_size
+              lazyload=theme_settings.lazyload_mode
+          }}
+        {{else}}
+          <img
+            src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/shiraclean-204gal-large-ultrasonic-cleaner-square.jpg?t=1773090364"
+            alt="Shiraclean Industrial Ultrasonic Cleaners"
+            loading="lazy"
+          />
+        {{/if}}
+        <div class="shira-hero-badges" aria-label="Shiraclean highlights">
+          <span>40 kHz sweep ultrasound</span>
+          <span>Dual-cartridge filtration</span>
+          <span>Skimming weir + spray bar</span>
+          <span>High-capacity industrial tanks</span>
+        </div>
+      </div>
+      <div class="shira-hero-features">
+        <h3>Key Features &amp; Benefits</h3>
+        <ul class="shira-feature-list">
+          <li>High-capacity cleaning for large and complex industrial parts</li>
+          <li>Uniform 40 kHz sweep-frequency cavitation for repeatable results</li>
+          <li>Integrated filtration and skimming to extend bath life</li>
+          <li>Digital controls with safety monitoring for daily operation</li>
+          <li>Rugged stainless construction with mobile heavy-duty base</li>
+          <li>Backed by a two-year parts warranty</li>
+        </ul>
+      </div>
     </div>
-    <div class="col" style="max-width:900px; margin:0 auto;">
-      <p>
-        Shiraclean high-capacity ultrasonic cleaners are engineered for demanding
-        industrial and laboratory applications, including removal of chips and
-        coolant from machined parts, solder flux removal, injection-mold
-        cleaning, and 3-D mold support removal. Each system combines powerful
-        40 kHz Sweep-frequency ultrasound with dual-cartridge filtration to keep
-        the bath clean and productive.
+    <div class="shira-hero-copy">
+      <div class="shira-copy-media">
+        <img
+          src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/shiraclean-204gal-large-ultrasonic-cleaner-square.jpg?t=1773090364"
+          alt="Shiraclean industrial ultrasonic cleaners"
+          loading="lazy"
+        />
+      </div>
+      <p class="shira-kicker">Shiraclean</p>
+      <h3 class="shira-question">What is Shiraclean?</h3>
+      <p class="shira-hero-summary">
+        Shiraclean high-capacity ultrasonic cleaners are engineered for demanding industrial and laboratory applications,
+        including removal of chips and coolant from machined parts, solder flux removal, injection-mold cleaning,
+        and 3-D mold support removal. Each system combines powerful 40 kHz sweep-frequency ultrasound with
+        dual-cartridge filtration to keep the bath clean and productive.
       </p>
     </div>
   </div>
 </div>
 
 <h3 id="product-line-description">Product Line Description</h3>
-<div>
+<div class="shira-section">
   <div class="info-box-container">
     <div class="info-box">
       <span class="material-icons" aria-hidden="true">factory</span>
@@ -132,7 +345,7 @@
 {{> components/category/line-offers-map line_family="shiraclean"}}
 
 <h3 id="faq">Frequently Asked Questions</h3>
-<div class="shiraclean-faq">
+<div class="shira-section shira-faq">
   <details>
     <summary>What makes Shiraclean different from standard industrial ultrasonic tanks?</summary>
     <p>Shiraclean systems combine 40 kHz sweep-frequency ultrasound with integrated dual-cartridge filtration, skimming weir, and spray bar to support longer bath life and more consistent cleaning throughput.</p>
