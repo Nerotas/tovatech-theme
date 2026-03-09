@@ -844,30 +844,421 @@ Cover the beakers before activating the ultrasound.
 
 
 Accessories
+Accessories
+Accessories for Ultrasonic Cleaners
+Parts positioning, bath protection, and bath-life tools to keep your cleaning reliable and efficient.
+The right accessories extend tank life and improve results. Secure parts, protect stainless tanks from aggressive chemistries, and maintain bath performance with clamps, inserts, filtration, cooling, and noise control solutions.
+ Stainless Steel Baskets
+
+Stainless Steel Baskets
+Stainless steel baskets sized to your ultrasonic tanks to protect parts and maintain cavitation.
+ Mute Boxes
+
+Mute Boxes
+Elmasonic Mute Boxes reduce ultrasonic cleaner noise by up to 85% while managing vapors and heat for daily lab use. Stainless steel construction and integrated lighting make them ideal for shared or customer-facing environments.
+ Drying Units
+
+Drying Units
+Drying units that deliver filtered hot or ambient air to finish parts after ultrasonic cleaning.
+ Solid Pans and Tubs
+
+Solid Pans and Tubs
+Solid pans and tubs to isolate fluids, stage parts, and protect ultrasonic tanks.
+ Beakers and Supports
+
+Beakers and Supports
+Beakers and supports to segregate chemistries and run small batches without sacrificing cavitation.
+ Lids
+
+Lids
+Lids that reduce noise, control splash, and conserve heat on ultrasonic tanks.
+ Mats
+
+Mats
+Mats and cushions that protect tanks and baskets while damping noise.
+ Other
+
+Other
+Miscellaneous ultrasonic accessories and spares for tanks, plumbing, and hardware needs.
+
+
+
+
+Shop by accessory type
+Beakers
+Glass and plastic beakers sized for Elmasonic baskets and holders.
+Shop beakers
+Beaker Holders & Supports
+Clamps, rings, pins, and dividers to secure beakers off the tank walls.
+Shop holders & supports
+Lids
+Control vapors, retain heat, and reduce noise with lids sized to your tank.
+Shop lids
+Tank Mats
+Protect tank floors, steady parts, and damp rattles with purpose-built mats.
+Shop mats
+Drying Units
+Speed parts turnover and prevent water spots with matched drying units.
+Shop drying units
+Mute boxes
+Elmasonic Mute Boxes reduce ultrasonic cleaner noise by up to 85% while managing vapors and heat for daily lab use. Stainless steel construction and integrated lighting make them ideal for shared or customer-facing environments.
+Shop mute boxes
+Featured accessories
+Flask clamps (50-1000 mL)
+Secure Erlenmeyer flasks to mesh baskets for lab cleaning and sample prep.
+* Stops rattling and breakage; keeps parts off tank walls.
+* Sizes: 50 mL, 250 mL, 500 mL, 1000 mL.
+* Use with modular baskets or solid side/mesh-bottom baskets.
+Acid-resistant tubs
+Protect stainless tanks when using strong mineral acids or certain solvents.
+* Sizes for 30/40/60, 100/120, 180, and 300 tanks.
+* Check fit: 30/40/60, 100/120, 180, 300.
+* Helps meet safety guidance for acid and solvent handling.
+Positioning & holders
+Beaker holders, test tube racks, hooks, pins, and dividers to set parts precisely.
+* Prevents parts shadowing and improves cavitation reach.
+* Mix pins and dividers with modular baskets for custom layouts.
+* Find beaker holders and pins/dividers.
+Filtration, cooling, noise control
+Extend bath life, manage heat, and lower noise for operator comfort.
+* Filtration/oil skimmers for long-running baths.
+* Cooling coils to manage temperature rise.
+Choose by application
+Lab and life sciences
+* Flask clamps and beaker holders for glassware security.
+* Neutral or acid-resistant inserts when using specialty chemistries.
+* Fine mesh baskets for small parts and samples.
+Industrial and MRO
+* Modular baskets with pins to position heavy or odd shapes.
+* Filtration and oil skimming to keep baths productive.
+* Cooling coils to control bath temperature on long cycles.
+Jewelry, watch, optics
+* Small mesh baskets and holders to prevent loss of tiny items.
+* Noise reduction housings for front-of-house or retail settings.
+* Low-foam accessories for clear baths and easy inspection.
+Extend bath life
+Filtration and skimming reduce chemistry costs and downtime between bath changes.
+Protect your tank
+Use inserts or tubs whenever chemistries are not stainless-safe; keep parts off walls.
+Improve results
+Correct positioning eliminates dead zones and ensures even cavitation across parts.
+Accessory FAQs
+How do I size beakers and clamps?
+Match beaker volume to your parts (50, 250, 500, 1000 mL) and pick the same-size clamp secured to a mesh-bottom basket so glass stays off the tank walls.
+Which lid fits my tank?
+Order by tank family (30/40/60, 100/120, 180, 300, etc.). Choose lids with cutouts when running beakers or clamps to manage vapors and clearance.
+Do I need a tank mat?
+Use mats to cushion heavy parts, protect the tank floor, and damp rattles. Size them to your tank family so they sit flat without bunching.
+Which drying unit should I choose?
+Match dryer chamber to your basket footprint: compact for benchtop, mid for 100/120-class, and larger units for industrial loads and xtra ST/TT tanks.
+
+
 
 
 Baskets
+Stainless Steel Baskets
+Baskets, Pins, and Positioning
+Set parts precisely and keep them off tank walls for even cavitation and repeatable results.
+
+
+Choose your basket type
+Match basket style to part size, weight, and exposure needs. Modular baskets pair with pins and dividers for precise placement.
+Modular baskets + pins
+Best for complex parts, mixed loads, and delicate items that need separation.
+* Adjustable pin layout prevents contact and shadowing.
+* Shop modular baskets
+* Pins and holders
+Fine mesh baskets
+Capture very small parts and prevent loss during handling.
+* Ideal for jewelry, fasteners, and micro components.
+* Fine mesh baskets
+Solid side / mesh bottom
+General-purpose loading with strong support for heavier parts.
+* Good airflow and drainage without small-part loss.
+* Works well with clamps and beaker supports.
+Positioning best practices
+Keep parts separated
+Use pins and dividers so parts do not touch each other or the tank walls.
+Balance the load
+Even distribution improves cavitation reach and reduces cycle variance.
+Match the tank size
+Select baskets sized to your tank family for consistent clearance and fluid flow.
+Basket & positioning FAQs
+Which basket style should I choose?
+Use modular baskets with pins for complex loads, fine mesh for tiny parts, and solid side/mesh bottom for general-purpose work.
+Do pins reduce cavitation?
+No—properly spaced pins improve exposure by keeping parts separated and off the tank walls.
+Can I stack baskets?
+Yes, but keep clearance between layers and avoid blocking flow paths to maintain uniform cleaning.
+How do I match basket size to my tank?
+Choose a basket built for your tank family (30/40/60, 100/120, 180, 300). We can confirm fit if needed.
 
 
 Mute Boxes
+Mute Boxes
+Noise-reduction enclosures that cut sound while managing heat and vapor for daily lab use.
+
+
+Pick your size
+Two sizes cover common Elmasonic unit families. Both include integrated lighting and vapor management.
+Mutebox ML
+Order number: 111 1901
+* Fits unit sizes: 10, 20, 30, 40, 60, 100, 120, 180
+* Noise reduction up to 85%
+* Contents: mute box, bottom tray with gland plate, power supply, manual
+Shop Mutebox ML
+Mutebox XL
+Order number: 112 3006
+* Fits unit sizes: 70, 80, 150, 200, 300
+* Noise reduction up to 85%
+* Contents: mute box, 2 bottom trays with gland plate, splash plate, power supply, manual
+Shop Mutebox XL
+Built for daily lab use
+Vapor management
+Exhausts vapors through a silenced drain to reduce heat and moisture build-up inside the enclosure.
+Lighting and visibility
+Laterally arranged halogen lamps make it easier to monitor cycles without opening the door.
+Durable build
+Stainless steel jacket stands up to lab environments and daily cleaning cycles.
+Technical data
+Specification
+	Mutebox ML
+	Mutebox XL
+	External dimensions (closed)
+	21.5 x 20.9 x 20.7 in (545 x 530 x 525 mm)
+	33.9 x 23.8 x 20.7 in (860 x 605 x 525 mm)
+	External dimensions (open)
+	21.9 x 38.4 x 40.0 in (555 x 975 x 1015 mm)
+	33.9 x 38.4 x 42.7 in (860 x 975 x 1085 mm)
+	Internal dimensions
+	16.9 x 15.0 x 17.5 in (430 x 380 x 445 mm)
+	28.0 x 17.7 x 17.5 in (710 x 450 x 445 mm)
+	Weight
+	41.7 lb (18.9 kg)
+	57.8 lb (26.2 kg)
+	Mains voltage
+	100-240 V
+	100-240 V
+	Mute box FAQs
+Will my cleaner fit in a mutebox?
+Match the mute box size to your Elmasonic unit size. If you are unsure, share your model number and we will confirm fit.
+How much does the mutebox reduce the noise?
+Noise reduction is up to 85%, depending on the cleaner model, load, and setup. The enclosure is ventilated, so normal cavitation performance remains consistent.
+Can I run long cycles inside a mute box?
+Yes. Vapors are exhausted through a silenced drain so heat and moisture do not build up inside the enclosure.
 
 
 Drying Units
+Drying Units
+Speed parts turnover and prevent water spots with matched drying units for Elmasonic cleaners.
+
+
+Pick a dryer for your tank
+Elmadry units pair with common tank sizes to keep workflows moving after ultrasonic cleaning.
+Compact dryers
+For benchtop tanks and small parts loads.
+* Fast warm-air drying for small assemblies and labware.
+* Great next step after Select, E Plus, or P-line cleaning.
+Mid-size dryers
+Handles baskets from popular 100/120-class tanks.
+* Adjustable temperature; protects sensitive finishes.
+* Pairs well with multi-basket workflows.
+Large-capacity dryers
+For higher throughput and larger industrial parts.
+* Deep chambers for bulky items; controlled airflow.
+* Complements xtra TT/ST or floor units.
+Drying best practices
+Rinse then dry
+Rinse parts after cleaning to remove residues, then move directly to the dryer to avoid spotting.
+Use baskets or racks
+Keep parts organized in baskets so you can transfer directly from tank to dryer without handling damage.
+Watch heat-sensitive parts
+Start with lower temperatures for plastics, optics, or electronics and increase only as needed.
+Drying unit FAQs
+Which dryer matches my tank?
+Match dryer chamber size to your basket footprint—small for benchtop tanks, mid for 100/120-class, large for industrial loads.
+Can I dry delicate parts?
+Yes. Start with low temperatures and gentle airflow, then increase as parts allow.
+Do I need a separate rack?
+Use your existing baskets or add racks to keep parts spaced for even drying and minimal handling.
+How do I avoid water spots?
+Rinse with deionized water when possible and move parts to the dryer immediately after cleaning.
 
 
 Pans/Tubs
+Acid-Resistant Tubs
+Shield stainless tanks when working with aggressive acids or solvents. Sized to match common Elmasonic tank families.
+
+
+Why use acid-resistant tubs
+Isolate harsh chemistries, protect tank surfaces, and keep workflows safe and repeatable.
+Tank protection
+Prevent corrosion or etching when using mineral acids or stainless-unsafe solvents.
+* Use tubs whenever chemistry is not stainless-safe.
+Chemistry isolation
+Keep aggressive liquids contained while the tank runs water or mild solutions.
+* Works well with basket inserts or clamps.
+Match to your tank
+Sizes align to standard Elmasonic tank families for stable fit.
+* Choose by 30/40/60, 100/120, 180, or 300.
+Choose your size
+30/40/60
+Acid Resistant Tub for 30/40/60 (SKU 207 089 0000)
+100/120
+Acid Resistant Tub for 100/120 (SKU 207 090 0000)
+180
+Acid Resistant Tub for 180 (SKU 207 091 0000)
+300
+Acid Resistant Tub for 300 (SKU 200 000 8000)
+Acid tub FAQs
+When do I need an acid tub?
+Use a tub when the chemistry is not stainless-safe or when working with strong mineral acids.
+Are solvents compatible?
+Confirm that the solvent is polypropylene-compatible and has a flash point >= 100 C before use.
+Can I use baskets in the tub?
+Yes. Baskets keep parts off the tub walls and improve cavitation exposure.
+How do I pick the right size?
+Choose the tub matched to your tank family (30/40/60, 100/120, 180, 300). We can confirm fit.
+Nee
 
 
 Beakers & Supports
+Beaker Holders & Supports
+Secure beakers, flasks, and tubes so they stay off the tank walls and deliver consistent cavitation.
+
+
+Pick the right holder
+Choose clamps and support hardware that match your beaker volume and basket style to protect glassware and improve cleaning.
+Flask clamps
+Mount Erlenmeyer flasks to mesh-bottom baskets for mixing or solvent isolation.
+* Sizes: 50 mL, 250 mL, 500 mL, 1000 mL.
+* Prevents glass rattle and shadowing; ideal for lab prep.
+Beaker holders & rings
+Support beakers in modular baskets to keep them stable during cavitation.
+* Pair with lids to reduce evaporation and odors.
+* Use with water-and-surfactant in the main bath and solvent in the beaker.
+Pins, dividers, racks
+Position parts and glassware precisely for even energy distribution.
+* Create custom layouts for small parts or multiple beakers.
+* Helps avoid dead zones and protects tank walls.
+Setup tips
+Keep glass off steel
+Always secure beakers so they do not contact the stainless tank—this preserves cavitation and prevents damage.
+Balance the load
+Distribute weight evenly across the basket; level beakers for consistent fill depth.
+Mind temperature & chemistry
+Use compatible clamps for heated cycles; isolate aggressive solvents in beakers with lids to control vapors.
+Beaker holder FAQs
+Which clamp size should I pick?
+Match clamp volume to the beaker (50, 250, 500, 1000 mL) and attach to a mesh-bottom basket for stability.
+Can I run solvents with these supports?
+Yes. Isolate the solvent in the beaker, keep water in the main tank, and use a lid plus ventilation.
+How do I prevent rattling?
+Tighten clamps securely and ensure beakers are level. Add pins/dividers to stop movement during long cycles.
+Can I stack multiple beakers?
+Use a modular basket with spaced clamps; keep clearance between beakers for even cavitation.
+Nee
 
 
 Lids
+Ultrasonic Cleaner Lids
+Control vapors, heat, and noise with lids sized for your Elmasonic ultrasonic cleaner.
+
+
+Why add lids?
+Lids reduce evaporation, retain heat, and lower audible noise—especially helpful with heated cycles or solvent isolation.
+Heat retention
+Keep baths at temperature longer and shorten warm-up times.
+* Less energy use and faster throughput on multi-cycle days.
+Vapor control
+Limit odors and evaporation; essential when running chemistries in beakers.
+* Use with beaker holders to contain solvent vapors.
+Noise reduction
+Helps tame audible output on benches and in shared spaces.
+* Combine with noise housings for the quietest setups.
+Sizing tips
+Match your tank
+Order lids by tank family (30/40/60, 100/120, 180, 300, etc.) for a snug fit.
+Pair with accessories
+Use cutout lids when running beakers or clamps so handles and glassware clear the opening.
+Mind ventilation
+When using solvents, add ventilation or fume extraction even with a lid in place.
+Lid FAQs
+Do lids help heat faster?
+Yes. Lids reduce heat loss so tanks reach setpoint sooner and hold temperature longer.
+Which lid fits my tank?
+Choose the lid sized for your tank family (30/40/60, 100/120, 180, 300). Ask us if you are unsure.
+Can I use lids with beakers?
+Yes. Use lids with cutouts or clearance for beaker handles and clamps to limit vapors and splashes.
+Do lids reduce noise?
+They help, especially with smaller tanks. For maximum noise reduction, pair lids with a housing.
 
 
 Mats
+Tank Mats & Cushions
+Protect your stainless tank, steady parts, and reduce noise with purpose-built tank mats.
+
+
+Benefits of tank mats
+Mats create a forgiving surface that protects both parts and tank walls while improving stability during cavitation.
+Protect the tank
+Prevents hard parts from striking stainless walls and floor.
+* Extends tank life and keeps cavitation uniform.
+Stabilize parts
+Reduces vibration and movement for delicate items.
+* Helpful for optics, electronics, and small assemblies.
+Lower noise
+Damps rattles and perceived noise, especially on benchtop units.
+* Combine with lids or housings for quieter operation.
+How to choose
+Size to your tank
+Order mats that match your tank footprint (30/40/60, 100/120, 180, 300) for full coverage without bunching.
+Match your parts
+Pick thicker mats for heavy parts; thinner mats for lightweight or high-precision items.
+Pair with baskets
+Use mats under baskets to cushion loads; avoid direct part contact with the tank floor.
+Tank mat FAQs
+Do mats reduce cavitation?
+No—when sized correctly they protect the tank while maintaining effective energy transfer.
+Can I place parts directly on the mat?
+Yes for many items, but baskets are recommended for organization and consistent exposure.
+Which mat size fits my tank?
+Choose mats by tank family (30/40/60, 100/120, 180, 300). Ask us if you are unsure.
+Will mats help with noise?
+They damp rattles and can reduce perceived noise. Pair with a lid or housing for maximum effect.
 
 
 Other
+Other Accessories
+Keep your ultrasonic workflow stable and temperature controlled with clamps and cooling coils.
+
+
+Core accessories
+These items show up most often in lab and production workflows. Use the links below to jump to the exact SKU from our export.
+Flask clamps
+Secure Erlenmeyer flasks to prevent glass movement and keep vessels off tank walls.
+* 50 mL Flask Clamp (100 7553)
+* 250 mL Flask Clamp (100 7555)
+* 500 mL Flask Clamp (100 7557)
+* 1000 mL Flask Clamp (100 7558)
+Cooling coils
+Maintain bath temperature during long or high-energy cycles.
+* Cooling Coil for 30/40/70/150 tanks (103 8735)
+* Cooling Coil for 60/80/100/120/180/300 tanks (103 7515)
+How to choose
+Match the tank footprint
+Cooling coils are sized to specific tank families. Confirm your tank size before ordering.
+Control heat
+Add coils when bath temperature climbs during long cycles or heavy loads.
+Protect glassware
+Flask clamps keep glass centered and stable so cavitation stays even and vessels do not contact the tank.
+Other accessories FAQs
+Do I need a cooling coil?
+Use a coil when cycles are long, loads are heavy, or you need to keep the bath below a target temperature.
+How do I pick a flask clamp size?
+Match the clamp to your flask volume (50, 250, 500, or 1000 mL) and mount it to a mesh basket.
+Which cooling coil fits my tank?
+Choose the coil matched to your tank family: 30/40/70/150 or 60/80/100/120/180/300.
 
 
 Non-Ultrasonics
