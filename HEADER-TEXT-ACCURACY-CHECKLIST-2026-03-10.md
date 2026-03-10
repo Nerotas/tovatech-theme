@@ -96,6 +96,7 @@ Local preview: <http://localhost:3000/flammable-solvent-cleaning/elmasolvex/>
 - New CTA text: Why Elmasolvex VA?, How it Works, Best For
 
 - Notes:
+- Implemented locally + dry-run sync verified on 2026-03-10 (not pushed).
 - [x] Ready for implementation
 
 ## 5. `sandbox-for-page-builder/category-hero-headers/hplc-flow-meters.html`
@@ -157,6 +158,7 @@ Local preview: <http://localhost:3000/moisture-analyzers/>
 - New CTA text: Why Moisture Analyzers?, Industry Solutions, How they Work, Maintenance
 
 - Notes:
+- Implemented locally + dry-run sync verified on 2026-03-10 (not pushed).
 - [x] Ready for implementation
 
 ## 8. `sandbox-for-page-builder/category-hero-headers/optical.html`
@@ -226,20 +228,21 @@ Local preview: <http://localhost:3000/flammable-solvent-cleaning/sol-xp/>
 Last updated: 2026-02-24 | Commit: `670ccd3` | Message: H1 vs H2 issues
 Local preview: <http://localhost:3000/sonicator/>
 
-- [ ] H2 reviewed
-- [ ] H2 replace
-- New H2:
+- [x] H2 reviewed
+- [x] H2 replace
+- New H2: Sonicators for advanced cell disruption and sample preparation.
 
-- [ ] Chips reviewed
-- [ ] Chips replace
-- New chips (comma-separated, in order):
+- [x] Chips reviewed
+- [x] Chips replace
+- New chips (comma-separated, in order): Cell Lysis, Emulsification, Dispersion and Mixing, Sample Preparation
 
-- [ ] CTA reviewed
-- [ ] CTA Additions
-- New CTA text:
+- [x] CTA reviewed
+- [x] CTA Additions
+- New CTA text: Shop Models, Applications, FAQ
 
 - Notes:
-- [ ] Ready for implementation
+- Implemented locally + dry-run sync verified on 2026-03-10 (not pushed).
+- [x] Ready for implementation
 
 ## 12. `sandbox-for-page-builder/category-hero-headers/steam-jet-cleaners.html`
 
@@ -259,6 +262,7 @@ Local preview: <http://localhost:3000/steam-jet-cleaners/>
 - New CTA text: Shop Models, Industry, Benefits, FAQ
 
 - Notes:
+- Implemented locally + dry-run sync verified on 2026-03-10 (not pushed).
 - [x] Ready for implementation
 
 ## 13. `sandbox-for-page-builder/category-hero-headers/ultrasonic-cleaners.html`
@@ -266,20 +270,21 @@ Local preview: <http://localhost:3000/steam-jet-cleaners/>
 Last updated: 2026-02-24 | Commit: `c0b0da6` | Message: easy SEO/AEO wins
 Local preview: <http://localhost:3000/ultrasonic-cleaners/>
 
-- [ ] H2 reviewed
-- [ ] H2 replace
-- New H2:
+- [x] H2 reviewed
+- [x] H2 replace
+- New H2: Your Ultimate Machine for Powerful Commercial Cleaning
 
-- [ ] Chips reviewed
-- [ ] Chips replace
-- New chips (comma-separated, in order):
+- [x] Chips reviewed
+- [x] Chips replace
+- New chips (comma-separated, in order): Benchtop + Industrial, Small to Large Tanks, Application-Matched Accessories, Fast U.S. Availability, Specialist Guidance
 
-- [ ] CTA reviewed
-- [ ] CTA Additions
-- New CTA text:
+- [x] CTA reviewed
+- [x] CTA Additions
+- New CTA text: Benchtop Lineup, Industrial Lineup, Resources, FAQ
 
 - Notes:
-- [ ] Ready for implementation
+- Implemented locally + dry-run sync verified on 2026-03-10 (not pushed).
+- [x] Ready for implementation
 
 ## 14. `sandbox-for-page-builder/category-hero-headers/ultrasonic-cleaners/accessories.html`
 
@@ -423,6 +428,7 @@ Local preview: <http://localhost:3000/ultrasonic-cleaners/accessories/other/>
 - New CTA text: Core
 
 - Notes:
+- Implemented locally + dry-run sync verified on 2026-03-10 (not pushed).
 - [x] Ready for implementation
 
 ## 21. `sandbox-for-page-builder/category-hero-headers/ultrasonic-cleaners/accessories/stainless-steel-baskets.html`
@@ -451,20 +457,21 @@ Local preview: <http://localhost:3000/ultrasonic-cleaners/accessories/stainless-
 Last updated: 2026-02-24 | Commit: `c0b0da6` | Message: easy SEO/AEO wins
 Local preview: <http://localhost:3000/ultrasonic-cleaners/benchtop/>
 
-- [ ] H2 reviewed
-- [ ] H2 replace
-- New H2:
+- [x] H2 reviewed
+- [x] H2 replace
+- New H2: Flexibility and convenience without sacrificing cleaning power
 
-- [ ] Chips reviewed
-- [ ] Chips replace
-- New chips (comma-separated, in order):
+- [x] Chips reviewed
+- [x] Chips replace
+- New chips (comma-separated, in order): Compact Footprints, Programmable Modes, 0.25 to 24 Gallon Range, Accessories + Drying, Up to 3-Year Tank Warranty
 
-- [ ] CTA reviewed
-- [ ] CTA Additions
-- New CTA text:
+- [x] CTA reviewed
+- [x] CTA Additions
+- New CTA text: Compare Lines, Accessories + Drying, Best-Fit Uses, FAQ
 
 - Notes:
-- [ ] Ready for implementation
+- Implemented locally + dry-run sync verified on 2026-03-10 (not pushed).
+- [x] Ready for implementation
 
 ## 23. `sandbox-for-page-builder/category-hero-headers/ultrasonic-cleaners/benchtop/elmasonic-e-plus.html`
 
@@ -547,6 +554,7 @@ Local preview: <http://localhost:3000/ultrasonic-cleaners/benchtop/elmasonic-sie
 
 - Notes:
 - [ ] Ready for implementation
+- [x] no change needed
 
 ## 27. `sandbox-for-page-builder/category-hero-headers/ultrasonic-cleaners/benchtop/elmasonic-xtra.html`
 
@@ -595,20 +603,21 @@ Local preview: <http://localhost:3000/ultrasonic-cleaners/benchtop/elmasonic-xtr
 Last updated: 2026-02-24 | Commit: `c0b0da6` | Message: easy SEO/AEO wins
 Local preview: <http://localhost:3000/ultrasonic-cleaners/industrial/>
 
-- [ ] H2 reviewed
-- [ ] H2 replace
-- New H2:
+- [x] H2 reviewed
+- [x] H2 replace
+- New H2: Large capacity ultrasonic cleaners come in a variety of volumes and feature sets best for cleaning larger objects or a large quantity of smaller objects
 
-- [ ] Chips reviewed
-- [ ] Chips replace
-- New chips (comma-separated, in order):
+- [x] Chips reviewed
+- [x] Chips replace
+- New chips (comma-separated, in order): Large Tank Capacities, Dual Frequency Options, Filtration + Weir Ready, Explosion-Proof Options, Up to 3-Year Tank Warranty
 
-- [ ] CTA reviewed
-- [ ] CTA Additions
-- New CTA text:
+- [x] CTA reviewed
+- [x] CTA Additions
+- New CTA text: Compare Lines, Industrial Uses, Sizing Guidance, FAQ
 
 - Notes:
-- [ ] Ready for implementation
+- Implemented locally + dry-run sync verified on 2026-03-10 (not pushed).
+- [x] Ready for implementation
 
 ## 30. `sandbox-for-page-builder/category-hero-headers/ultrasonic-cleaners/industrial/elmasonic-xtra-st.html`
 
@@ -657,80 +666,80 @@ Local preview: <http://localhost:3000/ultrasonic-cleaners/industrial/shiraclean/
 Last updated: 2026-03-09 | Commit: `356a3c4` | Message: better header sizes
 Local preview: <http://localhost:3000/ultrasonic-cleaners/kits/>
 
-- [ ] H2 reviewed
-- [ ] H2 replace
-- New H2:
+- [x] H2 reviewed
+- [x] H2 replace
+- New H2: Purpose-built bundles for your needs.
 
-- [ ] Chips reviewed
-- [ ] Chips replace
-- New chips (comma-separated, in order):
+- [x] Chips reviewed
+- [x] Chips replace
+- New chips (comma-separated, in order): Purpose-built bundles for firearm maintenance, DIY liposomal mixing
 
-- [ ] CTA reviewed
-- [ ] CTA Additions
-- New CTA text:
+- [x] CTA reviewed
+- [x] CTA Additions
+- New CTA text: Kit Types, Featured Gun Kits, Featured Liposomal Kits, FAQ
 
 - Notes:
-- [ ] Ready for implementation
+- [x] Ready for implementation
 
 ## 33. `sandbox-for-page-builder/category-hero-headers/ultrasonic-cleaners/kits/gun-cleaning-kits.html`
 
 Last updated: 2026-03-09 | Commit: `356a3c4` | Message: better header sizes
 Local preview: <http://localhost:3000/ultrasonic-cleaners/kits/gun-cleaning-kits/>
 
-- [ ] H2 reviewed
+- [x] H2 reviewed
 - [ ] H2 replace
 - New H2:
 
-- [ ] Chips reviewed
-- [ ] Chips replace
-- New chips (comma-separated, in order):
+- [x] Chips reviewed
+- [x] Chips replace
+- New chips (comma-separated, in order): Complete firearm cleaning, Lubricating Systems for Benches
 
-- [ ] CTA reviewed
-- [ ] CTA Additions
-- New CTA text:
+- [x] CTA reviewed
+- [x] CTA Additions
+- New CTA text: Shop Kits, Why Ultrasonic?, Workflow, FAQ
 
 - Notes:
-- [ ] Ready for implementation
+- [x] Ready for implementation
 
 ## 34. `sandbox-for-page-builder/category-hero-headers/ultrasonic-cleaners/kits/liposomal-vitamin-c.html`
 
 Last updated: 2026-03-09 | Commit: `356a3c4` | Message: better header sizes
 Local preview: <http://localhost:3000/ultrasonic-cleaners/kits/liposomal-vitamin-c/>
 
-- [ ] H2 reviewed
-- [ ] H2 replace
-- New H2:
+- [x] H2 reviewed
+- [x] H2 replace
+- New H2: DIY liposomal vitamin C mixing.
 
-- [ ] Chips reviewed
-- [ ] Chips replace
-- New chips (comma-separated, in order):
+- [x] Chips reviewed
+- [x] Chips replace
+- New chips (comma-separated, in order): DIY, Full Kits, Multiple Batch Sizes
 
-- [ ] CTA reviewed
-- [ ] CTA Additions
-- New CTA text:
+- [x] CTA reviewed
+- [x] CTA Additions
+- New CTA text: Shop Size, Why ultrasonic?, FAQ
 
 - Notes:
-- [ ] Ready for implementation
+- [x] Ready for implementation
 
 ## 35. `sandbox-for-page-builder/category-hero-headers/ultrasonic-cleaning-solutions.html`
 
 Last updated: 2026-03-09 | Commit: `356a3c4` | Message: better header sizes
 Local preview: <http://localhost:3000/ultrasonic-cleaning-solutions/>
 
-- [ ] H2 reviewed
-- [ ] H2 replace
-- New H2:
+- [x] H2 reviewed
+- [x] H2 replace
+- New H2: Premium cleaning chemistry for every application and material type.
 
-- [ ] Chips reviewed
-- [ ] Chips replace
-- New chips (comma-separated, in order):
+- [x] Chips reviewed
+- [x] Chips replace
+- New chips (comma-separated, in order): Chemistry for multiple workflows, Many sizes available, Biodegrable
 
-- [ ] CTA reviewed
-- [ ] CTA Additions
-- New CTA text:
+- [x] CTA reviewed
+- [x] CTA Additions
+- New CTA text: Choosing, Reference Sheet, Types, Guidance, FAQ
 
 - Notes:
-- [ ] Ready for implementation
+- [x] Ready for implementation
 
 ## Completion Check
 

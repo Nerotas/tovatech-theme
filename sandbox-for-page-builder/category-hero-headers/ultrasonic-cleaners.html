@@ -1,56 +1,134 @@
 <style>
-.tova-uc-header-hero {
-    position: relative;
-    margin: 0 0 2rem;
-    padding: 2.75rem 1.5rem;
-    color: #fff;
-    min-height: 280px;
-    background:
-        linear-gradient(120deg, rgba(8, 48, 80, 0.12), rgba(14, 64, 104, 0.28)),
-        url("https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/elmasonic-headbanner.jpg?t=1770323139") center 38% / cover no-repeat !important;
-    border-radius: 12px;
+  .cat-header-hero {
+    margin: 0 0 clamp(1rem, 2.2vh, 1.5rem);
+    padding: 0;
+  }
+  .cat-header-title {
+    max-width: 980px;
+    margin: 0 auto clamp(0.45rem, 1.1vh, 0.75rem);
+    line-height: 1.18;
+    color: #0f172a;
+  }
+  .cat-header-card {
+    max-width: 980px;
+    margin: 0 auto;
+    background: #ffffff;
+    border-radius: 14px;
+    box-shadow: 0 12px 28px rgba(15, 23, 42, 0.09);
     overflow: hidden;
-}
-.tova-uc-header-inner { max-width: 1080px; margin: 0 auto; }
-.tova-uc-header-text {
-    width: 50%;
-    max-width: 540px;
-    min-width: 320px;
-    margin-right: auto;
-    background: rgba(15, 23, 42, 0.62);
-    padding: 1.5rem 2rem;
-    border-radius: 10px;
-}
-.tova-uc-header-text h2 { margin: 0 0 0.25rem; font-size: 2rem; color: #fff; }
-.tova-uc-header-text h3 { margin: 0 0 0.75rem; font-weight: 600; color: rgba(255, 255, 255, 0.9); }
-.tova-uc-header-list { margin: 0; padding-left: 1.25rem; display: grid; gap: 0.35rem; }
-@media (max-width: 900px) {
-    .tova-uc-header-text {
-        width: 100%;
-        max-width: none;
-        min-width: 0;
+  }
+  .cat-header-media {
+    display: block;
+    width: auto;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+  }
+  .cat-header-content {
+    padding: clamp(0.75rem, 1.8vh, 1.1rem) clamp(0.9rem, 2vw, 1.2rem);
+  }
+  .cat-header-chips {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+  .cat-header-chips li {
+    background: #f8fbff;
+    border: 1px solid #d6e3f6;
+    border-radius: 999px;
+    padding: 0.28rem 0.62rem;
+    color: #1e3a66;
+    font-size: 0.83rem;
+    font-weight: 600;
+  }
+  .cat-header-cta-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.55rem;
+    margin-top: clamp(0.45rem, 0.9vh, 0.8rem);
+  }
+  .cat-header-cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 40px;
+    padding: 0.48rem 0.9rem;
+    border-radius: 8px;
+    border: 1px solid transparent;
+    background: #023373;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    line-height: 1.2;
+  }
+  .cat-header-cta:hover {
+    background: #0d4f9a;
+    color: #ffffff;
+  }
+  .cat-header-cta--outline {
+    background: #ffffff;
+    color: #023373;
+    border-color: #9eb8dc;
+  }
+  .cat-header-cta--outline:hover {
+    background: #eef4ff;
+    color: #023373;
+  }
+  .cat-header-description-shell {
+    max-width: 980px;
+    margin: 0.9rem auto 0;
+    padding: 0 0.1rem;
+  }
+  .cat-header-description {
+    margin: 0;
+    color: #334155;
+    line-height: 1.62;
+    font-size: 1rem;
+  }
+  @media (max-height: 820px) {
+    .cat-header-chips {
+      display: none;
     }
-}
-@media (max-width: 640px) {
-    .tova-uc-header-hero { padding: 2rem 1.25rem; }
-    .tova-uc-header-text { padding: 1.25rem 1.5rem; }
-    .tova-uc-header-text h2 { font-size: 1.6rem; }
-}
+    .cat-header-content {
+      padding-top: 0.7rem;
+      padding-bottom: 0.7rem;
+    }
+    .cat-header-cta-row {
+      margin-top: 0.35rem;
+    }
+  }
+  @media (max-width: 700px) {
+    .cat-header-content {
+      padding: 0.85rem;
+    }
+  }
 </style>
 
-<section class="tova-uc-header-hero">
-    <div class="tova-uc-header-inner">
-        <div class="tova-uc-header-text">
-            <h2>Ultrasonic Cleaners from Tovatech</h2>
-            <h3>Great prices and expert service</h3>
-            <ul class="tova-uc-header-list">
-                <li>German design and engineering</li>
-                <li>Full line of benchtop and floor-mount ultrasonic cleaners</li>
-                <li>Expert PhD advice available</li>
-                <li>More than 4,500 happy customers nationwide</li>
-                <li>Products in stock in TX, USA for fast delivery</li>
-                <li>2-year product warranty and technical support</li>
-            </ul>
-        </div>
+<section class="cat-header-hero" aria-label="Ultrasonic cleaners category header">
+  <h2 class="cat-header-title">Your Ultimate Machine for Powerful Commercial Cleaning</h2>
+  <div class="cat-header-card">
+    <img class="cat-header-media" src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/elmasonic-headbanner.jpg?t=1770323139" alt="Ultrasonic cleaners lineup from benchtop to industrial systems" loading="eager" fetchpriority="high" />
+    <div class="cat-header-content">
+      <ul class="cat-header-chips" aria-label="Category highlights">
+        <li>Benchtop + Industrial</li>
+        <li>Small to Large Tanks</li>
+        <li>Application-Matched Accessories</li>
+        <li>Fast U.S. Availability</li>
+        <li>Specialist Guidance</li>
+      </ul>
+      <div class="cat-header-cta-row">
+        <a class="cat-header-cta" href="/contact-us/?utm_source=onsite&amp;utm_medium=specialist_cta&amp;utm_campaign=category_page_specialist&amp;utm_content=ultrasonic-cleaners&amp;quote_source=category_page&amp;quote_context=ultrasonic-cleaners&amp;contact_reason=Product+Specialist&amp;quote_product_name=Ultrasonic+Cleaners&amp;product_name=Ultrasonic+Cleaners">Contact a Specialist</a>
+        <a class="cat-header-cta cat-header-cta--outline" href="#benchtop-lineup">Benchtop Lineup</a>
+        <a class="cat-header-cta cat-header-cta--outline" href="#industrial-lineup">Industrial Lineup</a>
+        <a class="cat-header-cta cat-header-cta--outline" href="#resources">Resources</a>
+        <a class="cat-header-cta cat-header-cta--outline" href="#faq">FAQ</a>
+      </div>
     </div>
+  </div>
+  <div class="cat-header-description-shell">
+    <p class="cat-header-description">Ultrasonic cleaners are revolutionizing cleaning processes across homes and businesses. They offer a highly effective and efficient way to clean virtually anything that can be immersed in a solution. At Tovatech, we offer a range of ultrasonic cleaners designed to save you time and deliver exceptional results in commercial, industrial, and laboratory operations. Cleaners come in a range of sizes from benchtop cleaners for smaller items to large floor-mounted ultrasonic cleaners for large part cleaning needs. Discover how an ultrasonic cleaner can benefit you.</p>
+  </div>
 </section>
