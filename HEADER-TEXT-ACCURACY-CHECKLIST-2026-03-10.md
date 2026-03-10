@@ -13,6 +13,7 @@ Use this to review each updated sandbox header for text accuracy. Use the `repla
 - Tone and style constraints:
 - CTA in-page anchor preferences:
 - Local preview base: <http://localhost:3000>
+- Rollout status: Overall updates have not yet been applied to Sonicators, Ultrasonic Cleaners, Benchtop, and Industrial.
 - Any text that must remain unchanged:
 
 ## 1. `sandbox-for-page-builder/category-hero-headers/beaker-kits.html`
@@ -82,37 +83,37 @@ Local preview: <http://localhost:3000/digital-scales/>
 Last updated: 2026-03-09 | Commit: `356a3c4` | Message: better header sizes
 Local preview: <http://localhost:3000/flammable-solvent-cleaning/elmasolvex/>
 
-- [ ] H2 reviewed
-- [ ] H2 replace
-- New H2:
+- [x] H2 reviewed
+- [x] H2 replace
+- New H2: Explosion-proof parts cleaning system.
 
-- [ ] Chips reviewed
-- [ ] Chips replace
-- New chips (comma-separated, in order):
+- [x] Chips reviewed
+- [x] Chips replace
+- New chips (comma-separated, in order): Explosion-proof, Progammable, Vacuum, Precise Parts Ready.
 
-- [ ] CTA reviewed
-- [ ] CTA Additions
-- New CTA text:
+- [x] CTA reviewed
+- [x] CTA Additions
+- New CTA text: Why Elmasolx VA?, How it Works, Best For
 
 - Notes:
-- [ ] Ready for implementation
+- [x] Ready for implementation
 
 ## 5. `sandbox-for-page-builder/category-hero-headers/hplc-flow-meters.html`
 
 Last updated: 2026-03-09 | Commit: `356a3c4` | Message: better header sizes
 Local preview: <http://localhost:3000/hplc-flow-meters/>
 
-- [ ] H2 reviewed
+- [x] H2 reviewed
 - [ ] H2 replace
 - New H2:
 
-- [ ] Chips reviewed
-- [ ] Chips replace
-- New chips (comma-separated, in order):
+- [x] Chips reviewed
+- [x] Chips replace
+- New chips (comma-separated, in order): Recalibration, Lab Ready, Accurate
 
-- [ ] CTA reviewed
-- [ ] CTA Additions
-- New CTA text:
+- [x] CTA reviewed
+- [x] CTA Additions
+- New CTA text: Lab Ready, How it Works, Specs, Recalibration
 
 - Notes:
 - [ ] Ready for implementation
@@ -143,20 +144,20 @@ Local preview: <http://localhost:3000/lids/>
 Last updated: 2026-03-09 | Commit: `356a3c4` | Message: better header sizes
 Local preview: <http://localhost:3000/moisture-analyzers/>
 
-- [ ] H2 reviewed
-- [ ] H2 replace
-- New H2:
+- [x] H2 reviewed
+- [x] H2 replace
+- New H2: For plastics, food, paper, pharmaceuticals and more.
 
-- [ ] Chips reviewed
-- [ ] Chips replace
-- New chips (comma-separated, in order):
+- [x] Chips reviewed
+- [x] Chips replace
+- New chips (comma-separated, in order): Accurate, Fast Results, Multiple Industries
 
-- [ ] CTA reviewed
-- [ ] CTA Additions
-- New CTA text:
+- [x] CTA reviewed
+- [x] CTA Additions
+- New CTA text: Why Moisture Analyzers?, Industry Solutions, How they Work, Maintenance
 
 - Notes:
-- [ ] Ready for implementation
+- [x] Ready for implementation
 
 ## 8. `sandbox-for-page-builder/category-hero-headers/optical.html`
 
@@ -177,6 +178,7 @@ Local preview: <http://localhost:3000/optical/>
 
 - Notes:
 - [ ] Ready for implementation
+- [x] No change needed
 
 ## 9. `sandbox-for-page-builder/category-hero-headers/solid-pans-and-tubs.html`
 
@@ -244,20 +246,20 @@ Local preview: <http://localhost:3000/sonicator/>
 Last updated: 2026-03-09 | Commit: `356a3c4` | Message: better header sizes
 Local preview: <http://localhost:3000/steam-jet-cleaners/>
 
-- [ ] H2 reviewed
-- [ ] H2 replace
-- New H2:
+- [x] H2 reviewed
+- [x]H2 replace
+- New H2: Quickly remove deposits such as oil, lubricants, polishing pastes, waxes, chips and filings from cast, machined and other fabricated parts.
 
-- [ ] Chips reviewed
-- [ ] Chips replace
-- New chips (comma-separated, in order):
+- [x] Chips reviewed
+- [x] Chips replace
+- New chips (comma-separated, in order): Precise cleaning, Environmentally friendly, Fumeless, Compact
 
-- [ ] CTA reviewed
-- [ ] CTA Additions
-- New CTA text:
+- [x] CTA reviewed
+- [x] CTA Additions
+- New CTA text: Shop Models, Industry, Benefits, FAQ
 
 - Notes:
-- [ ] Ready for implementation
+- [x] Ready for implementation
 
 ## 13. `sandbox-for-page-builder/category-hero-headers/ultrasonic-cleaners.html`
 
@@ -340,6 +342,7 @@ Local preview: <http://localhost:3000/ultrasonic-cleaners/accessories/beakers/>
 
 - Notes:
 - [ ] Ready for implementation
+- [x] no change, dupicate
 
 ## 17. `sandbox-for-page-builder/category-hero-headers/ultrasonic-cleaners/accessories/drying-units.html`
 
@@ -366,20 +369,20 @@ Local preview: <http://localhost:3000/ultrasonic-cleaners/accessories/drying-uni
 Last updated: 2026-03-09 | Commit: `356a3c4` | Message: better header sizes
 Local preview: <http://localhost:3000/ultrasonic-cleaners/accessories/mats/>
 
-- [ ] H2 reviewed
-- [ ] H2 replace
-- New H2:
+- [x] H2 reviewed
+- [x] H2 replace
+- New H2: Protect your stainless basket and steady parts basket mats.
 
-- [ ] Chips reviewed
-- [ ] Chips replace
-- New chips (comma-separated, in order):
+- [x] Chips reviewed
+- [x] Chips replace
+- New chips (comma-separated, in order): Protect Baskets, Protect Parts
 
-- [ ] CTA reviewed
-- [ ] CTA Additions
-- New CTA text:
+- [x] CTA reviewed
+- [x] CTA Additions
+- New CTA text: Benefits, Guide
 
 - Notes:
-- [ ] Ready for implementation
+- [x] Ready for implementation
 
 ## 19. `sandbox-for-page-builder/category-hero-headers/ultrasonic-cleaners/accessories/mute-boxes.html`
 
@@ -406,20 +409,20 @@ Local preview: <http://localhost:3000/ultrasonic-cleaners/accessories/mute-boxes
 Last updated: 2026-03-09 | Commit: `356a3c4` | Message: better header sizes
 Local preview: <http://localhost:3000/ultrasonic-cleaners/accessories/other/>
 
-- [ ] H2 reviewed
-- [ ] H2 replace
-- New H2:
+- [x] H2 reviewed
+- [x] H2 replace
+- New H2: Accessories to customize your workflow
 
-- [ ] Chips reviewed
-- [ ] Chips replace
-- New chips (comma-separated, in order):
+- [x] Chips reviewed
+- [x] Chips replace
+- New chips (comma-separated, in order): Clips, Clamps, Pin sets
 
-- [ ] CTA reviewed
-- [ ] CTA Additions
-- New CTA text:
+- [x] CTA reviewed
+- [x] CTA Additions
+- New CTA text: Core
 
 - Notes:
-- [ ] Ready for implementation
+- [x] Ready for implementation
 
 ## 21. `sandbox-for-page-builder/category-hero-headers/ultrasonic-cleaners/accessories/stainless-steel-baskets.html`
 
