@@ -13,7 +13,7 @@ Use this to review each updated sandbox header for text accuracy. Use the `repla
 - Tone and style constraints:
 - CTA in-page anchor preferences:
 - Local preview base: <http://localhost:3000>
-- Rollout status: Overall updates have not yet been applied to Sonicators, Ultrasonic Cleaners, Benchtop, and Industrial.
+- Rollout status: Overall updates have not yet been applied to Sueve Cleaners, Ultrasonic Cleaners, Benchtop, and Industrial.
 - Any text that must remain unchanged:
 
 ## 1. `sandbox-for-page-builder/category-hero-headers/beaker-kits.html`
@@ -89,11 +89,11 @@ Local preview: <http://localhost:3000/flammable-solvent-cleaning/elmasolvex/>
 
 - [x] Chips reviewed
 - [x] Chips replace
-- New chips (comma-separated, in order): Explosion-proof, Progammable, Vacuum, Precise Parts Ready.
+- New chips (comma-separated, in order): Explosion-proof, Programmable, Vacuum, Precise Parts Ready.
 
 - [x] CTA reviewed
 - [x] CTA Additions
-- New CTA text: Why Elmasolx VA?, How it Works, Best For
+- New CTA text: Why Elmasolvex VA?, How it Works, Best For
 
 - Notes:
 - [x] Ready for implementation
@@ -129,7 +129,7 @@ Local preview: <http://localhost:3000/lids/>
 
 - [x] Chips reviewed
 - [x] Chips replace
-- New chips (comma-separated, in order): Reduce noise, Control Vapers, Benchtop & Industrial Units
+- New chips (comma-separated, in order): Reduce noise, Control Vapors, Benchtop & Industrial Units
 
 - [x] CTA reviewed
 - [x] CTA Additions
@@ -382,6 +382,7 @@ Local preview: <http://localhost:3000/ultrasonic-cleaners/accessories/mats/>
 - New CTA text: Benefits, Guide
 
 - Notes:
+- Implemented locally + dry-run sync verified on 2026-03-10 (not pushed).
 - [x] Ready for implementation
 
 ## 19. `sandbox-for-page-builder/category-hero-headers/ultrasonic-cleaners/accessories/mute-boxes.html`
@@ -484,6 +485,7 @@ Local preview: <http://localhost:3000/ultrasonic-cleaners/benchtop/elmasonic-e-p
 
 - Notes:
 - [ ] Ready for implementation
+- [x] No change needed
 
 ## 24. `sandbox-for-page-builder/category-hero-headers/ultrasonic-cleaners/benchtop/elmasonic-p.html`
 
@@ -504,13 +506,14 @@ Local preview: <http://localhost:3000/ultrasonic-cleaners/benchtop/elmasonic-p/>
 
 - Notes:
 - [ ] Ready for implementation
+- [x] No change needed
 
 ## 25. `sandbox-for-page-builder/category-hero-headers/ultrasonic-cleaners/benchtop/elmasonic-select.html`
 
 Last updated: 2026-03-09 | Commit: `35eca44` | Message: CTA
 Local preview: <http://localhost:3000/ultrasonic-cleaners/benchtop/elmasonic-select/>
 
-- [ ] H2 reviewed
+- [x] H2 reviewed
 - [ ] H2 replace
 - New H2:
 
@@ -518,12 +521,12 @@ Local preview: <http://localhost:3000/ultrasonic-cleaners/benchtop/elmasonic-sel
 - [ ] Chips replace
 - New chips (comma-separated, in order):
 
-- [ ] CTA reviewed
+- [x] CTA reviewed
 - [ ] CTA Additions
-- New CTA text:
+- New CTA text: Large digital display, Programmable cleaning cycles, 37 kHz, 5 ultrasonic modes
 
 - Notes:
-- [ ] Ready for implementation
+- [x] Ready for implementation
 
 ## 26. `sandbox-for-page-builder/category-hero-headers/ultrasonic-cleaners/benchtop/elmasonic-sieve-cleaners.html`
 
@@ -564,6 +567,7 @@ Local preview: <http://localhost:3000/ultrasonic-cleaners/benchtop/elmasonic-xtr
 
 - Notes:
 - [ ] Ready for implementation
+- [x] no change needed
 
 ## 28. `sandbox-for-page-builder/category-hero-headers/ultrasonic-cleaners/benchtop/elmasonic-xtra-tt.html`
 
@@ -584,6 +588,7 @@ Local preview: <http://localhost:3000/ultrasonic-cleaners/benchtop/elmasonic-xtr
 
 - Notes:
 - [ ] Ready for implementation
+- [x] no change needed
 
 ## 29. `sandbox-for-page-builder/category-hero-headers/ultrasonic-cleaners/industrial.html`
 
@@ -624,6 +629,7 @@ Local preview: <http://localhost:3000/ultrasonic-cleaners/industrial/elmasonic-x
 
 - Notes:
 - [ ] Ready for implementation
+- [x] no change needed
 
 ## 31. `sandbox-for-page-builder/category-hero-headers/ultrasonic-cleaners/industrial/shiraclean.html`
 
@@ -644,6 +650,7 @@ Local preview: <http://localhost:3000/ultrasonic-cleaners/industrial/shiraclean/
 
 - Notes:
 - [ ] Ready for implementation
+- [x] no change needed
 
 ## 32. `sandbox-for-page-builder/category-hero-headers/ultrasonic-cleaners/kits.html`
 

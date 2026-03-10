@@ -1,5 +1,5 @@
 
-<div class="moa-overview" style="background: #f8f9fa; padding: 3rem 2rem; margin-bottom: 3rem;">
+<div class="moa-overview" id="why-moisture-analyzers" style="background: #f8f9fa; padding: 3rem 2rem; margin-bottom: 3rem;">
   <div style="max-width: 1200px; margin: 0 auto;">
     <h2 style="font-size: 1.8rem; margin-bottom: 2rem; text-align: center; color: #c2185b;">Why Moisture Analysis Matters</h2>
     <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem;">
@@ -23,7 +23,7 @@
   </div>
 </div>
 
-<div class="moa-industries" style="max-width: 1200px; margin: 0 auto 3rem; padding: 0 2rem;">
+<div class="moa-industries" id="industry-solutions" style="max-width: 1200px; margin: 0 auto 3rem; padding: 0 2rem;">
   <h2 style="font-size: 1.8rem; margin-bottom: 2rem; text-align: center; color: #c2185b;">Industry-Specific Solutions</h2>
 
   <div style="margin-bottom: 3rem;">
@@ -51,7 +51,7 @@
   </div>
 </div>
 
-<div class="moa-how-it-works" style="background: #f8f9fa; padding: 3rem 2rem; margin-bottom: 3rem;">
+<div class="moa-how-it-works" id="how-they-work" style="background: #f8f9fa; padding: 3rem 2rem; margin-bottom: 3rem;">
   <div style="max-width: 1200px; margin: 0 auto;">
     <h2 style="font-size: 1.8rem; margin-bottom: 2rem; text-align: center; color: #c2185b;">How Moisture Analyzers Work</h2>
 
@@ -85,7 +85,7 @@
   </div>
 </div>
 
-<div class="moa-maintenance" style="max-width: 1200px; margin: 0 auto 3rem; padding: 0 2rem;">
+<div class="moa-maintenance" id="maintenance" style="max-width: 1200px; margin: 0 auto 3rem; padding: 0 2rem;">
   <h2 style="font-size: 1.8rem; margin-bottom: 2rem; text-align: center; color: #c2185b;">Moisture Analyzer Care & Maintenance</h2>
   <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem;">
     <div>
@@ -107,7 +107,59 @@
   </div>
 </div>
 
+<div class="moa-faq" id="faq" style="max-width: 1200px; margin: 0 auto 3rem; padding: 0 2rem;">
+  <h2 style="font-size: 1.8rem; margin-bottom: 2rem; text-align: center; color: #c2185b;">Frequently Asked Questions</h2>
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1rem;">
+    <div style="background: #f8f9fa; padding: 1.25rem; border-radius: 6px; border: 1px solid #e3e8ef;">
+      <h3 style="color: #fa709a; margin: 0 0 0.5rem 0; font-size: 1.05rem;">How fast can a moisture analyzer deliver results?</h3>
+      <p style="color: #555; line-height: 1.6; margin: 0; font-size: 0.95rem;">Most samples are completed in minutes, depending on moisture level and the selected drying profile.</p>
+    </div>
+    <div style="background: #f8f9fa; padding: 1.25rem; border-radius: 6px; border: 1px solid #e3e8ef;">
+      <h3 style="color: #fa709a; margin: 0 0 0.5rem 0; font-size: 1.05rem;">Do I need to calibrate the analyzer regularly?</h3>
+      <p style="color: #555; line-height: 1.6; margin: 0; font-size: 0.95rem;">Yes. Regular calibration helps maintain measurement accuracy and supports consistent quality control records.</p>
+    </div>
+    <div style="background: #f8f9fa; padding: 1.25rem; border-radius: 6px; border: 1px solid #e3e8ef;">
+      <h3 style="color: #fa709a; margin: 0 0 0.5rem 0; font-size: 1.05rem;">Which drying profile should I start with?</h3>
+      <p style="color: #555; line-height: 1.6; margin: 0; font-size: 0.95rem;">Start with Standard drying, then adjust to Soft, Fast, or Step profiles based on sample behavior and repeatability targets.</p>
+    </div>
+  </div>
+</div>
+
 {{> components/category/cta-section bgColor="#fa709a" heading="Need Help Selecting the Right Moisture Analyzer?" description="Our experts can help you choose the ideal instrument for your industry, sample type, and moisture range requirements. Let us help you select your moisture analyzer." ctaText="Contact Our Experts" ctaLink="/contact-us/"}}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "{{getVar 'categoryCanonicalUrl'}}#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How fast can a moisture analyzer deliver results?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Most samples are completed in minutes, depending on moisture level and the selected drying profile."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need to calibrate the analyzer regularly?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Regular calibration helps maintain measurement accuracy and supports consistent quality control records."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which drying profile should I start with?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Start with Standard drying, then adjust to Soft, Fast, or Step profiles based on sample behavior and repeatability targets."
+      }
+    }
+  ]
+}
+</script>
 
 <script type="application/ld+json">
 {
