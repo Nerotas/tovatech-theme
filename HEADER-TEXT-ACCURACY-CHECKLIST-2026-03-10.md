@@ -1,0 +1,696 @@
+# Header Text Accuracy Checklist (Generated 2026-03-10)
+
+Use this to review each updated sandbox header for text accuracy. Use the `replace` checkbox as the boolean decision (checked = replace, unchecked = keep current). I will use your completed checklist to apply the final updates.
+
+## How To Fill This
+
+- For each header: mark each area as reviewed, then check `replace` only when you want a change.
+- If replacing: enter the new values in the provided fields (CTA text only; links are in-page anchors).
+- When a header is complete: check `Ready for implementation`.
+
+## Global Notes
+
+- Tone and style constraints:
+- CTA in-page anchor preferences:
+- Local preview base: http://localhost:3000
+- Any text that must remain unchanged:
+
+## 1. `sandbox-for-page-builder/category-hero-headers/beaker-kits.html`
+Last updated: 2026-03-09 | Commit: `356a3c4` | Message: better header sizes
+Local preview: http://localhost:3000/flammable-solvent-cleaning/beaker-kits/
+
+- [x] H2 reviewed
+- [ ] H2 replace
+- New H2:
+
+- [x] Chips reviewed
+- [ ] Chips replace
+- New chips (comma-separated, in order): "Flammable Solvent Cleaning", "Reduce risk", "Full Kits"
+
+- [x] CTA reviewed
+- [ ] CTA Additions
+- New CTA text: "Why Beaker Kits?", "Resources", "FAQ"
+
+- Notes:
+- [x] Ready for implementation
+
+## 2. `sandbox-for-page-builder/category-hero-headers/cleaning-with-flammable-solvents.html`
+Last updated: 2026-03-09 | Commit: `356a3c4` | Message: better header sizes
+Local preview: http://localhost:3000/cleaning-with-flammable-solvents/
+
+- [x] H2 reviewed
+- [x] H2 replace
+- New H2: Equipment to handle flammable solvents safely.
+
+- [x] Chips reviewed
+- [x] Chips replace
+- New chips (comma-separated, in order):  "Explosion Proof", "Reduce Risks", "ETL listed products", "Full Kits"
+
+- [x] CTA reviewed
+- [x] CTA Additions
+- New CTA text: Shop Options, Resources, FAQ
+
+- Notes:
+- Implemented locally + dry-run sync verified on 2026-03-10 (not pushed).
+- [x] Ready for implementation
+
+## 3. `sandbox-for-page-builder/category-hero-headers/digital-scales.html`
+Last updated: 2026-03-09 | Commit: `356a3c4` | Message: better header sizes
+Local preview: http://localhost:3000/digital-scales/
+
+- [x] H2 reviewed
+- [ ] H2 replace
+- New H2:
+
+- [x] Chips reviewed
+- [ ] Chips replace
+- New chips (comma-separated, in order):
+
+- [x] CTA reviewed
+- [ ] CTA Additions
+- New CTA text:
+
+- Notes:
+- [ ] Ready for implementation
+- [x] no change needed
+
+## 4. `sandbox-for-page-builder/category-hero-headers/elmasolvex.html`
+Last updated: 2026-03-09 | Commit: `356a3c4` | Message: better header sizes
+Local preview: http://localhost:3000/flammable-solvent-cleaning/elmasolvex/
+
+- [ ] H2 reviewed
+- [ ] H2 replace
+- New H2:
+
+- [ ] Chips reviewed
+- [ ] Chips replace
+- New chips (comma-separated, in order):
+
+- [ ] CTA reviewed
+- [ ] CTA Additions
+- New CTA text:
+
+- Notes:
+- [ ] Ready for implementation
+
+## 5. `sandbox-for-page-builder/category-hero-headers/hplc-flow-meters.html`
+Last updated: 2026-03-09 | Commit: `356a3c4` | Message: better header sizes
+Local preview: http://localhost:3000/hplc-flow-meters/
+
+- [ ] H2 reviewed
+- [ ] H2 replace
+- New H2:
+
+- [ ] Chips reviewed
+- [ ] Chips replace
+- New chips (comma-separated, in order):
+
+- [ ] CTA reviewed
+- [ ] CTA Additions
+- New CTA text:
+
+- Notes:
+- [ ] Ready for implementation
+
+## 6. `sandbox-for-page-builder/category-hero-headers/lids.html`
+Last updated: 2026-03-09 | Commit: `356a3c4` | Message: better header sizes
+Local preview: http://localhost:3000/lids/
+
+- [x] H2 reviewed
+- [x] H2 replace
+- New H2: Control vapors, heat, and noise
+
+- [x] Chips reviewed
+- [x] Chips replace
+- New chips (comma-separated, in order): Reduce noise, Control Vapers, Benchtop & Industrial Units
+
+- [x] CTA reviewed
+- [x] CTA Additions
+- New CTA text: Why Lids?, Tips
+
+- Notes:
+- Implemented locally + dry-run sync verified on 2026-03-10 (not pushed).
+- [x] Ready for implementation
+
+## 7. `sandbox-for-page-builder/category-hero-headers/moisture-analyzers.html`
+Last updated: 2026-03-09 | Commit: `356a3c4` | Message: better header sizes
+Local preview: http://localhost:3000/moisture-analyzers/
+
+- [ ] H2 reviewed
+- [ ] H2 replace
+- New H2:
+
+- [ ] Chips reviewed
+- [ ] Chips replace
+- New chips (comma-separated, in order):
+
+- [ ] CTA reviewed
+- [ ] CTA Additions
+- New CTA text:
+
+- Notes:
+- [ ] Ready for implementation
+
+## 8. `sandbox-for-page-builder/category-hero-headers/optical.html`
+Last updated: 2026-03-09 | Commit: `356a3c4` | Message: better header sizes
+Local preview: http://localhost:3000/optical/
+
+- [ ] H2 reviewed
+- [ ] H2 replace
+- New H2:
+
+- [ ] Chips reviewed
+- [ ] Chips replace
+- New chips (comma-separated, in order):
+
+- [ ] CTA reviewed
+- [ ] CTA Additions
+- New CTA text:
+
+- Notes:
+- [ ] Ready for implementation
+
+## 9. `sandbox-for-page-builder/category-hero-headers/solid-pans-and-tubs.html`
+Last updated: 2026-03-09 | Commit: `356a3c4` | Message: better header sizes
+Local preview: http://localhost:3000/solid-pans-and-tubs/
+
+- [x] H2 reviewed
+- [x] H2 replace
+- New H2: Shield your tanks from aggressive acids or solvents
+
+- [x] Chips reviewed
+- [x] Chips replace
+- New chips (comma-separated, in order): Acid-Resistant, Fit-to-tank, Protect tanks
+
+- [x] CTA reviewed
+- [x] CTA Additions
+- New CTA text: Why tubs?
+
+- Notes:
+- Implemented locally + dry-run sync verified on 2026-03-10 (not pushed).
+- [x] Ready for implementation
+
+## 10. `sandbox-for-page-builder/category-hero-headers/sol-xp.html`
+Last updated: 2026-03-09 | Commit: `35eca44` | Message: CTA
+Local preview: http://localhost:3000/flammable-solvent-cleaning/sol-xp/
+
+- [ ] H2 reviewed
+- [ ] H2 replace
+- New H2:
+
+- [ ] Chips reviewed
+- [ ] Chips replace
+- New chips (comma-separated, in order):
+
+- [ ] CTA reviewed
+- [ ] CTA Additions
+- New CTA text:
+
+- Notes:
+- [ ] Ready for implementation
+
+## 11. `sandbox-for-page-builder/category-hero-headers/sonicator.html`
+Last updated: 2026-02-24 | Commit: `670ccd3` | Message: H1 vs H2 issues
+Local preview: http://localhost:3000/sonicator/
+
+- [ ] H2 reviewed
+- [ ] H2 replace
+- New H2:
+
+- [ ] Chips reviewed
+- [ ] Chips replace
+- New chips (comma-separated, in order):
+
+- [ ] CTA reviewed
+- [ ] CTA Additions
+- New CTA text:
+
+- Notes:
+- [ ] Ready for implementation
+
+## 12. `sandbox-for-page-builder/category-hero-headers/steam-jet-cleaners.html`
+Last updated: 2026-03-09 | Commit: `356a3c4` | Message: better header sizes
+Local preview: http://localhost:3000/steam-jet-cleaners/
+
+- [ ] H2 reviewed
+- [ ] H2 replace
+- New H2:
+
+- [ ] Chips reviewed
+- [ ] Chips replace
+- New chips (comma-separated, in order):
+
+- [ ] CTA reviewed
+- [ ] CTA Additions
+- New CTA text:
+
+- Notes:
+- [ ] Ready for implementation
+
+## 13. `sandbox-for-page-builder/category-hero-headers/ultrasonic-cleaners.html`
+Last updated: 2026-02-24 | Commit: `c0b0da6` | Message: easy SEO/AEO wins
+Local preview: http://localhost:3000/ultrasonic-cleaners/
+
+- [ ] H2 reviewed
+- [ ] H2 replace
+- New H2:
+
+- [ ] Chips reviewed
+- [ ] Chips replace
+- New chips (comma-separated, in order):
+
+- [ ] CTA reviewed
+- [ ] CTA Additions
+- New CTA text:
+
+- Notes:
+- [ ] Ready for implementation
+
+## 14. `sandbox-for-page-builder/category-hero-headers/ultrasonic-cleaners/accessories.html`
+Last updated: 2026-03-09 | Commit: `356a3c4` | Message: better header sizes
+Local preview: http://localhost:3000/ultrasonic-cleaners/accessories/
+
+- [x] H2 reviewed
+- [ ] H2 replace
+- New H2:
+
+- [x] Chips reviewed
+- [x] Chips replace
+- New chips (comma-separated, in order): Baskets, Lids, Holders, Benchtop Ready
+
+- [x] CTA reviewed
+- [x] CTA Additions
+- New CTA text: Shop by Type, Featured, Application
+
+- Notes:
+- Implemented locally + dry-run sync verified on 2026-03-10 (not pushed).
+- [x] Ready for implementation
+
+## 15. `sandbox-for-page-builder/category-hero-headers/ultrasonic-cleaners/accessories/beakers-and-supports.html`
+Last updated: 2026-03-09 | Commit: `356a3c4` | Message: better header sizes
+Local preview: http://localhost:3000/ultrasonic-cleaners/accessories/beakers-and-supports/
+
+- [x] H2 reviewed
+- [x] H2 replace
+- New H2: Secure beakers, flasks, and tubes.
+
+- [x] Chips reviewed
+- [x] Chips replace
+- New chips (comma-separated, in order): Flasks, Secure beakers, Isolate Beakers
+
+- [x] CTA reviewed
+- [x] CTA Additions
+- New CTA text: Shop Holder, Setup Tips
+
+- Notes:
+- Implemented locally + dry-run sync verified on 2026-03-10 (not pushed).
+- [x] Ready for implementation
+
+## 16. `sandbox-for-page-builder/category-hero-headers/ultrasonic-cleaners/accessories/beakers.html`
+Last updated: 2026-03-09 | Commit: `356a3c4` | Message: better header sizes
+Local preview: http://localhost:3000/ultrasonic-cleaners/accessories/beakers/
+
+- [ ] H2 reviewed
+- [ ] H2 replace
+- New H2:
+
+- [ ] Chips reviewed
+- [ ] Chips replace
+- New chips (comma-separated, in order):
+
+- [ ] CTA reviewed
+- [ ] CTA Additions
+- New CTA text:
+
+- Notes:
+- [ ] Ready for implementation
+
+## 17. `sandbox-for-page-builder/category-hero-headers/ultrasonic-cleaners/accessories/drying-units.html`
+Last updated: 2026-03-09 | Commit: `356a3c4` | Message: better header sizes
+Local preview: http://localhost:3000/ultrasonic-cleaners/accessories/drying-units/
+
+- [x] H2 reviewed
+- [x] H2 replace
+- New H2: Safe, Efficient Drying after Ultrasonic Cleaning
+
+- [x] Chips reviewed
+- [x] Chips replace
+- New chips (comma-separated, in order): Effecient Drying, Large Capacity, Basket ready
+
+- [x] CTA reviewed
+- [x] CTA Additions
+- New CTA text: Pick Dryer
+
+- Notes:
+- [ ] Ready for implementation
+
+## 18. `sandbox-for-page-builder/category-hero-headers/ultrasonic-cleaners/accessories/mats.html`
+Last updated: 2026-03-09 | Commit: `356a3c4` | Message: better header sizes
+Local preview: http://localhost:3000/ultrasonic-cleaners/accessories/mats/
+
+- [ ] H2 reviewed
+- [ ] H2 replace
+- New H2:
+
+- [ ] Chips reviewed
+- [ ] Chips replace
+- New chips (comma-separated, in order):
+
+- [ ] CTA reviewed
+- [ ] CTA Additions
+- New CTA text:
+
+- Notes:
+- [ ] Ready for implementation
+
+## 19. `sandbox-for-page-builder/category-hero-headers/ultrasonic-cleaners/accessories/mute-boxes.html`
+Last updated: 2026-03-09 | Commit: `356a3c4` | Message: better header sizes
+Local preview: http://localhost:3000/ultrasonic-cleaners/accessories/mute-boxes/
+
+- [x] H2 reviewed
+- [x] H2 replace
+- New H2: Guaranteed low-noise cleaning.
+
+- [x] Chips reviewed
+- [x] Chips replace
+- New chips (comma-separated, in order): Noise Reduction, Medium and Large Sizes
+
+- [ ] CTA reviewed
+- [ ] CTA Additions
+- New CTA text: Pick Size, Specs
+
+- Notes:
+- [ ] Ready for implementation
+
+## 20. `sandbox-for-page-builder/category-hero-headers/ultrasonic-cleaners/accessories/other.html`
+Last updated: 2026-03-09 | Commit: `356a3c4` | Message: better header sizes
+Local preview: http://localhost:3000/ultrasonic-cleaners/accessories/other/
+
+- [ ] H2 reviewed
+- [ ] H2 replace
+- New H2:
+
+- [ ] Chips reviewed
+- [ ] Chips replace
+- New chips (comma-separated, in order):
+
+- [ ] CTA reviewed
+- [ ] CTA Additions
+- New CTA text:
+
+- Notes:
+- [ ] Ready for implementation
+
+## 21. `sandbox-for-page-builder/category-hero-headers/ultrasonic-cleaners/accessories/stainless-steel-baskets.html`
+Last updated: 2026-03-09 | Commit: `356a3c4` | Message: better header sizes
+Local preview: http://localhost:3000/ultrasonic-cleaners/accessories/stainless-steel-baskets/
+
+- [x] H2 reviewed
+- [x] H2 replace
+- New H2: The Right Basket Makes the Process Complete
+
+- [x] Chips reviewed
+- [x] Chips replace
+- New chips (comma-separated, in order): Essential baskets, Fully clean soils, Fit to your unit, Even Cavitation, Required for best results
+
+- [x] CTA reviewed
+- [x] CTA Additions
+- New CTA text: Type, Best Practices
+
+- Notes:
+- Implemented locally + dry-run sync verified on 2026-03-10 (not pushed).
+- [x] Ready for implementation
+
+## 22. `sandbox-for-page-builder/category-hero-headers/ultrasonic-cleaners/benchtop.html`
+Last updated: 2026-02-24 | Commit: `c0b0da6` | Message: easy SEO/AEO wins
+Local preview: http://localhost:3000/ultrasonic-cleaners/benchtop/
+
+- [ ] H2 reviewed
+- [ ] H2 replace
+- New H2:
+
+- [ ] Chips reviewed
+- [ ] Chips replace
+- New chips (comma-separated, in order):
+
+- [ ] CTA reviewed
+- [ ] CTA Additions
+- New CTA text:
+
+- Notes:
+- [ ] Ready for implementation
+
+## 23. `sandbox-for-page-builder/category-hero-headers/ultrasonic-cleaners/benchtop/elmasonic-e-plus.html`
+Last updated: 2026-03-09 | Commit: `35eca44` | Message: CTA
+Local preview: http://localhost:3000/ultrasonic-cleaners/benchtop/elmasonic-e-plus/
+
+- [ ] H2 reviewed
+- [ ] H2 replace
+- New H2:
+
+- [ ] Chips reviewed
+- [ ] Chips replace
+- New chips (comma-separated, in order):
+
+- [ ] CTA reviewed
+- [ ] CTA Additions
+- New CTA text:
+
+- Notes:
+- [ ] Ready for implementation
+
+## 24. `sandbox-for-page-builder/category-hero-headers/ultrasonic-cleaners/benchtop/elmasonic-p.html`
+Last updated: 2026-03-09 | Commit: `35eca44` | Message: CTA
+Local preview: http://localhost:3000/ultrasonic-cleaners/benchtop/elmasonic-p/
+
+- [ ] H2 reviewed
+- [ ] H2 replace
+- New H2:
+
+- [ ] Chips reviewed
+- [ ] Chips replace
+- New chips (comma-separated, in order):
+
+- [ ] CTA reviewed
+- [ ] CTA Additions
+- New CTA text:
+
+- Notes:
+- [ ] Ready for implementation
+
+## 25. `sandbox-for-page-builder/category-hero-headers/ultrasonic-cleaners/benchtop/elmasonic-select.html`
+Last updated: 2026-03-09 | Commit: `35eca44` | Message: CTA
+Local preview: http://localhost:3000/ultrasonic-cleaners/benchtop/elmasonic-select/
+
+- [ ] H2 reviewed
+- [ ] H2 replace
+- New H2:
+
+- [ ] Chips reviewed
+- [ ] Chips replace
+- New chips (comma-separated, in order):
+
+- [ ] CTA reviewed
+- [ ] CTA Additions
+- New CTA text:
+
+- Notes:
+- [ ] Ready for implementation
+
+## 26. `sandbox-for-page-builder/category-hero-headers/ultrasonic-cleaners/benchtop/elmasonic-sieve-cleaners.html`
+Last updated: 2026-03-04 | Commit: `a075d38` | Message: CTA's for line pages
+Local preview: http://localhost:3000/ultrasonic-cleaners/benchtop/elmasonic-sieve-cleaners/
+
+- [ ] H2 reviewed
+- [ ] H2 replace
+- New H2:
+
+- [ ] Chips reviewed
+- [ ] Chips replace
+- New chips (comma-separated, in order):
+
+- [ ] CTA reviewed
+- [ ] CTA Additions
+- New CTA text:
+
+- Notes:
+- [ ] Ready for implementation
+
+## 27. `sandbox-for-page-builder/category-hero-headers/ultrasonic-cleaners/benchtop/elmasonic-xtra.html`
+Last updated: 2026-03-09 | Commit: `35eca44` | Message: CTA
+Local preview: http://localhost:3000/ultrasonic-cleaners/benchtop/elmasonic-xtra/
+
+- [ ] H2 reviewed
+- [ ] H2 replace
+- New H2:
+
+- [ ] Chips reviewed
+- [ ] Chips replace
+- New chips (comma-separated, in order):
+
+- [ ] CTA reviewed
+- [ ] CTA Additions
+- New CTA text:
+
+- Notes:
+- [ ] Ready for implementation
+
+## 28. `sandbox-for-page-builder/category-hero-headers/ultrasonic-cleaners/benchtop/elmasonic-xtra-tt.html`
+Last updated: 2026-03-09 | Commit: `35eca44` | Message: CTA
+Local preview: http://localhost:3000/ultrasonic-cleaners/benchtop/elmasonic-xtra-tt/
+
+- [ ] H2 reviewed
+- [ ] H2 replace
+- New H2:
+
+- [ ] Chips reviewed
+- [ ] Chips replace
+- New chips (comma-separated, in order):
+
+- [ ] CTA reviewed
+- [ ] CTA Additions
+- New CTA text:
+
+- Notes:
+- [ ] Ready for implementation
+
+## 29. `sandbox-for-page-builder/category-hero-headers/ultrasonic-cleaners/industrial.html`
+Last updated: 2026-02-24 | Commit: `c0b0da6` | Message: easy SEO/AEO wins
+Local preview: http://localhost:3000/ultrasonic-cleaners/industrial/
+
+- [ ] H2 reviewed
+- [ ] H2 replace
+- New H2:
+
+- [ ] Chips reviewed
+- [ ] Chips replace
+- New chips (comma-separated, in order):
+
+- [ ] CTA reviewed
+- [ ] CTA Additions
+- New CTA text:
+
+- Notes:
+- [ ] Ready for implementation
+
+## 30. `sandbox-for-page-builder/category-hero-headers/ultrasonic-cleaners/industrial/elmasonic-xtra-st.html`
+Last updated: 2026-03-09 | Commit: `35eca44` | Message: CTA
+Local preview: http://localhost:3000/ultrasonic-cleaners/industrial/elmasonic-xtra-st/
+
+- [ ] H2 reviewed
+- [ ] H2 replace
+- New H2:
+
+- [ ] Chips reviewed
+- [ ] Chips replace
+- New chips (comma-separated, in order):
+
+- [ ] CTA reviewed
+- [ ] CTA Additions
+- New CTA text:
+
+- Notes:
+- [ ] Ready for implementation
+
+## 31. `sandbox-for-page-builder/category-hero-headers/ultrasonic-cleaners/industrial/shiraclean.html`
+Last updated: 2026-03-09 | Commit: `2475630` | Message: update shiraclean and broken image
+Local preview: http://localhost:3000/ultrasonic-cleaners/industrial/shiraclean/
+
+- [ ] H2 reviewed
+- [ ] H2 replace
+- New H2:
+
+- [ ] Chips reviewed
+- [ ] Chips replace
+- New chips (comma-separated, in order):
+
+- [ ] CTA reviewed
+- [ ] CTA Additions
+- New CTA text:
+
+- Notes:
+- [ ] Ready for implementation
+
+## 32. `sandbox-for-page-builder/category-hero-headers/ultrasonic-cleaners/kits.html`
+Last updated: 2026-03-09 | Commit: `356a3c4` | Message: better header sizes
+Local preview: http://localhost:3000/ultrasonic-cleaners/kits/
+
+- [ ] H2 reviewed
+- [ ] H2 replace
+- New H2:
+
+- [ ] Chips reviewed
+- [ ] Chips replace
+- New chips (comma-separated, in order):
+
+- [ ] CTA reviewed
+- [ ] CTA Additions
+- New CTA text:
+
+- Notes:
+- [ ] Ready for implementation
+
+## 33. `sandbox-for-page-builder/category-hero-headers/ultrasonic-cleaners/kits/gun-cleaning-kits.html`
+Last updated: 2026-03-09 | Commit: `356a3c4` | Message: better header sizes
+Local preview: http://localhost:3000/ultrasonic-cleaners/kits/gun-cleaning-kits/
+
+- [ ] H2 reviewed
+- [ ] H2 replace
+- New H2:
+
+- [ ] Chips reviewed
+- [ ] Chips replace
+- New chips (comma-separated, in order):
+
+- [ ] CTA reviewed
+- [ ] CTA Additions
+- New CTA text:
+
+- Notes:
+- [ ] Ready for implementation
+
+## 34. `sandbox-for-page-builder/category-hero-headers/ultrasonic-cleaners/kits/liposomal-vitamin-c.html`
+Last updated: 2026-03-09 | Commit: `356a3c4` | Message: better header sizes
+Local preview: http://localhost:3000/ultrasonic-cleaners/kits/liposomal-vitamin-c/
+
+- [ ] H2 reviewed
+- [ ] H2 replace
+- New H2:
+
+- [ ] Chips reviewed
+- [ ] Chips replace
+- New chips (comma-separated, in order):
+
+- [ ] CTA reviewed
+- [ ] CTA Additions
+- New CTA text:
+
+- Notes:
+- [ ] Ready for implementation
+
+## 35. `sandbox-for-page-builder/category-hero-headers/ultrasonic-cleaning-solutions.html`
+Last updated: 2026-03-09 | Commit: `356a3c4` | Message: better header sizes
+Local preview: http://localhost:3000/ultrasonic-cleaning-solutions/
+
+- [ ] H2 reviewed
+- [ ] H2 replace
+- New H2:
+
+- [ ] Chips reviewed
+- [ ] Chips replace
+- New chips (comma-separated, in order):
+
+- [ ] CTA reviewed
+- [ ] CTA Additions
+- New CTA text:
+
+- Notes:
+- [ ] Ready for implementation
+
+## Completion Check
+
+- [ ] All headers reviewed
+- [ ] All replacement text finalized
+- [ ] Ready for Codex implementation pass
+
+

@@ -923,6 +923,12 @@ Cleaning media must have a flashpoint ≧12℃. Rinsing media must have a boilin
 
 
 
+Elmasolvex®VA cleaning unit comes with these accessories:
+*  Ø 80 mm basket mounting to hold 5 baskets
+   * Does not include baskets, order separately
+* 4 media tanks with suction filters and labels
+* 2 exhaust air tubes (5 m) with coupling (for extraction of escaping vapor)
+* USB cable
 
 
 Beaker Kits
@@ -1043,7 +1049,7 @@ The right accessories extend tank life and improve results. Secure parts, protec
  Stainless Steel Baskets
 
 Stainless Steel Baskets
-Stainless steel baskets sized to your ultrasonic tanks to protect parts and maintain cavitation.
+Stainless steel baskets sized to your ultrasonic tank to support parts and protect tank.
  Mute Boxes
 
 Mute Boxes
@@ -1063,7 +1069,7 @@ Beakers and supports to segregate chemistries and run small batches without sacr
  Lids
 
 Lids
-Lids that reduce noise, act as drip tray, control splash, and conserve heat on ultrasonic tanks.
+Lids that reduce noise, act as drip tray, control splash, and conserve heat in ultrasonic tanks.
  Mats
 
 Mats
@@ -1081,37 +1087,38 @@ I believe this image is outdated: https://tovatech-1785306.mybigcommerce.com/coo
 Shop by accessory type
 
 
-Beakers& Supports
+Beakers & Supports
 Beakers and beaker-supporting stainless steel tank covers.
 Shop beakers & supports
 Lids
 Control vapors, retain heat, and reduce noise with lids sized to your tank.
 Shop lids
-Tank Mats
-Protect tank floors, steady parts, and damp rattles with purpose-built mats.
+Basket Mats
+Protect instruments that are too delicate to contact a stainless steel basket.
 Shop mats
 Drying Units
-Speed parts turnover and prevent water spots with matched drying units.
+Speed drying with matched drying units after cleaning and rinsing parts .
 Shop drying units
 Mute boxes
 Elmasonic Mute Boxes reduce ultrasonic cleaner noise by up to 85% while managing vapors and heat for daily lab use. Stainless steel construction and integrated lighting make them ideal for shared or customer-facing environments.
 Shop mute boxes
 Featured accessories
 Flask clamps (50-1000 mL)
-Secure Erlenmeyer flasks to mesh baskets for lab cleaning and sample prep.
-* Stops rattling and breakage; keeps parts off tank walls.
+Secure Erlenmeyer flasks to baskets for sample prep and degassing.
+* Keep flasks in position and prevent them from tipping.
 * Sizes: 50 mL, 250 mL, 500 mL, 1000 mL.
-* Use with modular baskets or solid side/mesh-bottom baskets.
+* Use with any Elma basket type.
 Acid-resistant tubs
-Protect stainless tanks when using strong mineral acids or certain solvents.
+Protect stainless tanks when using strong mineral acids. May be used for solvents with flash point ﹥100°C.
 * Sizes for 30/40/60, 100/120, 180, and 300 tanks.
 * Check fit: 30/40/60, 100/120, 180, 300.
 * Helps meet safety guidance for acid and solvent handling.
 Positioning & holders
-Beaker holders, test tube racks, hooks, pins, and dividers to set parts precisely.
+Beaker holders, test tube racks, hooks, pins, and combs to set parts precisely.
+* Secure parts or samples in position for optimized cleaning or mixing.
 * Prevents parts shadowing and improves cavitation reach.
-* Mix pins and dividers with modular baskets for custom layouts.
-* Find beaker holders and pins/dividers.
+* Combine pins and combs with modular baskets for custom layouts.
+* Find beaker holders and pins/combs.
 Filtration, cooling, noise control
 Extend bath life, manage heat, and lower noise for operator comfort.
 * Filtration/oil skimmers for long-running baths.

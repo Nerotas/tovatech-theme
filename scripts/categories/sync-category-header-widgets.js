@@ -30,6 +30,9 @@ const HOME_WIDGETS = [
 // Some legacy/renamed category routes do not resolve cleanly via catalog category URL lookup.
 // Pin these header files to known category-page widget UUIDs so batch sync stays deterministic.
 const CATEGORY_HEADER_WIDGET_OVERRIDES = {
+  // Legacy sandbox header file with no matching live category URL.
+  // Skip in batch mode to avoid ambiguous template scans.
+  "beakers": { skipBatch: true },
   "beaker-kits": { widgetUuid: "594215a4-3cbb-4d98-ad74-48c347cd69c4" },
   "cleaning-with-flammable-solvents": { widgetUuid: "f4cc876a-f66f-4ac0-935c-31eea016551b" },
   "elmasolvex": { widgetUuid: "a05b89fa-409d-4d61-b8c4-314db2ceb118" },
@@ -670,6 +673,7 @@ function summarizeBatch(title, results, dryRun) {
   const updated = results.filter((r) => r.status === (dryRun ? "would-update" : "updated"));
   const created = results.filter((r) => r.status === (dryRun ? "would-create" : "created"));
   const unchanged = results.filter((r) => r.status === "unchanged");
+  const skipped = results.filter((r) => r.status === "skipped");
   const errors = results.filter((r) => r.status === "error");
 
   console.log(`${title} ${dryRun ? "(dry-run)" : ""}`);
@@ -687,6 +691,10 @@ function summarizeBatch(title, results, dryRun) {
   unchanged.forEach((r) => {
     const extra = r.widgetUuid ? ` widget=${r.widgetUuid}` : "";
     console.log(`  - ${r.label}${extra}`);
+  });
+  console.log(`Skipped: ${skipped.length}`);
+  skipped.forEach((r) => {
+    console.log(`  - ${r.label}${r.reason ? ` (${r.reason})` : ""}`);
   });
   console.log(`Errors: ${errors.length}`);
   errors.forEach((r) => {
@@ -730,6 +738,10 @@ async function runHeadersBatch(opts) {
     const slug = path.basename(file, path.extname(file));
     const rawOverride = CATEGORY_HEADER_WIDGET_OVERRIDES[slug] || null;
     const override = typeof rawOverride === "string" ? { widgetUuid: rawOverride } : rawOverride;
+    if (override && override.skipBatch) {
+      results.push({ label: `header:${relNoExt}`, status: "skipped", reason: "no mapped live category route" });
+      continue;
+    }
     const widgetOverride = override && override.widgetUuid ? override.widgetUuid : null;
     const templateFile = override && override.templateFile ? override.templateFile : opts.templateFile;
     const categoryUrl =
