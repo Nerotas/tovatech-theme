@@ -1,149 +1,715 @@
 Landing Page
-FAQ Questions
+Shop Ultrasonic CleanersFeatured CategoriesIndustriesLearning CenterContact Us
+________________
+
+
+PRECISION CLEANING
+Build a cleaning system that matches your parts, soils, and throughput
+From benchtop units to production tanks, our applications team helps you choose the right ultrasonic frequency, tank size, baskets, and chemistry.
+Talk to an applications specialist
+Same-day guidanceProduct and process fit
+ Ultrasonic cleaning system in use
+
+Free applications consult
+Share your part size, materials, and cleaning goals. We will map a safe, repeatable process.
+Process-first guidance
+We recommend cleaning solutions, baskets, and rinse steps to meet your cleanliness requirements.
+Right-size equipment
+Match tank volume and frequency to your part geometry, soil type, and production goals.
+Long-term support
+Get help with accessories, replacement parts, and workflow optimization after install.
+FEATURED CATEGORIES
+Shop equipment, accessories, and supplies
+Build a complete cleaning workflow with Elmasonic systems, accessories, and chemistry.
+ Ultrasonic cleaning system in use
+
+Benchtop to industrialLaboratory Grade
+Ultrasonic Cleaners
+Explore Elmasonic E+, P, Select, and Xtra lines alongside industrial options.
+Shop ultrasonic cleaners →
+ Ultrasonic cleaning accessories and baskets
+
+Baskets and lidsBeakers and clamps
+Ultrasonic Cleaner Accessories
+Complete your setup with baskets, lids, beakers, dryers, and process tools.
+Browse accessories →
+ Elma tec ultrasonic cleaning solutions
+
+Solutions for all casesVariable sizes available
+Ultrasonic Cleaning Solutions
+Use our cleaning solutions chart to match chemistry to soils and materials.
+View the solutions chart →
+ SOL XP explosion-proof ultrasonic cleaner
+
+Explosion proofContainment beaker kits
+Flammable Solvent Cleaning
+Explosion-proof ultrasonic systems for classified areas and solvent-based cleaning.
+Explore explosion proof options →
+
+Precision weighingBenchtop ready
+Digital Scales
+Precision balances and industrial scales for lab, production, and QA workflows.
+Shop digital scales →
+ Laboratory sample preparation workspace
+
+Fast moisture dataProduction ready
+Moisture Analyzers
+Rapid moisture measurement for plastics, food, paper, and lab samples.
+View moisture analyzers →
+INDUSTRIES
+Solutions matched to your industry
+Find ultrasonic cleaners, baths, accessories, and processes tailored to your parts, soils, and compliance needs.
+ Aircraft engine parts after ultrasonic cleaning
+
+Aerospace
+Precision parts and tight-tolerance cleaning.
+View industry →
+ Printed circuit boards during ultrasonic cleaning
+
+Electronics
+Flux removal and delicate assemblies.
+View industry →
+ Laboratory sample preparation workspace
+
+Laboratory
+Sample prep, precision glassware, degassing.
+View industry →
+ Automotive powertrain parts after ultrasonic cleaning
+
+Automotive
+Engine, transmission, and powertrain cleaning.
+View industry →
+ Surgical instruments arranged for cleaning
+
+Medical Instrument Cleaning
+Cleaning and reprocessing equipment for sterilization.
+View industry →
+ Optics and photonics cleaning
+
+Optics
+Lens assemblies, coatings, scratch-free cleaning.
+View industry →
+View all industries
+Tell us what you are cleaning
+We will turn your inputs into a clear recommendation, including tank size, frequency, and solution.
+* Part material, size, and geometry
+* Soils to remove (oil, flux, carbon)
+* Throughput goals and batch size
+* Cleanliness standards or specs
+Starter bundles ready to ship
+Need a quick solution? Pick a ready-to-go bundle and we will fine tune the chemistry.
+Browse bundlesRequest a quick quote
+Fast cleaning cycles
+Reduce manual scrubbing with controlled cavitation and matched chemistry.
+Safer for delicate parts
+Gentle on tight-tolerance surfaces, coatings, and assemblies.
+Consistent results
+Repeatable processes that scale from lab to production floor.
+LEARN
+Resources for beginners and experts
+Start with foundational guides or dive into advanced tips, workflows, and case studies.
+Beginner friendlyHow-to guides
+Learning Center
+Guides, FAQs, glossary terms, and video walkthroughs for mastering ultrasonic cleaning.
+Explore the Learning Center →
+Expert tipsIndustry insights
+Blog
+Deep dives on chemistry, accessories, solvent safety, and workflow optimization.
+Read the latest posts →
+How the process works
+01
+Define the challenge
+Share part sizes, soil types, and any surface limits.
+02
+Review recommendations
+We match equipment, baskets, and solutions to your workflow.
+03
+Launch with confidence
+Get support on setup, training, and optimization over time.
+Ready to plan your cleaning system?
+Talk with our team to confirm tank size, frequency, chemistry, and accessories before you buy.
+Get recommendationsExplore systems
+Common questions
 What industries does Tovatech support?
 Tovatech supports laboratory, academia, medical device, pharmaceutical, aerospace, automotive, marine, electronics, firearm, food & beverage, cannabis, and industrial cleaning programs with application-specific ultrasonic and lab equipment.
-
-
 How do I choose the right ultrasonic cleaner?
 We match tank size, chemistry compatibility, throughput, and part geometry to your process so you can select a system that fits your workflow and cleaning standard.
-
-
 Do you offer technical guidance before purchase?
 Yes. Our team helps qualify models, accessories, cleaning solutions and process steps before you buy, reducing implementation risk and helping you deploy faster.
-
-
 How do I choose the right tank size?
 Measure your largest part and add 1-2 inches on each side for solution clearance and basket room. We can help you size based on batch volume and throughput. Read more about tank sizing →
-
-
 What frequency should I choose?
-Lower frequencies (25 kHz) deliver aggressive cleaning for heavy soils and durable parts.
-Mid-range frequencies (37-45 kHz) are suitable for the majority of cleaning applications.
-Higher frequencies (80+ kHz) are gentler for extremely delicate surfaces. Learn how to avoid part damage →
-
-
+Lower frequencies (25 kHz) deliver aggressive cleaning for heavy soils and durable parts. Mid-range frequencies (37-45 kHz) are suitable for the majority of cleaning applications. Higher frequencies (80+ kHz) are gentler for extremely delicate surfaces. Learn how to avoid part damage →
 How long does a typical cleaning cycle take?
 Most cycles run 3–15 minutes depending on soil type and part geometry. Heavily soiled parts or blind holes may need longer. See our machined parts guide →
-
-
 Do you ship internationally?
 Yes. We ship to most countries. Contact us with your location and product list for a freight quote and lead time estimate.
-
-
 What warranty do you offer?
-We offer the manufacturer’s warranty.  Warranty terms vary by manufacturer and product line. Most Elmasonic units include a 2-year warranty. Contact us for specific coverage details.
-
-
+We offer the manufacturer’s warranty. Warranty terms vary by manufacturer and product line. Most Elmasonic units include a 2-year warranty. Contact us for specific coverage details.
 Can I clean different parts in the same tank?
 Yes, as long as the parts share compatible materials and cleaning chemistry. Avoid mixing parts that could cause cross-contamination or require different solutions. Note that staining, discoloration, and corrosion can occur when dissimilar metals (e.g., aluminum and stainless steel, or copper and steel) are cleaned together in the same bath. This phenomenon, often called galvanic corrosion or "plating out," occurs because the ultrasonic bath acts as an electrolyte, creating a battery-like reaction between the metals. Learn about solution selection →
+JOIN OUR NEWSLETTER
+Sign up for our newsletter to receive special offers and promotions
+Email Address
+NAVIGATE
+* CLEARANCE UNITS
+* INDUSTRIES
+* LEARNING CENTER
+* ABOUT TOVATECH
+* SITEMAP
+
+CATEGORIES
+* ULTRASONIC CLEANERS
+* FLAMMABLE SOLVENT CLEANING
+* MOISTURE ANALYZERS
+* DIGITAL SCALES
+* SONICATOR
+* STEAM JET CLEANERS
+* OPTICAL
+* HPLC FLOW METERS
+
+POPULAR BRANDS
+* ELMASONIC
+* CREST
+* L&R
+* TOVATECH
+* SHARPERTEK
+* BRANSON
+* COREPOINT
+* KERN
+* PRECISA
+* ULTRASONIC POWER CORPORATION
+* VIEW ALL
+
+CONNECT WITH US
+* *
+Over 15 years of doing business!
+________________
+
+
+
+2512 SUMMIT AVENUE, SUITE 305 PLANO, TX 75074(908) 965-8677
+Previous
+Manage Website Data Collection Preferences
+Chat with Us Now
+
+
 Ultrasonic Cleaners
+Ultrasonic Cleaners
+Your Ultimate Machine for Powerful Commercial Cleaning
+ Ultrasonic cleaners lineup from benchtop to industrial systems
+
+* Benchtop + Industrial
+* Small to Large Tanks
+* Application-Matched Accessories
+* Fast U.S. Availability
+* Specialist Guidance
+Contact a SpecialistBenchtop LineupIndustrial LineupResourcesFAQ
+Ultrasonic cleaners are revolutionizing cleaning processes across shops and laboratories. They offer a highly effective and efficient way to clean virtually anything that can be immersed in a solution. At Tovatech, we offer a range of professional ultrasonic cleaners designed to save you time and deliver exceptional results in commercial, industrial, and laboratory operations. Cleaners come in a range of sizes from benchtop cleaners for smaller items to large floor-mounted ultrasonic cleaners for large part cleaning needs. Discover how an ultrasonic cleaner can benefit you.
+
+
+Benchtop Ultrasonic Cleaners
+Compact, versatile tanks for labs, service benches, and light production.
+Browse benchtop models
+Industrial Ultrasonic Cleaners
+Heavy-duty benchtop and floor tanks for demanding industrial workloads.
+Browse industrial models
+Benchtop Lineup
+ Elmasonic E Plus ultrasonic cleaner
+
+Elmasonic E Plus
+Straightforward benchtop performance for daily cleaning, mixing, and degassing workflows.
+* Dynamic + Eco; timer 1-30 min or continuous
+* Heat to 80°C on heated models
+* Sizes 0.25-7.5 gal
+ Elmasonic Select ultrasonic cleaner
+
+Elmasonic Select
+Program-driven cleaning for teams that need repeatable cycles and tighter process control.
+* 5 modes; timer 1 min-6 hrs; heat to 80°C
+* Stores 4 programs (time, temp, mode)
+* Sizes 0.75-24 gal
+ Elmasonic P ultrasonic cleaner
+
+Elmasonic P
+Dual-frequency precision for delicate parts, narrow channels, and critical lab/service tasks.
+* Dual freq 37/80 kHz; 4 modes
+* Variable power; timer and heat to 80°C
+* Sizes 0.75-7.5 gal
+Industrial Lineup
+
+Elmasonic Xtra
+Industrial benchtop cleaners built for 8-hour duty cycles with Dynamic and Eco modes, welded stainless tanks, and a 3-year tank warranty.
+
+Elmasonic xtra ST
+High-capacity floor systems with dual-frequency flexibility for large parts and demanding processes.
+ Shiraclean industrial ultrasonic cleaner
+
+Shiraclean
+High-capacity 40 kHz systems with dual-cartridge filtration for machined parts, mold cleaning, and heavy industrial workflows.
+Helpful Resources
+* Specifying an Ultrasonic Cleaner
+* Ultrasonic Cleaning Solutions
+* Ultrasonic Cleaner FAQs
+Industries We Serve
+ 3D printed engine prototype
+
+Additive Manufacturing
+Resin removal and post-process cleanup.
+ Aerospace parts on clean bench
+
+Aerospace
+Precision parts and tight-tolerance cleaning.
+ Clean automotive carburetor
+
+Automotive
+Injectors, valves, DPF/EGR components.
+ PCB in cleanroom environment
+
+Electronics
+Flux removal and delicate assemblies.
+ Firearm parts ready for cleaning
+
+Firearms
+Firearm maintenance and parts prep.
+ Industrial ultrasonic cleaning system
+
+Industrial & MRO
+Process prep, part rework, surface prep.
+ Laboratory sample preparation workspace
+
+Laboratory
+Sample prep, precision glassware, degassing.
+ Medical device production
+
+Medical Device Manufacturing
+Instruments, implants, validation-ready workflows.
+ Pharmaceutical production environment
+
+Pharmaceutical and Biotech
+Clean-in-process parts and fixtures.
+ Injection mold tooling components
+
+Plastics Injection Molding
+Molds, tooling, and surface preparation.
+ Metal worker using ultrasonic cleaning machine
+
+Precision Machining and Tooling
+CNC parts, molds, dies, fixtures.
+ Optics and photonics cleaning
+
+Optics
+Lens assemblies, coatings, scratch-free cleaning.
+Ultrasonic Cleaning FAQs
 How do ultrasonic cleaners work and what is cavitation?
 Transducers vibrate the tank to create high-frequency pressure waves. These form and collapse microscopic bubbles (cavitation) that scrub surfaces, including crevices, without abrasion.
-
-
 What size tank do I need?
-Match the dimensions of the largest part to both tank and basket.  Ensure that the part will be fully submerged in the bath. Avoid resting parts on the tank bottom.
-
-
+Match the dimensions of the largest part to both tank and basket. Ensure that the part will be fully submerged in the bath. Avoid resting parts on the tank bottom.
 What frequency should I use?
-Lower frequencies (25 kHz) deliver aggressive cleaning for heavy soils and rugged parts.
-Mid-range frequencies (37-45 kHz) are suitable for the overwhelming majority of cleaning applications.
-Higher frequencies (80+ kHz) are for extremely delicate surfaces or fine features.
-
-
+Lower frequencies (25 kHz) deliver aggressive cleaning for heavy soils and rugged parts. Mid-range frequencies (37-45 kHz) are suitable for the overwhelming majority of cleaning applications. Higher frequencies (80+ kHz) are for extremely delicate surfaces or fine features.
 What is Sweep, Pulse, Dynamic, and Eco mode?
 Sweep evens out energy for uniform results; Pulse adds bursts for stubborn soils; Dynamic alternates between Sweep and Pulse to optimize cleaning; Eco lowers power to reduce noise and energy use.
-
-
 What liquids can I put in the tank?
 Use water with purpose-formulated ultrasonic solutions for the soil and material. For flammable solvents, use solvent-filled beakers immersed in water, or use an explosion proof ultrasonic cleaner rated for hazardous materials.
-
-
 Do you offer explosion proof ultrasonic cleaners?
 Yes! We offer explosion proof ultrasonic cleaners designed for safe use with flammable solvents and hazardous environments. Learn more here.
-
-
 Can I put dishwashing liquid in the tank?
-You could, but it’s not recommended.  To get the best results use only approved ultrasonic chemistries or tank-safe cleaning solutions.
-
-
+You could, but it’s not recommended. To get the best results use only approved ultrasonic chemistries or tank-safe cleaning solutions.
 What temperature should I use?
 Follow the guidance on the technical specifications sheet for the cleaning solution; many detergents work best around 40-60°C. Heat speeds cleaning but confirm compatibility for sensitive parts.
-
-
 How long should I clean my parts?
 Typical cycles run a few to 20 minutes depending on soil load, chemistry, and frequency. Validate on your parts and record the winning recipe.
-
-
 Do I need a basket?
 Yes—keep parts off the tank bottom to protect transducers and improve cavitation. Fixtures also prevent parts from touching each other.
-
-
 How can I check if my ultrasonic tank is working properly?
 Periodically verify with a wattmeter and a foil test: stable power draw and uniform foil pitting indicate healthy cavitation.
-
-
 How often should I change the cleaning solution?
 Change when visibly dirty, oily, or when results are less than optimum. Skim oils, filter out particulates, and refresh to maintain performance. If cleaning dental or medical instruments, solution should be changed daily.
+Not sure which cleaner fits?
+Tell us your parts, soils, and throughput and we will recommend the right ultrasonic setup. A quick call or email gets you a tailored solution.
+Message an ultrasonic specialist Chat with us now
+Prefer to talk? (908) 402-7243 · info@tovatech.com
+Why Ultrasonic Cleaning
+How it works
+Ultrasonic cavitation scrubs surfaces with microscopic bubbles, reaching crevices brushes and sprays miss.
+Benefits
+Thorough, repeatable cleaning that is gentle on parts, saves time, and supports water-based chemistries.
+Applications
+Industrial parts, precision assemblies, dental and medical instruments, jewelry, optics, and lab glassware.
+
+
+
+
 Benchtop
+Benchtop
+Flexibility and convenience without sacrificing cleaning power
+ Benchtop ultrasonic cleaners for commercial workflows
+
+* Compact Footprints
+* Programmable Modes
+* 0.25 to 24 Gallon Range
+* Accessories + Drying
+* Up to 3-Year Tank Warranty
+Contact a SpecialistCompare LinesAccessories + DryingBest-Fit UsesFAQ
+Our benchtop ultrasonic cleaners provide flexibility and convenience with outstanding power. They come in a variety of sizes and feature options for commercial cleaning requirements for smaller objects.
+
+
+ Elmasonic E Plus
+
+Elmasonic E Plus
+Easy, economical, and effective for everyday shop, lab, or clinic cleaning.
+ Elmasonic P
+
+Elmasonic P
+Extremely powerful with advanced process control; dual frequency and variable power.
+ Elmasonic Select
+
+Elmasonic Select
+Powerful, programmable cleaning and mixing; 11 models from 0.8 to 24 gal.
+ Elmasonic Sieve Cleaners
+
+Elmasonic Sieve Cleaners
+Gentle yet thorough cleaning of sieves and mesh tooling.
+ L&R Quantrex
+
+L&R Quantrex
+L&R Quantrex ultrasonic cleaners trusted in dental, jewelry, and lab settings for reliable 43 kHz cleaning.
+ Crest Powersonic
+
+Crest Powersonic
+Crest Powersonic cleaners deliver rugged 45 kHz performance with stainless tanks and heater options.
+ SharperTEK
+
+SharperTEK
+SharperTEK benchtop ultrasonics for jewelry, dental, firearm, and light industrial cleaning.
+
+
+Pick the right benchtop line
+Every Elma line balances power, programmability, and tank sizes. Select based on how much control you want and how tough your soils are.
+Elmasonic E Plus
+* Dynamic mode combines sweep + pulse for uniform, powerful cleaning
+* Power tracking maintains output across light or heavy loads
+* Timer from 1-30 minutes or continuous; gentle Eco mode
+* Heat range 30°C-80°C (EP10/20/30 models are unheated)
+* Rear drain on EP60H and larger models for easy emptying
+View E Plus
+Elmasonic Select
+* Sweep, Pulse, Dynamic, Eco, and Degas modes
+* Programmable presets with up to 4 stored programs
+* Timer 1 minute-6 hours; heat 25°C-80°C (or °F)
+* Power boost for stubborn soils; Eco for quiet gentle cleaning
+* Side-controlled drains on 60-300; valve + drain on 500/900
+View Select
+Elmasonic P
+* Unprecedented ultrasonic power for fastest cleaning and mixing
+* Adjustable power and two ultrasonic frequencies; 37 & 80 kHz
+* Quiet 80 kHz operation gently cleans fragile and tiny instruments
+* 4 ultrasonic modes for cleaning, intense cleaning, dissolving, degassing
+* Digital readout of power, frequency, time, temp
+* Tanks up to 7.5 gallon capacity
+View P Series
+Elmasonic Sieve Cleaners
+* Round tank geometry distributes ultrasonic energy evenly for superior sieve cleaning
+* Three optimized modes: Sieve Cleaning, Degas, and Sample Prep
+* Sized for standard 8-inch (200mm) lab sieves
+* Removes both soluble and insoluble particles without damaging delicate mesh
+* High-intensity ultrasound safely dislodges trapped particles from mesh screens
+* No drain design maximizes cavitation throughout the tank
+* Backed by Elma's 3-year warranty
+View Sieve Cleaners Line
+Elmasonic xtra TT
+Heavy-duty benchtop units for up to 8-hour production duty.
+* Sweep and Dynamic modes for uniform and boosted cleaning
+* Built for production: continuous duty up to 8 hours/day
+* Timer 1-30 minutes or continuous; heat 30°C-80°C with auto start
+* Safety shutoff at 90°C or 8 hours continuous
+* All models include ball-valve drains; robust stainless construction
+View xtra TT
+Accessories and drying
+Match baskets, lids, racks, and dryers to your tank size for faster workflows and safer parts handling.
+Baskets & fixtures
+Protect transducers and improve drainage for even cavitation.
+Browse accessories
+Elma Dry units
+Filtered hot or ambient air drying for sensitive parts after cleaning.
+See Elma Dry
+Chemistries
+Biodegradable detergents tuned for metals, plastics, optics, and electronics.
+Shop solutions
+Where benchtop cleaners fit best
+Labs & R&D
+Degassing, sample prep, and glassware cleaning with precise controls.
+Service benches
+Gunsmiths, jewelers, and instrument techs needing fast turnaround.
+Manufacturing cells
+Point-of-use cleaning for small parts before assembly or inspection.
+Benchtop Ultrasonic Cleaner FAQs
 Which Elma line should I pick?
 Choose E Plus for routine work, Select for programmable recipes, P for dual-frequency control and variable power, and Xtra or xtra TT for heavy-duty cleaning or shift operation (cleaning 6-8 hours/day).
-
-
 What tank size do I need?
 Size to the basket that will hold your largest part. Make sure the part will be fully submerged in the bath and keep parts off the tank bottom for even cavitation.
-
-
 Do I need special chemistry?
 Use ultrasonic-safe detergents matched to your soils and materials. They reduce foam, improve wetting, and protect soft metals and optics.
-
-
 How long should cycles run?
 Most loads clean in 5-20 minutes. Use the shortest time that does the job. Tough soils may need Dynamic or Pulse mode; delicate items may prefer Eco or higher frequency.
-
-
 Do I need a dryer?
 For fast turnaround or spotting-sensitive parts, add an Elma Dry unit to push filtered hot or ambient air through baskets.
-
-
 What about warranty?
 Elma benchtop units carry a 2-year warranty; Xtra and xtra TT tanks carry a 3-year warranty. Call us for service and scheduling.
+Need sizing or chemistry help?
+Tell us your parts, soils, throughput, and any validation requirements. We’ll spec the right tank, basket, chemistry, and dryer.
+Talk with an expertCall (908) 402-7258
+Related Articles
+* Specifying an Ultrasonic Cleaner
+* The Ultimate Guide to Ultrasonic Laboratory Equipment Cleaning
 
 
-
-
-Notes:
-* Header mismatch
 Industrial
+Industrial
+Large capacity ultrasonic cleaners come in a variety of volumes and feature sets best for cleaning larger objects or a large quantity of smaller objects
+ Industrial ultrasonic cleaners including Elmasonic xtra ST models
+
+* Large Tank Capacities
+* Dual Frequency Options
+* Filtration + Weir Ready
+* Explosion-Proof Options
+* Up to 3-Year Tank Warranty
+Contact a SpecialistCompare LinesIndustrial UsesSizing GuidanceFAQ
+Our strong industrial ultrasonic cleaners come in a variety of volumes and feature sets best for cleaning larger objects or a large quantity of smaller objects for longer periods of time.
+ Elmasonic Xtra
+
+Elmasonic Xtra
+Elmasonic Xtra benchtop units built for heavier-duty cleaning with reinforced tanks.
+ Elmasonic xtra TT
+
+Elmasonic xtra TT
+Elmasonic xtra TT tabletop units rated for extended duty cycles in industrial labs.
+ Elmasonic xtra ST
+
+Elmasonic xtra ST
+Elmasonic xtra ST floor-standing systems built for heavy-duty industrial cleaning with high power.
+ Shiraclean
+
+Shiraclean
+Shiraclean precision cleaning solutions for regulated labs and production environments.
+
+
+
+
+Choose the right industrial line
+Pick based on duty cycle, part size, and solvent requirements. Elma tanks bring long-life welds and proven Sweep and Dynamic modes.
+Elmasonic xtra TT (benchtop)
+Robust benchtop units for up to 8 hours/day production duty.
+* 37 kHz Sweep with Dynamic boost
+* Timer, drain, heat to 80 C with safety shutoff
+* Four tanks from 0.79–4.8 gal; 3-year tank warranty
+View xtra TT
+Elmasonic xtra ST (floor, dual freq)
+Portable 25/45 kHz floor units for coarse to fine cleaning.
+* Dual frequency; heavy-duty tank for 8 h/day
+* Timer, drain, heat to 80 C; casters for mobility
+* Seven tanks from 8–67 gal; optional filter and rinse
+View xtra ST
+Elmasonic Xtra (bench/floor)
+37 kHz power package for uniform industrial cleaning.
+* Extra power mode; energy-saving gentle mode
+* Bath temp 30–80 C; timed to 30 min or continuous
+* Welded stainless tanks with 3-year warranty
+View Xtra
+Shiraclean (filtered)
+Large tanks with weir, spray bar, and filtration to extend bath life.
+* 40 kHz Sweep; filtration and oil removal
+* Timer, heater, drain; portable on casters
+* Seven tanks from 25–204 gal
+View Shiraclean
+SOL XP (explosion-proof)
+For low flash point solvents like IPA or acetone; fully nitrogen inerted.
+* ETL listed; optional pump and purification
+* Optional cooling coils to reduce loss and odor
+* 10-year warranty on ultrasonic transducers
+View SOL XP
+Custom systems
+Built to spec when parts are too large or workflows need automation.
+* Custom baskets, agitation, filtration, rinse, and dry
+* Comparable pricing to standard tanks in many cases
+* 2-year warranty; designed with PhD support
+View custom options
+Common industrial uses
+Aerospace and precision machining
+Remove oils, chips, and polishing compounds from complex parts before assembly.
+Automotive and diesel
+Clean injectors, carburetors, transmission components, and reman parts.
+Electronics and PCB
+Flux removal and board cleaning with controlled cavitation and filtration.
+Tool and mold shops
+Strip oils, resins, and support materials; keep molds and tooling in spec.
 Industrial Ultrasonic Cleaner FAQs
-
-
 Which line should I start with?
-For small batches where a benchtop model is sufficient, use Xtra or xtra TT benchtop. For large parts or large batches use xtra ST portable floor models with optional particle filtration.  Where both particle filtration and oil skimming are needed, use Shiraclean. For cleaning with volatile solvents, use SOL XP.
-
-
+For small batches where a benchtop model is sufficient, use Xtra or xtra TT benchtop. For large parts or large batches use xtra ST portable floor models with optional particle filtration. Where both particle filtration and oil skimming are needed, use Shiraclean. For cleaning with volatile solvents, use SOL XP.
 How do I size the tank?
 Your largest part should fit inside the basket and be completely submerged in the liquid. For batches, size for throughput. For Shiraclean models, large parts can rest on the bottom rack inside the tank, should not contact the inside walls, and should have a height less than the working depth of the tank.
-
-
 What duty cycle can these run?
 Xtra benchtop handles up to 6 hours of continuous operation; xtra TT and xtra ST handle up to 8 hours/day or single shift operation; Shiraclean is built for daily industrial duty.
-
-
 Can I run flammable solvents?
 Use SOL XP, which is explosion proof and NRTL certified. Standard aqueous units must not be used with solvents that have flash points.
-
-
 Do I need filtration?
 For removal of particulates, add filtration to an xtra ST tank or choose Shiraclean to extend bath life and maintain performance.
-
-
 What is a weir and do I need one?
-A weir is a skimming ledge leading to an additional tank or section.  A spray bar is used to push liquid on the surface of the main ultrasonic tank over the ledge.  This removes oil floating on the surface of the cleaning solution.  Floating oil that comes off oily parts can recoat the parts when they are removed from the tank.  A weir and spray bar keep the liquid surface free of oil and are helpful when cleaning oily parts.
+A weir is a skimming ledge leading to an additional tank or section. A spray bar is used to push liquid on the surface of the main ultrasonic tank over the ledge. This removes oil floating on the surface of the cleaning solution. Floating oil that comes off oily parts can recoat the parts when they are removed from the tank. A weir and spray bar keep the liquid surface free of oil and are helpful when cleaning oily parts.
 What about warranty and support?
 Elma industrial tanks carry up to a 3-year tank warranty (xtra TT, Xtra, and xtra ST); SOL XP transducers carry 10 years. Our team supports sizing, installation, and service.
+Need sizing, filtration, or solvent guidance?
+Tell us your parts, soils, solvent, duty cycle, and cleanliness targets. We will match the right tank, basket, filtration, and safety package.
+Talk with an expertCall (908) 402-7256
+Related Articles
+* Heavy Parts Degreasing with Industrial Ultrasonic Cleaners
+* Picking the Best Industrial Ultrasonic Cleaner
+
+
 Ultrasonic Cleaner Products
-pro
+Ultrasonic Cleaners
+Your Ultimate Machine for Powerful Commercial Cleaning
+ Ultrasonic cleaners lineup from benchtop to industrial systems
+
+* Benchtop + Industrial
+* Small to Large Tanks
+* Application-Matched Accessories
+* Fast U.S. Availability
+* Specialist Guidance
+Contact a SpecialistBenchtop LineupIndustrial LineupResourcesFAQ
+Ultrasonic cleaners are revolutionizing cleaning processes across shops and laboratories. They offer a highly effective and efficient way to clean virtually anything that can be immersed in a solution. At Tovatech, we offer a range of professional ultrasonic cleaners designed to save you time and deliver exceptional results in commercial, industrial, and laboratory operations. Cleaners come in a range of sizes from benchtop cleaners for smaller items to large floor-mounted ultrasonic cleaners for large part cleaning needs. Discover how an ultrasonic cleaner can benefit you.
+
+
+Benchtop Ultrasonic Cleaners
+Compact, versatile tanks for labs, service benches, and light production.
+Browse benchtop models
+Industrial Ultrasonic Cleaners
+Heavy-duty benchtop and floor tanks for demanding industrial workloads.
+Browse industrial models
+Benchtop Lineup
+ Elmasonic E Plus ultrasonic cleaner
+
+Elmasonic E Plus
+Straightforward benchtop performance for daily cleaning, mixing, and degassing workflows.
+* Dynamic + Eco; timer 1-30 min or continuous
+* Heat to 80°C on heated models
+* Sizes 0.25-7.5 gal
+ Elmasonic Select ultrasonic cleaner
+
+Elmasonic Select
+Program-driven cleaning for teams that need repeatable cycles and tighter process control.
+* 5 modes; timer 1 min-6 hrs; heat to 80°C
+* Stores 4 programs (time, temp, mode)
+* Sizes 0.75-24 gal
+ Elmasonic P ultrasonic cleaner
+
+Elmasonic P
+Dual-frequency precision for delicate parts, narrow channels, and critical lab/service tasks.
+* Dual freq 37/80 kHz; 4 modes
+* Variable power; timer and heat to 80°C
+* Sizes 0.75-7.5 gal
+Industrial Lineup
+
+Elmasonic Xtra
+Industrial benchtop cleaners built for 8-hour duty cycles with Dynamic and Eco modes, welded stainless tanks, and a 3-year tank warranty.
+
+Elmasonic xtra ST
+High-capacity floor systems with dual-frequency flexibility for large parts and demanding processes.
+ Shiraclean industrial ultrasonic cleaner
+
+Shiraclean
+High-capacity 40 kHz systems with dual-cartridge filtration for machined parts, mold cleaning, and heavy industrial workflows.
+Helpful Resources
+* Specifying an Ultrasonic Cleaner
+* Ultrasonic Cleaning Solutions
+* Ultrasonic Cleaner FAQs
+Industries We Serve
+ 3D printed engine prototype
+
+Additive Manufacturing
+Resin removal and post-process cleanup.
+ Aerospace parts on clean bench
+
+Aerospace
+Precision parts and tight-tolerance cleaning.
+ Clean automotive carburetor
+
+Automotive
+Injectors, valves, DPF/EGR components.
+ PCB in cleanroom environment
+
+Electronics
+Flux removal and delicate assemblies.
+ Firearm parts ready for cleaning
+
+Firearms
+Firearm maintenance and parts prep.
+ Industrial ultrasonic cleaning system
+
+Industrial & MRO
+Process prep, part rework, surface prep.
+ Laboratory sample preparation workspace
+
+Laboratory
+Sample prep, precision glassware, degassing.
+ Medical device production
+
+Medical Device Manufacturing
+Instruments, implants, validation-ready workflows.
+ Pharmaceutical production environment
+
+Pharmaceutical and Biotech
+Clean-in-process parts and fixtures.
+ Injection mold tooling components
+
+Plastics Injection Molding
+Molds, tooling, and surface preparation.
+ Metal worker using ultrasonic cleaning machine
+
+Precision Machining and Tooling
+CNC parts, molds, dies, fixtures.
+ Optics and photonics cleaning
+
+Optics
+Lens assemblies, coatings, scratch-free cleaning.
+Ultrasonic Cleaning FAQs
+How do ultrasonic cleaners work and what is cavitation?
+Transducers vibrate the tank to create high-frequency pressure waves. These form and collapse microscopic bubbles (cavitation) that scrub surfaces, including crevices, without abrasion.
+What size tank do I need?
+Match the dimensions of the largest part to both tank and basket. Ensure that the part will be fully submerged in the bath. Avoid resting parts on the tank bottom.
+What frequency should I use?
+Lower frequencies (25 kHz) deliver aggressive cleaning for heavy soils and rugged parts. Mid-range frequencies (37-45 kHz) are suitable for the overwhelming majority of cleaning applications. Higher frequencies (80+ kHz) are for extremely delicate surfaces or fine features.
+What is Sweep, Pulse, Dynamic, and Eco mode?
+Sweep evens out energy for uniform results; Pulse adds bursts for stubborn soils; Dynamic alternates between Sweep and Pulse to optimize cleaning; Eco lowers power to reduce noise and energy use.
+What liquids can I put in the tank?
+Use water with purpose-formulated ultrasonic solutions for the soil and material. For flammable solvents, use solvent-filled beakers immersed in water, or use an explosion proof ultrasonic cleaner rated for hazardous materials.
+Do you offer explosion proof ultrasonic cleaners?
+Yes! We offer explosion proof ultrasonic cleaners designed for safe use with flammable solvents and hazardous environments. Learn more here.
+Can I put dishwashing liquid in the tank?
+You could, but it’s not recommended. To get the best results use only approved ultrasonic chemistries or tank-safe cleaning solutions.
+What temperature should I use?
+Follow the guidance on the technical specifications sheet for the cleaning solution; many detergents work best around 40-60°C. Heat speeds cleaning but confirm compatibility for sensitive parts.
+How long should I clean my parts?
+Typical cycles run a few to 20 minutes depending on soil load, chemistry, and frequency. Validate on your parts and record the winning recipe.
+Do I need a basket?
+Yes—keep parts off the tank bottom to protect transducers and improve cavitation. Fixtures also prevent parts from touching each other.
+How can I check if my ultrasonic tank is working properly?
+Periodically verify with a wattmeter and a foil test: stable power draw and uniform foil pitting indicate healthy cavitation.
+How often should I change the cleaning solution?
+Change when visibly dirty, oily, or when results are less than optimum. Skim oils, filter out particulates, and refresh to maintain performance. If cleaning dental or medical instruments, solution should be changed daily.
+Not sure which cleaner fits?
+Tell us your parts, soils, and throughput and we will recommend the right ultrasonic setup. A quick call or email gets you a tailored solution.
+Message an ultrasonic specialist Chat with us now
+Prefer to talk? (908) 402-7243 · info@tovatech.com
+Why Ultrasonic Cleaning
+How it works
+Ultrasonic cavitation scrubs surfaces with microscopic bubbles, reaching crevices brushes and sprays miss.
+Benefits
+Thorough, repeatable cleaning that is gentle on parts, saves time, and supports water-based chemistries.
+Applications
+Industrial parts, precision assemblies, dental and medical instruments, jewelry, optics, and lab glassware.
+
+
 E Plus  - Heated
 E Plus - Easy, Economical, Effective (for product line page)
 * Easy to operate
@@ -225,24 +791,114 @@ Key features
 
 
 E Plus FAQ
+Elmasonic E Plus
+Strong safe cleaning and mixing; easy to operate
+ Elmasonic E Plus benchtop ultrasonic cleaners * 37 kHz frequency
+* Timer + heat
+* 2-year warranty
+Shop ModelsProduct FeaturesContact a SpecialistResourcesFAQ
+
+
+Elmasonic E Plus: Versatile Benchtop Cleaning
+ Elmasonic E Plus
+
+9 tank sizes37 kHz operationMade in Germany2-year warranty
+Key Features & Benefits
+* Easy to operate
+* Rapid, thorough cleaning and mixing
+* Powerful Dynamic mode removes stubborn contaminants
+* Quiet, gentle, energy-saving in Eco mode
+* Tanks up to 7.5 gallon capacity
+* Made in Germany
+ Elma EP300H Ultrasonic Cleaner
+
+Elmasonic E Plus
+What is Elmasonic E Plus?
+Choose the easily operated Elmasonic E Plus for fast and thorough cleaning of a wide range of parts and instruments. Dynamic mode combines sweep frequency for uniform cleaning action with burst of power to remove stubborn contaminants, quickly degas fresh cleaning solutions, or prepare lab samples. Eco mode offers quiet gentle cleaning at reduced power. This economical product line is manufactured in Germany to the highest quality standards and is backed by a 2-year warranty from your purchase date.
+Product Line Description
+bolt
+Dynamic Mode
+Combines sweep for cleaning uniformity with pulse to remove stubborn contaminants, degas fresh solutions, or for mixing and sample prep in the lab.
+insights
+Power Tracking
+The microprocessor-controlled generator maintains constant ultrasonic power, sensing and adjusting for light or heavy loads in the tank. Digital operation ensures reproducible performance from run to run.
+timer
+Timer
+Select the cleaning time from 1-30 minutes. Or set the unit for continuous operation. In this mode you can stop the cleaning manually.
+eco
+Eco Friendly
+Eco Mode offers reduced-power gentle cleaning, quiet operation, and extends tank lifetime.
+whatshot
+Heater
+Set the cleaning temperature from 30°C to 80°C in increments of 5°C. (EP10, EP20, and EP30 models do not have heating)
+water_drop
+Drain
+E Plus line models from EP60H to EP300H have a rear drain with a valve for easy emptying of the tank. The valve is located on the side of the tank for easy access.
+Elmasonic E Plus Models
+Model
+	Tank Volume (gal)
+	Internal Dimensions (L x W x H in.)
+	EP10
+	0.25
+	7.5 x 3.3 x 2.4
+	EP10H
+	0.25
+	7.5 x 3.3 x 2.4
+	EP20
+	0.5
+	5.9 x 5.4 x 3.9
+	EP20H
+	0.5
+	5.9 x 5.4 x 3.9
+	EP30
+	0.75
+	9.4 x 5.4 x 3.9
+	EP30H
+	0.75
+	9.4 x 5.4 x 3.9
+	EP40H
+	1.0
+	9.4 x 5.4 x 5.9
+	EP60H
+	1.5
+	11.8 x 5.9 x 5.9
+	EP100H
+	2.5
+	11.8 x 9.4 x 5.9
+	EP120H
+	3.5
+	11.8 x 9.4 x 7.9
+	EP180H
+	5.0
+	12.9 x 11.8 x 7.9
+	EP300H
+	7.5
+	19.9 x 11.8 x 7.9
+	Downloads & Resources
+menu_book
+User Manual
+Operating instructions, maintenance guidance, and troubleshooting.
+Download Manual
+description
+Product Brochure
+Overview of features, benefits, and application examples.
+Download Brochure
+Frequently Asked Questions
 When is Elmasonic E Plus the right fit?
 Choose E Plus for reliable daily cleaning when you need straightforward controls, repeatable results, and strong long-term value in routine lab and production workflows.
-
-
 Can E Plus clean delicate components safely?
 Yes. Use correct basket spacing, and validated chemistry to clean delicate parts while maintaining consistent cavitation coverage.
-
-
 Do all E Plus models include heating and drain valves?
 All heated models include temperature control. Drain valves are available on larger heated units; review each model page for exact drain configuration.
-
-
 What chemistry should I run in an E Plus cleaner?
 Use ultrasonic-safe detergents matched to your soil and substrate. Avoid incompatible chemistry and follow concentration and temperature guidance from the cleaner supplier.
-
-
 How do I size the right E Plus model?
 Match your largest part to basket dimensions and required throughput. If you share part dimensions and batch targets, we can recommend the best-fit model.
+Related Articles
+* Specifying an Ultrasonic Cleaner
+* The Ultimate Guide to Ultrasonic Laboratory Equipment Cleaning
+
+
 P Line
 For P30SE:
 No drain ensures uniform ultrasonic power distribution
@@ -1049,7 +1705,7 @@ The right accessories extend tank life and improve results. Secure parts, protec
  Stainless Steel Baskets
 
 Stainless Steel Baskets
-Stainless steel baskets sized to your ultrasonic tank to support parts and protect tank.
+Stainless steel baskets sized to your ultrasonic tank to support parts and protect the tank.
  Mute Boxes
 
 Mute Boxes
@@ -1090,67 +1746,77 @@ Shop by accessory type
 Beakers & Supports
 Beakers and beaker-supporting stainless steel tank covers.
 Shop beakers & supports
-Lids
-Control vapors, retain heat, and reduce noise with lids sized to your tank.
-Shop lids
+Drying Units
+Speed drying with matched drying units after cleaning and rinsing parts.
+Shop drying units
 Basket Mats
 Protect instruments that are too delicate to contact a stainless steel basket.
 Shop mats
-Drying Units
-Speed drying with matched drying units after cleaning and rinsing parts .
-Shop drying units
+
+
 Mute boxes
 Elmasonic Mute Boxes reduce ultrasonic cleaner noise by up to 85% while managing vapors and heat for daily lab use. Stainless steel construction and integrated lighting make them ideal for shared or customer-facing environments.
 Shop mute boxes
+Lids
+Control vapors, retain heat, and reduce noise with lids sized to your tank.
+Shop lids
+
+
 Featured accessories
 Flask clamps (50-1000 mL)
 Secure Erlenmeyer flasks to baskets for sample prep and degassing.
 * Keep flasks in position and prevent them from tipping.
-* Sizes: 50 mL, 250 mL, 500 mL, 1000 mL.
-* Use with any Elma basket type.
+* For flask sizes: 50 mL, 250 mL, 500 mL, 1000 mL.
+* Use with any Elma benchtop basket.
 Acid-resistant tubs
 Protect stainless tanks when using strong mineral acids. May be used for solvents with flash point ﹥100°C.
-* Sizes for 30/40/60, 100/120, 180, and 300 tanks.
+* Sizes for 30/40/60, 100/120, 180, and 300 benchtop tanks.
 * Check fit: 30/40/60, 100/120, 180, 300.
 * Helps meet safety guidance for acid and solvent handling.
 Positioning & holders
 Beaker holders, test tube racks, hooks, pins, and combs to set parts precisely.
 * Secure parts or samples in position for optimized cleaning or mixing.
-* Prevents parts shadowing and improves cavitation reach.
+* Prevent parts shadowing and improve cavitation reach.
 * Combine pins and combs with modular baskets for custom layouts.
 * Find beaker holders and pins/combs.
-Filtration, cooling, noise control
-Extend bath life, manage heat, and lower noise for operator comfort.
-* Filtration/oil skimmers for long-running baths.
-* Cooling coils to manage temperature rise.
+
+
+Cooling, noise control
+Reduce noise for operator comfort, maintain bath temperature.
+* Mute boxes to lower noise level.
+* Cooling coils to prevent bath temperature rise. Use when treating thermally sensitive samples.
+
+
 Choose by application
 Lab and life sciences
 * Flask clamps and beaker holders for glassware security.
-* Neutral or acid-resistant inserts when using specialty chemistries.
-* Fine mesh baskets for small parts and samples.
-Industrial and MRO
-* Modular baskets with pins to position heavy or odd shapes.
-* Filtration and oil skimming to keep baths productive.
-* Cooling coils to control bath temperature on long cycles.
+* Modular baskets with pins to position tubes and other samples.
+* Fine mesh baskets for very small parts.
+* Cooling coils to control temperature when mixing thermally labile samples.
+* Noise reduction boxes for quiet operation
+Industrial
+* Acid-resistant inserts when using specialty chemistries.
+* Range of fixtures to hold parts in place during cleaning.
+* Insulated hinged lids to reduce noise from xtra ST units.
+* Filter units for xtra ST models to extend bath lifetime.
 Jewelry, watch, optics
-* Small mesh baskets and holders to prevent loss of tiny items.
-* Noise reduction housings for front-of-house or retail settings.
-* Low-foam accessories for clear baths and easy inspection.
-Extend bath life
-Filtration and skimming reduce chemistry costs and downtime between bath changes.
+* Fine mesh baskets to prevent loss of tiny parts and stones.
+* Jewelry hooks to support chains
+
+
 Protect your tank
-Use inserts or tubs whenever chemistries are not stainless-safe; keep parts off walls.
+Use a basket to keep parts off the tank bottom and away from tank walls. Use inserts or tubs whenever chemistries are not stainless-safe.
 Improve results
-Correct positioning eliminates dead zones and ensures even cavitation across parts.
+Use accessories to position your parts or samples for optimum cleaning or mixing results.
 Accessory FAQs
-How do I size beakers and clamps?
-Match beaker volume to your parts (50, 250, 500, 1000 mL) and pick the same-size clamp secured to a mesh-bottom basket so glass stays off the tank walls.
+How do I size beakers?
+Note the inside dimensions of the beaker and make sure your parts will be fully submerged in the cleaning liquid.  The beaker itself does not need to be fully submerged in the tank; 1-2 inches is fine.
 Which lid fits my tank?
-Order by tank family (30/40/60, 100/120, 180, 300, etc.). Choose lids with cutouts when running beakers or clamps to manage vapors and clearance.
-Do I need a tank mat?
-Use mats to cushion heavy parts, protect the tank floor, and damp rattles. Size them to your tank family so they sit flat without bunching.
+Order by tank footprint size (30/40, 60, 70/80, 100/120, 180, 150/300, etc.). Elmasonic xtra ST models have a choice of two lids: a stainless steel lid that lifts off the tank or an insulated hinged lid that’s attached to the tank.
+Do I need a silicone basket mat?
+Silicone mats prevent parts from contacting the stainless steel basket.  Use for extremely delicate parts that may be damaged by contact with metal during cleaning.  For example, the very fine tip on an ophthalmic surgical instrument should be protected with a silicone mat.
 Which drying unit should I choose?
-Match dryer chamber to your basket footprint: compact for benchtop, mid for 100/120-class, and larger units for industrial loads and xtra ST/TT tanks.
+Dryers come in three sizes: 30, 120, and 300. Elma Dry 30 will fit one Elmasonic 30 or 40 basket.  Elma Dry 120 will fit one Elmasonic 100 or 120 basket; or two Elmasonic 30 or 40 baskets.  Elma Dry 300 will fit one Elmasonic 150 or 300 basket; two Elmasonic 100 or 120 baskets; or three Elmasonic 60 baskets.
 
 
 
@@ -1158,40 +1824,36 @@ Match dryer chamber to your basket footprint: compact for benchtop, mid for 100/
 Baskets
 Stainless Steel Baskets
 Baskets, Pins, and Positioning
-Set parts precisely and keep them off tank walls for even cavitation and repeatable results.
+Set parts precisely and keep them off tank bottom and walls for even cavitation and repeatable results.
 
 
 Choose your basket type
-Match basket style to part size, weight, and exposure needs. Modular baskets pair with pins and dividers for precise placement.
-Modular baskets + pins
-Best for complex parts, mixed loads, and delicate items that need separation.
-* Adjustable pin layout prevents contact and shadowing.
+Match basket style to part size, weight, and exposure needs. Modular baskets pair with pins and combs for precise placement.
+Perforated stainless steel baskets + pins
+For all types of parts and lab samples.
 * Shop modular baskets
+* Adjustable pin layout prevents contact and shadowing.
 * Pins and holders
 Fine mesh baskets
 Capture very small parts and prevent loss during handling.
 * Ideal for jewelry, fasteners, and micro components.
-* Fine mesh baskets
-Solid side / mesh bottom
-General-purpose loading with strong support for heavier parts.
-* Good airflow and drainage without small-part loss.
-* Works well with clamps and beaker supports.
+* Pair fine mesh baskets with beakers and beaker supports
+
+
 Positioning best practices
 Keep parts separated
-Use pins and dividers so parts do not touch each other or the tank walls.
+Place parts in a single layer in the basket.  Position parts so that no air pockets are trapped inside complex shapes.  Ultrasonic cleaning works only where the liquid contacts the part surface.
 Balance the load
 Even distribution improves cavitation reach and reduces cycle variance.
 Match the tank size
-Select baskets sized to your tank family for consistent clearance and fluid flow.
+Select baskets sized to your tank for consistent clearance and fluid flow.
 Basket & positioning FAQs
-Which basket style should I choose?
-Use modular baskets with pins for complex loads, fine mesh for tiny parts, and solid side/mesh bottom for general-purpose work.
-Do pins reduce cavitation?
-No—properly spaced pins improve exposure by keeping parts separated and off the tank walls.
-Can I stack baskets?
-Yes, but keep clearance between layers and avoid blocking flow paths to maintain uniform cleaning.
+Do perforated metal baskets perform as well as mesh baskets?
+Testing at Elma’s research laboratory has established that perforated metal works even better than mesh!
+Do beakers or tubs reduce cavitation?
+As the ultrasonic energy passes through the walls of beakers and tubs some of the energy is absorbed before reaching your parts or samples.  A rough estimate of energy loss is 15% for glass beakers and 20% for plastic tubs. If you use a powerful Elma ultrasonic cleaner, these losses will not be noticeable since the cleaning or mixing performance will still be outstanding.
 How do I match basket size to my tank?
-Choose a basket built for your tank family (30/40/60, 100/120, 180, 300). We can confirm fit if needed.
+Choose a basket built for your specific tank.  If you are not certain about your choice, call us for confirmation.
 
 
 Mute Boxes
@@ -1243,63 +1905,67 @@ Specification
 Will my cleaner fit in a mutebox?
 Match the mute box size to your Elmasonic unit size. If you are unsure, share your model number and we will confirm fit.
 How much does the mutebox reduce the noise?
-Noise reduction is up to 85%, depending on the cleaner model, load, and setup. The enclosure is ventilated, so normal cavitation performance remains consistent.
+Noise reduction is up to 85%, depending on the cleaner model, load, and setup.
 Can I run long cycles inside a mute box?
-Yes. Vapors are exhausted through a silenced drain so heat and moisture do not build up inside the enclosure.
+Yes. Vapors are exhausted so heat and moisture do not build up inside the enclosure.
 
 
 Drying Units
 Drying Units
-Speed parts turnover and prevent water spots with matched drying units for Elmasonic cleaners.
+Speed parts turnover with matched drying units for Elmasonic cleaners.
 
 
 Pick a dryer for your tank
-Elmadry units pair with common tank sizes to keep workflows moving after ultrasonic cleaning.
-Compact dryers
-For benchtop tanks and small parts loads.
+Elmadry units pair with common tank sizes to keep workflows moving after ultrasonic cleaning and rinsing.
+Compact dryer
+For Elmasonic 30/40 benchtop tanks and small parts loads.
 * Fast warm-air drying for small assemblies and labware.
 * Great next step after Select, E Plus, or P-line cleaning.
-Mid-size dryers
+Mid-size dryer
 Handles baskets from popular 100/120-class tanks.
-* Adjustable temperature; protects sensitive finishes.
-* Pairs well with multi-basket workflows.
-Large-capacity dryers
-For higher throughput and larger industrial parts.
-* Deep chambers for bulky items; controlled airflow.
-* Complements xtra TT/ST or floor units.
+* Select warm or cold air; protects sensitive finishes.
+* Cover to create flow turbulence and speed drying
+Large-capacity dryer
+For higher throughput and larger parts.
+* Fits one Elmasonic 300 basket or three Elmasonic 60 baskets..
+* Dust filter prevents room dust from re-contaminating parts..
 Drying best practices
 Rinse then dry
-Rinse parts after cleaning to remove residues, then move directly to the dryer to avoid spotting.
-Use baskets or racks
+Rinse parts with deionized water after cleaning to remove residues, then move directly to the dryer to avoid spotting.
+Use baskets
 Keep parts organized in baskets so you can transfer directly from tank to dryer without handling damage.
 Watch heat-sensitive parts
-Start with lower temperatures for plastics, optics, or electronics and increase only as needed.
+Dry with ambient temperature air or air heated to 70°C.
 Drying unit FAQs
 Which dryer matches my tank?
-Match dryer chamber size to your basket footprint—small for benchtop tanks, mid for 100/120-class, large for industrial loads.
+Match dryer chamber size to your basket footprint. Dryers come in three sizes: 30 (small), 120 (mid-size), and 300 (large).
+* Elma Dry 30 fits one Elmasonic 30 or 40 basket.
+* Elma Dry 120 fits one Elmasonic 100 or 120 basket; or two Elmasonic 30 or 40 baskets.
+* Elma Dry 300 fits one Elmasonic 150 or 300 basket; two Elmasonic 100 or 120 baskets; or three Elmasonic 60 baskets.
 Can I dry delicate parts?
-Yes. Start with low temperatures and gentle airflow, then increase as parts allow.
+Yes. Elma Dry units have very gentle air flow for sensitive parts. If parts are heat sensitive, select cold air drying.
 Do I need a separate rack?
-Use your existing baskets or add racks to keep parts spaced for even drying and minimal handling.
+Use your existing baskets to keep parts spaced for even drying and minimal handling.
 How do I avoid water spots?
-Rinse with deionized water when possible and move parts to the dryer immediately after cleaning.
+Rinse with deionized water when possible and move parts to the dryer immediately after cleaning.  Depending on the level of cleanliness required, more than one rinsing step may be needed.
 
 
 Pans/Tubs
 Acid-Resistant Tubs
-Shield stainless tanks when working with aggressive acids or solvents. Sized to match common Elmasonic tank families.
+Shield stainless tanks when working with aggressive acids or solutions. Sized to match common Elmasonic tank families.
 
 
 Why use acid-resistant tubs
 Isolate harsh chemistries, protect tank surfaces, and keep workflows safe and repeatable.
 Tank protection
-Prevent corrosion or etching when using mineral acids or stainless-unsafe solvents.
-* Use tubs whenever chemistry is not stainless-safe.
-Chemistry isolation
-Keep aggressive liquids contained while the tank runs water or mild solutions.
-* Works well with basket inserts or clamps.
+Prevent corrosion or etching when using mineral acids or stainless-unsafe solutions.
+* Use tubs whenever chemistry is not compatible with stainless steel.
+* Partially fill tank with water; add a small amount of detergent to the water to promote cavitation
+Safe Cleaning with Solvent
+An ultrasonic tank may be directly filled only with liquids that have no flash point.
+* Tub may be filled with solvent with a flash point > 100°C.
 Match to your tank
-Sizes align to standard Elmasonic tank families for stable fit.
+Sizes align to standard Elmasonic tank families for correct fit.
 * Choose by 30/40/60, 100/120, 180, or 300.
 Choose your size
 30/40/60
@@ -1311,52 +1977,40 @@ Acid Resistant Tub for 180 (SKU 207 091 0000)
 300
 Acid Resistant Tub for 300 (SKU 200 000 8000)
 Acid tub FAQs
+Can I use a basket in the tub?
+Yes. Baskets aid in lifting parts out of the tub. However, note that baskets are stainless steel and may be damaged by the liquid.  Also note that the standard basket for your tank will not fit in the tub. A smaller basket must be used.
 When do I need an acid tub?
 Use a tub when the chemistry is not stainless-safe or when working with strong mineral acids.
 Are solvents compatible?
-Confirm that the solvent is polypropylene-compatible and has a flash point >= 100 C before use.
-Can I use baskets in the tub?
-Yes. Baskets keep parts off the tub walls and improve cavitation exposure.
+Confirm that the solvent is polypropylene-compatible and has a flash point > 100°C before use.  The tub comes with a plastic lid that is not solvent resistant.  If a lid is needed for use with solvent, ask us about a stainless steel lid that will fit your tub.
 How do I pick the right size?
 Choose the tub matched to your tank family (30/40/60, 100/120, 180, 300). We can confirm fit.
 Nee
 
 
 Beakers & Supports
-Beakers & Supports
-Secure beakers, flasks, and tubes so they stay off the tank walls and deliver consistent cavitation.
+Beakers & Supports this page has wrong image
 
 
 Pick the right holder
-Choose clamps and support hardware that match your beaker volume and basket style to protect glassware and improve cleaning.
-Flask clamps
-Mount Erlenmeyer flasks to mesh-bottom baskets for mixing or solvent isolation.
-* Sizes: 50 mL, 250 mL, 500 mL, 1000 mL.
-* Prevents glass rattle and shadowing; ideal for lab prep.
-Beaker holders & rings
-Support beakers in modular baskets to keep them stable during cavitation.
+Use beaker supports to secure beakers in place and at the correct depth in the tank.
+
+
+Beaker holders & rubber rings
+Support beakers to keep them stable during sonication.
 * Pair with lids to reduce evaporation and odors.
-* Use with water-and-surfactant in the main bath and solvent in the beaker.
-Pins, dividers, racks
-Position parts and glassware precisely for even energy distribution.
-* Create custom layouts for small parts or multiple beakers.
-* Helps avoid dead zones and protects tank walls.
+* Adjust beaker height with rubber ring.
+* Use with water-and-surfactant in the main bath to promote cavitation.
 Setup tips
 Keep glass off steel
-Always secure beakers so they do not contact the stainless tank—this preserves cavitation and prevents damage.
-Balance the load
-Distribute weight evenly across the basket; level beakers for consistent fill depth.
+Always secure beakers so they do not contact the stainless tank—this prevents damage.
 Mind temperature & chemistry
-Use compatible clamps for heated cycles; isolate aggressive solvents in beakers with lids to control vapors.
+Isolate solvents and aggressive solutions in beakers with lids to control vapors, protect tank, and reduce solvent or solution usage.
 Beaker holder FAQs
-Which clamp size should I pick?
-Match clamp volume to the beaker (50, 250, 500, 1000 mL) and attach to a mesh-bottom basket for stability.
+Which beaker support should I pick?
+Choose a support designed to fit your tank.  It should support the desired number of beakers. Note that two beaker sizes are available: 600 mL and 1000 mL.
 Can I run solvents with these supports?
 Yes. Isolate the solvent in the beaker, keep water in the main tank, and use a lid plus ventilation.
-How do I prevent rattling?
-Tighten clamps securely and ensure beakers are level. Add pins/dividers to stop movement during long cycles.
-Can I stack multiple beakers?
-Use a modular basket with spaced clamps; keep clearance between beakers for even cavitation.
 Nee
 
 
@@ -1391,69 +2045,57 @@ Which lid fits my tank?
 Choose the lid sized for your tank family (30/40, 60, 100/120, 180, 300). Ask us if you are unsure.
 Do lids reduce noise?
 They help, especially with smaller tanks. For maximum noise reduction with a benchtop unit, pair lids with a Mutebox. For xtra ST models, use insulated hinged lids to minimize noise.
-Where are the rest of the xtra ST lids?
+Where are the rest of the xtra ST lids?  - DONE
 Mats
-Tank Mats & Cushions
-Protect your stainless tank, steady parts, and reduce noise with purpose-built tank mats.
+Basket Mats
+Protect your sensitive instruments and parts with silicone basket mats.
 
 
-Benefits of tank mats
-Mats create a forgiving surface that protects both parts and tank walls while improving stability during cavitation.
-Protect the tank
-Prevents hard parts from striking stainless walls and floor.
-* Extends tank life and keeps cavitation uniform.
-Stabilize parts
-Reduces vibration and movement for delicate items.
-* Helpful for optics, electronics, and small assemblies.
-Lower noise
-Damps rattles and perceived noise, especially on benchtop units.
-* Combine with lids or housings for quieter operation.
+Benefits of Basket Mats
+Silicone mats prevent parts from contacting the stainless steel basket.  Use for extremely delicate parts that may be damaged by contact with metal during cleaning.
 How to choose
-Size to your tank
-Order mats that match your tank footprint (30/40/60, 100/120, 180, 300) for full coverage without bunching.
-Match your parts
-Pick thicker mats for heavy parts; thinner mats for lightweight or high-precision items.
-Pair with baskets
-Use mats under baskets to cushion loads; avoid direct part contact with the tank floor.
-Tank mat FAQs
-Do mats reduce cavitation?
-No—when sized correctly they protect the tank while maintaining effective energy transfer.
-Can I place parts directly on the mat?
-Yes for many items, but baskets are recommended for organization and consistent exposure.
-Which mat size fits my tank?
-Choose mats by tank family (30/40/60, 100/120, 180, 300). Ask us if you are unsure.
-Will mats help with noise?
-They damp rattles and can reduce perceived noise. Pair with a lid or housing for maximum effect.
+Size to your basket
+Mats are available in three sizes and can be cut to fit your basket. The mat should cover the entire basket bottom for maximum protection of parts being cleaned.
+Basket Mat FAQs
+What are the mat types?
+The silicone mat insert 30 and 300 are thin, flexible, flat mats with holes in a mesh pattern.  The silicone nap mat has raised points to hold the part above the solid bottom surface of the mat, allowing liquid to circulate around the parts.
+
+
 
 
 Other
-Other Accessories
-Keep your ultrasonic workflow stable and temperature controlled with clamps and cooling coils.
+Other Accessories remove hinged lids from this page
+Keep your ultrasonic workflow stable and temperature controlled with clamps, racks, and cooling coils.
 
 
 Core accessories
-These items show up most often in lab and production workflows. Use the links below to jump to the exact SKU from our export.
+These items show up most often in lab and production workflows. Use the links below to jump to the exact product.
 Flask clamps
-Secure Erlenmeyer flasks to prevent glass movement and keep vessels off tank walls.
+Secure Erlenmeyer flasks to prevent glass movement and keep vessels off tank floor and walls. Mount flask clamps to baskets.
 * 50 mL Flask Clamp (100 7553)
 * 250 mL Flask Clamp (100 7555)
 * 500 mL Flask Clamp (100 7557)
 * 1000 mL Flask Clamp (100 7558)
 Cooling coils
-Maintain bath temperature during long or high-energy cycles.
+Maintain bath temperature when treating thermally sensitive materials or during long or high-energy cycles.
 * Cooling Coil for 30/40/70/150 tanks (103 8735)
 * Cooling Coil for 60/80/100/120/180/300 tanks (103 7515)
-Pins, dividers, racks
+Pins and combs
 Position parts and glassware precisely for even energy distribution.
-* Create custom layouts for small parts or multiple beakers.
+* Create custom layouts for small parts or multiple tubes.
 * Prevent samples from tipping over, hold parts in position.
+* Enable optimized and reproducible positioning of parts and samples.
+Test tube racks
+Support test tubes in racks during sonication.
+* Additional rack sizes are available; contact us for information if you don’t see the right size.
+* Use with water-and-surfactant in the main bath.
 How to choose
-Match the tank footprint
-Cooling coils are sized to specific tank families. Confirm your tank size before ordering.
+Match the tank size
+Cooling coils are sized to specific tank depths. Confirm your tank size before ordering.
 Control heat
 Add cooling coils to protect thermally labile samples or to maintain temperature during very long runs.
 Protect glassware
-Flask clamps keep glass centered and stable so cavitation stays even and vessels do not contact the tank.
+Clamps keep flasks centered and stable so cavitation stays even and vessels do not contact the tank.
 Other accessories FAQs
 Do I need a cooling coil?
 Use a coil when cycles are long, samples or parts are sensitive to elevated temperature, or you need to keep the bath below a target temperature.
@@ -1461,6 +2103,12 @@ How do I pick an Erlenmeyer flask clamp size?
 Match the clamp to your flask volume (50, 250, 500, or 1000 mL) and mount it to a basket.
 Which cooling coil fits my tank?
 Choose the coil matched to your tank family: 30/40/70/150 or 60/80/100/120/180/300.
+
+
+
+
+
+
 
 
 Non-Ultrasonics
@@ -3331,3 +3979,6 @@ Use combinations of:
          * professional lab and industrial cleaning
 One-Sentence Brand Summary
 Tovatech provides professional-grade ultrasonic cleaning systems and accessories for industrial and technical teams that need reliable, repeatable performance.
+
+
+Tab 52
