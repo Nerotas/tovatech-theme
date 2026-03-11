@@ -5,6 +5,8 @@
 </div>
 
 <div class="modal-body">
+    {{> components/cart/exact-basket-upsell-root cart=cart mode="preview" added_line_item_id=cart.added_item.id added_product_id=cart.added_item.product_id}}
+
     <div class="previewCart">
         <section class="previewCartCheckout">
             {{#if cart.show_primary_checkout_button}}
@@ -51,52 +53,54 @@
                 {{lang 'cart.added_to_cart.view_or_edit_cart'}}
             </a>
         </section>
-        <section class="productView">
-            {{#with cart.added_item}}
-                <figure class="productView-image">
-                    <div class="productView-img-container">
-                        {{> components/common/responsive-img
-                            image=image
-                            class="productView-image--cart"
-                            fallback_size=../theme_settings.product_size
-                            lazyload=../theme_settings.lazyload_mode
-                            default_image=../theme_settings.default_image_product
-                        }}
+
+        <div class="previewCartProductColumn">
+            <section class="productView">
+                {{#with cart.added_item}}
+                    <figure class="productView-image">
+                        <div class="productView-img-container">
+                            {{> components/common/responsive-img
+                                image=image
+                                class="productView-image--cart"
+                                fallback_size=../theme_settings.product_size
+                                lazyload=../theme_settings.lazyload_mode
+                                default_image=../theme_settings.default_image_product
+                            }}
+                        </div>
+                    </figure>
+
+                    <div class="productView-details">
+                        <h2 class="productView-title">
+                            {{name}}
+                        </h2>
+
+                        <div class="productView-brand">
+                            {{brand.name}}
+                        </div>
+
+                        <div class="productView-price">
+                            {{#or ../customer (if ../theme_settings.restrict_to_login '!==' true)}}
+                                {{quantity}} &times; {{price.formatted}}
+                            {{else}}
+                                {{> components/common/login-for-pricing}}
+                            {{/or}}
+                        </div>
+
+                        {{#each options}}
+                            <dl class="productView-info">
+                                <dt class="productView-info-name">
+                                    {{name}}
+                                </dt>
+                                <dd class="productView-info-value">
+                                    {{{ sanitize value}}}
+                                </dd>
+                            </dl>
+                        {{/each}}
                     </div>
-                </figure>
+                {{/with}}
+            </section>
 
-                <div class="productView-details">
-                    <h2 class="productView-title">
-                        {{name}}
-                    </h2>
-
-                    <div class="productView-brand">
-                        {{brand.name}}
-                    </div>
-
-                    <div class="productView-price">
-                        {{#or ../customer (if ../theme_settings.restrict_to_login '!==' true)}}
-                            {{quantity}} &times; {{price.formatted}}
-                        {{else}}
-                            {{> components/common/login-for-pricing}}
-                        {{/or}}
-                    </div>
-
-                    {{#each options}}
-                        <dl class="productView-info">
-                            <dt class="productView-info-name">
-                                {{name}}
-                            </dt>
-                            <dd class="productView-info-value">
-                                {{{ sanitize value}}}
-                            </dd>
-                        </dl>
-                    {{/each}}
-                </div>
-            {{/with}}
-        </section>
-
-        {{> components/cart/exact-basket-upsell-root cart=cart mode="preview" added_line_item_id=cart.added_item.id added_product_id=cart.added_item.product_id}}
+        </div>
     </div>
 
     {{#if cart.suggested_products}}

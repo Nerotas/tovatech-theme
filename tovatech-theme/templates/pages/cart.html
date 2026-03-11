@@ -16,16 +16,16 @@ cart: true
         {{#if cart.items.length}}
             <div class="loadingOverlay"></div>
 
+            <div data-cart-basket-upsell>
+                {{> components/cart/basket-upsell}}
+            </div>
+
             <div data-cart-content>
                 {{> components/cart/content}}
             </div>
 
             <div data-cart-totals>
                 {{> components/cart/totals}}
-            </div>
-
-            <div data-cart-basket-upsell>
-                {{> components/cart/basket-upsell}}
             </div>
 
             {{#if cart.show_primary_checkout_button}}
@@ -43,13 +43,9 @@ cart: true
                 </div>
             {{/if}}
 
-            {{#if cart.additional_checkout_buttons}}
-                <div class="cart-additionalCheckoutButtons">
-                    {{#each cart.additional_checkout_buttons}}
-                        {{{this}}}
-                    {{/each}}
-                </div>
-            {{/if}}
+            <div data-cart-additional-checkout-buttons>
+                {{> components/cart/additional-checkout-buttons}}
+            </div>
         {{else}}
             <h3>{{lang 'cart.checkout.empty_cart'}}</h3>
             {{{ remote_api_scripts }}}
