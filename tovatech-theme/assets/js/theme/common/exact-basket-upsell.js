@@ -240,14 +240,16 @@ function getHeading(mode, recommendationCount) {
 
   if (mode === "cart") {
     return {
-      title: plural ? "Add the matched baskets" : "Add the matched basket",
-      description: "Keep parts off the tank bottom with the exact basket matched to each cleaner.",
+      title: plural ? "Your units still need baskets!" : "Your unit still needs a basket!",
+      description:
+        "Keep parts cleaner and extend tank life with the exact basket matched to your order.",
     };
   }
 
   return {
-    title: "Add the matched basket",
-    description: "Keep parts off the tank bottom with the exact basket matched to this cleaner.",
+    title: "Add Basket to Cart",
+    description:
+      "Keep parts cleaner and extend tank life with the exact basket matched to your order.",
   };
 }
 
@@ -262,8 +264,8 @@ function createUpsellCard(recommendation, onAddClick) {
   const label = document.createElement("p");
   const title = document.createElement("h3");
   const titleLink = document.createElement("a");
-  const forLabel = document.createElement("p");
   const button = document.createElement("button");
+  const cleanerLabel = formatCleanerLabel(recommendation.cleanerNames);
 
   card.className = "exactBasketUpsell-card";
   imageWrap.className = "exactBasketUpsell-imageLink";
@@ -271,12 +273,10 @@ function createUpsellCard(recommendation, onAddClick) {
   imageWrap.setAttribute("aria-label", recommendation.basket.name);
   body.className = "exactBasketUpsell-body";
   label.className = "exactBasketUpsell-label";
-  label.textContent = "Matched basket";
+  label.textContent = cleanerLabel ? `Matched to ${cleanerLabel}` : "Matched basket";
   title.className = "exactBasketUpsell-name";
   titleLink.href = recommendation.basket.path;
   titleLink.textContent = recommendation.basket.name;
-  forLabel.className = "exactBasketUpsell-for";
-  forLabel.textContent = `For: ${formatCleanerLabel(recommendation.cleanerNames)}`;
   button.className = "button button--primary button--small exactBasketUpsell-button";
   button.type = "button";
   button.textContent = `Add ${recommendation.remainingQty} to cart`;
@@ -301,7 +301,6 @@ function createUpsellCard(recommendation, onAddClick) {
   title.appendChild(titleLink);
   body.appendChild(label);
   body.appendChild(title);
-  body.appendChild(forLabel);
   body.appendChild(button);
   card.appendChild(imageWrap);
   card.appendChild(body);
