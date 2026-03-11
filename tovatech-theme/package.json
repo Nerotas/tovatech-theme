@@ -71,6 +71,7 @@
     "webpack-merge": "^5.8.0"
   },
   "scripts": {
+    "start:dev": "npm run buildDev && stencil start -c 1785306",
     "build": "npx webpack --config webpack.prod.js",
     "buildDev": "npx webpack --config webpack.dev.js",
     "lighthouse": "LOCALAPPDATA=/tmp APPDATA=/tmp USERPROFILE=/tmp TMPDIR=/tmp TEMP=/tmp TMP=/tmp npx lighthouse --config-path=../tooling/lighthouse/lighthouse.performance.config.cjs --quiet --output html --chrome-flags=\"--headless --no-sandbox --disable-dev-shm-usage --user-data-dir=../gitignorethis/lighthouse/profiles/theme-cli\" $URL",

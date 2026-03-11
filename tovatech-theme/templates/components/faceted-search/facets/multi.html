@@ -3,33 +3,98 @@
     {{> components/faceted-search/faceted-search-navigation}}
 
     <div id="facetedSearch-content--{{dashcase facet}}" class="accordion-content{{#unless start_collapsed}} is-open{{/unless}}">
-        <ul id="facetedSearch-navList--{{dashcase facet}}" data-facet="{{facet}}" class="navList" data-has-more-results="{{has_more_results}}">
-            {{#each items}}
-                <li class="navList-item">
-                    <a
-                        href="{{url}}"
-                        class="navList-action navList-action--checkbox{{#if selected}} is-selected{{/if}}"
-                        rel="nofollow"
-                        data-faceted-search-facet>
-                        {{{sanitize title}}}
-                        {{#if ../show_product_counts}}
-                            <span>({{count}})</span>
-                        {{/if}}
+        {{#if facet '===' 'volume'}}
+            <form
+                id="facet-volume-range-form"
+                class="form"
+                method="get"
+                data-faceted-search-range
+                data-range-type="volume"
+                data-volume-range-empty-message="{{lang 'search.faceted.volume_range.empty'}}"
+                data-volume-range-invalid-message="{{lang 'search.faceted.volume_range.invalid'}}"
+                data-volume-range-no-match-message="{{lang 'search.faceted.volume_range.no_match'}}"
+                data-volume-range-summary-label="{{lang 'search.faceted.volume_range.summary_label'}}"
+                novalidate
+            >
+                <fieldset class="form-fieldset">
+                    <div class="form-minMaxRow">
+                        <div class="form-field">
+                            <input
+                                name="volume_min"
+                                placeholder="{{lang 'search.faceted.range.min-placeholder'}}"
+                                min="0"
+                                step="0.01"
+                                inputmode="decimal"
+                                class="form-input form-input--small"
+                                required
+                                type="number"
+                            />
+                        </div>
 
-                        <span class="navList-action-close" aria-hidden="true">
-                            <svg class="icon">
-                                <use xlink:href="#icon-close"/>
-                            </svg>
-                        </span>
-                    </a>
-                </li>
-            {{/each}}
-        </ul>
+                        <div class="form-field">
+                            <input
+                                name="volume_max"
+                                placeholder="{{lang 'search.faceted.range.max-placeholder'}}"
+                                min="0"
+                                step="0.01"
+                                inputmode="decimal"
+                                class="form-input form-input--small"
+                                required
+                                type="number"
+                            />
+                        </div>
 
-        {{#if show_more_toggle}}
-            <a href="#facetedSearch-navList--{{dashcase facet}}" role="button" class="toggleLink">
-                <span class="toggleLink-text toggleLink-text--off">{{lang 'search.faceted.show-more'}}</span>
-            </a>
+                        <div class="form-field">
+                            <button class="button button--small" type="submit">
+                                {{lang 'search.faceted.range.update'}}
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="form-inlineMessage" aria-live="polite"></div>
+                </fieldset>
+
+                <div hidden data-volume-range-options>
+                    {{#each items}}
+                        <a
+                            href="{{url}}"
+                            data-volume-facet-option
+                            data-volume-value="{{sanitize title}}"
+                        >
+                            {{{sanitize title}}}
+                        </a>
+                    {{/each}}
+                </div>
+            </form>
+        {{else}}
+            <ul id="facetedSearch-navList--{{dashcase facet}}" data-facet="{{facet}}" class="navList" data-has-more-results="{{has_more_results}}">
+                {{#each items}}
+                    <li class="navList-item">
+                        <a
+                            href="{{url}}"
+                            class="navList-action navList-action--checkbox{{#if selected}} is-selected{{/if}}"
+                            rel="nofollow"
+                            data-faceted-search-facet>
+                            {{{sanitize title}}}
+                            {{#if ../show_product_counts}}
+                                <span>({{count}})</span>
+                            {{/if}}
+
+                            <span class="navList-action-close" aria-hidden="true">
+                                <svg class="icon">
+                                    <use xlink:href="#icon-close"/>
+                                </svg>
+                            </span>
+                        </a>
+                    </li>
+                {{/each}}
+            </ul>
+
+            {{#if show_more_toggle}}
+                <a href="#facetedSearch-navList--{{dashcase facet}}" role="button" class="toggleLink">
+                    <span class="toggleLink-text toggleLink-text--off">{{lang 'search.faceted.show-more'}}</span>
+                </a>
+            {{/if}}
         {{/if}}
     </div>
 </div>

@@ -832,6 +832,12 @@
         "min-placeholder": "Min.",
         "max-placeholder": "Max."
       },
+      "volume_range": {
+        "empty": "Enter both minimum and maximum volume values.",
+        "invalid": "Enter a valid volume range.",
+        "no_match": "No available volume values match that range.",
+        "summary_label": "Volume"
+      },
       "rating": {
         "and-up": "& up"
       },

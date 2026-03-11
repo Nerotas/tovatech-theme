@@ -19,8 +19,14 @@ const defaultOptions = {
   priceRangeFormSelector: "#facet-range-form",
   priceRangeMaxPriceSelector: "#facet-range-form [name=max_price]",
   priceRangeMinPriceSelector: "#facet-range-form [name=min_price]",
+  selectedFacetListSelector: ".facetedSearch-refineFilters .inlineList--labels",
   showMoreToggleSelector: "#facetedSearch .accordion-content .toggleLink",
   facetedSearchFilterItems: "#facetedSearch-filterItems .form-input",
+  volumeRangeErrorSelector: "#facet-volume-range-form .form-inlineMessage",
+  volumeRangeFormSelector: "#facet-volume-range-form",
+  volumeRangeMaxSelector: "#facet-volume-range-form [name=volume_max]",
+  volumeRangeMinSelector: "#facet-volume-range-form [name=volume_min]",
+  volumeRangeOptionSelector: "#facet-volume-range-form [data-volume-facet-option]",
   modal: modalFactory("#modal")[0],
   modalOpen: false,
 };
@@ -97,6 +103,7 @@ class FacetedSearch {
     this.filterFacetItems = this.filterFacetItems.bind(this);
 
     this.bindEvents();
+    this.syncVolumeRangeUi();
   }
 
   // Public methods
@@ -117,6 +124,7 @@ class FacetedSearch {
 
     // Bind events
     this.bindEvents();
+    this.syncVolumeRangeUi();
   }
 
   updateView() {
@@ -263,6 +271,171 @@ class FacetedSearch {
     this.priceRangeValidator = validator;
   }
 
+  syncVolumeRangeUi() {
+    this.syncVolumeRangeInputs();
+    this.syncSelectedVolumeRangeChip();
+  }
+
+  syncVolumeRangeInputs() {
+    const $form = $(this.options.volumeRangeFormSelector);
+
+    if ($form.length === 0) {
+      return;
+    }
+
+    const url = Url.parse(window.location.href, true);
+    const query = url.query || {};
+
+    $form.find("[name=volume_min]").val(query.volume_min || "");
+    $form.find("[name=volume_max]").val(query.volume_max || "");
+    this.clearVolumeRangeError($form);
+  }
+
+  syncSelectedVolumeRangeChip() {
+    const $list = $(this.options.selectedFacetListSelector);
+    const $existingChip = $list.find("[data-volume-range-chip]").closest("li");
+    const url = Url.parse(window.location.href, true);
+    const query = url.query || {};
+    const hasVolumeRange =
+      Object.prototype.hasOwnProperty.call(query, "volume_min") &&
+      Object.prototype.hasOwnProperty.call(query, "volume_max");
+    const $volumeFacetItems = $list.find("[data-facet-type='volume']").closest("li");
+
+    $existingChip.remove();
+    $volumeFacetItems.removeAttr("hidden");
+
+    if (!$list.length || !hasVolumeRange) {
+      return;
+    }
+
+    const minValue = this.parseVolumeNumber(query.volume_min);
+    const maxValue = this.parseVolumeNumber(query.volume_max);
+
+    if (!Number.isFinite(minValue) || !Number.isFinite(maxValue)) {
+      return;
+    }
+
+    $volumeFacetItems.attr("hidden", true);
+
+    const label = this.getVolumeRangeSummaryLabel();
+    const formattedMin = this.formatVolumeNumber(minValue);
+    const formattedMax = this.formatVolumeNumber(maxValue);
+    const chipText =
+      formattedMin === formattedMax
+        ? `${label}: ${formattedMin} gal`
+        : `${label}: ${formattedMin}-${formattedMax} gal`;
+    const clearUrl = this.getVolumeRangeClearUrl();
+    const $chip = $(`
+      <li>
+        <a
+          href="${_.escape(clearUrl)}"
+          class="facetLabel"
+          rel="nofollow"
+          data-faceted-search-facet
+          data-volume-range-chip="true"
+        >
+          ${_.escape(chipText)}
+          <svg class="icon">
+            <use xlink:href="#icon-close" />
+          </svg>
+        </a>
+      </li>
+    `);
+
+    $list.append($chip);
+  }
+
+  getVolumeRangeSummaryLabel() {
+    const $form = $(this.options.volumeRangeFormSelector);
+    return $form.data("volumeRangeSummaryLabel") || "Volume";
+  }
+
+  getVolumeRangeClearUrl() {
+    const $toggle = $(`[data-collapsible="#facetedSearch-content--volume"]`);
+    const baseUrl =
+      $toggle.siblings(".facetedSearch-clearLink").attr("href") || window.location.href;
+
+    return this.removeVolumeRangeParamsFromUrl(baseUrl);
+  }
+
+  removeVolumeRangeParamsFromUrl(url) {
+    const parsedUrl = Url.parse(url, true);
+    const query = {};
+
+    delete parsedUrl.search;
+    Object.assign(query, parsedUrl.query);
+
+    delete query.volume;
+    delete query.volume_min;
+    delete query.volume_max;
+
+    return Url.format({
+      pathname: parsedUrl.pathname || window.location.pathname,
+      search: urlUtils.buildQueryString(query),
+    });
+  }
+
+  getVolumeFacetOptions($form) {
+    const seenValues = new Set();
+
+    return $form
+      .find("[data-volume-facet-option]")
+      .toArray()
+      .map((option) => {
+        const value = String($(option).data("volumeValue") || $(option).text() || "").trim();
+        const numericValue = this.parseVolumeNumber(value);
+
+        if (!value || !Number.isFinite(numericValue) || seenValues.has(value)) {
+          return null;
+        }
+
+        seenValues.add(value);
+
+        return {
+          value,
+          queryValue: this.encodeQueryValue(value),
+          numericValue,
+        };
+      })
+      .filter(Boolean)
+      .sort((left, right) => left.numericValue - right.numericValue);
+  }
+
+  showVolumeRangeError($form, message) {
+    $form.find(".form-inlineMessage").text(message);
+  }
+
+  clearVolumeRangeError($form) {
+    $form.find(".form-inlineMessage").empty();
+  }
+
+  parseVolumeNumber(value) {
+    const match = String(value || "")
+      .trim()
+      .match(/\d*\.?\d+/);
+    const numericValue = match ? Number(match[0]) : NaN;
+
+    return Number.isFinite(numericValue) ? numericValue : null;
+  }
+
+  formatVolumeNumber(value) {
+    const numericValue = Number(value);
+
+    if (!Number.isFinite(numericValue)) {
+      return "";
+    }
+
+    if (Math.abs(numericValue - Math.round(numericValue)) < 1e-9) {
+      return numericValue.toFixed(1);
+    }
+
+    return String(Number.parseFloat(String(numericValue)));
+  }
+
+  encodeQueryValue(value) {
+    return encodeURIComponent(value).replace(/%20/g, "+");
+  }
+
   restoreCollapsedFacetItems() {
     const $navLists = $(this.options.facetNavListSelector);
 
@@ -397,6 +570,56 @@ class FacetedSearch {
   onRangeSubmit(event, currentTarget) {
     event.preventDefault();
 
+    const $form = $(currentTarget);
+    const rangeType = $form.data("rangeType");
+
+    if (rangeType === "volume") {
+      const minValue = this.parseVolumeNumber($form.find("[name=volume_min]").val());
+      const maxValue = this.parseVolumeNumber($form.find("[name=volume_max]").val());
+      const emptyMessage = $form.data("volumeRangeEmptyMessage");
+      const invalidMessage = $form.data("volumeRangeInvalidMessage");
+      const noMatchMessage = $form.data("volumeRangeNoMatchMessage");
+
+      this.clearVolumeRangeError($form);
+
+      if (!Number.isFinite(minValue) || !Number.isFinite(maxValue)) {
+        this.showVolumeRangeError($form, emptyMessage);
+        return;
+      }
+
+      if (minValue > maxValue) {
+        this.showVolumeRangeError($form, invalidMessage);
+        return;
+      }
+
+      const matchedOptions = this.getVolumeFacetOptions($form).filter(
+        (option) => option.numericValue >= minValue && option.numericValue <= maxValue
+      );
+
+      if (!matchedOptions.length) {
+        this.showVolumeRangeError($form, noMatchMessage);
+        return;
+      }
+
+      const url = Url.parse(window.location.href, true);
+      const formattedMin = this.formatVolumeNumber(minValue);
+      const formattedMax = this.formatVolumeNumber(maxValue);
+      const query = {};
+
+      delete url.search;
+      url.query.volume = matchedOptions.map((option) => option.queryValue);
+      url.query.volume_min = formattedMin;
+      url.query.volume_max = formattedMax;
+
+      Object.assign(query, url.query);
+
+      urlUtils.goToUrl(
+        Url.format({ pathname: url.pathname, search: urlUtils.buildQueryString(query) })
+      );
+
+      return;
+    }
+
     if (!this.priceRangeValidator.areAll(nod.constants.VALID)) {
       return;
     }
@@ -406,7 +629,7 @@ class FacetedSearch {
     queryParams = urlUtils.parseQueryParams(queryParams);
 
     for (const key in queryParams) {
-      if (queryParams.hasOwnProperty(key)) {
+      if (Object.prototype.hasOwnProperty.call(queryParams, key)) {
         url.query[key] = queryParams[key];
       }
     }

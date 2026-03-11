@@ -20,7 +20,7 @@
     "products:baskets:map": "node scripts/products/generate-basket-unit-map.js",
     "products:duplicate": "node scripts/products/duplicate-product-by-sku.js",
     "products:stock:visibility": "node scripts/products/sync-stock-visibility.js",
-   "export:products": "node scripts/products/export-products.js",
+    "export:products": "node scripts/products/export-products.js",
     "export:categories": "node scripts/categories/export-categories.js",
     "export:catalog": "npm run export:products && npm run export:categories",
     "master:push": "node scripts/automation/master-push.js",
@@ -49,6 +49,8 @@
     "category:blogs:validate": "node scripts/blogs/validate-category-related-links.js",
     "category:blogs:refresh": "npm run category:blogs:build && npm run category:blogs:validate",
     "category:headers:sync": "node scripts/categories/sync-category-header-widgets.js --headers",
-    "category:headers:sync:apply": "node scripts/categories/sync-category-header-widgets.js --headers --apply"
+    "category:headers:sync:apply": "node scripts/categories/sync-category-header-widgets.js --headers --apply",
+    "products:volume:sync": "node scripts/products/sync-volume-fields.js",
+    "products:volume:sync:apply": "node scripts/products/sync-volume-fields.js --apply"
   }
 }

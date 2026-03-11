@@ -1,0 +1,412 @@
+[
+  {
+    "sku": "6L DBL GUN SET",
+    "volume": "1.6 gal",
+    "tank_volume_gal": 1.6
+  },
+  {
+    "sku": "6L GUN SET",
+    "volume": "1.6 gal",
+    "tank_volume_gal": 1.6
+  },
+  {
+    "sku": "50-26-617-D",
+    "volume": "7.5 gal",
+    "tank_volume_gal": 7.5
+  },
+  {
+    "sku": "100 7156",
+    "volume": "5.0 gal",
+    "tank_volume_gal": 5
+  },
+  {
+    "sku": "103 3218-002",
+    "volume": "0.75 gal",
+    "tank_volume_gal": 0.75
+  },
+  {
+    "sku": "103 3240-002",
+    "volume": "1.5 gal",
+    "tank_volume_gal": 1.5
+  },
+  {
+    "sku": "103 3325-002",
+    "volume": "1.75 gal",
+    "tank_volume_gal": 1.75
+  },
+  {
+    "sku": "103 8008-002",
+    "volume": "7.5 gal",
+    "tank_volume_gal": 7.5
+  },
+  {
+    "sku": "103 8103-002",
+    "volume": "3.5 gal",
+    "tank_volume_gal": 3.5
+  },
+  {
+    "sku": "103 8158-002",
+    "volume": "5.0 gal",
+    "tank_volume_gal": 5
+  },
+  {
+    "sku": "104 8321",
+    "volume": "0.75 gal",
+    "tank_volume_gal": 0.75
+  },
+  {
+    "sku": "107 7056",
+    "volume": "21.9 gal",
+    "tank_volume_gal": 21.9
+  },
+  {
+    "sku": "107 7058",
+    "volume": "33.3 gal",
+    "tank_volume_gal": 33.3
+  },
+  {
+    "sku": "107 7059",
+    "volume": "42.8 gal",
+    "tank_volume_gal": 42.8
+  },
+  {
+    "sku": "107 7060",
+    "volume": "67.4 gal",
+    "tank_volume_gal": 67.4
+  },
+  {
+    "sku": "107 7481",
+    "volume": "7.9 gal",
+    "tank_volume_gal": 7.9
+  },
+  {
+    "sku": "107 7482",
+    "volume": "13.2 gal",
+    "tank_volume_gal": 13.2
+  },
+  {
+    "sku": "107 7483",
+    "volume": "15.3 gal",
+    "tank_volume_gal": 15.3
+  },
+  {
+    "sku": "110 6996",
+    "volume": "0.75 gal",
+    "tank_volume_gal": 0.75
+  },
+  {
+    "sku": "110 6997",
+    "volume": "1.0 gal",
+    "tank_volume_gal": 1
+  },
+  {
+    "sku": "110 6998",
+    "volume": "1.5 gal",
+    "tank_volume_gal": 1.5
+  },
+  {
+    "sku": "110 6999",
+    "volume": "2.5 gal",
+    "tank_volume_gal": 2.5
+  },
+  {
+    "sku": "110 7000",
+    "volume": "2.5 gal",
+    "tank_volume_gal": 2.5
+  },
+  {
+    "sku": "110 7001",
+    "volume": "3.5 gal",
+    "tank_volume_gal": 3.5
+  },
+  {
+    "sku": "110 7002",
+    "volume": "4.0 gal",
+    "tank_volume_gal": 4
+  },
+  {
+    "sku": "110 7003",
+    "volume": "5.0 gal",
+    "tank_volume_gal": 5
+  },
+  {
+    "sku": "110 7004",
+    "volume": "7.5 gal",
+    "tank_volume_gal": 7.5
+  },
+  {
+    "sku": "110 8777 006",
+    "volume": "13.1 gal",
+    "tank_volume_gal": 13.1
+  },
+  {
+    "sku": "110 8778 006",
+    "volume": "23.5 gal",
+    "tank_volume_gal": 23.5
+  },
+  {
+    "sku": "111 8880-101",
+    "volume": "0.25 gal",
+    "tank_volume_gal": 0.25
+  },
+  {
+    "sku": "111 8882-101",
+    "volume": "0.25 gal",
+    "tank_volume_gal": 0.25
+  },
+  {
+    "sku": "111 8884-101",
+    "volume": "0.5 gal",
+    "tank_volume_gal": 0.5
+  },
+  {
+    "sku": "111 8886-101",
+    "volume": "0.5 gal",
+    "tank_volume_gal": 0.5
+  },
+  {
+    "sku": "111 8888-101",
+    "volume": "0.75 gal",
+    "tank_volume_gal": 0.75
+  },
+  {
+    "sku": "111 8890-101",
+    "volume": "0.75 gal",
+    "tank_volume_gal": 0.75
+  },
+  {
+    "sku": "111 8891-101",
+    "volume": "1.0 gal",
+    "tank_volume_gal": 1
+  },
+  {
+    "sku": "111 8893-101",
+    "volume": "1.5 gal",
+    "tank_volume_gal": 1.5
+  },
+  {
+    "sku": "111 8895-101",
+    "volume": "2.5 gal",
+    "tank_volume_gal": 2.5
+  },
+  {
+    "sku": "111 8897-101",
+    "volume": "3.5 gal",
+    "tank_volume_gal": 3.5
+  },
+  {
+    "sku": "111 8899-101",
+    "volume": "5.0 gal",
+    "tank_volume_gal": 5
+  },
+  {
+    "sku": "111 8901-101",
+    "volume": "7.5 gal",
+    "tank_volume_gal": 7.5
+  },
+  {
+    "sku": "112 0118-001",
+    "volume": "1.5 gal",
+    "tank_volume_gal": 1.5
+  },
+  {
+    "sku": "112 0120",
+    "volume": "18.0 gal",
+    "tank_volume_gal": 18
+  },
+  {
+    "sku": "112 7778-001",
+    "volume": "1.0 gal",
+    "tank_volume_gal": 1
+  },
+  {
+    "sku": "112 7782-001",
+    "volume": "3.75 gal",
+    "tank_volume_gal": 3.75
+  },
+  {
+    "sku": "112 7784-001",
+    "volume": "5.2 gal",
+    "tank_volume_gal": 5.2
+  },
+  {
+    "sku": "112 7786-001",
+    "volume": "7.9 gal",
+    "tank_volume_gal": 7.9
+  },
+  {
+    "sku": "113 0252-001",
+    "volume": "1.7 gal",
+    "tank_volume_gal": 1.7
+  },
+  {
+    "sku": "0230PD045-1",
+    "volume": "0.75 gal",
+    "tank_volume_gal": 0.75
+  },
+  {
+    "sku": "0230PH045-1",
+    "volume": "0.75 gal",
+    "tank_volume_gal": 0.75
+  },
+  {
+    "sku": "0360PD045-1",
+    "volume": "1.0 gal",
+    "tank_volume_gal": 1
+  },
+  {
+    "sku": "0360PH045-1",
+    "volume": "1.0 gal",
+    "tank_volume_gal": 1
+  },
+  {
+    "sku": "0500PD045-1",
+    "volume": "1.5 gal",
+    "tank_volume_gal": 1.5
+  },
+  {
+    "sku": "0500PH045-1",
+    "volume": "1.0 gal",
+    "tank_volume_gal": 1
+  },
+  {
+    "sku": "1100PD045-1",
+    "volume": "3.25 gal",
+    "tank_volume_gal": 3.25
+  },
+  {
+    "sku": "1100PH045-1",
+    "volume": "3.25 gal",
+    "tank_volume_gal": 3.25
+  },
+  {
+    "sku": "1200PD045-1",
+    "volume": "2.5 gal",
+    "tank_volume_gal": 2.5
+  },
+  {
+    "sku": "1200PH045-1",
+    "volume": "2.5 gal",
+    "tank_volume_gal": 2.5
+  },
+  {
+    "sku": "1800D-45",
+    "volume": "5.75 gal",
+    "tank_volume_gal": 5.75
+  },
+  {
+    "sku": "1800H-45",
+    "volume": "5.75 gal",
+    "tank_volume_gal": 5.75
+  },
+  {
+    "sku": "2600PD045-1",
+    "volume": "7.0 gal",
+    "tank_volume_gal": 7
+  },
+  {
+    "sku": "2600PH045-1",
+    "volume": "7.0 gal",
+    "tank_volume_gal": 7
+  },
+  {
+    "sku": "FSEP10",
+    "volume": "0.25 gal",
+    "tank_volume_gal": 0.25
+  },
+  {
+    "sku": "FSEP10-L",
+    "volume": "0.25 gal",
+    "tank_volume_gal": 0.25
+  },
+  {
+    "sku": "FSEP30",
+    "volume": "0.75 gal",
+    "tank_volume_gal": 0.75
+  },
+  {
+    "sku": "FSEP30-L",
+    "volume": "0.75 gal",
+    "tank_volume_gal": 0.75
+  },
+  {
+    "sku": "FSP30SE",
+    "volume": "0.75 gal",
+    "tank_volume_gal": 0.75
+  },
+  {
+    "sku": "FSP30SE-L",
+    "volume": "0.75 gal",
+    "tank_volume_gal": 0.75
+  },
+  {
+    "sku": "HCS-200",
+    "volume": "1.06 gal",
+    "tank_volume_gal": 1.06
+  },
+  {
+    "sku": "LR1172",
+    "volume": "0.14 gal",
+    "tank_volume_gal": 0.14
+  },
+  {
+    "sku": "Q90H",
+    "volume": "0.5 gal",
+    "tank_volume_gal": 0.5
+  },
+  {
+    "sku": "Q140H",
+    "volume": "0.85 gal",
+    "tank_volume_gal": 0.85
+  },
+  {
+    "sku": "Q210H",
+    "volume": "1.5 gal",
+    "tank_volume_gal": 1.5
+  },
+  {
+    "sku": "Q310",
+    "volume": "3.25 gal",
+    "tank_volume_gal": 3.25
+  },
+  {
+    "sku": "Q360H",
+    "volume": "3.6 gal",
+    "tank_volume_gal": 3.6
+  },
+  {
+    "sku": "Q650H",
+    "volume": "6.5 gal",
+    "tank_volume_gal": 6.5
+  },
+  {
+    "sku": "SH500-15L",
+    "volume": "4.0 gal",
+    "tank_volume_gal": 4
+  },
+  {
+    "sku": "SH720-10G",
+    "volume": "10.0 gal",
+    "tank_volume_gal": 10
+  },
+  {
+    "sku": "U107 1653-6067",
+    "volume": "0.5 gal",
+    "tank_volume_gal": 0.5
+  },
+  {
+    "sku": "U107 1657-0038",
+    "volume": "0.75 gal",
+    "tank_volume_gal": 0.75
+  },
+  {
+    "sku": "XPD360-6L",
+    "volume": "1.5 gal",
+    "tank_volume_gal": 1.5
+  },
+  {
+    "sku": "XPS-120-3L",
+    "volume": "0.75 gal",
+    "tank_volume_gal": 0.75
+  }
+]

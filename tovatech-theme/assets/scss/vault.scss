@@ -1933,11 +1933,13 @@ li.subcategory-item {
   display: none;
 }
 
-form#facet-range-form .button {
+form#facet-range-form .button,
+form#facet-volume-range-form .button {
   background-color: stencilColor("button--primary-backgroundColor") !important;
 }
 
-form#facet-range-form .button:hover {
+form#facet-range-form .button:hover,
+form#facet-volume-range-form .button:hover {
   background-color: stencilColor("button--primary-backgroundColorHover") !important;
 }
 
