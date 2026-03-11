@@ -1,0 +1,444 @@
+{
+  "meta": {
+    "generatedAt": "2026-03-11T17:51:52.887Z",
+    "generatedBy": "scripts/products/generate-exact-basket-map.js",
+    "sourceFile": "exports/products-2026-03-11.json",
+    "entryCount": 62
+  },
+  "cleanerProductIdToBasket": {
+    "151": {
+      "basketProductId": 168,
+      "basketName": "Basket, Crest 230 models, Mesh Stainless Steel",
+      "basketPath": "/stainless-steel-mesh-basket-for-crest-75cr-models/",
+      "basketImageUrl": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/168/images/606/Stainless_Steel_Mesh_Basket__26754__14832.1741559643.220.290.jpg?c=1",
+      "basketImageAlt": "Basket, Crest 230 models, Mesh Stainless Steel"
+    },
+    "152": {
+      "basketProductId": 169,
+      "basketName": "Basket, Crest 360 models, Mesh Stainless Steel",
+      "basketPath": "/stainless-steel-mesh-basket-for-crest-100cr-models/",
+      "basketImageUrl": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/169/images/607/Stainless_Steel_Mesh_Basket__86994__27803.1741491522.220.290.jpg?c=1",
+      "basketImageAlt": "Basket, Crest 360 models, Mesh Stainless Steel"
+    },
+    "153": {
+      "basketProductId": 172,
+      "basketName": "Basket, Crest 1100 models, Mesh Stainless Steel",
+      "basketPath": "/stainless-steel-mesh-basket-for-crest-325cr-models/",
+      "basketImageUrl": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/172/images/610/Stainless_Steel_Mesh_Basket__72754__58219.1729942972.220.290.jpg?c=1",
+      "basketImageAlt": "Basket, Crest 1100 models, Mesh Stainless Steel"
+    },
+    "154": {
+      "basketProductId": 173,
+      "basketName": "Basket, Crest 2600 models, Mesh Stainless Steel",
+      "basketPath": "/stainless-steel-mesh-basket-for-crest-700cr-models/",
+      "basketImageUrl": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/173/images/611/Stainless_Steel_Mesh_Basket__45578__97595.1739365905.220.290.jpg?c=1",
+      "basketImageAlt": "Basket, Crest 2600 models, Mesh Stainless Steel"
+    },
+    "155": {
+      "basketProductId": 168,
+      "basketName": "Basket, Crest 230 models, Mesh Stainless Steel",
+      "basketPath": "/stainless-steel-mesh-basket-for-crest-75cr-models/",
+      "basketImageUrl": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/168/images/606/Stainless_Steel_Mesh_Basket__26754__14832.1741559643.220.290.jpg?c=1",
+      "basketImageAlt": "Basket, Crest 230 models, Mesh Stainless Steel"
+    },
+    "156": {
+      "basketProductId": 171,
+      "basketName": "Basket, Crest 1200 models, Mesh Stainless Steel",
+      "basketPath": "/stainless-steel-mesh-basket-for-crest-250cr-models/",
+      "basketImageUrl": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/171/images/609/Stainless_Steel_Mesh_Basket__61182__58029.1737287898.220.290.jpg?c=1",
+      "basketImageAlt": "Basket, Crest 1200 models, Mesh Stainless Steel"
+    },
+    "157": {
+      "basketProductId": 172,
+      "basketName": "Basket, Crest 1100 models, Mesh Stainless Steel",
+      "basketPath": "/stainless-steel-mesh-basket-for-crest-325cr-models/",
+      "basketImageUrl": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/172/images/610/Stainless_Steel_Mesh_Basket__72754__58219.1729942972.220.290.jpg?c=1",
+      "basketImageAlt": "Basket, Crest 1100 models, Mesh Stainless Steel"
+    },
+    "158": {
+      "basketProductId": 173,
+      "basketName": "Basket, Crest 2600 models, Mesh Stainless Steel",
+      "basketPath": "/stainless-steel-mesh-basket-for-crest-700cr-models/",
+      "basketImageUrl": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/173/images/611/Stainless_Steel_Mesh_Basket__45578__97595.1739365905.220.290.jpg?c=1",
+      "basketImageAlt": "Basket, Crest 2600 models, Mesh Stainless Steel"
+    },
+    "162": {
+      "basketProductId": 174,
+      "basketName": "Basket, LR1172 (PC3), Mesh Stainless Steel",
+      "basketPath": "/stainless-steel-mesh-basket-for-lr1172/",
+      "basketImageUrl": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/174/images/616/9247594_01_FRONT_600x600__90252__24886.1730375876.220.290.jpg?c=1",
+      "basketImageAlt": "Basket, LR1172 (PC3), Mesh Stainless Steel"
+    },
+    "164": {
+      "basketProductId": 177,
+      "basketName": "Basket, Q210H, Mesh Stainless Steel",
+      "basketPath": "/stainless-steel-mesh-basket-for-q210h/",
+      "basketImageUrl": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/177/images/881/219517__44127.1691595174.220.290.jpg?c=1",
+      "basketImageAlt": "Basket, Q210H, Mesh Stainless Steel"
+    },
+    "165": {
+      "basketProductId": 178,
+      "basketName": "Basket, Q360H, Mesh Stainless Steel",
+      "basketPath": "/stainless-steel-mesh-basket-for-q360h/",
+      "basketImageUrl": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/178/images/882/219517__17834.1691595194.220.290.jpg?c=1",
+      "basketImageAlt": "Basket, Q360H, Mesh Stainless Steel"
+    },
+    "166": {
+      "basketProductId": 207,
+      "basketName": "Basket, Q310, Stainless Steel Solid Side Draining",
+      "basketPath": "/stainless-steel-solid-side-draining-basket-for-l-r-q310/",
+      "basketImageUrl": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/207/images/883/L05-0078__78726.1730091503.220.290.jpg?c=1",
+      "basketImageAlt": "Basket, Q310, Stainless Steel Solid Side Draining"
+    },
+    "167": {
+      "basketProductId": 271,
+      "basketName": "Basket, Q650H, Perforated Bottom",
+      "basketPath": "/mesh-bottom-basket-for-l-r-q650h/",
+      "basketImageUrl": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/271/images/1033/17954Q650SolidSideBasket__00484.1762527150.220.290.jpg?c=1",
+      "basketImageAlt": "Basket, Q650H, Perforated Bottom"
+    },
+    "179": {
+      "basketProductId": 246,
+      "basketName": "Basket, Elmasonic 30 models, Modular, Stainless Steel",
+      "basketPath": "/stainless-steel-basket-30-for-elmasonic-models/",
+      "basketImageUrl": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/246/images/957/basket-30-left__31364.1730426178.220.290.jpg?c=1",
+      "basketImageAlt": "Basket, Elmasonic 30 models, Modular, Stainless Steel"
+    },
+    "180": {
+      "basketProductId": 130,
+      "basketName": "Basket, Elmasonic 60 models, Modular, Stainless Steel",
+      "basketPath": "/stainless-steel-basket-60-for-elmasonic-models/",
+      "basketImageUrl": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/130/images/959/basket-60-left__72552.1711395606.220.290.jpg?c=1",
+      "basketImageAlt": "Basket, Elmasonic 60 models, Modular, Stainless Steel"
+    },
+    "183": {
+      "basketProductId": 138,
+      "basketName": "Basket, Elmasonic 300 models, Modular, Stainless Steel",
+      "basketPath": "/stainless-steel-basket-300-for-elmasonic-models/",
+      "basketImageUrl": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/138/images/982/300_Korb__29605.1715661302.220.290.JPG?c=1",
+      "basketImageAlt": "Basket, Elmasonic 300 models, Modular, Stainless Steel"
+    },
+    "221": {
+      "basketProductId": 127,
+      "basketName": "Basket, Elmasonic 10 models, Modular, Stainless Steel",
+      "basketPath": "/stainless-steel-basket-10-for-elmasonic-models/",
+      "basketImageUrl": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/127/images/990/1117923_Accessory_InsertBasket_10_oblique_isolated__19260.1741561601.220.290.jpg?c=1",
+      "basketImageAlt": "Basket, Elmasonic 10 models, Modular, Stainless Steel"
+    },
+    "222": {
+      "basketProductId": 127,
+      "basketName": "Basket, Elmasonic 10 models, Modular, Stainless Steel",
+      "basketPath": "/stainless-steel-basket-10-for-elmasonic-models/",
+      "basketImageUrl": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/127/images/990/1117923_Accessory_InsertBasket_10_oblique_isolated__19260.1741561601.220.290.jpg?c=1",
+      "basketImageAlt": "Basket, Elmasonic 10 models, Modular, Stainless Steel"
+    },
+    "223": {
+      "basketProductId": 128,
+      "basketName": "Basket, Elmasonic 20 models, Stainless Steel Modular",
+      "basketPath": "/stainless-steel-basket-20-for-elmasonic-models/",
+      "basketImageUrl": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/128/images/987/20_Korb__87316.1741588108.220.290.JPG?c=1",
+      "basketImageAlt": "Basket, Elmasonic 20 models, Stainless Steel Modular"
+    },
+    "224": {
+      "basketProductId": 246,
+      "basketName": "Basket, Elmasonic 30 models, Modular, Stainless Steel",
+      "basketPath": "/stainless-steel-basket-30-for-elmasonic-models/",
+      "basketImageUrl": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/246/images/957/basket-30-left__31364.1730426178.220.290.jpg?c=1",
+      "basketImageAlt": "Basket, Elmasonic 30 models, Modular, Stainless Steel"
+    },
+    "225": {
+      "basketProductId": 409,
+      "basketName": "Basket, Elmasonic 40 models, Modular, Stainless Steel",
+      "basketPath": "/basket-elmasonic-40-models-modular-stainless-steel/",
+      "basketImageUrl": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/409/images/991/40_Korb__73222.1741511774.220.290.JPG?c=1",
+      "basketImageAlt": "Basket, Elmasonic 40 models, Modular, Stainless Steel"
+    },
+    "226": {
+      "basketProductId": 130,
+      "basketName": "Basket, Elmasonic 60 models, Modular, Stainless Steel",
+      "basketPath": "/stainless-steel-basket-60-for-elmasonic-models/",
+      "basketImageUrl": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/130/images/959/basket-60-left__72552.1711395606.220.290.jpg?c=1",
+      "basketImageAlt": "Basket, Elmasonic 60 models, Modular, Stainless Steel"
+    },
+    "227": {
+      "basketProductId": 134,
+      "basketName": "Basket, Elmasonic 100 models, Modular Stainless Steel",
+      "basketPath": "/stainless-steel-basket-100-for-elmasonic-models/",
+      "basketImageUrl": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/134/images/985/100_Korb__83889.1729361745.220.290.JPG?c=1",
+      "basketImageAlt": "Basket, Elmasonic 100 models, Modular Stainless Steel"
+    },
+    "228": {
+      "basketProductId": 135,
+      "basketName": "Basket, Elmasonic 120 models, Modular, Stainless Steel",
+      "basketPath": "/stainless-steel-basket-120-for-elmasonic-models/",
+      "basketImageUrl": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/135/images/981/120_Korb__21387.1731016906.220.290.JPG?c=1",
+      "basketImageAlt": "Basket, Elmasonic 120 models, Modular, Stainless Steel"
+    },
+    "229": {
+      "basketProductId": 137,
+      "basketName": "Basket, Elmasonic 180 models, Modular, Stainless Steel",
+      "basketPath": "/stainless-steel-basket-180-for-elmasonic-models/",
+      "basketImageUrl": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/137/images/970/180_Korb__31404.1732961211.220.290.JPG?c=1",
+      "basketImageAlt": "Basket, Elmasonic 180 models, Modular, Stainless Steel"
+    },
+    "230": {
+      "basketProductId": 138,
+      "basketName": "Basket, Elmasonic 300 models, Modular, Stainless Steel",
+      "basketPath": "/stainless-steel-basket-300-for-elmasonic-models/",
+      "basketImageUrl": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/138/images/982/300_Korb__29605.1715661302.220.290.JPG?c=1",
+      "basketImageAlt": "Basket, Elmasonic 300 models, Modular, Stainless Steel"
+    },
+    "231": {
+      "basketProductId": 138,
+      "basketName": "Basket, Elmasonic 300 models, Modular, Stainless Steel",
+      "basketPath": "/stainless-steel-basket-300-for-elmasonic-models/",
+      "basketImageUrl": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/138/images/982/300_Korb__29605.1715661302.220.290.JPG?c=1",
+      "basketImageAlt": "Basket, Elmasonic 300 models, Modular, Stainless Steel"
+    },
+    "232": {
+      "basketProductId": 251,
+      "basketName": "Basket, X-tra ST 500H, Stainless Steel",
+      "basketPath": "/stainless-steel-basket-for-elma-x-tra-st-500h/",
+      "basketImageUrl": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/251/images/793/Stainless_Steel__4e4b274d931a3__41126__78125.1729739088.220.290.jpg?c=1",
+      "basketImageAlt": "Basket, X-tra ST 500H, Stainless Steel"
+    },
+    "233": {
+      "basketProductId": 112,
+      "basketName": "Basket, X-tra ST 600H, Stainless Steel",
+      "basketPath": "/stainless-steel-basket-for-elma-x-tra-st-600h/",
+      "basketImageUrl": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/112/images/530/Stainless_Steel__4e4b274d931a3__56321__28269.1681117646.220.290.jpg?c=1",
+      "basketImageAlt": "Basket, X-tra ST 600H, Stainless Steel"
+    },
+    "234": {
+      "basketProductId": 114,
+      "basketName": "Basket, X-tra ST 800H, Stainless Steel",
+      "basketPath": "/stainless-steel-basket-for-elma-x-tra-st-800h/",
+      "basketImageUrl": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/114/images/532/Stainless_Steel__4e4b274d931a3__62185__92234.1681117840.220.290.jpg?c=1",
+      "basketImageAlt": "Basket, X-tra ST 800H, Stainless Steel"
+    },
+    "236": {
+      "basketProductId": 116,
+      "basketName": "Basket, X-tra ST 1600, Stainless Steel",
+      "basketPath": "/stainless-steel-basket-for-elma-x-tra-st-1600/",
+      "basketImageUrl": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/116/images/534/Stainless_Steel__4e4b274d931a3__71598__34982.1681117979.220.290.jpg?c=1",
+      "basketImageAlt": "Basket, X-tra ST 1600, Stainless Steel"
+    },
+    "237": {
+      "basketProductId": 117,
+      "basketName": "Basket, X-tra ST 2500, Stainless Steel",
+      "basketPath": "/stainless-steel-basket-for-elma-x-tra-st-2500/",
+      "basketImageUrl": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/117/images/535/Stainless_Steel__4e4b274d931a3__06892__53174.1681118015.220.290.jpg?c=1",
+      "basketImageAlt": "Basket, X-tra ST 2500, Stainless Steel"
+    },
+    "244": {
+      "basketProductId": 169,
+      "basketName": "Basket, Crest 360 models, Mesh Stainless Steel",
+      "basketPath": "/stainless-steel-mesh-basket-for-crest-100cr-models/",
+      "basketImageUrl": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/169/images/607/Stainless_Steel_Mesh_Basket__86994__27803.1741491522.220.290.jpg?c=1",
+      "basketImageAlt": "Basket, Crest 360 models, Mesh Stainless Steel"
+    },
+    "245": {
+      "basketProductId": 170,
+      "basketName": "Basket, Crest 500 models, Mesh Stainless Steel",
+      "basketPath": "/stainless-steel-mesh-basket-for-crest-150cr-models/",
+      "basketImageUrl": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/170/images/608/Stainless_Steel_Mesh_Basket__28792__92367.1730718653.220.290.jpg?c=1",
+      "basketImageAlt": "Basket, Crest 500 models, Mesh Stainless Steel"
+    },
+    "249": {
+      "basketProductId": 335,
+      "basketName": "Basket, Crest 1800 models, Mesh Stainless Steel",
+      "basketPath": "/stainless-steel-mesh-basket-for-crest-1800-models/",
+      "basketImageUrl": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/335/images/488/Stainless_Steel_Mesh_Basket__39222__38000.1733028058.220.290.jpg?c=1",
+      "basketImageAlt": "Basket, Crest 1800 models, Mesh Stainless Steel"
+    },
+    "250": {
+      "basketProductId": 335,
+      "basketName": "Basket, Crest 1800 models, Mesh Stainless Steel",
+      "basketPath": "/stainless-steel-mesh-basket-for-crest-1800-models/",
+      "basketImageUrl": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/335/images/488/Stainless_Steel_Mesh_Basket__39222__38000.1733028058.220.290.jpg?c=1",
+      "basketImageAlt": "Basket, Crest 1800 models, Mesh Stainless Steel"
+    },
+    "359": {
+      "basketProductId": 246,
+      "basketName": "Basket, Elmasonic 30 models, Modular, Stainless Steel",
+      "basketPath": "/stainless-steel-basket-30-for-elmasonic-models/",
+      "basketImageUrl": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/246/images/957/basket-30-left__31364.1730426178.220.290.jpg?c=1",
+      "basketImageAlt": "Basket, Elmasonic 30 models, Modular, Stainless Steel"
+    },
+    "360": {
+      "basketProductId": 409,
+      "basketName": "Basket, Elmasonic 40 models, Modular, Stainless Steel",
+      "basketPath": "/basket-elmasonic-40-models-modular-stainless-steel/",
+      "basketImageUrl": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/409/images/991/40_Korb__73222.1741511774.220.290.JPG?c=1",
+      "basketImageAlt": "Basket, Elmasonic 40 models, Modular, Stainless Steel"
+    },
+    "361": {
+      "basketProductId": 130,
+      "basketName": "Basket, Elmasonic 60 models, Modular, Stainless Steel",
+      "basketPath": "/stainless-steel-basket-60-for-elmasonic-models/",
+      "basketImageUrl": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/130/images/959/basket-60-left__72552.1711395606.220.290.jpg?c=1",
+      "basketImageAlt": "Basket, Elmasonic 60 models, Modular, Stainless Steel"
+    },
+    "362": {
+      "basketProductId": 133,
+      "basketName": "Basket, Elmasonic 80 models, Modular, Stainless Steel",
+      "basketPath": "/stainless-steel-basket-for-elmasonic-80-models/",
+      "basketImageUrl": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/133/images/986/80_Korb__55446.1731237401.220.290.JPG?c=1",
+      "basketImageAlt": "Basket, Elmasonic 80 models, Modular, Stainless Steel"
+    },
+    "363": {
+      "basketProductId": 134,
+      "basketName": "Basket, Elmasonic 100 models, Modular Stainless Steel",
+      "basketPath": "/stainless-steel-basket-100-for-elmasonic-models/",
+      "basketImageUrl": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/134/images/985/100_Korb__83889.1729361745.220.290.JPG?c=1",
+      "basketImageAlt": "Basket, Elmasonic 100 models, Modular Stainless Steel"
+    },
+    "364": {
+      "basketProductId": 135,
+      "basketName": "Basket, Elmasonic 120 models, Modular, Stainless Steel",
+      "basketPath": "/stainless-steel-basket-120-for-elmasonic-models/",
+      "basketImageUrl": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/135/images/981/120_Korb__21387.1731016906.220.290.JPG?c=1",
+      "basketImageAlt": "Basket, Elmasonic 120 models, Modular, Stainless Steel"
+    },
+    "365": {
+      "basketProductId": 410,
+      "basketName": "Basket, Elmasonic 150 models, Modular, Stainless Steel",
+      "basketPath": "/basket-elmasonic-150-models-modular-stainless-steel/",
+      "basketImageUrl": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/410/images/1068/150_Korb__06563.1770751702.220.290.JPG?c=1",
+      "basketImageAlt": "Basket, Elmasonic 150 models, Modular, Stainless Steel"
+    },
+    "366": {
+      "basketProductId": 137,
+      "basketName": "Basket, Elmasonic 180 models, Modular, Stainless Steel",
+      "basketPath": "/stainless-steel-basket-180-for-elmasonic-models/",
+      "basketImageUrl": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/137/images/970/180_Korb__31404.1732961211.220.290.JPG?c=1",
+      "basketImageAlt": "Basket, Elmasonic 180 models, Modular, Stainless Steel"
+    },
+    "367": {
+      "basketProductId": 138,
+      "basketName": "Basket, Elmasonic 300 models, Modular, Stainless Steel",
+      "basketPath": "/stainless-steel-basket-300-for-elmasonic-models/",
+      "basketImageUrl": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/138/images/982/300_Korb__29605.1715661302.220.290.JPG?c=1",
+      "basketImageAlt": "Basket, Elmasonic 300 models, Modular, Stainless Steel"
+    },
+    "368": {
+      "basketProductId": 408,
+      "basketName": "Basket, Elmasonic 500 models, Stainless Steel",
+      "basketPath": "/basket-elmasonic-500-models-stainless-steel/",
+      "basketImageUrl": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/408/images/988/1107675_Accessory_SteelBasket_500_oblique_isolated__86539.1729742783.220.290.jpg?c=1",
+      "basketImageAlt": "Basket, Elmasonic 500 models, Stainless Steel"
+    },
+    "372": {
+      "basketProductId": 414,
+      "basketName": "Basket, Elmasonic 70 models, Modular, Stainless Steel",
+      "basketPath": "/basket-elmasonic-70-models-modular-stainless-steel/",
+      "basketImageUrl": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/414/images/1048/1127527__27645.1773007931.220.290.jpg?c=1",
+      "basketImageAlt": "Basket, Elmasonic 70 models, Modular, Stainless Steel"
+    },
+    "373": {
+      "basketProductId": 135,
+      "basketName": "Basket, Elmasonic 120 models, Modular, Stainless Steel",
+      "basketPath": "/stainless-steel-basket-120-for-elmasonic-models/",
+      "basketImageUrl": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/135/images/981/120_Korb__21387.1731016906.220.290.JPG?c=1",
+      "basketImageAlt": "Basket, Elmasonic 120 models, Modular, Stainless Steel"
+    },
+    "374": {
+      "basketProductId": 137,
+      "basketName": "Basket, Elmasonic 180 models, Modular, Stainless Steel",
+      "basketPath": "/stainless-steel-basket-180-for-elmasonic-models/",
+      "basketImageUrl": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/137/images/970/180_Korb__31404.1732961211.220.290.JPG?c=1",
+      "basketImageAlt": "Basket, Elmasonic 180 models, Modular, Stainless Steel"
+    },
+    "376": {
+      "basketProductId": 115,
+      "basketName": "Basket, X-tra ST 1400H, Stainless Steel",
+      "basketPath": "/stainless-steel-basket-for-elma-x-tra-st-1400h/",
+      "basketImageUrl": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/115/images/533/Stainless_Steel__4e4b274d931a3__88258__64704.1729696721.220.290.jpg?c=1",
+      "basketImageAlt": "Basket, X-tra ST 1400H, Stainless Steel"
+    },
+    "383": {
+      "basketProductId": 246,
+      "basketName": "Basket, Elmasonic 30 models, Modular, Stainless Steel",
+      "basketPath": "/stainless-steel-basket-30-for-elmasonic-models/",
+      "basketImageUrl": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/246/images/957/basket-30-left__31364.1730426178.220.290.jpg?c=1",
+      "basketImageAlt": "Basket, Elmasonic 30 models, Modular, Stainless Steel"
+    },
+    "388": {
+      "basketProductId": 176,
+      "basketName": "Basket, Q140H, Mesh Stainless Steel",
+      "basketPath": "/stainless-steel-mesh-basket-for-q140h/",
+      "basketImageUrl": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/176/images/880/219517__97875.1741513122.220.290.jpg?c=1",
+      "basketImageAlt": "Basket, Q140H, Mesh Stainless Steel"
+    },
+    "389": {
+      "basketProductId": 170,
+      "basketName": "Basket, Crest 500 models, Mesh Stainless Steel",
+      "basketPath": "/stainless-steel-mesh-basket-for-crest-150cr-models/",
+      "basketImageUrl": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/170/images/608/Stainless_Steel_Mesh_Basket__28792__92367.1730718653.220.290.jpg?c=1",
+      "basketImageAlt": "Basket, Crest 500 models, Mesh Stainless Steel"
+    },
+    "390": {
+      "basketProductId": 171,
+      "basketName": "Basket, Crest 1200 models, Mesh Stainless Steel",
+      "basketPath": "/stainless-steel-mesh-basket-for-crest-250cr-models/",
+      "basketImageUrl": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/171/images/609/Stainless_Steel_Mesh_Basket__61182__58029.1737287898.220.290.jpg?c=1",
+      "basketImageAlt": "Basket, Crest 1200 models, Mesh Stainless Steel"
+    },
+    "391": {
+      "basketProductId": 175,
+      "basketName": "Basket, Q90H, Mesh Stainless Steel",
+      "basketPath": "/stainless-steel-mesh-basket-for-q90h/",
+      "basketImageUrl": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/175/images/879/Mesh_Draining_Basket-Q90H__10007.1739160867.220.290.jpg?c=1",
+      "basketImageAlt": "Basket, Q90H, Mesh Stainless Steel"
+    },
+    "399": {
+      "basketProductId": 128,
+      "basketName": "Basket, Elmasonic 20 models, Stainless Steel Modular",
+      "basketPath": "/stainless-steel-basket-20-for-elmasonic-models/",
+      "basketImageUrl": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/128/images/987/20_Korb__87316.1741588108.220.290.JPG?c=1",
+      "basketImageAlt": "Basket, Elmasonic 20 models, Stainless Steel Modular"
+    },
+    "400": {
+      "basketProductId": 246,
+      "basketName": "Basket, Elmasonic 30 models, Modular, Stainless Steel",
+      "basketPath": "/stainless-steel-basket-30-for-elmasonic-models/",
+      "basketImageUrl": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/246/images/957/basket-30-left__31364.1730426178.220.290.jpg?c=1",
+      "basketImageAlt": "Basket, Elmasonic 30 models, Modular, Stainless Steel"
+    },
+    "411": {
+      "basketProductId": 135,
+      "basketName": "Basket, Elmasonic 120 models, Modular, Stainless Steel",
+      "basketPath": "/stainless-steel-basket-120-for-elmasonic-models/",
+      "basketImageUrl": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/135/images/981/120_Korb__21387.1731016906.220.290.JPG?c=1",
+      "basketImageAlt": "Basket, Elmasonic 120 models, Modular, Stainless Steel"
+    },
+    "412": {
+      "basketProductId": 409,
+      "basketName": "Basket, Elmasonic 40 models, Modular, Stainless Steel",
+      "basketPath": "/basket-elmasonic-40-models-modular-stainless-steel/",
+      "basketImageUrl": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/409/images/991/40_Korb__73222.1741511774.220.290.JPG?c=1",
+      "basketImageAlt": "Basket, Elmasonic 40 models, Modular, Stainless Steel"
+    },
+    "413": {
+      "basketProductId": 138,
+      "basketName": "Basket, Elmasonic 300 models, Modular, Stainless Steel",
+      "basketPath": "/stainless-steel-basket-300-for-elmasonic-models/",
+      "basketImageUrl": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/138/images/982/300_Korb__29605.1715661302.220.290.JPG?c=1",
+      "basketImageAlt": "Basket, Elmasonic 300 models, Modular, Stainless Steel"
+    },
+    "416": {
+      "basketProductId": 130,
+      "basketName": "Basket, Elmasonic 60 models, Modular, Stainless Steel",
+      "basketPath": "/stainless-steel-basket-60-for-elmasonic-models/",
+      "basketImageUrl": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/130/images/959/basket-60-left__72552.1711395606.220.290.jpg?c=1",
+      "basketImageAlt": "Basket, Elmasonic 60 models, Modular, Stainless Steel"
+    },
+    "491": {
+      "basketProductId": 137,
+      "basketName": "Basket, Elmasonic 180 models, Modular, Stainless Steel",
+      "basketPath": "/stainless-steel-basket-180-for-elmasonic-models/",
+      "basketImageUrl": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/137/images/970/180_Korb__31404.1732961211.220.290.JPG?c=1",
+      "basketImageAlt": "Basket, Elmasonic 180 models, Modular, Stainless Steel"
+    }
+  }
+}

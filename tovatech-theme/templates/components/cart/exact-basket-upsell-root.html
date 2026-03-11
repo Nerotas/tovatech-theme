@@ -1,0 +1,23 @@
+<section
+    class="{{#if mode '===' 'preview'}}previewCartBasketReminder{{else}}cart-upsell{{/if}} exactBasketUpsell exactBasketUpsell--{{mode}}"
+    data-exact-basket-upsell-root
+    data-mode="{{mode}}"
+    {{#if added_line_item_id}}data-added-line-item-id="{{added_line_item_id}}"{{/if}}
+    {{#if added_product_id}}data-added-product-id="{{added_product_id}}"{{/if}}
+    hidden
+>
+    <div class="exactBasketUpsell-source" data-exact-basket-upsell-source hidden>
+        {{#each cart.items}}
+            <div
+                data-exact-basket-line-item
+                data-line-item-id="{{id}}"
+                data-product-id="{{product_id}}"
+                data-quantity="{{quantity}}"
+                data-name="{{name}}"
+                data-url="{{url}}"
+            ></div>
+        {{/each}}
+    </div>
+
+    <div class="exactBasketUpsell-content" data-exact-basket-upsell-content></div>
+</section>

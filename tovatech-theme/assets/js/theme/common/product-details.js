@@ -8,6 +8,7 @@ import { isEmpty, isPlainObject } from "lodash";
 import nod from "../common/nod";
 import { announceInputErrorMessage } from "../common/utils/form-utils";
 import forms from "../common/models/forms";
+import { initPreviewBasketUpsell } from "./exact-basket-upsell";
 import { normalizeFormData } from "./utils/api";
 import { isBrowserIE, convertIntoArray } from "./utils/ie-helpers";
 import bannerUtils from "./utils/banner-utils";
@@ -598,6 +599,21 @@ export default class ProductDetails extends ProductDetailsBase {
       }
 
       modal.updateContent(response);
+      initPreviewBasketUpsell({
+        $container: modal.$content,
+        context: this.context,
+        onAddSuccess: (addResponse) => {
+          const addedBasketItemId = addResponse?.data?.cart_item?.id || cartItemId;
+
+          this.updateCartContent(modal, addedBasketItemId);
+        },
+        onError: (message) => {
+          const tmp = document.createElement("DIV");
+
+          tmp.innerHTML = message;
+          showAlertModal(tmp.textContent || tmp.innerText || message);
+        },
+      });
 
       // Update cart counter
       const $body = $("body");

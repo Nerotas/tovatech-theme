@@ -543,6 +543,93 @@ $cart-item-label-offset: $cart-thumbnail-maxWidth + $cart-item-spacing;
   margin: spacing("half") 0 0;
 }
 
+.exactBasketUpsell[hidden] {
+  display: none !important;
+}
+
+.exactBasketUpsell-heading {
+  margin-bottom: spacing("half");
+}
+
+.exactBasketUpsell-title {
+  font-size: fontSize("base");
+  margin: 0 0 spacing("quarter");
+}
+
+.exactBasketUpsell-description {
+  color: $small-font-color;
+  margin: 0;
+}
+
+.exactBasketUpsell-list {
+  display: grid;
+  gap: spacing("half");
+}
+
+.exactBasketUpsell-card {
+  align-items: flex-start;
+  background: #fff;
+  border: 1px solid #d9e6f2;
+  border-radius: 8px;
+  display: flex;
+  gap: spacing("half");
+  padding: spacing("half");
+}
+
+.exactBasketUpsell-imageLink {
+  display: block;
+  flex: 0 0 88px;
+  text-decoration: none;
+}
+
+.exactBasketUpsell-image {
+  background: #eef5fb;
+  border-radius: 6px;
+  display: block;
+  height: 88px;
+  object-fit: cover;
+  width: 88px;
+}
+
+.exactBasketUpsell-image--placeholder {
+  border: 1px dashed #c8def2;
+}
+
+.exactBasketUpsell-body {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  gap: spacing("quarter");
+}
+
+.exactBasketUpsell-label {
+  color: #47637f;
+  font-size: fontSize("smallest");
+  letter-spacing: 0.04em;
+  margin: 0;
+  text-transform: uppercase;
+}
+
+.exactBasketUpsell-name {
+  font-size: fontSize("small");
+  margin: 0;
+
+  a {
+    text-decoration: none;
+  }
+}
+
+.exactBasketUpsell-for {
+  color: $small-font-color;
+  font-size: fontSize("smallest");
+  margin: 0;
+}
+
+.exactBasketUpsell-button {
+  align-self: flex-start;
+  margin: spacing("quarter") 0 0;
+}
+
 .cart-additionalCheckoutButtons {
   // 1
   @include clearfix;

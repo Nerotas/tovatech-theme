@@ -96,26 +96,7 @@
             {{/with}}
         </section>
 
-        {{#with cart.added_item}}
-            {{#contains url '/ultrasonic-cleaners/'}}
-                {{#contains url '/ultrasonic-cleaners/accessories/'}}
-                {{else}}
-                    {{#contains url '/ultrasonic-cleaning-solutions/'}}
-                    {{else}}
-                        <section class="previewCartBasketReminder">
-                            <h2 class="previewCartBasketReminder-title">Recommended add-on: matched basket</h2>
-                            <p class="previewCartBasketReminder-text">
-                                For proper ultrasonic cleaning, parts should be held in a fitted basket instead of resting on the tank bottom.
-                            </p>
-                            <div class="previewCartBasketReminder-actions">
-                                <a class="button button--small button--primary" href="/search.php?search_query=basket">Find a basket</a>
-                                <a class="button button--small" href="/contact-us/">Need model fit help?</a>
-                            </div>
-                        </section>
-                    {{/contains}}
-                {{/contains}}
-            {{/contains}}
-        {{/with}}
+        {{> components/cart/exact-basket-upsell-root cart=cart mode="preview" added_line_item_id=cart.added_item.id added_product_id=cart.added_item.product_id}}
     </div>
 
     {{#if cart.suggested_products}}

@@ -7,6 +7,7 @@ import ShippingEstimator from "./cart/shipping-estimator";
 import { defaultModal, ModalEvents } from "./global/modal";
 import swal from "./global/sweet-alert";
 import CartItemDetails from "./common/cart-item-details";
+import { initCartBasketUpsell } from "./common/exact-basket-upsell";
 
 export default class Cart extends PageManager {
   onReady() {
@@ -16,6 +17,7 @@ export default class Cart extends PageManager {
     this.$cartMessages = $("[data-cart-status]");
     this.$cartTotals = $("[data-cart-totals]");
     this.$cartAdditionalCheckoutBtns = $("[data-cart-additional-checkout-buttons]");
+    this.$cartBasketUpsell = $("[data-cart-basket-upsell]");
     this.$overlay = $("[data-cart] .loadingOverlay").hide(); // TODO: temporary until roper pulls in his cart components
     this.$activeCartItemId = null;
     this.$activeCartItemBtnAction = null;
@@ -242,6 +244,7 @@ export default class Cart extends PageManager {
       template: {
         content: "cart/content",
         totals: "cart/totals",
+        basketUpsell: "cart/basket-upsell",
         pageTitle: "cart/page-title",
         statusMessages: "cart/status-messages",
         additionalCheckoutButtons: "cart/additional-checkout-buttons",
@@ -260,6 +263,7 @@ export default class Cart extends PageManager {
       this.$cartTotals.html(response.totals);
       this.$cartMessages.html(response.statusMessages);
       this.$cartAdditionalCheckoutBtns.html(response.additionalCheckoutButtons);
+      this.$cartBasketUpsell.html(response.basketUpsell);
 
       $cartPageTitle.replaceWith(response.pageTitle);
       this.bindEvents();
@@ -501,6 +505,7 @@ export default class Cart extends PageManager {
     this.bindPromoCodeEvents();
     this.bindGiftWrappingEvents();
     this.bindGiftCertificateEvents();
+    this.initializeBasketUpsell();
 
     // initiate shipping estimator module
     const shippingErrorMessages = {
@@ -511,5 +516,26 @@ export default class Cart extends PageManager {
       $("[data-shipping-estimator]"),
       shippingErrorMessages
     );
+  }
+
+  initializeBasketUpsell() {
+    this.$cartBasketUpsell = $("[data-cart-basket-upsell]");
+
+    initCartBasketUpsell({
+      $container: this.$cartBasketUpsell,
+      context: this.context,
+      onAddSuccess: () => {
+        this.refreshContent(false);
+      },
+      onError: (message) => {
+        const tmp = document.createElement("DIV");
+
+        tmp.innerHTML = message;
+        swal.fire({
+          text: tmp.textContent || tmp.innerText || message,
+          icon: "error",
+        });
+      },
+    });
   }
 }

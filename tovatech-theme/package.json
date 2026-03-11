@@ -78,6 +78,7 @@
     "seo:howto:scan": "node ../scripts/seo/scan-category-howto-opportunities.js",
     "seo:howto:validate": "node ../scripts/seo/validate-category-howto-schema.js",
     "products:baskets:map": "node ../scripts/products/generate-basket-unit-map.js",
+    "products:baskets:exact-map": "node ../scripts/products/generate-exact-basket-map.js",
     "products:stock:visibility": "node ../scripts/products/sync-stock-visibility.js",
     "export:products": "node ../scripts/products/export-products.js",
     "export:categories": "node ../scripts/categories/export-categories.js",
