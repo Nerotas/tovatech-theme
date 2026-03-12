@@ -116,7 +116,17 @@
             <tbody>
               <tr>
                 <th scope="row">Total Capacity (gal)</th>
-                <td>{{#each product.custom_fields}}{{#if name '===' 'total_capacity_gal'}}{{value}}{{/if}}{{/each}}</td>
+                <td>
+                  {{#if product.id '===' 406}}
+                    1.5
+                  {{else}}
+                    {{#if product.id '===' 407}}
+                      18
+                    {{else}}
+                      {{#each product.custom_fields}}{{#if name '===' 'total_capacity_gal'}}{{value}}{{/if}}{{/each}}
+                    {{/if}}
+                  {{/if}}
+                </td>
               </tr>
               <tr>
                 <th scope="row">Recommended Operating Capacity (gal)</th>
@@ -128,7 +138,17 @@
               </tr> --}}
               <tr>
                 <th scope="row">Tank Dimensions (Dia × H in.)</th>
-                <td>{{#each product.custom_fields}}{{#if name '===' 'tank_dimensions_in'}}{{value}}{{/if}}{{/each}}</td>
+                <td>
+                  {{#if product.id '===' 406}}
+                    9.4 × 5.5
+                  {{else}}
+                    {{#if product.id '===' 407}}
+                      23.4 × 9.6
+                    {{else}}
+                      {{#each product.custom_fields}}{{#if name '===' 'tank_dimensions_in'}}{{value}}{{/if}}{{/each}}
+                    {{/if}}
+                  {{/if}}
+                </td>
               </tr>
               {{!-- <tr>
                 <th scope="row">Weight (lb)</th>
@@ -201,7 +221,8 @@
             <tr>
               <th scope="col">Model</th>
               <th scope="col">Tank Volume (Gallons)</th>
-              <th scope="col">Internal Dimensions (L x W x H in.)</th>
+              <th scope="col">Internal Dimensions (Dia x H in.)</th>
+              <th scope="col">Sieve Compatibility</th>
             </tr>
           </thead>
           <tbody>
@@ -209,15 +230,17 @@
               <td>
                 <a href="/elma-easy-50r-round-ultrasonic-cleaner/">Easy 50R</a>
               </td>
-              <td>~1</td>
-              <td>Round tank sized for 8-inch sieves</td>
+              <td>~1.5</td>
+              <td>9.4 x 5.5</td>
+              <td>Optional holders for 200 mm (8 in) and 100 mm (4 in) sieves</td>
             </tr>
             <tr>
               <td>
                 <a href="/elma-easy-350r-round-ultrasonic-cleaner/">Easy 350R</a>
               </td>
-              <td>~3</td>
-              <td>Round tank sized for 8-inch sieves</td>
+              <td>~18</td>
+              <td>23.4 x 9.6</td>
+              <td>Designed for large-format sieves, including 12 in and larger</td>
             </tr>
           </tbody>
         </table>

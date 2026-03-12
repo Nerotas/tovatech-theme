@@ -409,14 +409,14 @@
 {{else if product.sku '===' '112 0120'}}
     {{> pages/products/product-sieve-cleaning}}
 {{else}}
-    {{#contains product.category 'Ultrasonic Cleaners/Benchtop/Elmasonic P'}}
-        {{> pages/products/product-pline}}
+    {{#contains product.category 'Ultrasonic Cleaners/Benchtop/Elmasonic E Plus'}}
+        {{> pages/products/product-e-plus}}
     {{else}}
         {{#contains product.category 'Ultrasonic Cleaners/Benchtop/Elmasonic Select'}}
             {{> pages/products/product-select}}
         {{else}}
-            {{#contains product.category 'Ultrasonic Cleaners/Benchtop/Elmasonic E Plus'}}
-                {{> pages/products/product-e-plus}}
+            {{#contains product.category 'Ultrasonic Cleaners/Benchtop/Elmasonic P'}}
+                {{> pages/products/product-pline}}
             {{else}}
                 {{#contains product.category 'Ultrasonic Cleaners/Industrial/Elmasonic xtra TT'}}
                     {{> pages/products/product-xtra-tt}}

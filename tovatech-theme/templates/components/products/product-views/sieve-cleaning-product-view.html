@@ -205,12 +205,32 @@
 
                         <tr>
                             <th scope="row">Total Capacity (gal)</th>
-                            <td>{{#each product.custom_fields}}{{#if name '===' 'total_capacity_gal'}}{{value}}{{/if}}{{/each}}</td>
+                            <td>
+                                {{#if product.id '===' 406}}
+                                    1.5
+                                {{else}}
+                                    {{#if product.id '===' 407}}
+                                        18
+                                    {{else}}
+                                        {{#each product.custom_fields}}{{#if name '===' 'total_capacity_gal'}}{{value}}{{/if}}{{/each}}
+                                    {{/if}}
+                                {{/if}}
+                            </td>
                         </tr>
 
                         <tr>
                             <th scope="row">Tank Dimensions (Dia × H in.)</th>
-                            <td>{{#each product.custom_fields}}{{#if name '===' 'tank_dimensions_in'}}{{value}}{{/if}}{{/each}}</td>
+                            <td>
+                                {{#if product.id '===' 406}}
+                                    9.4 × 5.5
+                                {{else}}
+                                    {{#if product.id '===' 407}}
+                                        23.4 × 9.6
+                                    {{else}}
+                                        {{#each product.custom_fields}}{{#if name '===' 'tank_dimensions_in'}}{{value}}{{/if}}{{/each}}
+                                    {{/if}}
+                                {{/if}}
+                            </td>
                         </tr>
 
                     </tbody>
