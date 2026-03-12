@@ -87,3 +87,4 @@ exports
 # Lighthouse temp profile artifacts (WSL/Windows env leakage)
 C:*lighthouse.*/
 tovatech-theme/C:*lighthouse.*/
+audit-output

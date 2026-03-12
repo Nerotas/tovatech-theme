@@ -1,14 +1,23 @@
 {
   "dependencies": {
+    "axe-core": "^4.10.3",
     "canvas": "^3.2.0",
     "csv-parse": "^5.6.0",
-    "pdfkit": "^0.15.0"
+    "googleapis": "^148.0.0",
+    "lighthouse": "^12.2.2",
+    "pdfkit": "^0.15.0",
+    "puppeteer": "^24.4.0",
+    "zip-a-folder": "^3.1.9"
   },
   "devDependencies": {
     "husky": "^9.1.7"
   },
   "scripts": {
     "prepare": "husky",
+    "audit:pro": "node scripts/seo/run-pro-audit.js",
+    "audit:pro:fast": "node scripts/seo/run-pro-audit.js --max-pages 120 --max-depth 2 --sample-pages 8 --skip-external --skip-blog --skip-lighthouse",
+    "audit:pro:no-external": "node scripts/seo/run-pro-audit.js --skip-external",
+    "audit:pro:no-lh": "node scripts/seo/run-pro-audit.js --skip-lighthouse",
     "perf:chrome:install": "npx -y @puppeteer/browsers install chrome@stable --path ./gitignorethis/lighthouse/chrome",
     "perf:landing:compare": "node tooling/lighthouse/run-landing-4way.js",
     "seo:require-local": "node scripts/seo/require-local-site-live.js",

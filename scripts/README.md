@@ -430,6 +430,170 @@ node scripts/pages/content-pages-cli.js update 34 ./exports/content-page-update.
 node scripts/pages/content-pages-cli.js delete 34
 ```
 
+## Pro Audit Pipeline
+
+### seo/run-pro-audit.js
+
+Execution entrypoint for the full Pro Audit flow.
+
+Outputs (under `audit-output/<date>/` by default):
+- `01-seo-compare.csv`, `01-seo-compare.md`
+- `03-redirect-map.csv`, `03-retired-410.csv`, `03-redirect-coverage.md`, `03-redirect-coverage.json`
+- `04-findability-gate.md`
+- `05-howto-scan.json`, `05-howto-scan.csv`, `05-howto-scan.md`
+- Optional module outputs (06-17)
+- `99-pro-audit-summary.md`, `99-pro-audit-summary.json`, `final-audit-<date>.zip`
+- `audit-manifest.json` (step status contract)
+
+```bash
+node scripts/seo/run-pro-audit.js
+node scripts/seo/run-pro-audit.js --max-pages 120 --sample-pages 8 --skip-external --skip-blog
+node scripts/seo/run-pro-audit.js --out-dir ./audit-output/custom-run --fail-fast
+```
+
+Manifest step schema:
+- `step`
+- `required`
+- `status` (`ok|failed|skipped`)
+- `started_at`
+- `ended_at`
+- `duration_ms`
+- `inputs`
+- `outputs`
+- `error` (when failed)
+
+### seo/generate-pro-audit-summary.js
+
+Builds consolidated summary JSON + markdown and zips the output folder.
+
+```bash
+node scripts/seo/generate-pro-audit-summary.js --out-dir ./audit-output/2026-03-12 --manifest ./audit-output/2026-03-12/audit-manifest.json
+```
+
+### seo/run-lighthouse-sample.js
+
+Runs Lighthouse on top paths from compare CSV for both local/live targets.
+
+```bash
+node scripts/seo/run-lighthouse-sample.js --seo-csv ./audit-output/2026-03-12/01-seo-compare.csv --sample-pages 20 --out-dir ./audit-output/2026-03-12/06-lighthouse
+```
+
+### tooling/psi/fetch-psi-bulk.js
+
+Bulk PSI fetch for sampled compare paths (local/live URLs).
+
+Required env:
+- `PSI_API_KEY`
+
+```bash
+node tooling/psi/fetch-psi-bulk.js --seo-csv ./audit-output/2026-03-12/01-seo-compare.csv --sample-pages 20
+```
+
+### tooling/crux/fetch-origin-crux.js
+
+Fetches origin-level CrUX records for local/live origins.
+
+Required env:
+- `PSI_API_KEY`
+
+```bash
+node tooling/crux/fetch-origin-crux.js --local-origin http://localhost:3000 --live-origin https://tovatech.com
+```
+
+### accessibility/run-axe-report.js
+
+Runs axe-core checks for sampled pages.
+
+```bash
+node scripts/accessibility/run-axe-report.js --seo-csv ./audit-output/2026-03-12/01-seo-compare.csv --origin http://localhost:3000
+```
+
+### security/check-headers-and-tls.js
+
+Checks key security headers and TLS protocol snapshots.
+
+```bash
+node scripts/security/check-headers-and-tls.js --seo-csv ./audit-output/2026-03-12/01-seo-compare.csv
+```
+
+### seo/check-canonical-hreflang.js
+
+Validates canonical and hreflang presence/shape for sampled paths.
+
+```bash
+node scripts/seo/check-canonical-hreflang.js --seo-csv ./audit-output/2026-03-12/01-seo-compare.csv
+```
+
+### seo/validate-product-variants-schema.js
+
+Validates Product JSON-LD offer granularity for multi-variant products.
+
+```bash
+node scripts/seo/validate-product-variants-schema.js --origin http://localhost:3000
+```
+
+### analytics/validate-ecomm-instrumentation.js
+
+Uses Puppeteer to detect common commerce event names from sampled PDP journeys.
+
+```bash
+node scripts/analytics/validate-ecomm-instrumentation.js --seo-csv ./audit-output/2026-03-12/01-seo-compare.csv
+```
+
+### gsc/fetch-gsc-performance.js
+
+Pulls Search Console performance rows for page/query dimensions.
+
+Required env:
+- `GSC_CLIENT_EMAIL`
+- `GSC_PRIVATE_KEY`
+- `GSC_SITE_URL`
+
+```bash
+node scripts/gsc/fetch-gsc-performance.js --days 28 --sample-pages 200
+```
+
+### content/validate-pdfs.js
+
+Validates PDF links discovered on sampled pages.
+
+```bash
+node scripts/content/validate-pdfs.js --seo-csv ./audit-output/2026-03-12/01-seo-compare.csv
+```
+
+### content/ai-content-heuristics.js
+
+Runs heuristics for repeated/low-diversity content signals.
+
+```bash
+node scripts/content/ai-content-heuristics.js --seo-csv ./audit-output/2026-03-12/01-seo-compare.csv
+```
+
+### external/backlink-audit.js
+
+Normalizes backlink source rows (CSV input mode available).
+
+```bash
+node scripts/external/backlink-audit.js --in-csv ./exports/backlinks.csv
+```
+
+### external/backlink-equity-preservation.js
+
+Scores backlink equity preservation against local path continuity and redirect mapping.
+
+```bash
+node scripts/external/backlink-equity-preservation.js --backlink-json ./audit-output/2026-03-12/17-backlink-source.json --redirect-csv ./audit-output/2026-03-12/03-redirect-map.csv --seo-csv ./audit-output/2026-03-12/01-seo-compare.csv
+```
+
+### NPM shortcuts
+
+```bash
+npm run audit:pro
+npm run audit:pro:fast
+npm run audit:pro:no-external
+npm run audit:pro:no-lh
+```
+
 ## Security
 
 - `.env` is gitignored and contains secrets - never commit it

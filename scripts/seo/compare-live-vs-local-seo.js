@@ -17,6 +17,8 @@ const LIVE_ORIGIN = "https://tovatech.com";
 const LOCAL_ORIGIN = "http://localhost:3000";
 
 const DEFAULTS = {
+  localOrigin: LOCAL_ORIGIN,
+  liveOrigin: LIVE_ORIGIN,
   maxPages: 320,
   maxDepth: 5,
   requestTimeoutMs: 20000,
@@ -177,7 +179,15 @@ function parseArgs() {
   const opts = { ...DEFAULTS };
   for (let i = 0; i < args.length; i += 1) {
     const a = args[i];
-    if (a === "--max-pages") {
+    if (a === "--local-origin") {
+      const value = String(args[i + 1] || "").trim();
+      if (value) opts.localOrigin = value.replace(/\/$/, "");
+      i += 1;
+    } else if (a === "--live-origin") {
+      const value = String(args[i + 1] || "").trim();
+      if (value) opts.liveOrigin = value.replace(/\/$/, "");
+      i += 1;
+    } else if (a === "--max-pages") {
       const n = Number(args[i + 1]);
       if (Number.isFinite(n) && n > 0) opts.maxPages = n;
       i += 1;
@@ -856,7 +866,7 @@ function loadCategorySeedPathsFromExport() {
   }
 }
 
-async function crawlLocalPaths(opts) {
+async function crawlLocalPaths(opts, localOrigin) {
   const baseSeeds = ["/", "/sitemap.php", "/ultrasonic-cleaners/", "/cleaning-with-flammable-solvents/"];
   const categorySeeds = loadCategorySeedPathsFromExport();
   const seeds = [...new Set([...baseSeeds, ...categorySeeds].map((p) => normalizePath(p)))];
@@ -869,7 +879,7 @@ async function crawlLocalPaths(opts) {
     const batch = queue.splice(0, opts.concurrency);
     const results = await Promise.all(
       batch.map(async (item) => {
-        const url = `${LOCAL_ORIGIN}${item.path}`;
+        const url = `${localOrigin}${item.path}`;
         const data = await fetchUrl(url, opts.requestTimeoutMs, undefined, opts.maxRedirects);
         return { item, data };
       }),
@@ -884,7 +894,7 @@ async function crawlLocalPaths(opts) {
       }
 
       if (item.depth >= opts.maxDepth || !isHtml || !data.html) continue;
-      const links = parseLinks(data.html, LOCAL_ORIGIN);
+      const links = parseLinks(data.html, localOrigin);
       for (const linkPath of links) {
         if (seen.size >= opts.maxPages) break;
         if (seen.has(linkPath)) continue;
@@ -1759,9 +1769,9 @@ function buildMdReport({
   const lines = [];
   lines.push("# Live vs New Site SEO/AEO/AI Comparison Report");
   lines.push("");
-  lines.push("Date: 2026-02-24");
-  lines.push(`Live site: \`${LIVE_ORIGIN}\``);
-  lines.push(`New site: \`${LOCAL_ORIGIN}\``);
+  lines.push(`Date: ${(new Date()).toISOString().slice(0, 10)}`);
+  lines.push(`Live site: \`${opts.liveOrigin}\``);
+  lines.push(`New site: \`${opts.localOrigin}\``);
   lines.push("");
   lines.push("## Executive Scorecard");
   lines.push("| Category | New Site | Live Site | Delta |");
@@ -2087,20 +2097,20 @@ async function main() {
   }
 
   console.log("Crawling local paths...");
-  const crawl = await crawlLocalPaths(opts);
+  const crawl = await crawlLocalPaths(opts, opts.localOrigin);
   const candidatePaths = crawl.goodPaths;
   console.log(`Discovered paths: ${crawl.discovered}`);
   console.log(`Candidate HTML paths: ${candidatePaths.length}`);
 
   console.log("Loading sitemap paths...");
-  const liveSitemapPaths = await getSitemapPaths(LIVE_ORIGIN, opts, [
+  const liveSitemapPaths = await getSitemapPaths(opts.liveOrigin, opts, [
     "/",
     "/ultrasonic-cleaners/",
     "/ultrasonic-cleaners/benchtop/",
     "/ultrasonic-cleaners/accessories/",
     "/ultrasonic-cleaners/industrial/",
   ]);
-  const localSitemapPaths = await getSitemapPaths(LOCAL_ORIGIN, opts, ["/", "/ultrasonic-cleaners/"]);
+  const localSitemapPaths = await getSitemapPaths(opts.localOrigin, opts, ["/", "/ultrasonic-cleaners/"]);
   const liveSitemapSet = new Set(liveSitemapPaths);
   const localSitemapSet = new Set(localSitemapPaths);
   const liveEntries = buildLiveEntries(liveSitemapPaths);
@@ -2108,8 +2118,8 @@ async function main() {
   console.log(`Local sitemap paths: ${localSitemapPaths.length}`);
 
   console.log("Loading robots policies...");
-  const localRobots = await loadRobotsChecker(LOCAL_ORIGIN, opts, fetchCached);
-  const liveRobots = await loadRobotsChecker(LIVE_ORIGIN, opts, fetchCached);
+  const localRobots = await loadRobotsChecker(opts.localOrigin, opts, fetchCached);
+  const liveRobots = await loadRobotsChecker(opts.liveOrigin, opts, fetchCached);
   console.log(`Local robots.txt status: ${localRobots.status || 0}`);
   console.log(`Live robots.txt status: ${liveRobots.status || 0}`);
 
@@ -2126,15 +2136,15 @@ async function main() {
   let errors = 0;
 
   const analyzed = await mapWithConcurrency(candidatePaths, opts.concurrency, async (localPath) => {
-    const localUrl = `${LOCAL_ORIGIN}${localPath}`;
-    const exactLiveUrl = `${LIVE_ORIGIN}${localPath}`;
+    const localUrl = `${opts.localOrigin}${localPath}`;
+    const exactLiveUrl = `${opts.liveOrigin}${localPath}`;
 
     const localResp = await fetchCached(localUrl);
     if (localResp.status === 0) errors += 1;
 
     const localIsHtml = localResp.status >= 200 && localResp.status < 300 && /<html/i.test(localResp.html);
     const localMetrics = localIsHtml
-      ? analyzeHtml(localResp.html, LOCAL_ORIGIN, localPath, {
+      ? analyzeHtml(localResp.html, opts.localOrigin, localPath, {
           response: localResp,
           robotsChecker: localRobots.checker,
           sitemapSet: localSitemapSet,
@@ -2164,7 +2174,7 @@ async function main() {
     } else {
       const manualLivePath = getManualLivePath(localPath);
       if (manualLivePath) {
-        const manualLiveUrl = `${LIVE_ORIGIN}${manualLivePath}`;
+        const manualLiveUrl = `${opts.liveOrigin}${manualLivePath}`;
         const manualResp = await fetchCached(manualLiveUrl);
         const manualIsHtml =
           manualResp.status >= 200 && manualResp.status < 300 && /<html/i.test(manualResp.html);
@@ -2186,7 +2196,7 @@ async function main() {
         }
 
         if (match) {
-          const candidateLiveUrl = `${LIVE_ORIGIN}${match.path}`;
+          const candidateLiveUrl = `${opts.liveOrigin}${match.path}`;
           const candidateResp = await fetchCached(candidateLiveUrl);
           const candidateIsHtml =
             candidateResp.status >= 200 && candidateResp.status < 300 && /<html/i.test(candidateResp.html);
@@ -2204,7 +2214,7 @@ async function main() {
 
     const liveMetrics =
       liveResp && liveResp.status >= 200 && liveResp.status < 300 && /<html/i.test(liveResp.html)
-        ? analyzeHtml(liveResp.html, LIVE_ORIGIN, liveMatchedPath || localPath, {
+        ? analyzeHtml(liveResp.html, opts.liveOrigin, liveMatchedPath || localPath, {
             response: liveResp,
             robotsChecker: liveRobots.checker,
             sitemapSet: liveSitemapSet,
