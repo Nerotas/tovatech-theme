@@ -361,7 +361,7 @@ async function fetchWidget(uuid, cache = null) {
   return widget;
 }
 
-function pickWidget({ htmlWidgets, matchHtml, widgetUuid }) {
+function pickWidget({ htmlWidgets, matchHtml, widgetUuid, fallbackPatterns = [] }) {
   if (widgetUuid) {
     const direct = htmlWidgets.find((w) => w.widget.uuid === widgetUuid);
     if (direct) return { picked: direct, reason: "widget-uuid" };
@@ -382,6 +382,12 @@ function pickWidget({ htmlWidgets, matchHtml, widgetUuid }) {
     if (contains.length > 1) {
       throw new Error(`Multiple HTML widgets partially matched the local file (${contains.length}). Use --widget-uuid.`);
     }
+  }
+
+  // Try fallback patterns (e.g., for brand headers that changed structure)
+  for (const pattern of fallbackPatterns) {
+    const patternMatches = htmlWidgets.filter((w) => w.normalizedHtml.includes(pattern));
+    if (patternMatches.length === 1) return { picked: patternMatches[0], reason: `fallback-pattern:${pattern}` };
   }
 
   if (htmlWidgets.length === 1) return { picked: htmlWidgets[0], reason: "single-html-widget" };
@@ -560,6 +566,23 @@ async function runSingle(opts, { silent = false } = {}) {
     matchHtml = normalizeHtml(fs.readFileSync(matchPath, "utf8"));
   }
 
+  // Fallback patterns for brand headers that may have changed structure
+  let fallbackPatterns = [];
+  if (opts.templateFile === "pages/brand" && matchPath) {
+    // Extract brand slug from filename (e.g., "elmasonic" from "elmasonic.html")
+    const brandSlug = path.basename(matchPath, ".html").toLowerCase();
+    // Build brand-specific patterns - the remote widget should contain the brand name
+    const brandPatterns = [
+      brandSlug,  // e.g., "elmasonic", "branson"
+      brandSlug.replace(/-/g, " "),  // e.g., "ultrasonic power corporation"
+    ];
+    // Add brand-specific logo patterns
+    if (brandSlug === "elmasonic") brandPatterns.push("logo-elma");
+    if (brandSlug === "l-r") brandPatterns.push("l&r", "l-r-manufacturing");
+    if (brandSlug === "ultrasonic-power-corporation") brandPatterns.push("upc", "ultrasonic power");
+    fallbackPatterns = brandPatterns;
+  }
+
   let picked;
   let reason;
   try {
@@ -567,6 +590,7 @@ async function runSingle(opts, { silent = false } = {}) {
       htmlWidgets: widgets,
       matchHtml,
       widgetUuid: opts.widgetUuid,
+      fallbackPatterns,
     });
     picked = selection.picked;
     reason = selection.reason;
@@ -828,6 +852,18 @@ async function runBrandsBatch(opts) {
     return;
   }
 
+  // Load widget UUID mapping if available
+  const uuidMapPath = path.join(opts.brandsDir, "widget-uuid-map.json");
+  let uuidMap = {};
+  if (fs.existsSync(uuidMapPath)) {
+    try {
+      uuidMap = JSON.parse(fs.readFileSync(uuidMapPath, "utf8"));
+      console.log(`Loaded ${Object.keys(uuidMap).length} widget UUIDs from mapping file.`);
+    } catch (e) {
+      console.log(`Warning: Could not parse ${uuidMapPath}: ${e.message}`);
+    }
+  }
+
   const results = [];
   const placementsCache = new Map();
   const widgetCache = new Map();
@@ -835,12 +871,16 @@ async function runBrandsBatch(opts) {
   for (const file of files) {
     const relNoExt = file.replace(/\.html$/i, "");
     const filePath = path.join(opts.brandsDir, file);
+
+    // Use widget UUID from mapping if available
+    const widgetUuid = uuidMap[relNoExt] || null;
+
     const entryOpts = {
       ...opts,
       templateFile: "pages/brand",
       categoryUrl: null,
       categoryId: null,
-      widgetUuid: null,
+      widgetUuid: widgetUuid,
       file: filePath,
       matchFile: filePath,
       mode: "push",
