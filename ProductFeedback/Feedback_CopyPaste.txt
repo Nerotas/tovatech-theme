@@ -196,7 +196,7 @@ Chat with Us Now
 
 Ultrasonic Cleaners
 Ultrasonic Cleaners
-Your Ultimate Machine for Powerful Commercial Cleaning
+Your Ultimate Machine for Powerful Professional Cleaning
  Ultrasonic cleaners lineup from benchtop to industrial systems
 
 * Benchtop + Industrial
@@ -342,7 +342,7 @@ Industrial parts, precision assemblies, dental and medical instruments, jewelry,
 
 Benchtop
 Benchtop
-Flexibility and convenience without sacrificing cleaning power
+Powerful hands-free cleaning in a compact tank
  Benchtop ultrasonic cleaners for commercial workflows
 
 * Compact Footprints
@@ -380,8 +380,8 @@ Crest Powersonic
 Crest Powersonic cleaners deliver rugged 45 kHz performance with stainless tanks and heater options.
  SharperTEK
 
-SharperTEK
-SharperTEK benchtop ultrasonics for jewelry, dental, firearm, and light industrial cleaning.
+SharperTek
+SharperTek benchtop ultrasonics for jewelry, dental, firearm, and light industrial cleaning.
 
 
 Pick the right benchtop line
@@ -390,10 +390,11 @@ Elmasonic E Plus
 * Dynamic mode combines sweep + pulse for uniform, powerful cleaning
 * Power tracking maintains output across light or heavy loads
 * Timer from 1-30 minutes or continuous; gentle Eco mode
-* Heat range 30°C-80°C (EP10/20/30 models are unheated)
+* Heat range 30°C-80°C (for models with heaters)
 * Rear drain on EP60H and larger models for easy emptying
 View E Plus
 Elmasonic Select
+* Large brilliant display; audible signal at end of run
 * Sweep, Pulse, Dynamic, Eco, and Degas modes
 * Programmable presets with up to 4 stored programs
 * Timer 1 minute-6 hours; heat 25°C-80°C (or °F)
@@ -415,7 +416,8 @@ Elmasonic Sieve Cleaners
 * Removes both soluble and insoluble particles without damaging delicate mesh
 * High-intensity ultrasound safely dislodges trapped particles from mesh screens
 * No drain design maximizes cavitation throughout the tank
-* Backed by Elma's 3-year warranty
+
+
 View Sieve Cleaners Line
 Elmasonic xtra TT
 Heavy-duty benchtop units for up to 8-hour production duty.
@@ -590,35 +592,69 @@ Benchtop Lineup
  Elmasonic E Plus ultrasonic cleaner
 
 Elmasonic E Plus
-Straightforward benchtop performance for daily cleaning, mixing, and degassing workflows.
-* Dynamic + Eco; timer 1-30 min or continuous
-* Heat to 80°C on heated models
+Economical and easy to use models for routine cleaning and mixing.
+* Fast and thorough cleaning
+* Timer, heater to 80°C, drain (check individual models)
+* 2 ultrasonic modes for strong or gentle cleaning
 * Sizes 0.25-7.5 gal
  Elmasonic Select ultrasonic cleaner
 
 Elmasonic Select
 Program-driven cleaning for teams that need repeatable cycles and tighter process control.
-* 5 modes; timer 1 min-6 hrs; heat to 80°C
-* Stores 4 programs (time, temp, mode)
+* 5 ultrasonic modes to optimize cleaning, mixing, or degassing
+* Large brilliant digital display
+* Stores 4 programs for rapid call-up and reproducible results
+* Timer 1 min. - 6 h; heater to 80°C
 * Sizes 0.75-24 gal
  Elmasonic P ultrasonic cleaner
 
 Elmasonic P
-Dual-frequency precision for delicate parts, narrow channels, and critical lab/service tasks.
-* Dual freq 37/80 kHz; 4 modes
-* Variable power; timer and heat to 80°C
+Dual-frequency, variable power, maximum versatility for challenging cleaning and mixing tasks.
+* Extremely powerful cleaning and mixing
+* Dual freq 37/80 kHz; normal and gentle
+* Variable power; timer and heater to 80°C
+* 4 Ultrasonic modes for mixing, cleaning, intense cleaning, degassing
 * Sizes 0.75-7.5 gal
 Industrial Lineup
 
 Elmasonic Xtra
-Industrial benchtop cleaners built for 8-hour duty cycles with Dynamic and Eco modes, welded stainless tanks, and a 3-year tank warranty.
+Heavy-duty powerful benchtop cleaners for industrial cleaning
+* High intensity cleaning in Dynamic mode
+* Energy saving operation in Eco mode
+* Built for 8 h/ day operation
+* Timer, drain, and heater to 80°C
+* Welded tank with 3-year warranty
+* Sizes 1-8 gal
+
+
+
 
 Elmasonic xtra ST
-High-capacity floor systems with dual-frequency flexibility for large parts and demanding processes.
+High-capacity portable tanks with extra power for industrial applications.
+* Dual frequency for coarse and fine cleaning
+* High intensity uniform cleaning
+* Built for 8 h/day operation
+* Timer, drain, and heater to 80°C
+* Portable tank with 3-year warranty
+* Optional filtration system
+* Sizes 8-67 gal
+
+
+
  Shiraclean industrial ultrasonic cleaner
 
 Shiraclean
-High-capacity 40 kHz systems with dual-cartridge filtration for machined parts, mold cleaning, and heavy industrial workflows.
+High-capacity industrial systems with solution filtration.
+* Thorough cleaning with 40 kHz Sweep frequency
+* Filter to extend solution lifetime
+* Weir and spray bar to remove oil (check specific model)
+* Timer, drain, and heater
+* Casters for portability
+* Manufactured in the USA
+* Sizes 25-204 gal
+
+
+
 Helpful Resources
 * Specifying an Ultrasonic Cleaner
 * Ultrasonic Cleaning Solutions
@@ -659,7 +695,7 @@ Instruments, implants, validation-ready workflows.
  Pharmaceutical production environment
 
 Pharmaceutical and Biotech
-Clean-in-process parts and fixtures.
+Cleaning metal, glass, ceramic, and plastic parts and fixtures.
  Injection mold tooling components
 
 Plastics Injection Molding
@@ -705,7 +741,7 @@ Why Ultrasonic Cleaning
 How it works
 Ultrasonic cavitation scrubs surfaces with microscopic bubbles, reaching crevices brushes and sprays miss.
 Benefits
-Thorough, repeatable cleaning that is gentle on parts, saves time, and supports water-based chemistries.
+Thorough, repeatable cleaning that is gentle on parts, saves time, reduces labor, and utilizes safe water-based solutions.
 Applications
 Industrial parts, precision assemblies, dental and medical instruments, jewelry, optics, and lab glassware.
 
@@ -973,7 +1009,7 @@ Yes. Easy R supports repeatable process parameters and can be integrated into do
 Select
 Key Features & Benefits
 * Sweep, Pulse, Dynamic, Eco, and Degas modes
-* Programmable presets with up to 4 stored programs
+* Save time by using 4 stored programs
 * Timer 1 minute–6 hours; heat 25°C–80°C (or °F)
 * Power boost for stubborn soils; Eco for quiet gentle cleaning
 * Side-controlled drains on 60–300; valve + drain on 500/900
