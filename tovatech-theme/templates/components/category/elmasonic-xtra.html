@@ -143,6 +143,29 @@
     background: linear-gradient(145deg, #dce9fb 0%, #edf4ff 42%, #ffffff 100%);
     box-shadow: 0 12px 26px rgba(2, 51, 115, 0.12);
   }
+  .line-faq {
+    margin-top: 1rem;
+  }
+  .line-faq details {
+    border: 1px solid #d5e3df;
+    border-radius: 10px;
+    padding: 0.9rem 1rem;
+    background: #f8fafc;
+    margin-bottom: 0.75rem;
+  }
+  .line-faq details:last-child {
+    margin-bottom: 0;
+  }
+  .line-faq summary {
+    font-weight: 700;
+    cursor: pointer;
+    color: #0f172a;
+  }
+  .line-faq p {
+    margin: 0.5rem 0 0;
+    color: #334155;
+    line-height: 1.55;
+  }
   @media (max-width: 880px) {
     .xtra-hero-features h3 {
       font-size: 1.2rem;
@@ -308,7 +331,7 @@
 </div>
 
   <h3 id="faq">Frequently Asked Questions</h3>
-<div class="xtra-section xtra-faq">
+<div class="xtra-faq line-faq">
   <details>
     <summary>What workloads is Elmasonic Xtra built for?</summary>
     <p>Elmasonic Xtra is built for industrial benchtop cleaning workloads that require longer duty cycles, robust tank construction, and repeatable daily operation.</p>

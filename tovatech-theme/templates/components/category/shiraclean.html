@@ -146,21 +146,29 @@
     box-shadow: 0 12px 26px rgba(2, 51, 115, 0.12);
   }
 
-  .shira-faq details {
-    margin-bottom: 0.85rem;
+  .line-faq {
+    margin-top: 1rem;
   }
 
-  .shira-faq details:last-child {
+  .line-faq details {
+    border: 1px solid #d5e3df;
+    border-radius: 10px;
+    padding: 0.9rem 1rem;
+    background: #f8fafc;
+    margin-bottom: 0.75rem;
+  }
+
+  .line-faq details:last-child {
     margin-bottom: 0;
   }
 
-  .shira-faq summary {
+  .line-faq summary {
     font-weight: 700;
     color: #0f172a;
     cursor: pointer;
   }
 
-  .shira-faq p {
+  .line-faq p {
     margin: 0.5rem 0 0;
     line-height: 1.55;
     color: #334155;
@@ -345,7 +353,7 @@
 {{> components/category/line-offers-map line_family="shiraclean"}}
 
 <h3 id="faq">Frequently Asked Questions</h3>
-<div class="shira-section shira-faq">
+<div class="shira-faq line-faq">
   <details>
     <summary>What makes Shiraclean different from standard industrial ultrasonic tanks?</summary>
     <p>Shiraclean systems combine 40 kHz sweep-frequency ultrasound with integrated dual-cartridge filtration, skimming weir, and spray bar to support longer bath life and more consistent cleaning throughput.</p>
