@@ -67,6 +67,7 @@ const CATEGORY_HEADER_WIDGET_OVERRIDES = {
 
 const defaults = {
   headersDir: path.resolve(repoRoot, "sandbox-for-page-builder/category-hero-headers"),
+  brandsDir: path.resolve(repoRoot, "sandbox-for-page-builder/brands"),
   templateFile: "pages/category",
   region: null,
   dryRun: true,
@@ -89,6 +90,9 @@ function parseArgs() {
     const arg = args[i];
     if (arg === "--headers-dir") {
       opts.headersDir = path.resolve(process.cwd(), args[i + 1]);
+      i += 1;
+    } else if (arg === "--brands-dir") {
+      opts.brandsDir = path.resolve(process.cwd(), args[i + 1]);
       i += 1;
     } else if (arg === "--template-file") {
       opts.templateFile = args[i + 1];
@@ -135,6 +139,12 @@ function parseArgs() {
     } else if (arg === "--home") {
       opts.batchMode = "home";
       opts.mode = "push";
+    } else if (arg === "--brands") {
+      opts.batchMode = "brands";
+      opts.mode = "push";
+      opts.templateFile = "pages/brand";
+      opts.region = "brand_below_header";
+      opts.createMissing = false;
     }
   }
   return opts;
@@ -806,6 +816,50 @@ async function runHomeBatch(opts) {
   summarizeBatch("Home widget sync", results, opts.dryRun);
 }
 
+async function runBrandsBatch(opts) {
+  if (!fs.existsSync(opts.brandsDir)) {
+    console.log(`Brands directory not found: ${opts.brandsDir}`);
+    return;
+  }
+
+  const files = listHtmlFilesRecursive(opts.brandsDir);
+  if (!files.length) {
+    console.log(`No brand header files found in ${opts.brandsDir}`);
+    return;
+  }
+
+  const results = [];
+  const placementsCache = new Map();
+  const widgetCache = new Map();
+
+  for (const file of files) {
+    const relNoExt = file.replace(/\.html$/i, "");
+    const filePath = path.join(opts.brandsDir, file);
+    const entryOpts = {
+      ...opts,
+      templateFile: "pages/brand",
+      categoryUrl: null,
+      categoryId: null,
+      widgetUuid: null,
+      file: filePath,
+      matchFile: filePath,
+      mode: "push",
+      createMissing: false,
+      _placementsCache: placementsCache,
+      _widgetCache: widgetCache,
+    };
+
+    try {
+      const res = await runSingle(entryOpts, { silent: true });
+      results.push({ label: `brand:${relNoExt}`, ...res });
+    } catch (err) {
+      results.push({ label: `brand:${relNoExt}`, status: "error", error: err.message });
+    }
+  }
+
+  summarizeBatch("Brand header sync", results, opts.dryRun);
+}
+
 async function main() {
   const opts = parseArgs();
 
@@ -816,6 +870,11 @@ async function main() {
 
   if (opts.batchMode === "home") {
     await runHomeBatch(opts);
+    return;
+  }
+
+  if (opts.batchMode === "brands") {
+    await runBrandsBatch(opts);
     return;
   }
 

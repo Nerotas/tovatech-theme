@@ -104,6 +104,8 @@
     "category:blogs:build": "node ../scripts/blogs/generate-category-related-links.js",
     "category:blogs:validate": "node ../scripts/blogs/validate-category-related-links.js",
     "category:blogs:refresh": "npm run category:blogs:build && npm run category:blogs:validate",
+    "brand:headers:sync": "node ../scripts/categories/sync-category-header-widgets.js --brands",
+    "brand:headers:sync:apply": "node ../scripts/categories/sync-category-header-widgets.js --brands --apply",
     "push": "npm run build && stencil push -c 1785306 -a \"Tovatech Colors\"",
     "stencil:push:tovatech": "stencil push -c 1785306",
     "test": "npx jest",

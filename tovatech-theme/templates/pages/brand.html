@@ -48,6 +48,44 @@ brand:
             padding: 0.5rem 0.75rem;
             box-shadow: 0 8px 18px rgba(0, 0, 0, 0.2);
         }
+        .brand-feature {
+            margin: 0 0 1.5rem;
+            border: 1px solid #dce9fb;
+            border-radius: 12px;
+            padding: 1.25rem;
+            background: linear-gradient(135deg, #f8fbff 0%, #eef5ff 100%);
+            box-shadow: 0 6px 14px rgba(0, 0, 0, 0.05);
+            display: grid;
+            grid-template-columns: minmax(130px, 180px) 1fr;
+            gap: 1.1rem;
+            align-items: center;
+        }
+        .brand-feature-media img {
+            width: 100%;
+            max-width: 180px;
+            height: auto;
+            display: block;
+            margin: 0 auto;
+            border-radius: 8px;
+            background: #fff;
+            padding: 0.4rem 0.6rem;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+        }
+        .brand-feature-content p {
+            margin: 0 0 0.75rem;
+            color: #31465a;
+            line-height: 1.65;
+        }
+        .brand-feature-content p:last-of-type {
+            margin-bottom: 1rem;
+        }
+        .brand-feature-cta {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 44px;
+            min-width: 44px;
+        }
         @media (max-width: 640px) {
             .brand-hero {
                 text-align: center;
@@ -59,23 +97,50 @@ brand:
             .brand-hero-logo {
                 max-width: 220px;
             }
+            .brand-feature {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
         }
     </style>
 {{/partial}}
 
 {{#partial "page"}}
 {{> components/common/breadcrumbs breadcrumbs=breadcrumbs}}
+{{assignVar "isLrBrandPage" "0"}}
+{{#contains brand.url '/l-r/'}}{{assignVar "isLrBrandPage" "1"}}{{/contains}}
 {{#if brand.image}}
-    <div class="brand-image-container">
-        {{> components/common/responsive-img
-            image=brand.image
-            fallback_size=theme_settings.thumb_size
-            lazyload='disabled'
-        }}
-    </div>
+    {{#if (getVar 'isLrBrandPage') '===' '0'}}
+        <div class="brand-image-container">
+            {{> components/common/responsive-img
+                image=brand.image
+                fallback_size=theme_settings.thumb_size
+                lazyload='disabled'
+            }}
+        </div>
+    {{/if}}
 {{/if}}
 <h1 class="page-heading">{{brand.name}}</h1>
-{{{region name="brand_below_header"}}}
+{{#if (getVar 'isLrBrandPage') '===' '1'}}
+    <section class="brand-feature" id="brand-lr-header">
+        <div class="brand-feature-media">
+            {{#if brand.image}}
+                {{> components/common/responsive-img
+                    image=brand.image
+                    fallback_size=theme_settings.thumb_size
+                    lazyload='disabled'
+                }}
+            {{/if}}
+        </div>
+        <div class="brand-feature-content">
+            <p>With over 70 years of experience, L &amp; R Manufacturing understands the specific ultrasonic needs of its customers. Its Quality Assurance Program puts each cleaner through rigorous testing to ensure units meet or exceed internal requirements.</p>
+            <p>For teams that need ultrasonic systems designed, built, and tested in the U.S., L &amp; R combines reliable equipment with practical day-to-day support across lab and shop workflows.</p>
+            <a class="button button--primary brand-feature-cta" href="/contact-us/">Contact Us</a>
+        </div>
+    </section>
+{{else}}
+    {{{region name="brand_below_header"}}}
+{{/if}}
 <div class="page">
     <aside class="page-sidebar" id="faceted-search-container">
         {{> components/brand/sidebar}}

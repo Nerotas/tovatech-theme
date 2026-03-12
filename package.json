@@ -51,6 +51,8 @@
     "category:blogs:refresh": "npm run category:blogs:build && npm run category:blogs:validate",
     "category:headers:sync": "node scripts/categories/sync-category-header-widgets.js --headers",
     "category:headers:sync:apply": "node scripts/categories/sync-category-header-widgets.js --headers --apply",
+    "brand:headers:sync": "node scripts/categories/sync-category-header-widgets.js --brands",
+    "brand:headers:sync:apply": "node scripts/categories/sync-category-header-widgets.js --brands --apply",
     "products:volume:sync": "node scripts/products/sync-volume-fields.js",
     "products:volume:sync:apply": "node scripts/products/sync-volume-fields.js --apply"
   }

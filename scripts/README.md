@@ -144,6 +144,28 @@ npm run category:headers:sync
 npm run category:headers:sync:apply
 ```
 
+### brands/sync-brand-header-widgets
+
+The same sync script also supports brand header widgets in batch mode (`--brands`), using:
+- local source directory: `sandbox-for-page-builder/brands`
+- template: `pages/brand`
+- region: `brand_below_header`
+
+```bash
+# Dry run: show unchanged/updated actions
+node scripts/categories/sync-category-header-widgets.js --brands
+
+# Apply: push all brand header updates
+node scripts/categories/sync-category-header-widgets.js --brands --apply
+```
+
+NPM shortcuts:
+
+```bash
+npm run brand:headers:sync
+npm run brand:headers:sync:apply
+```
+
 ### seo/validate-redirect-map.js
 
 Validates generated redirect CSV for loops/chains/conflicts and verifies destination 200 responses.

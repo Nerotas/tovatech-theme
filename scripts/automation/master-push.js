@@ -17,6 +17,11 @@ const TASKS = {
     script: path.join(scriptsDir, "categories/sync-category-header-widgets.js"),
     args: ["--headers"],
   },
+  brands: {
+    label: "Brand headers",
+    script: path.join(scriptsDir, "categories/sync-category-header-widgets.js"),
+    args: ["--brands"],
+  },
   about: {
     label: "About Us widget",
     script: path.join(scriptsDir, "categories/sync-category-header-widgets.js"),
@@ -44,7 +49,7 @@ const TASKS = {
 
 const defaults = {
   dryRun: true,
-  sections: new Set(["home", "headers", "about", "industries", "learning"]),
+  sections: new Set(["home", "headers", "brands", "about", "industries", "learning"]),
 };
 
 function parseArgs() {

@@ -1,6 +1,126 @@
-<div class="brand-hero">
-  <div class="brand-hero-text">
-    <p>L&amp;R provides ultrasonic cleaning equipment and accessories used in medical, dental, and lab environments, with practical designs that support day-to-day throughput.</p>
+<style>
+  .brand-header-hero {
+    margin: 0 0 clamp(1rem, 2.2vh, 1.5rem);
+    padding: 0;
+  }
+  .brand-header-title {
+    max-width: 980px;
+    margin: 0 auto clamp(0.45rem, 1.1vh, 0.75rem);
+    line-height: 1.18;
+    color: #0f172a;
+  }
+  .brand-header-card {
+    max-width: 980px;
+    margin: 0 auto;
+    background: #ffffff;
+    border-radius: 14px;
+    box-shadow: 0 12px 28px rgba(15, 23, 42, 0.09);
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    padding: clamp(1rem, 2vh, 1.5rem);
+  }
+  .brand-header-logo {
+    max-width: 180px;
+    height: auto;
+    flex-shrink: 0;
+  }
+  .brand-header-content {
+    flex: 1;
+  }
+  .brand-header-chips {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+  .brand-header-chips li {
+    background: #f8fbff;
+    border: 1px solid #d6e3f6;
+    border-radius: 999px;
+    padding: 0.28rem 0.62rem;
+    color: #1e3a66;
+    font-size: 0.83rem;
+    font-weight: 600;
+  }
+  .brand-header-cta-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.55rem;
+    margin-top: clamp(0.45rem, 0.9vh, 0.8rem);
+  }
+  .brand-header-cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 40px;
+    padding: 0.48rem 0.9rem;
+    border-radius: 8px;
+    border: 1px solid transparent;
+    background: #023373;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    line-height: 1.2;
+  }
+  .brand-header-cta:hover {
+    background: #0d4f9a;
+    color: #ffffff;
+  }
+  .brand-header-cta--outline {
+    background: #ffffff;
+    color: #023373;
+    border-color: #9eb8dc;
+  }
+  .brand-header-cta--outline:hover {
+    background: #eef4ff;
+    color: #023373;
+  }
+  .brand-header-description-shell {
+    max-width: 980px;
+    margin: 0.9rem auto 0;
+    padding: 0 0.1rem;
+  }
+  .brand-header-description {
+    margin: 0;
+    color: #334155;
+    line-height: 1.62;
+    font-size: 1rem;
+  }
+  @media (max-width: 700px) {
+    .brand-header-card {
+      flex-direction: column;
+      text-align: center;
+    }
+    .brand-header-chips {
+      justify-content: center;
+    }
+    .brand-header-cta-row {
+      justify-content: center;
+    }
+  }
+</style>
+
+<section class="brand-header-hero" aria-label="L&amp;R brand header">
+  <h2 class="brand-header-title">Trusted Ultrasonic Cleaning Equipment</h2>
+  <div class="brand-header-card">
+    <img class="brand-header-logo" src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/logo-l-r.jpg?t=1681502855" alt="L&amp;R logo" />
+    <div class="brand-header-content">
+      <ul class="brand-header-chips" aria-label="L&amp;R highlights">
+        <li>Medical &amp; Dental</li>
+        <li>Gun Cleaning</li>
+        <li>Compact Benchtop</li>
+        <li>Cleaning Solutions</li>
+      </ul>
+      <div class="brand-header-cta-row">
+        <a class="brand-header-cta" href="/contact-us/?utm_source=onsite&amp;utm_medium=specialist_cta&amp;utm_campaign=brand_page_specialist&amp;utm_content=l-r&amp;contact_reason=Product+Specialist">Contact a Specialist</a>
+      </div>
+    </div>
   </div>
-  <img class="brand-hero-logo" src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/logo-l-r.jpg?t=1681502855" alt="L&amp;R logo">
-</div>
+  <div class="brand-header-description-shell">
+    <p class="brand-header-description">L&amp;R provides ultrasonic cleaning equipment and accessories used in medical, dental, and lab environments, with practical designs that support day-to-day throughput.</p>
+  </div>
+</section>

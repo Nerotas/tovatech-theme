@@ -1,609 +1,206 @@
 <style>
-  /* Shared Ultrasonic Cleaner Product Line Styles */
-
-  /* Button Styles */
-  .fl-button {
-    display: block;
-    padding: 8px 16px;
-    text-decoration: none;
-    color: #ffffff !important;
-    background-color: #663399;
-    border-radius: 4px;
-    text-align: center;
-    font-family: Arial, sans-serif;
-    font-size: 12px !important;
-    font-weight: 600;
-    line-height: 1.3;
-    transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.3s;
-    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
-    min-height: 36px;
-    min-width: 100px;
-    width: auto;
-    margin: 10px auto 0;
-    border: none;
-  }
-
-  /* Add inline style for important text on .fl-button */
-  .fl-button[style] {
-    font-size: 12px !important;
-  }
-
-  .fl-button p {
-    color: #ffffff !important;
-    margin: 0;
-    text-align: center;
-  }
-
-  .fl-button:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
-    background-color: #52297a;
-    color: #ffffff !important;
-    text-decoration: none;
-  }
-
-  .fl-button:hover p {
-    color: #ffffff !important;
-  }
-
-  .fl-button:focus-visible {
-    outline: 3px solid #ffb300;
-    outline-offset: 2px;
-  }
-
-  /* Product Line Button Group Styles */
-  h3+.pline-button-group {
-    display: inline-flex;
-    flex-wrap: wrap;
-    gap: 8px;
-    align-items: baseline;
-    margin: 0 0 10px 12px;
-    vertical-align: baseline;
-  }
-
-  .pline-button-group {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-    margin: 15px 0;
-  }
-
-  .pline-button-group a {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    padding: 8px 16px;
-    text-decoration: none;
-    color: #ffffff;
-    background-color: #023373;
-    border-radius: 16px;
-    text-align: center;
-    font-family: Arial, sans-serif;
-    font-size: 14px;
-    line-height: 1.4;
-    transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.3s ease;
-    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
-    min-height: 44px;
-    min-width: 44px;
-    border: 2px solid transparent;
-  }
-
-  .pline-button-group a:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
-    background-color: #0D5F4A;
-    color: #ffffff;
-  }
-
-  .pline-button-group a.active,
-  .pline-button-group a[aria-current="page"] {
-    background-color: #0A4D3C;
-    border-color: #0D5F4A;
-    font-weight: bold;
-    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
-  }
-
-  .pline-button-group a:focus-visible {
-    outline: 3px solid #ffb300;
-    outline-offset: 2px;
-  }
-
-  /* Table styling */
-  .desc_table {
-    margin: 20px 0;
-  }
-
-  .desc_table ul {
-    list-style-type: disc;
-    padding-left: 20px;
-    line-height: 1.8;
-    margin: 15px 0;
-  }
-
-  .desc_table ul li {
-    margin-bottom: 8px;
-    color: #333;
-  }
-
-  /* Hide product option elements */
-  [data-product-option-change] {
-    display: none !important;
-  }
-
-  .line-item-details.custom-fields {
-    display: none !important;
-  }
-
-  [data-product-option-change][aria-hidden="true"],
-  .line-item-details.custom-fields[aria-hidden="true"] {
-    pointer-events: none;
-    user-select: none;
-  }
-
-  /* Info Box Grid */
-  .info-box-container {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-    gap: 1.5rem;
-    justify-content: center;
-    margin: 20px 0;
-  }
-
-  .info-box {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
-    padding: 1.5rem;
-    border-radius: 8px;
-    background-color: #f9f9f9;
-    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-    transition: transform 0.3s, box-shadow 0.3s;
-  }
-
-  .info-box:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.15);
-  }
-
-  .info-box span {
-    font-size: 2.5rem;
-    margin-bottom: 1rem;
-    color: #023373;
-  }
-
-  .info-box h3 {
-    font-size: 1.75rem;
-    margin: 0.5rem 0;
-    color: #333;
-  }
-
-  .info-box p {
-    font-size: 1rem;
-    line-height: 1.6;
-    color: #555;
-    margin-bottom: 1rem;
-  }
-
-  .info-box img {
-    max-width: 150px;
-    height: auto;
-    margin-bottom: 1rem;
-  }
-
-  .brand-lines-section {
-    margin: 32px 0;
-  }
-
-  .brand-line-grid {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 24px;
-    margin-top: 16px;
-  }
-
-  .brand-line-card {
-    display: flex;
-    gap: 16px;
-    align-items: flex-start;
-    background: #ffffff;
-    border: 1px solid #e2e2e2;
-    border-radius: 12px;
-    padding: 20px;
-    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.08);
-  }
-
-  .brand-line-media {
-    flex: 0 0 150px;
-  }
-
-  .brand-line-media img {
-    width: 150px;
-    max-width: 100%;
-    height: auto;
-    display: block;
-    border-radius: 8px;
-    background: #f6f7f9;
-    padding: 6px;
-    object-fit: contain;
-  }
-
-  .brand-line-content {
-    flex: 1 1 auto;
-    min-width: 0;
-  }
-
-  .brand-line-card h3 {
-    margin: 0 0 12px;
-    font-size: 1.35rem;
-    color: #1d2430;
-  }
-
-  .brand-line-card p {
-    margin: 0 0 12px;
-    color: #3a434f;
-    line-height: 1.6;
-  }
-
-  .brand-line-card h4 {
-    margin: 16px 0 8px;
-    font-size: 0.85rem;
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
-    color: #5a6675;
-  }
-
-  .brand-line-card ul {
-    margin: 0;
-    padding-left: 20px;
-    color: #3a434f;
-    line-height: 1.6;
-  }
-
-  .brand-hero-banner {
-    margin: 24px 0 32px;
-    border-radius: 16px;
-    overflow: hidden;
-    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.12);
-  }
-
-  .brand-hero-banner img {
-    display: block;
-    width: 100%;
-    height: auto;
-  }
-
-  @media (max-width: 980px) {
-    .brand-line-grid {
-      grid-template-columns: 1fr;
-    }
-  }
-
-  /* Table Styles */
-  .table-container {
-    margin: 20px 0;
-    overflow-x: auto;
-  }
-
-  .table-container table {
-    width: 100%;
-    border-collapse: collapse;
-    font-family: Arial, sans-serif;
-    background-color: #fff;
-  }
-
-  .table-container caption {
-    font-weight: bold;
-    font-size: 1.1em;
-    margin-bottom: 10px;
-    text-align: left;
-    color: #333;
-  }
-
-  .table-container th,
-  .table-container td {
-    border: 1px solid #ddd;
-    padding: 12px;
-    text-align: left;
-  }
-
-  .table-container th {
-    background-color: #023373;
-    color: #ffffff;
-    font-weight: bold;
-  }
-
-  .table-container th a {
-    color: inherit;
-    text-decoration: none;
-  }
-
-  .table-container th a:hover,
-  .table-container th a:focus {
-    color: inherit;
-    text-decoration: underline;
-  }
-
-  .table-container tr:nth-child(even) {
-    background-color: #f9f9f9;
-  }
-
-  .table-container tr:hover {
-    background-color: #f1f1f1;
-  }
-
-  /* Tab Navigation */
-  .tab-navigation {
-    margin: 20px 0;
-    border-bottom: 2px solid #e0e0e0;
-    background-color: transparent;
-  }
-
-  .tab-navigation ul {
-    list-style-type: none;
+  .brand-header-hero {
+    margin: 0 0 clamp(1rem, 2.2vh, 1.5rem);
     padding: 0;
+  }
+  .brand-header-title {
+    max-width: 980px;
+    margin: 0 auto clamp(0.45rem, 1.1vh, 0.75rem);
+    line-height: 1.18;
+    color: #0f172a;
+  }
+  .brand-header-card {
+    max-width: 980px;
+    margin: 0 auto;
+    background: #ffffff;
+    border-radius: 14px;
+    box-shadow: 0 12px 28px rgba(15, 23, 42, 0.09);
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    padding: clamp(1rem, 2vh, 1.5rem);
+  }
+  .brand-header-logo {
+    max-width: 180px;
+    height: auto;
+    flex-shrink: 0;
+  }
+  .brand-header-content {
+    flex: 1;
+  }
+  .brand-header-chips {
+    list-style: none;
     margin: 0;
+    padding: 0;
     display: flex;
     flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+  .brand-header-chips li {
+    background: #f8fbff;
+    border: 1px solid #d6e3f6;
+    border-radius: 999px;
+    padding: 0.28rem 0.62rem;
+    color: #1e3a66;
+    font-size: 0.83rem;
+    font-weight: 600;
+  }
+  .brand-header-cta-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.55rem;
+    margin-top: clamp(0.45rem, 0.9vh, 0.8rem);
+  }
+  .brand-header-cta {
+    display: inline-flex;
+    align-items: center;
     justify-content: center;
-    gap: 10px;
-  }
-
-  .tab-navigation li {
-    margin: 0;
-  }
-
-  .tab-navigation a {
-    display: inline-block;
-    text-decoration: none;
-    color: #023373;
-    font-weight: 500;
-    padding: 10px 15px;
-    border-radius: 4px 4px 0 0;
-    transition: background-color 0.3s ease, color 0.3s ease;
+    min-height: 40px;
+    padding: 0.48rem 0.9rem;
+    border-radius: 8px;
     border: 1px solid transparent;
-  }
-
-  .tab-navigation a:hover {
-    background-color: #f0f0f0;
-    color: #0D5F4A;
-  }
-
-  .tab-navigation a[aria-current="true"],
-  .tab-navigation a.active {
-    background-color: #023373;
+    background: #023373;
     color: #ffffff;
-    font-weight: bold;
-    border-bottom: 2px solid #0D5F4A;
+    text-decoration: none;
+    font-weight: 600;
+    line-height: 1.2;
   }
-
-  .tab-navigation a:focus-visible {
-    outline: 3px solid #ffb300;
-    outline-offset: 2px;
+  .brand-header-cta:hover {
+    background: #0d4f9a;
+    color: #ffffff;
   }
-
-  @media (min-width: 768px) {
-    .info-box span {
-      font-size: 3rem;
-    }
-
-    .info-box h3 {
-      font-size: 2rem;
-    }
-
-    .info-box p {
-      font-size: 1.125rem;
-    }
+  .brand-header-cta--outline {
+    background: #ffffff;
+    color: #023373;
+    border-color: #9eb8dc;
   }
-
-  @media (max-width: 768px) {
-    .pline-button-group {
+  .brand-header-cta--outline:hover {
+    background: #eef4ff;
+    color: #023373;
+  }
+  .brand-header-description-shell {
+    max-width: 980px;
+    margin: 0.9rem auto 0;
+    padding: 0 0.1rem;
+  }
+  .brand-header-description {
+    margin: 0;
+    color: #334155;
+    line-height: 1.62;
+    font-size: 1rem;
+  }
+  @media (max-width: 700px) {
+    .brand-header-card {
+      flex-direction: column;
+      text-align: center;
+    }
+    .brand-header-chips {
       justify-content: center;
     }
-
-    h3+.pline-button-group {
-      margin-left: 0;
-      display: flex;
-    }
-
-    .brand-line-card {
-      flex-direction: column;
-    }
-
-    .brand-line-media {
-      width: 100%;
-    }
-
-    .brand-line-media img {
-      width: 100%;
-      max-width: 260px;
-      margin: 0 auto;
-    }
-
-    .tab-navigation ul {
-      flex-direction: column;
-      align-items: stretch;
-    }
-
-    .tab-navigation a {
-      text-align: center;
-      border-radius: 4px;
+    .brand-header-cta-row {
+      justify-content: center;
     }
   }
 
+  /* Product Line Cards */
+  .brand-lines-section {
+    max-width: 980px;
+    margin: 2rem auto 0;
+  }
+  .brand-lines-title {
+    margin: 0 0 1rem;
+    font-size: 1.35rem;
+    color: #0f172a;
+  }
+  .brand-lines-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.25rem;
+  }
+  .brand-line-card {
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    overflow: hidden;
+    text-decoration: none;
+    color: inherit;
+    display: flex;
+    flex-direction: column;
+    transition: box-shadow 0.2s, transform 0.2s;
+  }
+  .brand-line-card:hover {
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.12);
+    transform: translateY(-2px);
+  }
+  .brand-line-media {
+    aspect-ratio: 4 / 3;
+    background: linear-gradient(135deg, #f1f5f9, #e4ecf5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+  }
+  .brand-line-media img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    padding: 0.75rem;
+  }
+  .brand-line-body {
+    padding: 1rem;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+  }
+  .brand-line-body h4 {
+    margin: 0;
+    font-size: 1.1rem;
+    color: #0f172a;
+  }
+  .brand-line-body p {
+    margin: 0;
+    font-size: 0.92rem;
+    color: #475569;
+    line-height: 1.5;
+  }
+  .brand-line-chips {
+    list-style: none;
+    margin: 0.5rem 0 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+  }
+  .brand-line-chips li {
+    background: #f1f5f9;
+    border-radius: 999px;
+    padding: 0.18rem 0.5rem;
+    font-size: 0.75rem;
+    color: #334155;
+    font-weight: 500;
+  }
 </style>
-<div class="brand-hero">
-  <div class="brand-hero-text">
-    <p>Elmasonic is Elma Ultrasonic's line of precision ultrasonic cleaning systems and accessories, known for reliable cavitation performance and long service life. We are proud to partner with Elma to support lab, medical, and industrial cleaning workflows.</p>
+
+<section class="brand-header-hero" aria-label="Elmasonic brand header">
+  <h2 class="brand-header-title">Precision Ultrasonic Cleaning Systems from Elma</h2>
+  <div class="brand-header-card">
+    <img class="brand-header-logo" src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/logo-elma.jpg?t=1681502813" alt="Elmasonic logo" />
+    <div class="brand-header-content">
+      <ul class="brand-header-chips" aria-label="Elmasonic highlights">
+        <li>Lab &amp; Medical</li>
+        <li>Industrial</li>
+        <li>25–130 kHz</li>
+        <li>German Engineering</li>
+      </ul>
+      <div class="brand-header-cta-row">
+        <a class="brand-header-cta" href="/contact-us/?utm_source=onsite&amp;utm_medium=specialist_cta&amp;utm_campaign=brand_page_specialist&amp;utm_content=elmasonic&amp;contact_reason=Product+Specialist">Contact a Specialist</a>
+        <a class="brand-header-cta brand-header-cta--outline" href="https://www.elma-ultrasonic.com/" target="_blank" rel="noopener">Visit Elma.com</a>
+      </div>
+    </div>
   </div>
-  <img class="brand-hero-logo" src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/logo-elma.jpg?t=1681502813" alt="Elmasonic logo">
-</div>
-
-<hr>
-
-<figure class="brand-hero-banner">
-  <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/elmasonic-headbanner.jpg?t=1770323139" alt="Elmasonic ultrasonic cleaning systems banner">
-</figure>
-
-<section class="brand-lines-section">
-  <h2>Elmasonic Product Lines</h2>
-  <div class="brand-line-grid">
-    <article class="brand-line-card">
-      <div class="brand-line-media">
-        <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/elmasonic-easyplus-group-front.jpg?t=1765903219" alt="Elmasonic E Plus ultrasonic cleaners">
-      </div>
-      <div class="brand-line-content">
-        <h3>Elmasonic E Plus - Routine Cleaning and Mixing</h3>
-        <p>The Elmasonic E Plus Ultrasonic Cleaners thoroughly clean a broad range of parts made of metal, glass, or plastic. Use Dynamic mode for powerful cleaning, to degas fresh cleaning solutions or to mix, dissolve and disperse samples. Use Eco mode for gentle cleaning of sensitive parts. Sweep frequency with power tracking assures consistent uniform cleaning. An economical product for shop or lab. In stock for fast delivery.</p>
-        <h4>Key Features</h4>
-        <ul>
-          <li>Dynamic mode for strong cleaning or mixing</li>
-          <li>Eco mode for gentle cleaning</li>
-          <li>Timer 1-30 min or continuous</li>
-          <li>Temperature settings up to 80° C</li>
-          <li>Nine tank sizes from 0.25 gal to 7.5 gal</li>
-        </ul>
-      </div>
-    </article>
-
-    <article class="brand-line-card">
-      <div class="brand-line-media">
-        <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/header-elma-select-with-unit.jpg?t=1765903698" alt="Elmasonic Select ultrasonic cleaners">
-      </div>
-      <div class="brand-line-content">
-        <h3>Elmasonic Select - Benchtop Ultrasonic Cleaners with Extra Power, Programmable Cleaning and Mixing</h3>
-        <p>Elmasonic Select offers 5 ultrasonic modes to optimize parts cleaning, sample preparation, and solvent degassing. Dynamic mode cleans thoroughly at high intensity. Eco mode is quiet, gentle, and energy-saving. Mix, disperse, and dissolve samples in Pulse mode. Save 4 programs for quick call up and reproducible results. Choose from 11 benchtop ultrasonic cleaners with tank capacities from 0.7 to 24 gallons.</p>
-        <h4>Key Features</h4>
-        <ul>
-          <li>5 Modes for thorough, rapid cleaning, mixing, degassing</li>
-          <li>Timer 1 min to 6 hours; Heater to 80°C</li>
-          <li>Stores up to 4 programs: time, temp, ultrasonic mode</li>
-          <li>Extra-large digital display; signals when run is complete</li>
-          <li>11 tank sizes from 0.75 to 24 gal</li>
-        </ul>
-      </div>
-    </article>
-
-    <article class="brand-line-card">
-      <div class="brand-line-media">
-        <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/p30-se-lid-off.jpg?t=1765398382" alt="Elmasonic P ultrasonic cleaners">
-      </div>
-      <div class="brand-line-content">
-        <h3>Elmasonic P - Advanced, Dual Frequency, Variable Power</h3>
-        <p>The Elmasonic P Ultrasonic Cleaners have an incredible amount of ultrasonic power for the fastest and most thorough cleaning and sample preparation. Offers total control of the ultrasonic process: choose frequency, power level, time, temperature, ultrasonic mode. Select operation at 80 kHz for virtually silent cleaning of fragile instruments and even fine capillary tubes. The versatile ultrasonic cleaner preferred by R&amp;D laboratories.</p>
-        <h4>Key Features</h4>
-        <ul>
-          <li>Variable ultrasonic power</li>
-          <li>4 Modes for cleaning, mixing, degassing</li>
-          <li>Dual frequency: 37 kHz and 80 kHz</li>
-          <li>Timer and heater up to 80° C</li>
-          <li>Six tank sizes from 0.75 gal to 7.5 gal</li>
-        </ul>
-      </div>
-    </article>
-
-    <article class="brand-line-card">
-      <div class="brand-line-media">
-        <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/web-banner-elmasonic-xtra-1600x500px-neutral.jpg?t=1765903695" alt="Elmasonic Xtra ultrasonic cleaners">
-      </div>
-      <div class="brand-line-content">
-        <h3>Elmasonic Xtra - Your Power Package for Industrial Challenges</h3>
-        <p>Built for Endurance, Engineered for Excellence.</p>
-        <p>The Elmasonic Xtra series ensures consistent, long-term cleaning performance with its robust 37 kHz design. Maintain unwavering quality and exceed customer expectations, day in and day out. Explore the power of reliable ultrasonic cleaning!</p>
-        <h4>Key Features</h4>
-        <ul>
-          <li>Extra powerful cleaning mode with consistent, uniform cleaning results</li>
-          <li>Energy-saving mode for gentle cleaning less-soiled parts</li>
-          <li>Set bath temperature from 30 to 80⁰C</li>
-          <li>Timed cleaning to 30 minutes, continuous to 6 hours</li>
-          <li>Welded stainless steel tanks carry a 3-year warranty</li>
-        </ul>
-      </div>
-    </article>
-
-    <article class="brand-line-card">
-      <div class="brand-line-media">
-        <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/header-elma-xtra-st-v3.jpg?t=1765903696" alt="Elmasonic xtra ST ultrasonic cleaners">
-      </div>
-      <div class="brand-line-content">
-        <h3>Elmasonic xtra ST - Powerful Dual Frequency</h3>
-        <p>These high capacity portable tanks offer very powerful industrial cleaning. Portable, dual-frequency 25/45 kHz Elma xtra ST ultrasonic cleaners in 7 tank sizes from 8 to 67 gallons handle tasks ranging from coarse preliminary cleaning to fine cleaning.</p>
-        <h4>Optional accessories</h4>
-        <ul>
-          <li>Elma Filter extends cleaning solution life</li>
-          <li>Elma Rinse offers DI water rinsing with hand-held shower.</li>
-          <li>Elma Table supports products for rinsing, cooling and drying.</li>
-        </ul>
-        <h4>Key Features</h4>
-        <ul>
-          <li>Powerful, dual frequency cleaning 25/45 kHz</li>
-          <li>Heavy duty tank for 8 h/day operation</li>
-          <li>Timer, drain, and heater up to 80° C</li>
-          <li>Seven tank sizes from 8-67 gal</li>
-          <li>On casters for portability</li>
-          <li>In-stock for quick delivery</li>
-        </ul>
-      </div>
-    </article>
+  <div class="brand-header-description-shell">
+    <p class="brand-header-description">Elmasonic is Elma Ultrasonic's line of precision ultrasonic cleaning systems and accessories, known for reliable cavitation performance and long service life. We are proud to partner with Elma to support lab, medical, and industrial cleaning workflows.</p>
   </div>
 </section>
-
-{{!-- <h2>Elma Model Feature Comparison</h2>
-<div class="table-container">
-<table>
-  <thead>
-    <tr>
-      <th>Model</th>
-      <th><a href="/learning-center/glossary#sweep-mode">Sweep (Clean)</a></th>
-      <th><a href="/learning-center/glossary#degas-mode">Degas</a></th>
-      <th><a href="/learning-center/glossary#normal-mix">Normal (Mix)</a></th>
-      <th><a href="/learning-center/glossary#pulse-mode">Pulse (Clean/Mix)</a></th>
-      <th><a href="/learning-center/glossary#dynamic-mode">Dynamic (Clean/Mix)</a></th>
-      <th><a href="/learning-center/glossary#eco-mode">Eco (Low Power Sweep)</a></th>
-      <th>Power Adjust</th>
-      <th><a href="/learning-center/glossary#ultrasonic-frequency">Frequency (kHz)</a></th>
-      <th>Timer (min)</th>
-      <th>Safety Shut-off (hrs)</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr><td><strong>E+</strong></td><td>Yes</td><td></td><td>Yes</td><td></td><td>Yes</td><td>Yes</td><td></td><td>37</td><td>1–30</td><td>6*</td></tr>
-    <tr><td><strong>Easy 50R</strong></td><td>Yes</td><td>Yes</td><td></td><td></td><td></td><td></td><td></td><td>37</td><td>1–30</td><td>12</td></tr>
-    <tr><td><strong>P</strong></td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td></td><td>Yes</td><td>37/80 (auto)</td><td>1–60</td><td>12</td></tr>
-    <tr><td><strong>Select</strong></td><td>Yes</td><td>Yes</td><td></td><td>Yes</td><td>Yes</td><td>Yes</td><td></td><td>37</td><td>1–360 (6 hrs)</td><td>see below</td></tr>
-    <tr><td><strong>Xtra</strong></td><td></td><td></td><td>Yes</td><td></td><td></td><td></td><td></td><td>37</td><td>1–30</td><td>6*</td></tr>
-    <tr><td><strong>xtra ST</strong></td><td>Yes</td><td></td><td>Yes</td><td>Yes</td><td></td><td></td><td></td><td>25/45</td><td>1–30</td><td>12</td></tr>
-  </tbody>
- </table>
-</div>
-<ul>
-  <li>All models can be set from 30–80°C (except S50R and unheated S and EP units) in 5°C increments.</li>
-  <li>All models have drains except: Select 30H, Select 40H, P30SE, S10H, S15H, EP10H, EP20H, EP30H, EP40H, S50R.</li>
-  <li>All heated models have safety shut off at 90°C.</li>
-  <li><em>*E+ and Xtra:</em> When set to continuous, will run up to 6 hours. Shuts off automatically after 8 hours of no activity.</li>
-  <li><em>Select:</em> No continuous run setting. Shuts off automatically after 8 hours of no activity.</li>
-</ul>
-
-<h3>Certifications</h3>
-<div class="table-container">
-<table>
-  <thead>
-    <tr>
-      <th>Model</th>
-      <th>UL</th>
-      <th>CSA</th>
-      <th>CE</th>
-      <th>Other Certification</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr><td><strong>E+</strong></td><td></td><td></td><td>&#10003;</td><td>cTUVus (UL/CSA equivalent)</td></tr>
-    <tr><td><strong>S50R</strong></td><td>&#10003;</td><td>&#10003;</td><td>&#10003;</td><td></td></tr>
-    <tr><td><strong>P</strong></td><td>&#10003;</td><td>&#10003;</td><td>&#10003;</td><td></td></tr>
-    <tr><td><strong>Select</strong></td><td></td><td></td><td>&#10003;</td><td>cETLus (UL/CSA equivalent)</td></tr>
-    <tr><td><strong>ST</strong></td><td>&#10003;</td><td>&#10003;</td><td>&#10003;</td><td></td></tr>
-    <tr><td><strong>Flex, x-tra Pro</strong></td><td>&#10003;</td><td>&#10003;</td><td>&#10003;</td><td></td></tr>
-  </tbody>
- </table>
-</div>
-<p>Elma has ISO9001 and ISO13485 certification.</p> --}}
