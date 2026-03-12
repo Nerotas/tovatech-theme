@@ -1,6 +1,6 @@
 # Live vs New Site SEO/AEO/AI Comparison Report
 
-Date: 2026-02-24
+Date: 2026-03-12
 Live site: `https://tovatech.com`
 New site: `http://localhost:3000`
 

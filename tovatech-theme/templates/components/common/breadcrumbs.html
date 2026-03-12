@@ -13,6 +13,7 @@
 </ul>
 
 {{#if breadcrumbs}}
+{{#unless suppress_schema}}
 <script type="application/ld+json" nonce="{{nonce}}">
 {
   "@context": "https://schema.org",
@@ -30,4 +31,5 @@
   ]
 }
 </script>
+{{/unless}}
 {{/if}}

@@ -200,6 +200,23 @@
 		padding: 0.75rem;
 	}
 
+	/* Guard against global stylesheet collisions that hide lineup media. */
+	#benchtop-lineup .uc-card-media,
+	#industrial-lineup .uc-card-media {
+		display: flex !important;
+		visibility: visible !important;
+		opacity: 1 !important;
+		min-height: 180px;
+	}
+
+	#benchtop-lineup .uc-card-media img,
+	#industrial-lineup .uc-card-media img {
+		display: block !important;
+		visibility: visible !important;
+		opacity: 1 !important;
+		max-width: 100%;
+	}
+
 	.uc-card-thumb {
 		height: 120px;
 		background: linear-gradient(135deg, #f1f5f9, #e4ecf5);
@@ -944,11 +961,11 @@
 				"position": 4,
 				"item": {
 					"@type": "ProductGroup",
-					"name": "Elmasonic xtra TT",
-					"url": "{{settings.secure_base_url}}/ultrasonic-cleaners/benchtop/elmasonic-xtra-tt/",
+					"name": "Elmasonic Xtra",
+					"url": "{{settings.secure_base_url}}/ultrasonic-cleaners/benchtop/elmasonic-xtra/",
 					"offers": {
 						"@type": "Offer",
-						"url": "{{settings.secure_base_url}}/ultrasonic-cleaners/benchtop/elmasonic-xtra-tt/",
+						"url": "{{settings.secure_base_url}}/ultrasonic-cleaners/benchtop/elmasonic-xtra/",
 						"priceCurrency": "USD",
 						"seller": { "@type": "Organization", "name": "Tovatech" }
 					}
