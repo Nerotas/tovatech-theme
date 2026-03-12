@@ -91,6 +91,52 @@ const TOKEN_STOPWORDS = new Set([
   "tovatech",
 ]);
 
+const KEYWORD_TOKEN_STOPWORDS = new Set([
+  "the",
+  "and",
+  "for",
+  "with",
+  "from",
+  "your",
+  "our",
+  "about",
+  "this",
+  "that",
+  "these",
+  "those",
+  "page",
+  "pages",
+  "category",
+  "categories",
+  "line",
+  "model",
+  "models",
+  "new",
+  "best",
+  "top",
+  "shop",
+  "buy",
+  "view",
+  "learn",
+  "guide",
+  "resource",
+]);
+
+const CTA_KEYWORDS = [
+  "contact",
+  "call",
+  "quote",
+  "shop",
+  "buy",
+  "view",
+  "learn",
+  "request",
+  "get started",
+  "talk",
+  "schedule",
+  "download",
+];
+
 const TRAFFIC_WEIGHT_COLUMN_PRIORITY = [
   "business_weight",
   "revenue",
@@ -202,6 +248,198 @@ function stripHtml(input) {
       .replace(/\s+/g, " ")
       .trim(),
   );
+}
+
+function escapeRegex(text) {
+  return String(text || "").replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+}
+
+function uniqueInOrder(values) {
+  const out = [];
+  const seen = new Set();
+  for (const value of values) {
+    const key = String(value || "").trim().toLowerCase();
+    if (!key || seen.has(key)) continue;
+    seen.add(key);
+    out.push(key);
+  }
+  return out;
+}
+
+function tokenizeKeywordText(input) {
+  if (!input) return [];
+  return decodeHtmlEntities(String(input))
+    .toLowerCase()
+    .split(/[^a-z0-9]+/)
+    .filter((token) => token && token.length >= 3 && !KEYWORD_TOKEN_STOPWORDS.has(token));
+}
+
+function tokenExistsInText(text, token) {
+  if (!text || !token) return false;
+  const re = new RegExp(`\\b${escapeRegex(token)}\\b`, "i");
+  return re.test(text);
+}
+
+function countTokenOccurrences(text, token) {
+  if (!text || !token) return 0;
+  const re = new RegExp(`\\b${escapeRegex(token)}\\b`, "gi");
+  const matches = text.match(re);
+  return matches ? matches.length : 0;
+}
+
+function extractPrimaryKeywordTokens(pathName, title, firstH1) {
+  const normalized = normalizePath(pathName || "/");
+  const pathParts = normalized.split("/").filter(Boolean);
+  const lastSlug = pathParts.length ? pathParts[pathParts.length - 1] : "";
+
+  let tokens = tokenizeKeywordText(lastSlug.replace(/-/g, " "));
+  if (!tokens.length) {
+    tokens = tokenizeKeywordText(pathParts.join(" "));
+  }
+  if (!tokens.length) {
+    tokens = tokenizeKeywordText(`${title || ""} ${firstH1 || ""}`);
+  }
+
+  return uniqueInOrder(tokens).slice(0, 4);
+}
+
+function buildKeywordMetrics({ pathName, title, firstH1, metaDescription, visibleText }) {
+  const keywordTokens = extractPrimaryKeywordTokens(pathName, title, firstH1);
+  const tokenCount = keywordTokens.length;
+
+  if (!tokenCount) {
+    return {
+      keywordPhrase: "",
+      keywordTokenCount: 0,
+      keywordTitleHits: 0,
+      keywordH1Hits: 0,
+      keywordMetaHits: 0,
+      keywordBodyTokenHits: 0,
+      keywordBodyOccurrences: 0,
+      keywordCoverageRatio: 0,
+      keywordStrengthScore: 0,
+    };
+  }
+
+  const titleText = String(title || "");
+  const h1Text = String(firstH1 || "");
+  const metaText = String(metaDescription || "");
+  const bodyText = String(visibleText || "");
+
+  let keywordTitleHits = 0;
+  let keywordH1Hits = 0;
+  let keywordMetaHits = 0;
+  let keywordBodyTokenHits = 0;
+  let keywordBodyOccurrences = 0;
+
+  for (const token of keywordTokens) {
+    if (tokenExistsInText(titleText, token)) keywordTitleHits += 1;
+    if (tokenExistsInText(h1Text, token)) keywordH1Hits += 1;
+    if (tokenExistsInText(metaText, token)) keywordMetaHits += 1;
+    if (tokenExistsInText(bodyText, token)) keywordBodyTokenHits += 1;
+    keywordBodyOccurrences += countTokenOccurrences(bodyText, token);
+  }
+
+  const keywordCoverageRatio = tokenCount > 0 ? keywordBodyTokenHits / tokenCount : 0;
+
+  let keywordStrengthScore = 0;
+  keywordStrengthScore += Math.round((keywordTitleHits / tokenCount) * 30);
+  keywordStrengthScore += Math.round((keywordH1Hits / tokenCount) * 30);
+  keywordStrengthScore += Math.round((keywordMetaHits / tokenCount) * 20);
+  keywordStrengthScore += Math.round(
+    clamp(keywordBodyOccurrences / Math.max(1, tokenCount * 4), 0, 1) * 20,
+  );
+  keywordStrengthScore = clamp(keywordStrengthScore, 0, 100);
+
+  return {
+    keywordPhrase: keywordTokens.join(" "),
+    keywordTokenCount: tokenCount,
+    keywordTitleHits,
+    keywordH1Hits,
+    keywordMetaHits,
+    keywordBodyTokenHits,
+    keywordBodyOccurrences,
+    keywordCoverageRatio,
+    keywordStrengthScore,
+  };
+}
+
+function extractImageAltMetrics(html) {
+  const imgTags = String(html || "").match(/<img\b[^>]*>/gi) || [];
+  let imageAltCount = 0;
+  for (const tag of imgTags) {
+    const m = tag.match(/\balt\s*=\s*["']([^"']*)["']/i);
+    if (m && String(m[1] || "").trim()) imageAltCount += 1;
+  }
+  const imageCount = imgTags.length;
+  const imageAltCoverage = imageCount > 0 ? imageAltCount / imageCount : 1;
+  return { imageCount, imageAltCount, imageAltCoverage };
+}
+
+function countCtaSignals(html) {
+  const source = String(html || "");
+  let count = 0;
+  const re = /<(a|button)\b[^>]*>([\s\S]*?)<\/\1>/gi;
+  let m = re.exec(source);
+  while (m) {
+    const text = stripHtml(m[2] || "").toLowerCase();
+    if (!text) {
+      m = re.exec(source);
+      continue;
+    }
+    if (CTA_KEYWORDS.some((kw) => text.includes(kw))) count += 1;
+    m = re.exec(source);
+  }
+  return count;
+}
+
+function buildUxMetrics({ html, h1Count, h2Count, internalLinks, wordCount }) {
+  const imageMetrics = extractImageAltMetrics(html);
+  const paragraphCount = (String(html || "").match(/<p\b/gi) || []).length;
+  const listCount = (String(html || "").match(/<(ul|ol)\b/gi) || []).length;
+  const ctaCount = countCtaSignals(html);
+  const avgParagraphWords = paragraphCount > 0 ? wordCount / paragraphCount : 0;
+
+  let uxScore = 0;
+  if (h1Count === 1) uxScore += 15;
+  else if (h1Count > 0) uxScore += 8;
+
+  if (h2Count >= 3) uxScore += 10;
+  else if (h2Count >= 1) uxScore += 5;
+
+  if (internalLinks >= 10) uxScore += 15;
+  else if (internalLinks >= 6) uxScore += 10;
+  else if (internalLinks >= 3) uxScore += 6;
+
+  if (imageMetrics.imageCount === 0) uxScore += 10;
+  else if (imageMetrics.imageAltCoverage >= 0.9) uxScore += 15;
+  else if (imageMetrics.imageAltCoverage >= 0.75) uxScore += 10;
+  else if (imageMetrics.imageAltCoverage >= 0.5) uxScore += 5;
+
+  if (paragraphCount >= 6) uxScore += 10;
+  else if (paragraphCount >= 3) uxScore += 6;
+  else if (paragraphCount >= 1) uxScore += 3;
+
+  if (avgParagraphWords >= 20 && avgParagraphWords <= 100) uxScore += 10;
+  else if (avgParagraphWords >= 12 && avgParagraphWords <= 140) uxScore += 5;
+
+  if (listCount >= 1) uxScore += 10;
+
+  if (ctaCount >= 2) uxScore += 15;
+  else if (ctaCount >= 1) uxScore += 8;
+
+  uxScore = clamp(uxScore, 0, 100);
+
+  return {
+    imageCount: imageMetrics.imageCount,
+    imageAltCount: imageMetrics.imageAltCount,
+    imageAltCoverage: imageMetrics.imageAltCoverage,
+    paragraphCount,
+    listCount,
+    ctaCount,
+    avgParagraphWords,
+    uxScore,
+  };
 }
 
 function normalizePath(rawPath) {
@@ -1062,6 +1300,20 @@ function analyzeHtml(html, origin, pathName, pageContext = {}) {
   const wordCount = visibleText ? visibleText.split(/\s+/).filter(Boolean).length : 0;
 
   const internalLinks = parseLinks(html, origin).length;
+  const keywordMetrics = buildKeywordMetrics({
+    pathName,
+    title,
+    firstH1,
+    metaDescription,
+    visibleText,
+  });
+  const uxMetrics = buildUxMetrics({
+    html,
+    h1Count,
+    h2Count,
+    internalLinks,
+    wordCount,
+  });
 
   const jsonLdBlocks = parseJsonLdBlocks(html);
   const schemaTypes = new Set();
@@ -1143,6 +1395,23 @@ function analyzeHtml(html, origin, pathName, pageContext = {}) {
     firstH1,
     wordCount,
     internalLinks,
+    keywordPhrase: keywordMetrics.keywordPhrase,
+    keywordTokenCount: keywordMetrics.keywordTokenCount,
+    keywordTitleHits: keywordMetrics.keywordTitleHits,
+    keywordH1Hits: keywordMetrics.keywordH1Hits,
+    keywordMetaHits: keywordMetrics.keywordMetaHits,
+    keywordBodyTokenHits: keywordMetrics.keywordBodyTokenHits,
+    keywordBodyOccurrences: keywordMetrics.keywordBodyOccurrences,
+    keywordCoverageRatio: keywordMetrics.keywordCoverageRatio,
+    keywordStrengthScore: keywordMetrics.keywordStrengthScore,
+    uxScore: uxMetrics.uxScore,
+    ctaCount: uxMetrics.ctaCount,
+    paragraphCount: uxMetrics.paragraphCount,
+    listCount: uxMetrics.listCount,
+    avgParagraphWords: uxMetrics.avgParagraphWords,
+    imageCount: uxMetrics.imageCount,
+    imageAltCount: uxMetrics.imageAltCount,
+    imageAltCoverage: uxMetrics.imageAltCoverage,
     jsonLdBlockCount: jsonLdBlocks.length,
     parsedJsonLdCount: parsedJsonLd,
     invalidJsonLdBlocks,
@@ -1321,6 +1590,10 @@ function buildMdReport({
   const liveSeo = comparedRows.map((r) => Number(r.live_seo_score));
   const localAeo = comparedRows.map((r) => Number(r.local_aeo_score));
   const liveAeo = comparedRows.map((r) => Number(r.live_aeo_score));
+  const localKeywordStrength = comparedRows.map((r) => Number(r.local_keyword_strength_score || 0));
+  const liveKeywordStrength = comparedRows.map((r) => Number(r.live_keyword_strength_score || 0));
+  const localUxScores = comparedRows.map((r) => Number(r.local_ux_score || 0));
+  const liveUxScores = comparedRows.map((r) => Number(r.live_ux_score || 0));
   const exactOnlyRows = comparedRows.filter((r) => r.match_type === "exact");
 
   const confidenceWeightedDelta = weightedAvg(
@@ -1452,6 +1725,26 @@ function buildMdReport({
     (sum, r) => sum + Number(r.live_invalid_jsonld_blocks || 0),
     0,
   );
+  const localAvgImageAltCoverage = avg(
+    comparedRows.map((r) => Number(r.local_image_alt_coverage || 0)),
+  );
+  const liveAvgImageAltCoverage = avg(
+    comparedRows.map((r) => Number(r.live_image_alt_coverage || 0)),
+  );
+  const localAvgCtas = avg(comparedRows.map((r) => Number(r.local_cta_count || 0)));
+  const liveAvgCtas = avg(comparedRows.map((r) => Number(r.live_cta_count || 0)));
+  const localAvgKeywordCoverage = avg(
+    comparedRows.map((r) => Number(r.local_keyword_coverage_ratio || 0)),
+  );
+  const liveAvgKeywordCoverage = avg(
+    comparedRows.map((r) => Number(r.live_keyword_coverage_ratio || 0)),
+  );
+  const localKeywordPhrasePages = comparedRows.filter(
+    (r) => String(r.local_keyword_phrase || "").trim().length > 0,
+  ).length;
+  const liveKeywordPhrasePages = comparedRows.filter(
+    (r) => String(r.live_keyword_phrase || "").trim().length > 0,
+  ).length;
 
   const topSalesImpact = [...comparedRows]
     .filter((r) => Number(r.weighted_impact_score || 0) !== 0)
@@ -1481,6 +1774,12 @@ function buildMdReport({
   );
   lines.push(
     `| AEO Score (Avg) | ${fmt(avg(localAeo), 1)} | ${fmt(avg(liveAeo), 1)} | ${fmtSigned(avg(localAeo) - avg(liveAeo), 1)} |`,
+  );
+  lines.push(
+    `| Keyword Strength (Avg) | ${fmt(avg(localKeywordStrength), 1)} | ${fmt(avg(liveKeywordStrength), 1)} | ${fmtSigned(avg(localKeywordStrength) - avg(liveKeywordStrength), 1)} |`,
+  );
+  lines.push(
+    `| UX Heuristic Score (Avg) | ${fmt(avg(localUxScores), 1)} | ${fmt(avg(liveUxScores), 1)} | ${fmtSigned(avg(localUxScores) - avg(liveUxScores), 1)} |`,
   );
   lines.push(
     `| Confidence-Weighted Site Score | ${fmt(confidenceWeightedLocalTotal, 2)} | ${fmt(
@@ -1520,6 +1819,16 @@ function buildMdReport({
   lines.push("- How it is scored: Per page, max 40 points from FAQ/HowTo/Product/ItemList-style schema signals plus FAQ/QA and heading extractability patterns.");
   lines.push("- Why it is valuable: It indicates how well pages are structured for AI/search answer extraction and richer SERP visibility.");
   lines.push("");
+  lines.push("### Keyword Strength (Avg)");
+  lines.push("- What it is: The average on-page keyword alignment score across compared pages.");
+  lines.push("- How it is scored: Per page, 0-100 from primary keyword token coverage in title, H1, meta description, and body occurrences.");
+  lines.push("- Why it is valuable: It shows whether primary intent terms are consistently reinforced in high-signal fields.");
+  lines.push("");
+  lines.push("### UX Heuristic Score (Avg)");
+  lines.push("- What it is: The average content-UX quality score derived from page HTML structure.");
+  lines.push("- How it is scored: Per page, 0-100 from heading structure, internal linking depth, image alt coverage, paragraph/list scannability, and CTA presence.");
+  lines.push("- Why it is valuable: It provides a repeatable UX proxy for content discoverability and conversion readiness.");
+  lines.push("");
   lines.push("### Confidence-Weighted Site Score");
   lines.push("- What it is: Average site score adjusted by comparison confidence.");
   lines.push("- How it is scored: Weighted average using `confidence_weight` where exact matches are `1.0`, manual mappings are `0.9`, and heuristic mappings scale from `0.25` to `0.9` by `match_score`.");
@@ -1546,7 +1855,7 @@ function buildMdReport({
   lines.push("- If exact path was unavailable, matched to live sitemap URL by slug/token similarity (scored). ");
   lines.push("- Some pages are intentionally new on the new site and may remain unmatched against live.");
   lines.push("- Scoring: SEO (title/meta/h1/canonical/indexability/content/schema) + AEO/AI extractability (FAQ/HowTo/schema/QA readiness).");
-  lines.push("- Added diagnostics: redirect/final URL behavior, robots/meta/x-robots indexability, canonical target checks, sitemap inclusion, schema required-field coverage.");
+  lines.push("- Added diagnostics: keyword-strength signals, UX-heuristic signals, redirect/final URL behavior, robots/meta/x-robots indexability, canonical target checks, sitemap inclusion, schema required-field coverage.");
   if (trafficWeights && trafficWeights.byPath && trafficWeights.byPath.size > 0) {
     lines.push(
       `- Traffic weighting enabled from \`${trafficWeights.sourceFile}\` using column \`${trafficWeights.weightColumn}\` (matched rows: ${trafficCoverageCount}/${comparedRows.length}).`,
@@ -1601,6 +1910,12 @@ function buildMdReport({
   lines.push(
     `- Avg AEO score: new site **${fmt(avg(localAeo))}** vs live **${fmt(avg(liveAeo))}** (delta **${fmt(avg(localAeo) - avg(liveAeo))}**)`,
   );
+  lines.push(
+    `- Avg keyword strength: new site **${fmt(avg(localKeywordStrength))}** vs live **${fmt(avg(liveKeywordStrength))}** (delta **${fmt(avg(localKeywordStrength) - avg(liveKeywordStrength))}**)`,
+  );
+  lines.push(
+    `- Avg UX heuristic score: new site **${fmt(avg(localUxScores))}** vs live **${fmt(avg(liveUxScores))}** (delta **${fmt(avg(localUxScores) - avg(liveUxScores))}**)`,
+  );
   lines.push(`- Confidence-weighted avg total delta: **${fmt(confidenceWeightedDelta, 2)}**`);
   lines.push(`- Exact-path-only avg total delta: **${fmt(exactOnlyDelta, 2)}**`);
   lines.push(`- Business-weighted avg total delta: **${fmt(businessWeightedDelta, 2)}**`);
@@ -1629,6 +1944,16 @@ function buildMdReport({
   lines.push(`- Avg required-field schema coverage: local **${fmt(localSchemaCoverage, 1)}%** vs live **${fmt(liveSchemaCoverage, 1)}%**`);
   lines.push(`- Invalid JSON-LD blocks: local **${localInvalidJsonLd}** vs live **${liveInvalidJsonLd}**`);
   lines.push(`- Schema quality issues (missing required fields): local **${localSchemaIssues}** vs live **${liveSchemaIssues}**`);
+  lines.push("");
+  lines.push("## Keyword Snapshot");
+  lines.push(`- Pages with extracted primary keyword phrase: local **${localKeywordPhrasePages}** vs live **${liveKeywordPhrasePages}**`);
+  lines.push(`- Avg keyword body-token coverage: local **${fmt(localAvgKeywordCoverage * 100, 1)}%** vs live **${fmt(liveAvgKeywordCoverage * 100, 1)}%**`);
+  lines.push(`- Avg keyword strength score: local **${fmt(avg(localKeywordStrength), 1)}** vs live **${fmt(avg(liveKeywordStrength), 1)}**`);
+  lines.push("");
+  lines.push("## UX Snapshot");
+  lines.push(`- Avg UX heuristic score: local **${fmt(avg(localUxScores), 1)}** vs live **${fmt(avg(liveUxScores), 1)}**`);
+  lines.push(`- Avg image alt coverage: local **${fmt(localAvgImageAltCoverage, 1)}%** vs live **${fmt(liveAvgImageAltCoverage, 1)}%**`);
+  lines.push(`- Avg CTA elements per page: local **${fmt(localAvgCtas, 1)}** vs live **${fmt(liveAvgCtas, 1)}**`);
   lines.push("");
   const landingRows = comparedRows
     .filter((r) => r.path === "/" || r.path === "/ultrasonic-cleaners/")
@@ -1736,6 +2061,7 @@ function buildMdReport({
   lines.push("");
   lines.push("## Notes");
   lines.push("- This is a rendered HTML comparison, not an organic rank report.");
+  lines.push("- `Keyword Strength` and `UX Heuristic` are deterministic HTML/content proxies, not rank-position or Core Web Vitals metrics.");
   lines.push("- Mapped-url rows are useful for migration benchmarking but carry lower certainty than exact path matches.");
   lines.push("- Use confidence-weighted and sales-weighted impact rows to prioritize pages most likely to affect ultrasonic cleaner traffic and revenue.");
 
@@ -1920,6 +2246,9 @@ async function main() {
       ? (trafficWeights.byPath.has(r.path) ? "csv" : "none")
       : "default";
     const deltaTotal = lm && vm ? lm.totalScore - vm.totalScore : "";
+    const deltaKeywordStrength =
+      lm && vm ? lm.keywordStrengthScore - vm.keywordStrengthScore : "";
+    const deltaUxScore = lm && vm ? lm.uxScore - vm.uxScore : "";
     const weightedImpactScore =
       lm && vm ? Number((deltaTotal * confidenceWeight * trafficWeight).toFixed(4)) : "";
 
@@ -1948,6 +2277,40 @@ async function main() {
       live_seo_score: vm ? vm.seoScore : "",
       local_aeo_score: lm ? lm.aeoScore : "",
       live_aeo_score: vm ? vm.aeoScore : "",
+      local_keyword_phrase: lm ? lm.keywordPhrase : "",
+      live_keyword_phrase: vm ? vm.keywordPhrase : "",
+      local_keyword_token_count: lm ? lm.keywordTokenCount : "",
+      live_keyword_token_count: vm ? vm.keywordTokenCount : "",
+      local_keyword_strength_score: lm ? lm.keywordStrengthScore : "",
+      live_keyword_strength_score: vm ? vm.keywordStrengthScore : "",
+      delta_keyword_strength_score: deltaKeywordStrength,
+      local_keyword_title_hits: lm ? lm.keywordTitleHits : "",
+      live_keyword_title_hits: vm ? vm.keywordTitleHits : "",
+      local_keyword_h1_hits: lm ? lm.keywordH1Hits : "",
+      live_keyword_h1_hits: vm ? vm.keywordH1Hits : "",
+      local_keyword_meta_hits: lm ? lm.keywordMetaHits : "",
+      live_keyword_meta_hits: vm ? vm.keywordMetaHits : "",
+      local_keyword_body_occurrences: lm ? lm.keywordBodyOccurrences : "",
+      live_keyword_body_occurrences: vm ? vm.keywordBodyOccurrences : "",
+      local_keyword_coverage_ratio: lm ? Number(lm.keywordCoverageRatio.toFixed(3)) : "",
+      live_keyword_coverage_ratio: vm ? Number(vm.keywordCoverageRatio.toFixed(3)) : "",
+      local_ux_score: lm ? lm.uxScore : "",
+      live_ux_score: vm ? vm.uxScore : "",
+      delta_ux_score: deltaUxScore,
+      local_cta_count: lm ? lm.ctaCount : "",
+      live_cta_count: vm ? vm.ctaCount : "",
+      local_paragraph_count: lm ? lm.paragraphCount : "",
+      live_paragraph_count: vm ? vm.paragraphCount : "",
+      local_list_count: lm ? lm.listCount : "",
+      live_list_count: vm ? vm.listCount : "",
+      local_avg_paragraph_words: lm ? Number(lm.avgParagraphWords.toFixed(2)) : "",
+      live_avg_paragraph_words: vm ? Number(vm.avgParagraphWords.toFixed(2)) : "",
+      local_image_count: lm ? lm.imageCount : "",
+      live_image_count: vm ? vm.imageCount : "",
+      local_image_alt_count: lm ? lm.imageAltCount : "",
+      live_image_alt_count: vm ? vm.imageAltCount : "",
+      local_image_alt_coverage: lm ? Number((lm.imageAltCoverage * 100).toFixed(1)) : "",
+      live_image_alt_coverage: vm ? Number((vm.imageAltCoverage * 100).toFixed(1)) : "",
       local_robots_txt_allowed: lm ? (lm.robotsTxtAllowed ? "yes" : "no") : "",
       live_robots_txt_allowed: vm ? (vm.robotsTxtAllowed ? "yes" : "no") : "",
       local_x_robots_noindex: lm ? (lm.headerNoindex ? "yes" : "no") : "",
