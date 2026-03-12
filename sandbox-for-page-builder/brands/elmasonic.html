@@ -1,4 +1,6 @@
+<!-- brand-header-widget -->
 <style>
+  /* New Brand Header Styles */
   .brand-header-hero {
     margin: 0 0 clamp(1rem, 2.2vh, 1.5rem);
     padding: 0;
@@ -103,83 +105,109 @@
     }
   }
 
-  /* Product Line Cards */
+  /* Product Line Card Styles */
   .brand-lines-section {
-    max-width: 980px;
-    margin: 2rem auto 0;
+    margin: 32px 0;
   }
-  .brand-lines-title {
-    margin: 0 0 1rem;
-    font-size: 1.35rem;
-    color: #0f172a;
-  }
-  .brand-lines-grid {
+
+  .brand-line-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 1.25rem;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    margin-top: 16px;
   }
+
   .brand-line-card {
-    background: #fff;
-    border: 1px solid #e2e8f0;
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+    background: #ffffff;
+    border: 1px solid #e2e2e2;
     border-radius: 12px;
-    overflow: hidden;
-    text-decoration: none;
-    color: inherit;
-    display: flex;
-    flex-direction: column;
-    transition: box-shadow 0.2s, transform 0.2s;
+    padding: 20px;
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.08);
   }
-  .brand-line-card:hover {
-    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.12);
-    transform: translateY(-2px);
-  }
+
   .brand-line-media {
-    aspect-ratio: 4 / 3;
-    background: linear-gradient(135deg, #f1f5f9, #e4ecf5);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    overflow: hidden;
+    flex: 0 0 150px;
   }
+
   .brand-line-media img {
-    width: 100%;
-    height: 100%;
+    width: 150px;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+    background: #f6f7f9;
+    padding: 6px;
     object-fit: contain;
-    padding: 0.75rem;
   }
-  .brand-line-body {
-    padding: 1rem;
-    flex: 1;
-    display: flex;
-    flex-direction: column;
-    gap: 0.35rem;
+
+  .brand-line-content {
+    flex: 1 1 auto;
+    min-width: 0;
   }
-  .brand-line-body h4 {
+
+  .brand-line-card h3 {
+    margin: 0 0 12px;
+    font-size: 1.35rem;
+    color: #1d2430;
+  }
+
+  .brand-line-card p {
+    margin: 0 0 12px;
+    color: #3a434f;
+    line-height: 1.6;
+  }
+
+  .brand-line-card h4 {
+    margin: 16px 0 8px;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #5a6675;
+  }
+
+  .brand-line-card ul {
     margin: 0;
-    font-size: 1.1rem;
-    color: #0f172a;
+    padding-left: 20px;
+    color: #3a434f;
+    line-height: 1.6;
   }
-  .brand-line-body p {
-    margin: 0;
-    font-size: 0.92rem;
-    color: #475569;
-    line-height: 1.5;
+
+  .brand-hero-banner {
+    margin: 24px 0 32px;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.12);
   }
-  .brand-line-chips {
-    list-style: none;
-    margin: 0.5rem 0 0;
-    padding: 0;
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.35rem;
+
+  .brand-hero-banner img {
+    display: block;
+    width: 100%;
+    height: auto;
   }
-  .brand-line-chips li {
-    background: #f1f5f9;
-    border-radius: 999px;
-    padding: 0.18rem 0.5rem;
-    font-size: 0.75rem;
-    color: #334155;
-    font-weight: 500;
+
+  @media (max-width: 980px) {
+    .brand-line-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  @media (max-width: 768px) {
+    .brand-line-card {
+      flex-direction: column;
+    }
+
+    .brand-line-media {
+      width: 100%;
+    }
+
+    .brand-line-media img {
+      width: 100%;
+      max-width: 260px;
+      margin: 0 auto;
+    }
   }
 </style>
 
@@ -202,5 +230,114 @@
   </div>
   <div class="brand-header-description-shell">
     <p class="brand-header-description">Elmasonic is Elma Ultrasonic's line of precision ultrasonic cleaning systems and accessories, known for reliable cavitation performance and long service life. We are proud to partner with Elma to support lab, medical, and industrial cleaning workflows.</p>
+  </div>
+</section>
+
+<hr>
+
+<figure class="brand-hero-banner">
+  <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/elmasonic-headbanner.jpg?t=1770323139" alt="Elmasonic ultrasonic cleaning systems banner">
+</figure>
+
+<section class="brand-lines-section">
+  <h2>Elmasonic Product Lines</h2>
+  <div class="brand-line-grid">
+    <article class="brand-line-card">
+      <div class="brand-line-media">
+        <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/elmasonic-easyplus-group-front.jpg?t=1765903219" alt="Elmasonic E Plus ultrasonic cleaners">
+      </div>
+      <div class="brand-line-content">
+        <h3>Elmasonic E Plus - Routine Cleaning and Mixing</h3>
+        <p>The Elmasonic E Plus Ultrasonic Cleaners thoroughly clean a broad range of parts made of metal, glass, or plastic. Use Dynamic mode for powerful cleaning, to degas fresh cleaning solutions or to mix, dissolve and disperse samples. Use Eco mode for gentle cleaning of sensitive parts. Sweep frequency with power tracking assures consistent uniform cleaning. An economical product for shop or lab. In stock for fast delivery.</p>
+        <h4>Key Features</h4>
+        <ul>
+          <li>Dynamic mode for strong cleaning or mixing</li>
+          <li>Eco mode for gentle cleaning</li>
+          <li>Timer 1-30 min or continuous</li>
+          <li>Temperature settings up to 80° C</li>
+          <li>Nine tank sizes from 0.25 gal to 7.5 gal</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="brand-line-card">
+      <div class="brand-line-media">
+        <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/header-elma-select-with-unit.jpg?t=1765903698" alt="Elmasonic Select ultrasonic cleaners">
+      </div>
+      <div class="brand-line-content">
+        <h3>Elmasonic Select - Benchtop Ultrasonic Cleaners with Extra Power, Programmable Cleaning and Mixing</h3>
+        <p>Elmasonic Select offers 5 ultrasonic modes to optimize parts cleaning, sample preparation, and solvent degassing. Dynamic mode cleans thoroughly at high intensity. Eco mode is quiet, gentle, and energy-saving. Mix, disperse, and dissolve samples in Pulse mode. Save 4 programs for quick call up and reproducible results. Choose from 11 benchtop ultrasonic cleaners with tank capacities from 0.7 to 24 gallons.</p>
+        <h4>Key Features</h4>
+        <ul>
+          <li>5 Modes for thorough, rapid cleaning, mixing, degassing</li>
+          <li>Timer 1 min to 6 hours; Heater to 80°C</li>
+          <li>Stores up to 4 programs: time, temp, ultrasonic mode</li>
+          <li>Extra-large digital display; signals when run is complete</li>
+          <li>11 tank sizes from 0.75 to 24 gal</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="brand-line-card">
+      <div class="brand-line-media">
+        <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/p30-se-lid-off.jpg?t=1765398382" alt="Elmasonic P ultrasonic cleaners">
+      </div>
+      <div class="brand-line-content">
+        <h3>Elmasonic P - Advanced, Dual Frequency, Variable Power</h3>
+        <p>The Elmasonic P Ultrasonic Cleaners have an incredible amount of ultrasonic power for the fastest and most thorough cleaning and sample preparation. Offers total control of the ultrasonic process: choose frequency, power level, time, temperature, ultrasonic mode. Select operation at 80 kHz for virtually silent cleaning of fragile instruments and even fine capillary tubes. The versatile ultrasonic cleaner preferred by R&amp;D laboratories.</p>
+        <h4>Key Features</h4>
+        <ul>
+          <li>Variable ultrasonic power</li>
+          <li>4 Modes for cleaning, mixing, degassing</li>
+          <li>Dual frequency: 37 kHz and 80 kHz</li>
+          <li>Timer and heater up to 80° C</li>
+          <li>Six tank sizes from 0.75 gal to 7.5 gal</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="brand-line-card">
+      <div class="brand-line-media">
+        <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/web-banner-elmasonic-xtra-1600x500px-neutral.jpg?t=1765903695" alt="Elmasonic Xtra ultrasonic cleaners">
+      </div>
+      <div class="brand-line-content">
+        <h3>Elmasonic Xtra - Your Power Package for Industrial Challenges</h3>
+        <p>Built for Endurance, Engineered for Excellence.</p>
+        <p>The Elmasonic Xtra series ensures consistent, long-term cleaning performance with its robust 37 kHz design. Maintain unwavering quality and exceed customer expectations, day in and day out. Explore the power of reliable ultrasonic cleaning!</p>
+        <h4>Key Features</h4>
+        <ul>
+          <li>Extra powerful cleaning mode with consistent, uniform cleaning results</li>
+          <li>Energy-saving mode for gentle cleaning less-soiled parts</li>
+          <li>Set bath temperature from 30 to 80⁰C</li>
+          <li>Timed cleaning to 30 minutes, continuous to 6 hours</li>
+          <li>Welded stainless steel tanks carry a 3-year warranty</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="brand-line-card">
+      <div class="brand-line-media">
+        <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/header-elma-xtra-st-v3.jpg?t=1765903696" alt="Elmasonic xtra ST ultrasonic cleaners">
+      </div>
+      <div class="brand-line-content">
+        <h3>Elmasonic xtra ST - Powerful Dual Frequency</h3>
+        <p>These high capacity portable tanks offer very powerful industrial cleaning. Portable, dual-frequency 25/45 kHz Elma xtra ST ultrasonic cleaners in 7 tank sizes from 8 to 67 gallons handle tasks ranging from coarse preliminary cleaning to fine cleaning.</p>
+        <h4>Optional accessories</h4>
+        <ul>
+          <li>Elma Filter extends cleaning solution life</li>
+          <li>Elma Rinse offers DI water rinsing with hand-held shower.</li>
+          <li>Elma Table supports products for rinsing, cooling and drying.</li>
+        </ul>
+        <h4>Key Features</h4>
+        <ul>
+          <li>Powerful, dual frequency cleaning 25/45 kHz</li>
+          <li>Heavy duty tank for 8 h/day operation</li>
+          <li>Timer, drain, and heater up to 80° C</li>
+          <li>Seven tank sizes from 8-67 gal</li>
+          <li>On casters for portability</li>
+          <li>In-stock for quick delivery</li>
+        </ul>
+      </div>
+    </article>
   </div>
 </section>
