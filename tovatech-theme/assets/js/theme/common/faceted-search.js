@@ -660,14 +660,24 @@ class FacetedSearch {
   }
 
   onPopState() {
-    const currentUrl = window.location.href;
-    const searchParams = new URLSearchParams(currentUrl);
+    const searchParams = new URLSearchParams(window.location.search);
+
+    // Do not mutate URL during in-page anchor navigation.
+    if (window.location.hash) {
+      $(window).trigger("statechange");
+      return;
+    }
+
     // If searchParams does not contain a page value then modify url query string to have page=1
     if (!searchParams.has("page")) {
       const linkUrl = $(".pagination-link").attr("href");
-      const re = /page=[0-9]+/i;
-      const updatedLinkUrl = linkUrl.replace(re, "page=1");
-      window.history.replaceState({}, document.title, updatedLinkUrl);
+      if (linkUrl) {
+        const re = /page=[0-9]+/i;
+        const updatedLinkUrl = linkUrl.replace(re, "page=1");
+        if (updatedLinkUrl && updatedLinkUrl !== window.location.href) {
+          window.history.replaceState({}, document.title, updatedLinkUrl);
+        }
+      }
     }
     $(window).trigger("statechange");
   }

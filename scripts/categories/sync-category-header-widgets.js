@@ -31,7 +31,7 @@ const HOME_WIDGETS = [
 // Pin these header files to known category-page widget UUIDs so batch sync stays deterministic.
 const CATEGORY_HEADER_WIDGET_OVERRIDES = {
   // Legacy sandbox header file with no matching live category URL.
-  // Skip in batch mode to avoid ambiguous template scans.
+  // Exclude from batch sync to avoid ambiguous template scans and noisy skip output.
   "beakers": { skipBatch: true },
   "beaker-kits": { widgetUuid: "594215a4-3cbb-4d98-ad74-48c347cd69c4" },
   "cleaning-with-flammable-solvents": { widgetUuid: "f4cc876a-f66f-4ac0-935c-31eea016551b" },
@@ -773,7 +773,6 @@ async function runHeadersBatch(opts) {
     const rawOverride = CATEGORY_HEADER_WIDGET_OVERRIDES[slug] || null;
     const override = typeof rawOverride === "string" ? { widgetUuid: rawOverride } : rawOverride;
     if (override && override.skipBatch) {
-      results.push({ label: `header:${relNoExt}`, status: "skipped", reason: "no mapped live category route" });
       continue;
     }
     const widgetOverride = override && override.widgetUuid ? override.widgetUuid : null;
