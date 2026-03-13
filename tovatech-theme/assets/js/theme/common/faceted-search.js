@@ -31,6 +31,25 @@ const defaultOptions = {
   modalOpen: false,
 };
 
+const CATEGORY_NAV_DEBUG_KEY = "tovaCategoryNavDebug";
+
+const isCategoryNavDebugEnabled = () => {
+  try {
+    if (window.localStorage.getItem(CATEGORY_NAV_DEBUG_KEY) === "1") return true;
+    const params = new URLSearchParams(window.location.search);
+    return params.get("debugCategoryNav") === "1";
+  } catch (e) {
+    return false;
+  }
+};
+
+const categoryNavDebug = (...args) => {
+  if (isCategoryNavDebugEnabled()) {
+    // eslint-disable-next-line no-console
+    console.info("[CategoryNavDebug][FacetedSearch]", ...args);
+  }
+};
+
 /**
  * Faceted search view component
  */
@@ -661,9 +680,16 @@ class FacetedSearch {
 
   onPopState() {
     const searchParams = new URLSearchParams(window.location.search);
+    categoryNavDebug("onPopState:start", {
+      href: window.location.href,
+      search: window.location.search,
+      hash: window.location.hash,
+      hasPageParam: searchParams.has("page"),
+    });
 
     // Do not mutate URL during in-page anchor navigation.
     if (window.location.hash) {
+      categoryNavDebug("onPopState:hash-navigation-skip", { hash: window.location.hash });
       $(window).trigger("statechange");
       return;
     }
@@ -671,14 +697,18 @@ class FacetedSearch {
     // If searchParams does not contain a page value then modify url query string to have page=1
     if (!searchParams.has("page")) {
       const linkUrl = $(".pagination-link").attr("href");
+      categoryNavDebug("onPopState:page-missing", { linkUrl });
       if (linkUrl) {
         const re = /page=[0-9]+/i;
         const updatedLinkUrl = linkUrl.replace(re, "page=1");
+        categoryNavDebug("onPopState:page-normalize", { updatedLinkUrl });
         if (updatedLinkUrl && updatedLinkUrl !== window.location.href) {
+          categoryNavDebug("onPopState:replaceState", { from: window.location.href, to: updatedLinkUrl });
           window.history.replaceState({}, document.title, updatedLinkUrl);
         }
       }
     }
+    categoryNavDebug("onPopState:end", { href: window.location.href });
     $(window).trigger("statechange");
   }
 }

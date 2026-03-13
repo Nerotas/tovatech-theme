@@ -84,6 +84,81 @@
     line-height: 1.2;
   }
 
+  .xtrast-360 {
+    border: 1px solid #dce5f1;
+    border-radius: 14px;
+    background: #ffffff;
+    padding: 14px;
+    box-shadow: 0 6px 14px rgba(2, 51, 115, 0.08);
+  }
+
+  .xtrast-360-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 10px;
+  }
+
+  .xtrast-360-title {
+    margin: 0;
+    color: #0f376f;
+    font-size: 1.1rem;
+    line-height: 1.3;
+  }
+
+  .xtrast-360-hint {
+    margin: 0;
+    color: #4b5f77;
+    font-size: 0.82rem;
+    line-height: 1.4;
+  }
+
+  .xtrast-360-stage {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 1350 / 950;
+    border: 1px solid #d7e3f5;
+    border-radius: 10px;
+    background: radial-gradient(circle at 52% 35%, #ffffff 0%, #f4f8ff 55%, #edf3fd 100%);
+    overflow: hidden;
+    touch-action: none;
+    user-select: none;
+    outline: none;
+  }
+
+  .xtrast-360-stage.is-dragging .xtrast-360-canvas {
+    cursor: grabbing;
+  }
+
+  .xtrast-360-canvas {
+    display: block;
+    width: 100%;
+    height: 100%;
+    cursor: grab;
+  }
+
+  .xtrast-360-loading {
+    position: absolute;
+    inset: auto 10px 10px auto;
+    padding: 5px 9px;
+    border-radius: 999px;
+    background: rgba(15, 55, 111, 0.86);
+    color: #ffffff;
+    font-size: 0.74rem;
+    line-height: 1.2;
+    pointer-events: none;
+  }
+
+  .xtrast-360-loading[hidden] {
+    display: none;
+  }
+
+  .xtrast-360-stage:focus-visible {
+    box-shadow: 0 0 0 3px #73a0db;
+  }
+
   .xtrast-hero-copy {
     flex: 1 1 42%;
     min-width: 280px;
@@ -194,6 +269,16 @@
           <span>12-hour safety shutoff</span>
         </div>
       </div>
+      <div class="xtrast-360" aria-label="Elmasonic xtra ST 800H 360 degree demo">
+        <div class="xtrast-360-head">
+          <h3 class="xtrast-360-title">360° demo view</h3>
+          <p class="xtrast-360-hint">Drag to rotate.</p>
+        </div>
+        <div class="xtrast-360-stage" role="application" tabindex="0" aria-label="Elmasonic xtra ST 800H 360° view. Drag to rotate or use arrow keys." data-xtrast-360-stage>
+          <canvas class="xtrast-360-canvas" width="1350" height="950" data-xtrast-360-canvas></canvas>
+          <div class="xtrast-360-loading" data-xtrast-360-loading>Loading 360°</div>
+        </div>
+      </div>
       <div class="xtrast-hero-features">
         <h3>Key Features &amp; Benefits</h3>
         <ul class="xtrast-feature-list">
@@ -219,7 +304,7 @@
 </div>
 
 <h3 id="product-line-description">
-  Product Line Description
+  Product Features
 </h3>
 <div class="xtrast-section">
 <div>
@@ -336,6 +421,220 @@
     <p>Use ultrasonic-safe chemistry matched to your soil and substrate. Verify concentration and temperature guidance before production runs.</p>
   </details>
 </div>
+<script>
+  (function initXtraSt360Demo() {
+    const stage = document.querySelector('[data-xtrast-360-stage]');
+    const canvas = document.querySelector('[data-xtrast-360-canvas]');
+    const loadingChip = document.querySelector('[data-xtrast-360-loading]');
+
+    if (!stage || !canvas || stage.dataset.xtrast360Initialized === '1') {
+      return;
+    }
+
+    const context = canvas.getContext('2d');
+    if (!context) {
+      return;
+    }
+
+    stage.dataset.xtrast360Initialized = '1';
+
+    const firstFrameNumber = 2;
+    const totalFrames = 72;
+    const dragPixelsPerFrame = 10;
+    const frameUrls = Array.from({ length: totalFrames }, (_, index) => {
+      const frameNumber = firstFrameNumber + index;
+      return `https://shared81135.blob.core.windows.net/cms-file-storage/elmasonic-xtra-st-800h-ultrasonic-cleaner-360-${frameNumber}.webp`;
+    });
+
+    const frames = new Array(totalFrames);
+    const failedFrames = new Set();
+    let activeFrameIndex = 0;
+    let prefetched = false;
+    let dragging = false;
+    let dragOriginX = 0;
+    let dragOriginFrame = 0;
+    let stagePointerId = null;
+    let fallbackRatio = 950 / 1350;
+
+    const setLoading = (show) => {
+      if (!loadingChip) {
+        return;
+      }
+      loadingChip.hidden = !show;
+    };
+
+    const getFrameImage = (index) => {
+      const wrappedIndex = ((index % totalFrames) + totalFrames) % totalFrames;
+      if (frames[wrappedIndex]) {
+        return frames[wrappedIndex];
+      }
+
+      const image = new Image();
+      image.decoding = 'async';
+      image.src = frameUrls[wrappedIndex];
+      frames[wrappedIndex] = image;
+
+      image.addEventListener('load', () => {
+        fallbackRatio = image.naturalHeight / image.naturalWidth || fallbackRatio;
+        resizeCanvas();
+        if (wrappedIndex === activeFrameIndex) {
+          renderFrame(activeFrameIndex);
+        }
+        if (wrappedIndex === 0) {
+          setLoading(false);
+        }
+      });
+
+      image.addEventListener('error', () => {
+        failedFrames.add(wrappedIndex);
+        if (wrappedIndex === 0 && loadingChip) {
+          loadingChip.textContent = '360° unavailable';
+        }
+      });
+
+      return image;
+    };
+
+    const findRenderableFrame = (startingIndex) => {
+      for (let offset = 0; offset < totalFrames; offset += 1) {
+        const candidateIndex = (startingIndex + offset) % totalFrames;
+        const candidate = frames[candidateIndex];
+        if (
+          candidate &&
+          candidate.complete &&
+          candidate.naturalWidth > 0 &&
+          !failedFrames.has(candidateIndex)
+        ) {
+          return candidateIndex;
+        }
+      }
+      return null;
+    };
+
+    const renderFrame = (indexToRender) => {
+      const renderIndex = ((indexToRender % totalFrames) + totalFrames) % totalFrames;
+      const image = getFrameImage(renderIndex);
+
+      if (!image.complete || image.naturalWidth === 0) {
+        const fallbackIndex = findRenderableFrame(renderIndex);
+        if (fallbackIndex === null) {
+          return;
+        }
+        return renderFrame(fallbackIndex);
+      }
+
+      const width = canvas.width;
+      const height = canvas.height;
+      const imageWidth = image.naturalWidth;
+      const imageHeight = image.naturalHeight;
+      const scale = Math.min(width / imageWidth, height / imageHeight);
+      const drawWidth = imageWidth * scale;
+      const drawHeight = imageHeight * scale;
+      const drawX = (width - drawWidth) / 2;
+      const drawY = (height - drawHeight) / 2;
+
+      context.clearRect(0, 0, width, height);
+      context.imageSmoothingEnabled = true;
+      context.imageSmoothingQuality = 'high';
+      context.drawImage(image, drawX, drawY, drawWidth, drawHeight);
+    };
+
+    const setFrame = (nextIndex) => {
+      activeFrameIndex = ((nextIndex % totalFrames) + totalFrames) % totalFrames;
+      renderFrame(activeFrameIndex);
+      getFrameImage(activeFrameIndex + 1);
+      getFrameImage(activeFrameIndex - 1);
+    };
+
+    const prefetchFrames = () => {
+      if (prefetched) {
+        return;
+      }
+      prefetched = true;
+      for (let index = 1; index < totalFrames; index += 1) {
+        getFrameImage(index);
+      }
+    };
+
+    const resizeCanvas = () => {
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      const stageWidth = stage.clientWidth || 1;
+      const stageHeight = stage.clientHeight || Math.round(stageWidth * fallbackRatio);
+      const targetWidth = Math.max(1, Math.round(stageWidth * dpr));
+      const targetHeight = Math.max(1, Math.round(stageHeight * dpr));
+
+      if (canvas.width !== targetWidth || canvas.height !== targetHeight) {
+        canvas.width = targetWidth;
+        canvas.height = targetHeight;
+      }
+
+      renderFrame(activeFrameIndex);
+    };
+
+    const stopDrag = () => {
+      dragging = false;
+      if (stagePointerId !== null) {
+        try {
+          stage.releasePointerCapture(stagePointerId);
+        } catch (error) {
+          // no-op
+        }
+      }
+      stagePointerId = null;
+      stage.classList.remove('is-dragging');
+    };
+
+    stage.addEventListener('pointerdown', (event) => {
+      dragging = true;
+      dragOriginX = event.clientX;
+      dragOriginFrame = activeFrameIndex;
+      stagePointerId = event.pointerId;
+      prefetchFrames();
+      stage.classList.add('is-dragging');
+      stage.setPointerCapture(event.pointerId);
+      event.preventDefault();
+    });
+
+    stage.addEventListener('pointermove', (event) => {
+      if (!dragging) {
+        return;
+      }
+
+      const deltaX = event.clientX - dragOriginX;
+      const frameShift = Math.trunc(deltaX / dragPixelsPerFrame);
+      setFrame(dragOriginFrame - frameShift);
+      event.preventDefault();
+    });
+
+    stage.addEventListener('pointerup', stopDrag);
+    stage.addEventListener('pointercancel', stopDrag);
+    stage.addEventListener('pointerleave', () => {
+      if (dragging) {
+        stopDrag();
+      }
+    });
+
+    stage.addEventListener('keydown', (event) => {
+      if (event.key === 'ArrowRight') {
+        prefetchFrames();
+        setFrame(activeFrameIndex + 1);
+        event.preventDefault();
+      } else if (event.key === 'ArrowLeft') {
+        prefetchFrames();
+        setFrame(activeFrameIndex - 1);
+        event.preventDefault();
+      }
+    });
+
+    window.addEventListener('resize', resizeCanvas, { passive: true });
+
+    setLoading(true);
+    getFrameImage(0);
+    getFrameImage(1);
+    getFrameImage(totalFrames - 1);
+    resizeCanvas();
+  })();
+</script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
