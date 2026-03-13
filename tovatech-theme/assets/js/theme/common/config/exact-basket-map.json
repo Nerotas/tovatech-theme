@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generatedAt": "2026-03-11T17:51:52.887Z",
+    "generatedAt": "2026-03-13T14:22:27.786Z",
     "generatedBy": "scripts/products/generate-exact-basket-map.js",
-    "sourceFile": "exports/products-2026-03-11.json",
+    "sourceFile": "exports/products-2026-03-12.json",
     "entryCount": 62
   },
   "cleanerProductIdToBasket": {
@@ -440,5 +440,215 @@
       "basketImageUrl": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/137/images/970/180_Korb__31404.1732961211.220.290.JPG?c=1",
       "basketImageAlt": "Basket, Elmasonic 180 models, Modular, Stainless Steel"
     }
+  },
+  "eligibleCleanerProductIds": [
+    151,
+    152,
+    153,
+    154,
+    155,
+    156,
+    157,
+    158,
+    162,
+    163,
+    164,
+    165,
+    166,
+    167,
+    179,
+    180,
+    183,
+    216,
+    218,
+    220,
+    221,
+    222,
+    223,
+    224,
+    225,
+    226,
+    227,
+    228,
+    229,
+    230,
+    231,
+    232,
+    233,
+    234,
+    236,
+    237,
+    244,
+    245,
+    249,
+    250,
+    359,
+    360,
+    361,
+    362,
+    363,
+    364,
+    365,
+    366,
+    367,
+    368,
+    370,
+    372,
+    373,
+    374,
+    376,
+    383,
+    388,
+    389,
+    390,
+    391,
+    393,
+    399,
+    400,
+    406,
+    407,
+    411,
+    412,
+    413,
+    416,
+    428,
+    429,
+    430,
+    431,
+    432,
+    448,
+    449,
+    491,
+    492,
+    493
+  ],
+  "solutionProductIds": [
+    145,
+    146,
+    147,
+    208,
+    209,
+    210,
+    238,
+    240,
+    241,
+    242,
+    252,
+    253,
+    254,
+    256,
+    257,
+    268,
+    269,
+    282,
+    283,
+    320,
+    325,
+    344,
+    345,
+    346,
+    347,
+    380,
+    381,
+    384,
+    404
+  ],
+  "stLidGroups": {
+    "st-1400-1600": {
+      "cleanerProductIds": [
+        236,
+        376
+      ],
+      "lidOptions": [
+        {
+          "lidProductId": 274,
+          "lidName": "Lid for Elma xtra ST 1400H and ST 1600H",
+          "lidPath": "/lid-for-elma-xtra-st-1400h-and-st-1600h/",
+          "lidImageUrl": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/274/images/817/1076807_Accessory_xtra_ST_2500H_Cover__20202__91712.1730375630.220.290.jpg?c=1",
+          "lidImageAlt": "Lid for Elma xtra ST 1400H and ST 1600H"
+        },
+        {
+          "lidProductId": 278,
+          "lidName": "Hinged Lid with Noise Reduction for Elma xtra ST 1400H and 1600H",
+          "lidPath": "/hinged-lid-with-noise-reduction-for-elma-xtra-st-1400h-and-1600h/",
+          "lidImageUrl": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/278/images/821/X-tra_basic_hinged_l4e3b9177b3aaf__20260.1477663825.1280.1280__77622__76997.1724358464.220.290.jpg?c=1",
+          "lidImageAlt": "Hinged Lid with Noise Reduction for Elma xtra ST 1400H and 1600H"
+        }
+      ]
+    },
+    "st-2500": {
+      "cleanerProductIds": [
+        237
+      ],
+      "lidOptions": [
+        {
+          "lidProductId": 275,
+          "lidName": "Lid for Elma xtra ST 2500H",
+          "lidPath": "/lid-for-elma-xtra-st-2500h/",
+          "lidImageUrl": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/275/images/818/1076807_Accessory_xtra_ST_2500H_Cover__92314__83961.1730059376.220.290.jpg?c=1",
+          "lidImageAlt": "Lid for Elma xtra ST 2500H"
+        },
+        {
+          "lidProductId": 279,
+          "lidName": "Hinged Lid with Noise Reduction for Elma xtra ST 2500H",
+          "lidPath": "/hinged-lid-with-noise-reduction-for-elma-xtra-st-2500h/",
+          "lidImageUrl": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/279/images/822/X-tra_basic_hinged_l4e3b9177b3aaf__20260.1477663825.1280.1280__75607__89631.1724381780.220.290.jpg?c=1",
+          "lidImageAlt": "Hinged Lid with Noise Reduction for Elma xtra ST 2500H"
+        }
+      ]
+    },
+    "st-300-500": {
+      "cleanerProductIds": [
+        231,
+        232
+      ],
+      "lidOptions": [
+        {
+          "lidProductId": 272,
+          "lidName": "Lid for Elma xtra ST 300H and ST 500H",
+          "lidPath": "/lid-for-elma-xtra-st-300h-and-st-500h/",
+          "lidImageUrl": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/272/images/815/1076807_Accessory_xtra_ST_2500H_Cover__87827__68355.1741581237.220.290.jpg?c=1",
+          "lidImageAlt": "Lid for Elma xtra ST 300H and ST 500H"
+        },
+        {
+          "lidProductId": 276,
+          "lidName": "Hinged Lid with Noise Reduction for Elma xtra ST 300H and 500H",
+          "lidPath": "/hinged-lid-with-noise-reduction-for-elma-xtra-st-300h-and-500h/",
+          "lidImageUrl": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/276/images/819/X-tra_basic_hinged_l4e3b9177b3aaf__20260.1477663825.1280.1280__53119__09277.1732201704.220.290.jpg?c=1",
+          "lidImageAlt": "Hinged Lid with Noise Reduction for Elma xtra ST 300H and 500H"
+        }
+      ]
+    },
+    "st-600-800": {
+      "cleanerProductIds": [
+        233,
+        234
+      ],
+      "lidOptions": [
+        {
+          "lidProductId": 273,
+          "lidName": "Lid for Elma xtra ST 600H and ST 800H",
+          "lidPath": "/lid-for-elma-xtra-st-600h-and-st-800h/",
+          "lidImageUrl": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/273/images/816/1076807_Accessory_xtra_ST_2500H_Cover__23497__44101.1729859307.220.290.jpg?c=1",
+          "lidImageAlt": "Lid for Elma xtra ST 600H and ST 800H"
+        },
+        {
+          "lidProductId": 277,
+          "lidName": "Hinged Lid with Noise Reduction for Elma xtra ST 600H and 800H",
+          "lidPath": "/hinged-lid-with-noise-reduction-for-elma-xtra-st-600h-and-800h/",
+          "lidImageUrl": "https://cdn11.bigcommerce.com/s-ladgb845w3/products/277/images/820/X-tra_basic_hinged_l4e3b9177b3aaf__20260.1477663825.1280.1280__77622__12612.1729753907.220.290.jpg?c=1",
+          "lidImageAlt": "Hinged Lid with Noise Reduction for Elma xtra ST 600H and 800H"
+        }
+      ]
+    }
+  },
+  "stCleanerProductIdToLidGroup": {
+    "231": "st-300-500",
+    "232": "st-300-500",
+    "233": "st-600-800",
+    "234": "st-600-800",
+    "236": "st-1400-1600",
+    "237": "st-2500",
+    "376": "st-1400-1600"
   }
 }
