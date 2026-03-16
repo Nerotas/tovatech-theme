@@ -1,5 +1,10 @@
 <style>
 .bt-shell {max-width: 1200px; margin: 0 auto; padding: 0 1.5rem 3rem; color: #1f2933;}
+.bt-shell {
+	--line-card-border: #dce5f1;
+	--line-card-surface: linear-gradient(145deg, #dce9fb 0%, #edf4ff 42%, #ffffff 100%);
+	--line-card-shadow: 0 10px 22px rgba(2, 51, 115, 0.1);
+}
 .bt-hero {display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.25rem; align-items: center; background: linear-gradient(135deg, #0b4d7a 0%, #0f6cbf 100%); color: #fff; padding: 2.75rem 2rem; border-radius: 12px; box-shadow: 0 10px 28px rgba(0,0,0,0.16);}
 .bt-hero h1 {margin: 0 0 0.5rem; font-size: 2.4rem; line-height: 1.1;}
 .bt-hero p {margin: 0 0 0.75rem; font-size: 1.05rem; opacity: 0.96;}
@@ -8,13 +13,16 @@
 .bt-btn {display: inline-flex; align-items: center; justify-content: center; padding: 0.75rem 1.15rem; border-radius: 999px; text-decoration: none; font-weight: 700; border: 1px solid rgba(255,255,255,0.4); color: #0b4d7a; background: #fff; box-shadow: 0 4px 12px rgba(0,0,0,0.12);}
 .bt-btn.secondary {background: transparent; color: #fff; border-color: rgba(255,255,255,0.7);}
 .bt-section {margin: 2.5rem 0;}
+.bt-section-card {padding: 1.35rem 1.2rem 1.4rem; border: 1px solid var(--line-card-border); border-radius: 14px; background: var(--line-card-surface); box-shadow: var(--line-card-shadow);}
 .bt-section h2 {font-size: 1.9rem; margin: 0 0 0.75rem; color: #0b4d7a; text-align: center;}
 .bt-lead {max-width: 900px; margin: 0 auto 1.5rem; text-align: center; line-height: 1.65; color: #31465a;}
 
 .bt-grid {display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem;}
-.bt-card {background: #f8f9fb; border: 1px solid #e3e8ef; border-radius: 10px; padding: 1.1rem 1.2rem; box-shadow: 0 6px 16px rgba(0,0,0,0.06); display: flex; flex-direction: column; gap: 0.5rem;}
+.bt-card {background: #ffffff; border: 1px solid #d6e3f6; border-radius: 10px; padding: 1.1rem 1.2rem; box-shadow: 0 6px 16px rgba(2, 51, 115, 0.08); display: flex; flex-direction: column; gap: 0.5rem;}
 .bt-card h3 {margin: 0; font-size: 1.15rem; color: #0f6cbf;}
 .bt-card p {margin: 0; line-height: 1.55; color: #425466;}
+.bt-card-media {margin: -0.1rem -0.2rem 0.55rem; border-radius: 8px; overflow: hidden; aspect-ratio: 16 / 9;}
+.bt-card-media img {display: block; width: 100%; height: 100%; object-fit: cover;}
 .bt-card ul {margin: 0; padding-left: 1.2rem; color: #2f3f4e; line-height: 1.55; font-size: 0.96rem;}
 .bt-links {display: flex; gap: 0.5rem; flex-wrap: wrap;}
 .bt-link {font-weight: 700; color: #0b4d7a; text-decoration: none;}
@@ -22,18 +30,19 @@
 .bt-faq {margin-top: 2rem;}
 .bt-faq h2 {text-align: center; color: #0b4d7a;}
 .bt-acc {display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem;}
-.bt-acc-card {background: #f8fbff; border: 1px solid #dce9fb; border-radius: 10px; padding: 1rem 1.1rem; box-shadow: 0 4px 12px rgba(0,0,0,0.05);}
+.bt-acc-card {background: #ffffff; border: 1px solid #d6e3f6; border-radius: 10px; padding: 1rem 1.1rem; box-shadow: 0 6px 16px rgba(2, 51, 115, 0.08);}
 .bt-acc-card h3 {margin: 0 0 0.4rem; font-size: 1.05rem; color: #0b4d7a;}
 .bt-acc-card p {margin: 0; line-height: 1.55; color: #31465a;}
 @media (max-width: 640px) {
   .bt-hero {padding: 2.25rem 1.25rem;}
   .bt-hero h1 {font-size: 2rem;}
+	.bt-section-card {padding: 1.05rem 0.9rem 1.15rem;}
 }
 </style>
 
 <div class="bt-shell">
 
-	<section class="bt-section" id="benchtop-lineup">
+	<section class="bt-section bt-section-card" id="benchtop-lineup">
 		<h2>Pick the right benchtop line</h2>
 		<p class="bt-lead">Elma lines vary in tank sizes, adjustable parameters, and ultrasonic power. Select based on the size of your parts, how much control you want and how tough your soils are.</p>
 		<div class="bt-grid">
@@ -95,7 +104,7 @@
 					</div>
 				</div>
 				<div class="bt-card">
-					<h3>Elmasonic Xtra (benchtop)</h3>
+					<h3>Elmasonic Xtra</h3>
 					<p>37 kHz power package for uniform industrial cleaning.</p>
 					<ul>
 						<li>Extra power mode; energy-saving gentle mode</li>
@@ -123,21 +132,30 @@
 		</div>
 	</section>
 
-		<section class="bt-section" id="accessories-and-drying">
+		<section class="bt-section bt-section-card" id="accessories-and-drying">
 			<h2>Accessories and drying</h2>
 			<p class="bt-lead">Match baskets, lids, racks, and dryers to your tank size for faster workflows and safer parts handling.</p>
 			<div class="bt-subgrid">
 				<div class="bt-card">
+					<div class="bt-card-media">
+						<img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/all-elma-baskets-two-rows.png?t=1772815102" alt="Ultrasonic cleaning accessories and baskets" loading="lazy" />
+					</div>
 					<h3>Baskets & fixtures</h3>
 					<p>Protect parts and tank; maximize cleaning uniformity.</p>
 					<a class="bt-link" href="/ultrasonic-cleaners/accessories/">Browse accessories</a>
 				</div>
 				<div class="bt-card">
+					<div class="bt-card-media">
+						<img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/ElmaDry_120_front_isolated.jpg" alt="Elma Dry unit for post-cleaning part drying" loading="lazy" />
+					</div>
 					<h3>Elma Dry units</h3>
 					<p>Filtered hot or ambient air drying after cleaning.</p>
 					<a class="bt-link" href="/ultrasonic-cleaners/accessories/drying-units/">See Elma Dry</a>
 				</div>
 				<div class="bt-card">
+					<div class="bt-card-media">
+						<img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/chemistry-elc-n10-s10-s20-a10-a20sf-a25.jpg?t=1771533127" alt="Elma tec ultrasonic cleaning solutions" loading="lazy" />
+					</div>
 					<h3>Chemistries</h3>
 					<p>Biodegradable detergents formulated for metals, plastics, glass, optics, and electronics.</p>
 					<a class="bt-link" href="/ultrasonic-cleaners/ultrasonic-cleaning-solutions/">Shop solutions</a>
@@ -145,17 +163,17 @@
 			</div>
 	</section>
 
-		<section class="bt-section" id="applications">
+		<section class="bt-section bt-section-card" id="applications">
 			<h2>Where benchtop cleaners fit best</h2>
 			<div class="bt-subgrid">
-				<div class="bt-card"><h3>Labs & R&amp;D</h3><p>Degassing, sample prep, and glassware cleaning with precise control.</p></div>
-				<div class="bt-card"><h3>Service benches</h3><p>Automotive techs, electronics techs, gunsmiths, jewelers, and instrument techs needing fast turnaround.</p></div>
-				<div class="bt-card"><h3>Manufacturing cells</h3><p>Cleaning small parts before coating, assembly or inspection.</p></div>
+				<div class="bt-card"><div class="bt-card-media"><img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/sample-preparation-laboratory.jpg" alt="Laboratory sample preparation using ultrasonic cleaning" loading="lazy" /></div><h3>Labs & R&amp;D</h3><p>Degassing, sample prep, and glassware cleaning with precise control.</p></div>
+				<div class="bt-card"><div class="bt-card-media"><img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/automotive-clean-carburetor.png" alt="Service bench cleaning application for carburetors and precision parts" loading="lazy" /></div><h3>Service benches</h3><p>Automotive techs, electronics techs, gunsmiths, jewelers, and instrument techs needing fast turnaround.</p></div>
+				<div class="bt-card"><div class="bt-card-media"><img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/industrial-mro-temp.png" alt="Manufacturing cell cleaning workflow" loading="lazy" /></div><h3>Manufacturing cells</h3><p>Cleaning small parts before coating, assembly or inspection.</p></div>
 			</div>
 		</section>
 
 	<span id="faq" aria-hidden="true"></span>
-	<section class="bt-section bt-faq" id="benchtop-faq">
+	<section class="bt-section bt-section-card bt-faq" id="benchtop-faq">
 		<h2>Benchtop Ultrasonic Cleaner FAQs</h2>
 			<div class="bt-acc">
 				<div class="bt-acc-card">
@@ -185,7 +203,7 @@
 		</div>
 	</section>
 
-		<section class="bt-section" style="text-align:center;">
+		<section class="bt-section bt-section-card" style="text-align:center;">
 			<h2>Need help?</h2>
 			<p class="bt-lead">Tell us your parts, soils, throughput, and any special requirements. We’ll spec the right tank, basket, chemistry, and dryer.</p>
 			<div class="bt-cta-row" style="justify-content:center;">

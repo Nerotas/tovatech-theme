@@ -1,4 +1,10 @@
 <style>
+	:root {
+		--line-card-border: #dce5f1;
+		--line-card-surface: linear-gradient(145deg, #dce9fb 0%, #edf4ff 42%, #ffffff 100%);
+		--line-card-shadow: 0 10px 22px rgba(2, 51, 115, 0.1);
+	}
+
 	/* Hero Banner */
 	.uc-hero-banner {
 		display: flex;
@@ -138,11 +144,20 @@
 		margin: 2rem 0;
 	}
 
+	.uc-section-card {
+		padding: 1.35rem 1.2rem 1.4rem;
+		border: 1px solid var(--line-card-border);
+		border-radius: 14px;
+		background: var(--line-card-surface);
+		box-shadow: var(--line-card-shadow);
+	}
+
 	.uc-tile {
 		padding: 1.25rem;
-		border: 1px solid #e2e2e2;
+		border: 1px solid #d6e3f6;
 		border-radius: 8px;
-		background: #fafafa;
+		background: #ffffff;
+		box-shadow: 0 6px 16px rgba(2, 51, 115, 0.08);
 		text-align: left;
 		text-decoration: none;
 		color: inherit;
@@ -159,12 +174,13 @@
 	}
 
 	.uc-card {
-		border: 1px solid #e2e2e2;
+		border: 1px solid #d6e3f6;
 		border-radius: 8px;
 		overflow: hidden;
 		text-decoration: none;
 		color: inherit;
-		background: #fff;
+		background: #ffffff;
+		box-shadow: 0 6px 16px rgba(2, 51, 115, 0.08);
 		display: flex;
 		flex-direction: column;
 		height: 100%;
@@ -186,18 +202,16 @@
 		width: 100%;
 		aspect-ratio: 4 / 3;
 		overflow: hidden;
-		background: linear-gradient(135deg, #f1f5f9, #e4ecf5);
-		display: flex;
-		align-items: center;
-		justify-content: center;
+		background: transparent;
+		display: block;
 	}
 
 	.uc-card-media img {
 		width: 100%;
 		height: 100%;
-		object-fit: contain;
+		object-fit: cover;
 		display: block;
-		padding: 0.75rem;
+		padding: 0;
 	}
 
 	/* Guard against global stylesheet collisions that hide lineup media. */
@@ -250,10 +264,11 @@
 	}
 
 	.uc-resources li {
-		border: 1px solid #e2e2e2;
+		border: 1px solid #d6e3f6;
 		border-radius: 8px;
 		padding: 0.75rem 1rem;
-		background: #fafafa;
+		background: #ffffff;
+		box-shadow: 0 6px 16px rgba(2, 51, 115, 0.08);
 	}
 
 	.uc-feature-grid {
@@ -264,10 +279,11 @@
 	}
 
 	.uc-feature-card {
-		border: 1px solid #e2e2e2;
+		border: 1px solid #d6e3f6;
 		border-radius: 8px;
 		padding: 1rem 1.25rem;
-		background: #fff;
+		background: #ffffff;
+		box-shadow: 0 6px 16px rgba(2, 51, 115, 0.08);
 		display: flex;
 		flex-direction: column;
 		gap: 0.35rem;
@@ -372,6 +388,9 @@
 		.uc-hero ul {
 			padding-left: 1rem;
 		}
+		.uc-section-card {
+			padding: 1.05rem 0.9rem 1.15rem;
+		}
 	}
 
 	.acc-section {
@@ -392,11 +411,11 @@
 	}
 
 	.acc-card {
-		background: #f8f9fb;
-		border: 1px solid #e3e8ef;
+		background: #ffffff;
+		border: 1px solid #d6e3f6;
 		border-radius: 8px;
 		padding: 1.25rem;
-		box-shadow: 0 4px 10px rgba(0, 0, 0, 0.04);
+		box-shadow: 0 6px 16px rgba(2, 51, 115, 0.08);
 	}
 
 	.acc-card h3 {
@@ -508,7 +527,7 @@
 	}
 </style>
 
-<section class="uc-tiles">
+<section class="uc-tiles uc-section-card">
 	<a class="uc-tile" href="/ultrasonic-cleaners/benchtop/">
 		<h3>Benchtop Ultrasonic Cleaners</h3>
 		<p>Compact, versatile tanks for labs, service benches, and light production.</p>
@@ -522,7 +541,7 @@
 
 </section>
 
-<section id="benchtop-lineup">
+<section class="uc-section-card" id="benchtop-lineup">
 	<h3>Benchtop Lineup</h3>
 	<div class="uc-grid uc-lineup-grid">
 			<a class="uc-card" href="/ultrasonic-cleaners/benchtop/elmasonic-e-plus/">
@@ -594,7 +613,7 @@
 	</div>
 </section>
 
-<section id="industrial-lineup" style="margin-top: 2.5rem;">
+<section class="uc-section-card" id="industrial-lineup" style="margin-top: 2.5rem;">
 	<h3>Industrial Lineup</h3>
 	<div class="uc-grid uc-lineup-grid">
 			<a class="uc-card" href="/ultrasonic-cleaners/benchtop/elmasonic-xtra/">
@@ -630,7 +649,7 @@
 	</div>
 </section>
 
-<section class="uc-resources" id="resources">
+<section class="uc-resources uc-section-card" id="resources">
 	<h3>Helpful Resources</h3>
 	<ul>
 		<li><a href="/blog/27774/ultrasonic-cleaner-blogs/ultrasonic-cleaner-machine-10-selection-tips/">Specifying an Ultrasonic Cleaner</a></li>
@@ -639,7 +658,7 @@
 	</ul>
 </section>
 
-<section class="uc-uses">
+<section class="uc-uses uc-section-card">
 	<h3>Industries We Serve</h3>
 	<div class="uc-grid">
 		<a class="uc-card" href="/additive-manufacturing/">
@@ -742,7 +761,7 @@
 </section>
 
 <span id="faq" aria-hidden="true"></span>
-<div class="acc-section acc-faq" id="ultrasonic-faq">
+<div class="acc-section acc-faq uc-section-card" id="ultrasonic-faq">
 	<h2>Ultrasonic Cleaning FAQs</h2>
 	<div class="acc-grid">
 		<div class="acc-card">
@@ -1035,7 +1054,7 @@
 }
 </script>
 
-<section class="uc-cta">
+<section class="uc-cta uc-section-card">
 	<h3>Not sure which cleaner fits?</h3>
 	<p>Tell us your parts, soils, and throughput and we will recommend the right ultrasonic setup. A quick call or email
 		gets you a tailored solution.</p>
@@ -1049,7 +1068,7 @@
 	</p>
 </section>
 
-<section>
+<section class="uc-section-card">
 	<h3>Why Ultrasonic Cleaning</h3>
 	<div class="uc-grid">
 		<div class="uc-card">
