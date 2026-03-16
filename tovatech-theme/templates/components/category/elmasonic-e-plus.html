@@ -42,7 +42,7 @@
   }
 
   .eplus-hero-right {
-    flex: 1 1 54%;
+    flex: 1 1 100%;
     display: flex;
     flex-direction: column;
     gap: 14px;
@@ -60,8 +60,86 @@
   .eplus-hero-visual img {
     display: block;
     width: 100%;
-    max-width: 740px;
+    max-width: 100%;
+    height: auto;
     margin: 0 auto;
+  }
+
+  .line-header-360 {
+    margin: 0;
+  }
+
+  .line-header-360-card {
+    border: 1px solid #dce5f1;
+    border-radius: 12px;
+    background: #ffffff;
+    box-shadow: 0 8px 18px rgba(2, 51, 115, 0.08);
+    padding: 0.9rem;
+  }
+
+  .line-header-360-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.6rem;
+    margin: 0 0 0.55rem;
+  }
+
+  .line-header-360-title {
+    margin: 0;
+    color: #0f376f;
+    font-size: 1rem;
+    line-height: 1.25;
+  }
+
+  .line-header-360-hint {
+    margin: 0;
+    color: #4b5f77;
+    font-size: 0.8rem;
+  }
+
+  .line-header-360-stage {
+    position: relative;
+    width: 100%;
+    border: 1px solid #d7e3f5;
+    border-radius: 10px;
+    background: radial-gradient(circle at 52% 35%, #ffffff 0%, #f4f8ff 55%, #edf3fd 100%);
+    overflow: hidden;
+    touch-action: none;
+    user-select: none;
+  }
+
+  .line-header-360-stage.is-dragging .line-header-360-canvas {
+    cursor: grabbing;
+  }
+
+  .line-header-360-canvas {
+    display: block;
+    width: 100%;
+    height: 100%;
+    cursor: grab;
+  }
+
+  .line-header-360-loading {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    background: linear-gradient(
+      180deg,
+      rgba(245, 250, 255, 0.7) 0%,
+      rgba(236, 244, 255, 0.78) 100%
+    );
+    color: #0f376f;
+    font-size: 0.82rem;
+    font-weight: 600;
+    pointer-events: none;
+  }
+
+  .line-header-360-loading[hidden] {
+    display: none;
   }
 
   .eplus-hero-badges {
@@ -82,57 +160,6 @@
     font-size: 13px;
     font-weight: 600;
     line-height: 1.2;
-  }
-
-  .eplus-hero-copy {
-    flex: 1 1 42%;
-    min-width: 280px;
-    border: 1px solid #dce5f1;
-    border-radius: 14px;
-    background: #ffffff;
-    padding: 18px 20px;
-    box-shadow: 0 6px 14px rgba(2, 51, 115, 0.08);
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-start;
-    gap: 12px;
-  }
-
-  .eplus-copy-media {
-    border: 1px solid #dce5f1;
-    border-radius: 10px;
-    padding: 8px;
-    background: #f8fbff;
-  }
-
-  .eplus-copy-media img {
-    display: block;
-    width: 100%;
-    max-width: 100%;
-    height: auto;
-    border-radius: 8px;
-  }
-
-  .eplus-kicker {
-    margin: 0 0 6px;
-    color: #2a5b97;
-    font-size: 0.78rem;
-    font-weight: 700;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-  }
-
-  .eplus-question {
-    margin: 0;
-    color: #0f376f;
-    font-size: 1rem;
-    line-height: 1.4;
-  }
-
-  .eplus-hero-summary {
-    margin: 0;
-    color: #334155;
-    line-height: 1.62;
   }
 
   .eplus-section {
@@ -177,20 +204,7 @@
   <div class="eplus-hero-shell">
     <div class="eplus-hero-right">
       <div class="eplus-hero-visual">
-        {{#if category.image}}
-          {{> components/common/responsive-img
-              image=category.image
-              class="eplus-hero-image"
-              fallback_size=theme_settings.zoom_size
-              lazyload=theme_settings.lazyload_mode
-          }}
-        {{else}}
-          <img
-            src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/elmasonic-easyplus-group-front.jpg?t=1765903219"
-            alt="Elmasonic Easy Plus Group"
-            loading="lazy"
-          />
-        {{/if}}
+        <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/product_images/s/tovatech_easyplus_group_front__90429.jpg" alt="Elmasonic E Plus ultrasonic cleaners" loading="eager" fetchpriority="high" />
         <div class="eplus-hero-badges" aria-label="Elmasonic E Plus highlights">
           <span>9 tank sizes</span>
           <span>37 kHz operation</span>
@@ -209,16 +223,6 @@
 <li>Made in Germany</li>
         </ul>
       </div>
-    </div>
-    <div class="eplus-hero-copy">
-      <div class="eplus-copy-media">
-        <a href="/elma-ultrasonic-cleaner-ep300h/" aria-label="View Elma EP300H Ultrasonic Cleaner">
-          <img class="eplus-copy-product-image" src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/elmasonic-easy-300h-ultrasound.jpg?t=1771429408" alt="Elma EP300H Ultrasonic Cleaner" loading="lazy" />
-        </a>
-      </div>
-      <p class="eplus-kicker">Elmasonic E Plus</p>
-      <h3 class="eplus-question">What is Elmasonic E Plus?</h3>
-      <p class="eplus-hero-summary">Choose the easily operated Elmasonic E Plus for fast and thorough cleaning of a wide range of parts and instruments. Dynamic mode combines sweep frequency for uniform cleaning action with burst of power to remove stubborn contaminants, quickly degas fresh cleaning solutions, or prepare lab samples. Eco mode offers quiet gentle cleaning at reduced power. This economical product line is manufactured in Germany to the highest quality standards and is backed by a 2-year warranty from your purchase date.</p>
     </div>
   </div>
 </div>

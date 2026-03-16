@@ -42,7 +42,7 @@
   }
 
   .xtratt-hero-right {
-    flex: 1 1 54%;
+    flex: 1 1 100%;
     display: flex;
     flex-direction: column;
     gap: 14px;
@@ -60,7 +60,7 @@
   .xtratt-hero-visual img {
     display: block;
     width: 100%;
-    max-width: 740px;
+    max-width: 100%;
     margin: 0 auto;
   }
 
@@ -82,57 +82,6 @@
     font-size: 13px;
     font-weight: 600;
     line-height: 1.2;
-  }
-
-  .xtratt-hero-copy {
-    flex: 1 1 42%;
-    min-width: 280px;
-    border: 1px solid #dce5f1;
-    border-radius: 14px;
-    background: #ffffff;
-    padding: 18px 20px;
-    box-shadow: 0 6px 14px rgba(2, 51, 115, 0.08);
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-start;
-    gap: 12px;
-  }
-
-  .xtratt-copy-media {
-    border: 1px solid #dce5f1;
-    border-radius: 10px;
-    padding: 8px;
-    background: #f8fbff;
-  }
-
-  .xtratt-copy-media img {
-    display: block;
-    width: 100%;
-    max-width: 100%;
-    height: auto;
-    border-radius: 8px;
-  }
-
-  .xtratt-kicker {
-    margin: 0 0 6px;
-    color: #2a5b97;
-    font-size: 0.78rem;
-    font-weight: 700;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-  }
-
-  .xtratt-question {
-    margin: 0;
-    color: #0f376f;
-    font-size: 1rem;
-    line-height: 1.4;
-  }
-
-  .xtratt-summary {
-    margin: 0;
-    color: #334155;
-    line-height: 1.62;
   }
 
   .xtratt-section {
@@ -177,16 +126,7 @@
   <div class="xtratt-hero-shell">
     <div class="xtratt-hero-right">
       <div class="xtratt-hero-visual">
-        {{#if category.image}}
-          {{> components/common/responsive-img
-              image=category.image
-              class="xtratt-hero-image"
-              fallback_size=theme_settings.zoom_size
-              lazyload=theme_settings.lazyload_mode
-          }}
-        {{else}}
-          <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/img-elma-xtra-tt-group-v1-1.jpeg?t=1765903697" alt="Elmasonic TT line" loading="lazy" />
-        {{/if}}
+        <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/product_images/k/img-elma-xtra-tt-group-v1-1__28986.jpeg" alt="Elmasonic TT line" loading="eager" fetchpriority="high" />
         <div class="xtratt-hero-badges" aria-label="Elmasonic xtra TT highlights">
           <span>Sweep + Dynamic modes</span>
           <span>8-hour duty cycle</span>
@@ -204,16 +144,6 @@
           <li>All models include ball-valve drains; robust stainless construction</li>
         </ul>
       </div>
-    </div>
-    <div class="xtratt-hero-copy">
-      <div class="xtratt-copy-media">
-        <a href="/elma-xtra-tt-200h-ultrasonic-cleaner/" aria-label="View Elma xtra TT 200H Ultrasonic Cleaner">
-          <img class="xtratt-copy-product-image" src="https://cdn11.bigcommerce.com/s-ladgb845w3/products/343/images/477/elma-elmasonic-xtra-tt-ultrasonic-cleaning-unit-200-h-115-v__71835__18467.1732199794.386.513.jpg?c=1" alt="Elma xtra TT 200H Ultrasonic Cleaner" loading="lazy" />
-        </a>
-      </div>
-      <p class="xtratt-kicker">Elmasonic xtra TT</p>
-      <h3 class="xtratt-question">What is Elmasonic xtra TT?</h3>
-      <p class="xtratt-summary">Elmasonic xtra TT units deliver industrial-grade performance in a benchtop footprint—ideal for machine shops, maintenance benches, and production cells that need reliable, repeatable cleaning.</p>
     </div>
   </div>
 </div>

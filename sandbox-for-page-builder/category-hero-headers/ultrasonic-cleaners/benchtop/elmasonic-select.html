@@ -16,16 +16,6 @@
 .line-header-grid {
   display: block;
 }
-.line-header-media-frame {
-  line-height: 0;
-}
-.line-header-media {
-  display: block;
-  width: auto;
-    max-width: 100%;
-  height: auto;
-  margin: 0 auto;
-}
 .line-header-panel {
   padding: 1.15rem 1.2rem;
 }
@@ -97,6 +87,82 @@
   background: #eef4ff;
   color: #023373;
 }
+.line-header-360 {
+  margin: 1rem 0 1.1rem;
+}
+.line-header-360-card {
+  border: 1px solid #dce5f1;
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: 0 8px 18px rgba(2, 51, 115, 0.08);
+  padding: 0.9rem;
+}
+.line-header-360-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.6rem;
+  margin: 0 0 0.55rem;
+}
+.line-header-360-title {
+  margin: 0;
+  color: #0f376f;
+  font-size: 1rem;
+  line-height: 1.25;
+}
+.line-header-360-hint {
+  margin: 0;
+  color: #4b5f77;
+  font-size: 0.8rem;
+}
+.line-header-360-stage {
+  position: relative;
+  width: 100%;
+  border: 1px solid #d7e3f5;
+  border-radius: 10px;
+  background: radial-gradient(circle at 52% 35%, #ffffff 0%, #f4f8ff 55%, #edf3fd 100%);
+  overflow: hidden;
+  touch-action: none;
+  user-select: none;
+}
+.line-header-360-stage.is-dragging .line-header-360-canvas {
+  cursor: grabbing;
+}
+.line-header-360-canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  cursor: grab;
+}
+.line-header-360-loading {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background: linear-gradient(
+    180deg,
+    rgba(245, 250, 255, 0.7) 0%,
+    rgba(236, 244, 255, 0.78) 100%
+  );
+  color: #0f376f;
+  font-size: 0.82rem;
+  font-weight: 600;
+  pointer-events: none;
+}
+.line-header-360-loading[hidden] {
+  display: none;
+}
+.line-header-360-summary {
+  margin: 0.85rem 0 0;
+  padding: 0.65rem 0.3rem 0;
+  border-top: 1px solid #e8eff8;
+  color: #334155;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  max-width: 65ch;
+}
 @media (max-width: 700px) {
   .line-header-panel {
     padding: 1rem;
@@ -106,21 +172,40 @@
 
 <section class="line-header-hero" aria-label="Elmasonic Select header">
   <div class="line-header-shell">
-    <h2 class="line-header-title">
-      High performance individualized cleaning, mixing and degassing
-    </h2>
+
     <div class="line-header-card">
       <div class="line-header-grid">
-        <div class="line-header-media-frame">
-          <img
-            class="line-header-media"
-            src="https://cdn11.bigcommerce.com/s-ladgb845w3/product_images/w/elmasonic_select_group_front_4_isolated__91586.jpg"
-            alt="Elmasonic Select benchtop ultrasonic cleaners"
-            loading="eager"
-            fetchpriority="high"
-          />
-        </div>
         <div class="line-header-panel">
+          <h2 class="line-header-title">
+            High performance individualized cleaning, mixing and degassing
+          </h2>
+              <div
+      class="line-header-360"
+      data-line-header-360-root
+      data-frame-prefix="https://shared81135.blob.core.windows.net/cms-file-storage/elmasonic-select-120-ultrasonic-cleaner-360-"
+      data-frame-suffix=".webp"
+      data-frame-start="1"
+      data-frame-count="72"
+      data-frame-pad="3"
+      data-frame-width="1350"
+      data-frame-height="950"
+      aria-label="Elmasonic Select 120 360° view. Drag to rotate."
+    >
+      <div class="line-header-360-card">
+        <div class="line-header-360-head">
+          <h3 class="line-header-360-title">360° View</h3>
+          <p class="line-header-360-hint">Drag to rotate.</p>
+        </div>
+        <div class="line-header-360-stage" data-line-header-360-stage>
+          <canvas class="line-header-360-canvas" width="1350" height="950" data-line-header-360-canvas></canvas>
+          <div class="line-header-360-loading" data-line-header-360-loading aria-live="polite">
+            <span>Loading 360°</span>
+          </div>
+        </div>
+        <p class="line-header-360-summary">The Elmasonic Select line combines multiple ultrasonic modes, programmability, and heating control to handle lab, workshop, and service tasks with repeatable results.</p>
+      </div>
+    </div>
+
           <ul
             class="line-header-specs"
             aria-label="Elmasonic Select highlights"
@@ -135,6 +220,7 @@
               Reproducible process memory
             </li>
           </ul>
+
           <div class="line-header-cta-row">
             <a
               class="line-header-cta"
@@ -202,6 +288,7 @@
     </div>
   </div>
 </section>
+
 <script>
 (function () {
   var root = document.querySelector(".line-header-hero");
@@ -238,5 +325,177 @@
       }
     });
   });
+
+  var viewerRoot = root.querySelector("[data-line-header-360-root]");
+  if (!viewerRoot || viewerRoot.dataset.lineHeader360Initialized === "1") return;
+
+  var stage = viewerRoot.querySelector("[data-line-header-360-stage]");
+  var canvas = viewerRoot.querySelector("[data-line-header-360-canvas]");
+  var loadingChip = viewerRoot.querySelector("[data-line-header-360-loading]");
+  if (!stage || !canvas) return;
+
+  var context = canvas.getContext("2d");
+  if (!context) return;
+
+  var framePrefix = viewerRoot.dataset.framePrefix || "";
+  var frameSuffix = viewerRoot.dataset.frameSuffix || "";
+  var frameStart = parseInt(viewerRoot.dataset.frameStart || "1", 10);
+  var totalFrames = parseInt(viewerRoot.dataset.frameCount || "0", 10);
+  var framePad = parseInt(viewerRoot.dataset.framePad || "0", 10);
+  var sourceWidth = parseInt(viewerRoot.dataset.frameWidth || "1350", 10) || 1350;
+  var sourceHeight = parseInt(viewerRoot.dataset.frameHeight || "950", 10) || 950;
+
+  if (!framePrefix || !frameSuffix || !Number.isFinite(totalFrames) || totalFrames <= 0) return;
+
+  viewerRoot.dataset.lineHeader360Initialized = "1";
+  stage.style.aspectRatio = sourceWidth + " / " + sourceHeight;
+
+  var dragPixelsPerFrame = 10;
+  var frames = new Array(totalFrames);
+  var failedFrames = new Set();
+  var activeFrameIndex = 0;
+  var dragging = false;
+  var dragOriginX = 0;
+  var dragOriginFrame = 0;
+  var stagePointerId = null;
+  var fallbackRatio = sourceHeight / sourceWidth;
+
+  function setLoading(show) {
+    if (!loadingChip) return;
+    loadingChip.hidden = !show;
+  }
+
+  function frameUrlForIndex(index) {
+    var wrappedIndex = ((index % totalFrames) + totalFrames) % totalFrames;
+    var frameNumber = frameStart + wrappedIndex;
+    var frameToken = framePad > 0 ? String(frameNumber).padStart(framePad, "0") : String(frameNumber);
+    return framePrefix + frameToken + frameSuffix;
+  }
+
+  function getFrameImage(index) {
+    var wrappedIndex = ((index % totalFrames) + totalFrames) % totalFrames;
+    if (frames[wrappedIndex]) return frames[wrappedIndex];
+
+    var image = new Image();
+    image.decoding = "async";
+    image.src = frameUrlForIndex(wrappedIndex);
+    frames[wrappedIndex] = image;
+
+    image.addEventListener("load", function () {
+      fallbackRatio = image.naturalHeight / image.naturalWidth || fallbackRatio;
+      resizeCanvas();
+      if (wrappedIndex === activeFrameIndex) renderFrame(activeFrameIndex);
+      if (wrappedIndex === 0) setLoading(false);
+    });
+
+    image.addEventListener("error", function () {
+      failedFrames.add(wrappedIndex);
+      if (wrappedIndex === 0 && loadingChip) loadingChip.textContent = "360° unavailable";
+    });
+
+    return image;
+  }
+
+  function findRenderableFrame(startingIndex) {
+    for (var offset = 0; offset < totalFrames; offset += 1) {
+      var candidateIndex = (startingIndex + offset) % totalFrames;
+      var candidate = frames[candidateIndex];
+      if (candidate && candidate.complete && candidate.naturalWidth > 0 && !failedFrames.has(candidateIndex)) {
+        return candidateIndex;
+      }
+    }
+    return null;
+  }
+
+  function renderFrame(indexToRender) {
+    var renderIndex = ((indexToRender % totalFrames) + totalFrames) % totalFrames;
+    var image = getFrameImage(renderIndex);
+
+    if (!image.complete || image.naturalWidth === 0) {
+      var fallbackIndex = findRenderableFrame(renderIndex);
+      if (fallbackIndex === null) return;
+      return renderFrame(fallbackIndex);
+    }
+
+    var width = canvas.width;
+    var height = canvas.height;
+    var imageWidth = image.naturalWidth;
+    var imageHeight = image.naturalHeight;
+    var scale = Math.min(width / imageWidth, height / imageHeight);
+    var drawWidth = imageWidth * scale;
+    var drawHeight = imageHeight * scale;
+    var drawX = (width - drawWidth) / 2;
+    var drawY = (height - drawHeight) / 2;
+
+    context.clearRect(0, 0, width, height);
+    context.imageSmoothingEnabled = true;
+    context.imageSmoothingQuality = "high";
+    context.drawImage(image, drawX, drawY, drawWidth, drawHeight);
+  }
+
+  function setFrame(nextIndex) {
+    activeFrameIndex = ((nextIndex % totalFrames) + totalFrames) % totalFrames;
+    renderFrame(activeFrameIndex);
+    getFrameImage(activeFrameIndex + 1);
+    getFrameImage(activeFrameIndex - 1);
+  }
+
+  function resizeCanvas() {
+    var dpr = Math.min(window.devicePixelRatio || 1, 2);
+    var stageWidth = stage.clientWidth || 1;
+    var stageHeight = stage.clientHeight || Math.round(stageWidth * fallbackRatio);
+    var targetWidth = Math.max(1, Math.round(stageWidth * dpr));
+    var targetHeight = Math.max(1, Math.round(stageHeight * dpr));
+
+    if (canvas.width !== targetWidth || canvas.height !== targetHeight) {
+      canvas.width = targetWidth;
+      canvas.height = targetHeight;
+    }
+
+    renderFrame(activeFrameIndex);
+  }
+
+  function stopDrag() {
+    dragging = false;
+    if (stagePointerId !== null) {
+      try {
+        stage.releasePointerCapture(stagePointerId);
+      } catch (e) {}
+    }
+    stagePointerId = null;
+    stage.classList.remove("is-dragging");
+  }
+
+  stage.addEventListener("pointerdown", function (event) {
+    dragging = true;
+    dragOriginX = event.clientX;
+    dragOriginFrame = activeFrameIndex;
+    stagePointerId = event.pointerId;
+    stage.classList.add("is-dragging");
+    stage.setPointerCapture(event.pointerId);
+    event.preventDefault();
+  });
+
+  stage.addEventListener("pointermove", function (event) {
+    if (!dragging) return;
+    var deltaX = event.clientX - dragOriginX;
+    var frameShift = Math.trunc(deltaX / dragPixelsPerFrame);
+    setFrame(dragOriginFrame - frameShift);
+    event.preventDefault();
+  });
+
+  stage.addEventListener("pointerup", stopDrag);
+  stage.addEventListener("pointercancel", stopDrag);
+  stage.addEventListener("pointerleave", function () {
+    if (dragging) stopDrag();
+  });
+
+  window.addEventListener("resize", resizeCanvas, { passive: true });
+  setLoading(true);
+  activeFrameIndex = ((10 - frameStart) % totalFrames + totalFrames) % totalFrames;
+  getFrameImage(activeFrameIndex);
+  getFrameImage(activeFrameIndex + 1);
+  getFrameImage(activeFrameIndex - 1);
+  resizeCanvas();
 })();
 </script>

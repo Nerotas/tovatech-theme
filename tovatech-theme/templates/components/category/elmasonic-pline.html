@@ -43,7 +43,7 @@
   }
 
   .pline-hero-right {
-    flex: 1 1 54%;
+    flex: 1 1 100%;
     display: flex;
     flex-direction: column;
     gap: 14px;
@@ -61,9 +61,86 @@
   .pline-hero-visual img {
     display: block;
     width: 100%;
-    max-width: 740px;
-    margin: 0 auto;
+    max-width: 100%;
     height: auto;
+    margin: 0 auto;
+  }
+
+  .line-header-360 {
+    margin: 0;
+  }
+
+  .line-header-360-card {
+    border: 1px solid #dce5f1;
+    border-radius: 12px;
+    background: #ffffff;
+    box-shadow: 0 8px 18px rgba(2, 51, 115, 0.08);
+    padding: 0.9rem;
+  }
+
+  .line-header-360-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.6rem;
+    margin: 0 0 0.55rem;
+  }
+
+  .line-header-360-title {
+    margin: 0;
+    color: #0f376f;
+    font-size: 1rem;
+    line-height: 1.25;
+  }
+
+  .line-header-360-hint {
+    margin: 0;
+    color: #4b5f77;
+    font-size: 0.8rem;
+  }
+
+  .line-header-360-stage {
+    position: relative;
+    width: 100%;
+    border: 1px solid #d7e3f5;
+    border-radius: 10px;
+    background: radial-gradient(circle at 52% 35%, #ffffff 0%, #f4f8ff 55%, #edf3fd 100%);
+    overflow: hidden;
+    touch-action: none;
+    user-select: none;
+  }
+
+  .line-header-360-stage.is-dragging .line-header-360-canvas {
+    cursor: grabbing;
+  }
+
+  .line-header-360-canvas {
+    display: block;
+    width: 100%;
+    height: 100%;
+    cursor: grab;
+  }
+
+  .line-header-360-loading {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    background: linear-gradient(
+      180deg,
+      rgba(245, 250, 255, 0.7) 0%,
+      rgba(236, 244, 255, 0.78) 100%
+    );
+    color: #0f376f;
+    font-size: 0.82rem;
+    font-weight: 600;
+    pointer-events: none;
+  }
+
+  .line-header-360-loading[hidden] {
+    display: none;
   }
 
   .pline-hero-badges {
@@ -84,57 +161,6 @@
     font-size: 13px;
     font-weight: 600;
     line-height: 1.2;
-  }
-
-  .pline-hero-copy {
-    flex: 1 1 42%;
-    min-width: 280px;
-    border: 1px solid #dce5f1;
-    border-radius: 14px;
-    background: #ffffff;
-    padding: 18px 20px;
-    box-shadow: 0 6px 14px rgba(2, 51, 115, 0.08);
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-start;
-    gap: 12px;
-  }
-
-  .pline-copy-media {
-    border: 1px solid #dce5f1;
-    border-radius: 10px;
-    padding: 8px;
-    background: #f8fbff;
-  }
-
-  .pline-copy-media img {
-    display: block;
-    width: 100%;
-    max-width: 100%;
-    height: auto;
-    border-radius: 8px;
-  }
-
-  .pline-kicker {
-    margin: 0 0 6px;
-    color: #2a5b97;
-    font-size: 0.78rem;
-    font-weight: 700;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-  }
-
-  .pline-question {
-    margin: 0;
-    color: #0f376f;
-    font-size: 1rem;
-    line-height: 1.4;
-  }
-
-  .pline-summary {
-    margin: 0;
-    color: #334155;
-    line-height: 1.62;
   }
 
   .pline-section {
@@ -206,13 +232,7 @@
   <div class="pline-hero-shell">
     <div class="pline-hero-right">
       <div class="pline-hero-visual">
-        {{> components/common/responsive-img
-            image=category.image
-            class="pline-hero-image"
-            fallback_size=theme_settings.zoom_size
-            lazyload=theme_settings.lazyload_mode
-            default_image=theme_settings.default_image_product
-        }}
+        <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/product_images/z/p-line-group_white__64061.png" alt="Elmasonic P ultrasonic cleaners" loading="eager" fetchpriority="high" />
         <div class="pline-hero-badges" aria-label="Elmasonic P highlights">
           <span>Dual frequency 37/80 kHz</span>
           <span>4 ultrasonic modes</span>
@@ -231,23 +251,6 @@
           <li>Tanks up to 7.5 gallon capacity</li>
         </ul>
       </div>
-    </div>
-    <div class="pline-hero-copy">
-      <div class="pline-copy-media">
-        <a href="/elma-digital-ultrasonic-cleaner-p30h/" aria-label="View Elma P30H Ultrasonic Cleaner">
-          <img
-            class="pline-copy-product-image"
-            src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/1280x1280/products/179/1101/P30H_in_lab_setting_chatgpt__54443.1771437503.png?c=1"
-            sizes="(max-width: 880px) 100vw, 42vw"
-            alt="Elma P30H Ultrasonic Cleaner in Lab Setting"
-            loading="lazy"
-            decoding="async"
-          />
-        </a>
-      </div>
-      <p class="pline-kicker">Elmasonic P</p>
-      <h3 class="pline-question">What is Elmasonic P?</h3>
-      <p class="pline-summary">The <strong>Elmasonic P Ultrasonic Cleaners</strong> have an incredible amount of ultrasonic power for the fastest and most thorough cleaning and sample preparation. Offers total control of the ultrasonic process: choose frequency, power level, time, temperature, ultrasonic mode. Select operation at 80 kHz for virtually silent cleaning of fragile instruments and even fine capillary tubes. The versatile ultrasonic cleaner preferred by R&amp;D laboratories.</p>
     </div>
   </div>
 </div>

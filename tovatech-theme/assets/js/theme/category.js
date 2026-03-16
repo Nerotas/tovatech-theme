@@ -4,10 +4,18 @@ import compareProducts from "./global/compare-products";
 import FacetedSearch from "./common/faceted-search";
 import { createTranslationDictionary } from "../theme/common/utils/translations-utils";
 
+const TANK_SIZE_SORT_VALUE = "tanksizeasc";
+const TANK_SIZE_SORT_LABEL = "Tank Size: Small to Large";
+const ULTRASONIC_CATEGORY_IDS = new Set([
+  77, 78, 80, 81, 98, 99, 100, 101, 102, 103, 104, 105, 111, 112, 113, 114, 115, 116, 117,
+  118, 120, 121, 124, 125, 126, 127, 133,
+]);
+
 export default class Category extends CatalogPage {
   constructor(context) {
     super(context);
     this.validationDictionary = createTranslationDictionary(context);
+    this.tankVolumeByProductId = new Map();
   }
 
   setLiveRegionAttributes($element, roleType, ariaLiveStatus) {
@@ -29,23 +37,148 @@ export default class Category extends CatalogPage {
     );
   }
 
+  getCurrentSortValue() {
+    try {
+      const url = new URL(window.location.href);
+      return String(url.searchParams.get("sort") || "").toLowerCase();
+    } catch (error) {
+      return "";
+    }
+  }
+
+  isTankSizeSortActive() {
+    return this.getCurrentSortValue() === TANK_SIZE_SORT_VALUE;
+  }
+
+  isUltrasonicCategoryInScope() {
+    const categoryId = Number(this.context.categoryId);
+    return ULTRASONIC_CATEGORY_IDS.has(categoryId);
+  }
+
+  syncTankSizeSortOption() {
+    const $sortBySelector = $('[data-sort-by="product"] #sort');
+
+    if (!$sortBySelector.length) {
+      return;
+    }
+
+    const $existingOption = $sortBySelector.find(`option[value="${TANK_SIZE_SORT_VALUE}"]`);
+
+    if (!this.isUltrasonicCategoryInScope()) {
+      $existingOption.remove();
+      return;
+    }
+
+    if (!$existingOption.length) {
+      $("<option>")
+        .val(TANK_SIZE_SORT_VALUE)
+        .text(TANK_SIZE_SORT_LABEL)
+        .appendTo($sortBySelector);
+    }
+
+    if (this.isTankSizeSortActive()) {
+      $sortBySelector.val(TANK_SIZE_SORT_VALUE);
+    }
+  }
+
+  extractProductIdFromListItem($item) {
+    const placeholderProductId = Number(
+      $item.find("[data-tank-size-placeholder]").first().data("product-id")
+    );
+    if (Number.isFinite(placeholderProductId) && placeholderProductId > 0) {
+      return placeholderProductId;
+    }
+
+    const listProductId = Number($item.find("article.listItem[data-product-id]").first().data("product-id"));
+    if (Number.isFinite(listProductId) && listProductId > 0) {
+      return listProductId;
+    }
+
+    const cardEntityId = Number($item.find("article.card").first().data("entity-id"));
+    if (Number.isFinite(cardEntityId) && cardEntityId > 0) {
+      return cardEntityId;
+    }
+
+    return null;
+  }
+
+  collectProductIdsFromListing() {
+    const productIds = [];
+    const seen = new Set();
+
+    $(".productGrid > li.product, .productList > li.product").each((_, el) => {
+      const productId = this.extractProductIdFromListItem($(el));
+
+      if (Number.isFinite(productId) && productId > 0 && !seen.has(productId)) {
+        seen.add(productId);
+        productIds.push(productId);
+      }
+    });
+
+    return productIds;
+  }
+
+  applyTankSizeSortIfActive() {
+    if (!this.isUltrasonicCategoryInScope() || !this.isTankSizeSortActive()) {
+      return;
+    }
+
+    $(".productGrid, .productList").each((_, listEl) => {
+      const $list = $(listEl);
+      const sortedItems = $list
+        .children("li.product")
+        .toArray()
+        .map((item, index) => {
+          const $item = $(item);
+          const productId = this.extractProductIdFromListItem($item);
+          const tankVolume = Number.isFinite(productId)
+            ? this.tankVolumeByProductId.get(productId)
+            : null;
+
+          return {
+            item,
+            index,
+            hasTankVolume: Number.isFinite(tankVolume),
+            tankVolume,
+          };
+        })
+        .sort((left, right) => {
+          if (left.hasTankVolume && right.hasTankVolume) {
+            if (left.tankVolume !== right.tankVolume) {
+              return left.tankVolume - right.tankVolume;
+            }
+            return left.index - right.index;
+          }
+
+          if (left.hasTankVolume && !right.hasTankVolume) {
+            return -1;
+          }
+
+          if (!left.hasTankVolume && right.hasTankVolume) {
+            return 1;
+          }
+
+          return left.index - right.index;
+        });
+
+      sortedItems.forEach((entry) => {
+        $list.append(entry.item);
+      });
+    });
+  }
+
   /**
    * Fetch tank_volume_gal custom field for products on the page using GraphQL
    */
   async fetchTankSizes() {
     const $tankSizePlaceholders = $("[data-tank-size-placeholder]");
-    if (!$tankSizePlaceholders.length) return;
+    const productIds = this.collectProductIdsFromListing();
+    this.tankVolumeByProductId = new Map();
 
-    // Collect all product IDs from the page
-    const productIds = [];
-    $tankSizePlaceholders.each((_, el) => {
-      const productId = $(el).data("product-id");
-      if (productId) {
-        productIds.push(productId);
-      }
-    });
-
-    if (!productIds.length) return;
+    if (!productIds.length) {
+      this.applyTankSizeSortIfActive();
+      return;
+    }
 
     // GraphQL query to fetch custom fields for multiple products
     const query = `
@@ -97,6 +230,11 @@ export default class Category extends CatalogPage {
           );
 
           if (tankVolumeField) {
+            const numericTankVolume = Number(tankVolumeField.node.value);
+            if (Number.isFinite(numericTankVolume)) {
+              this.tankVolumeByProductId.set(product.entityId, numericTankVolume);
+            }
+
             const $placeholder = $(`[data-tank-size-placeholder][data-product-id="${product.entityId}"]`);
             $placeholder
               .text(`Tank: ${tankVolumeField.node.value} gal`)
@@ -104,13 +242,17 @@ export default class Category extends CatalogPage {
           }
         });
       }
+
+      this.applyTankSizeSortIfActive();
     } catch (error) {
       console.error("Error fetching tank sizes:", error);
+      this.applyTankSizeSortIfActive();
     }
   }
 
   onReady() {
     this.arrangeFocusOnSortBy();
+    this.syncTankSizeSortOption();
 
     $('[data-button-type="add-cart"]').on("click", (e) =>
       this.setLiveRegionAttributes($(e.currentTarget).next(), "status", "polite")
@@ -176,6 +318,7 @@ export default class Category extends CatalogPage {
       (content) => {
         $productListingContainer.html(content.productListing);
         $facetedSearchContainer.html(content.sidebar);
+        this.syncTankSizeSortOption();
 
         $("body").triggerHandler("compareReset");
 

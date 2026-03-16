@@ -42,7 +42,7 @@
   }
 
   .xtra-hero-right {
-    flex: 1 1 54%;
+    flex: 1 1 100%;
     display: flex;
     flex-direction: column;
     gap: 14px;
@@ -57,11 +57,81 @@
     box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.85);
   }
 
-  .xtra-hero-visual img {
+  .line-header-360 {
+    margin: 0;
+  }
+
+  .line-header-360-card {
+    border: 1px solid #dce5f1;
+    border-radius: 12px;
+    background: #ffffff;
+    box-shadow: 0 8px 18px rgba(2, 51, 115, 0.08);
+    padding: 0.9rem;
+  }
+
+  .line-header-360-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.6rem;
+    margin: 0 0 0.55rem;
+  }
+
+  .line-header-360-title {
+    margin: 0;
+    color: #0f376f;
+    font-size: 1rem;
+    line-height: 1.25;
+  }
+
+  .line-header-360-hint {
+    margin: 0;
+    color: #4b5f77;
+    font-size: 0.8rem;
+  }
+
+  .line-header-360-stage {
+    position: relative;
+    width: 100%;
+    border: 1px solid #d7e3f5;
+    border-radius: 10px;
+    background: radial-gradient(circle at 52% 35%, #ffffff 0%, #f4f8ff 55%, #edf3fd 100%);
+    overflow: hidden;
+    touch-action: none;
+    user-select: none;
+  }
+
+  .line-header-360-stage.is-dragging .line-header-360-canvas {
+    cursor: grabbing;
+  }
+
+  .line-header-360-canvas {
     display: block;
     width: 100%;
-    max-width: 740px;
-    margin: 0 auto;
+    height: 100%;
+    cursor: grab;
+  }
+
+  .line-header-360-loading {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    background: linear-gradient(
+      180deg,
+      rgba(245, 250, 255, 0.7) 0%,
+      rgba(236, 244, 255, 0.78) 100%
+    );
+    color: #0f376f;
+    font-size: 0.82rem;
+    font-weight: 600;
+    pointer-events: none;
+  }
+
+  .line-header-360-loading[hidden] {
+    display: none;
   }
 
   .xtra-hero-badges {
@@ -82,57 +152,6 @@
     font-size: 13px;
     font-weight: 600;
     line-height: 1.2;
-  }
-
-  .xtra-hero-copy {
-    flex: 1 1 42%;
-    min-width: 280px;
-    border: 1px solid #dce5f1;
-    border-radius: 14px;
-    background: #ffffff;
-    padding: 18px 20px;
-    box-shadow: 0 6px 14px rgba(2, 51, 115, 0.08);
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-start;
-    gap: 12px;
-  }
-
-  .xtra-copy-media {
-    border: 1px solid #dce5f1;
-    border-radius: 10px;
-    padding: 8px;
-    background: #f8fbff;
-  }
-
-  .xtra-copy-media img {
-    display: block;
-    width: 100%;
-    max-width: 100%;
-    height: auto;
-    border-radius: 8px;
-  }
-
-  .xtra-kicker {
-    margin: 0 0 6px;
-    color: #2a5b97;
-    font-size: 0.78rem;
-    font-weight: 700;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-  }
-
-  .xtra-question {
-    margin: 0;
-    color: #0f376f;
-    font-size: 1rem;
-    line-height: 1.4;
-  }
-
-  .xtra-summary {
-    margin: 0;
-    color: #334155;
-    line-height: 1.62;
   }
 
   .xtra-section {
@@ -177,16 +196,31 @@
   <div class="xtra-hero-shell">
     <div class="xtra-hero-right">
       <div class="xtra-hero-visual">
-        {{#if category.image}}
-          {{> components/common/responsive-img
-              image=category.image
-              class="xtra-hero-image"
-              fallback_size=theme_settings.zoom_size
-              lazyload=theme_settings.lazyload_mode
-          }}
-        {{else}}
-          <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/web-banner-elmasonic-xtra-1600x500px-neutral.jpg?t=1765903695" alt="Elmasonic Xtra benchtop ultrasonic cleaners" loading="lazy" />
-        {{/if}}
+        <div
+          class="line-header-360"
+          data-line-header-360-root
+          data-frame-prefix="https://shared81135.blob.core.windows.net/cms-file-storage/Xtra_120_360_"
+          data-frame-suffix=".webp"
+          data-frame-start="0"
+          data-frame-count="72"
+          data-frame-pad="4"
+          data-frame-width="1350"
+          data-frame-height="950"
+          aria-label="Elmasonic Xtra 120 360° view. Drag to rotate."
+        >
+          <div class="line-header-360-card">
+            <div class="line-header-360-head">
+              <h3 class="line-header-360-title">360° View</h3>
+              <p class="line-header-360-hint">Drag to rotate.</p>
+            </div>
+            <div class="line-header-360-stage" data-line-header-360-stage>
+              <canvas class="line-header-360-canvas" width="1350" height="950" data-line-header-360-canvas></canvas>
+              <div class="line-header-360-loading" data-line-header-360-loading aria-live="polite">
+                <span>Loading 360°</span>
+              </div>
+            </div>
+          </div>
+        </div>
         <div class="xtra-hero-badges" aria-label="Elmasonic Xtra highlights">
           <span>Industrial benchtop line</span>
           <span>Dynamic + Eco modes</span>
@@ -209,18 +243,188 @@
         </ul>
       </div>
     </div>
-    <div class="xtra-hero-copy">
-      <div class="xtra-copy-media">
-        <a href="/xtra-300-ultrasonic-cleaner/" aria-label="View Xtra 300 Ultrasonic Cleaner">
-          <img class="xtra-copy-product-image" src="https://cdn11.bigcommerce.com/s-ladgb845w3/products/413/images/1230/Elmasonic_Xtra_300_oblique__40787.1771872407.386.513.jpg?c=1" alt="Xtra 300 Ultrasonic Cleaner" loading="lazy" />
-        </a>
-      </div>
-      <p class="xtra-kicker">Elmasonic Xtra</p>
-      <h3 class="xtra-question">What is Elmasonic Xtra?</h3>
-      <p class="xtra-summary">The new Elmasonic Xtra series of 37 kHz industrial benchtop ultrasonic cleaners is perfect for production lines, workshops and service bays where longer term cleaning cycles are important to maintaining productivity and customer satisfaction. The tanks are designed to be operated 8 hours/day.</p>
-    </div>
   </div>
 </div>
+
+<script>
+(function () {
+  var viewerRoots = document.querySelectorAll("[data-line-header-360-root]");
+  if (!viewerRoots.length) return;
+
+  viewerRoots.forEach(function (viewerRoot) {
+    if (!viewerRoot || viewerRoot.dataset.lineHeader360Initialized === "1") return;
+
+    var stage = viewerRoot.querySelector("[data-line-header-360-stage]");
+    var canvas = viewerRoot.querySelector("[data-line-header-360-canvas]");
+    var loadingChip = viewerRoot.querySelector("[data-line-header-360-loading]");
+    if (!stage || !canvas) return;
+
+    var context = canvas.getContext("2d");
+    if (!context) return;
+
+    var framePrefix = viewerRoot.dataset.framePrefix || "";
+    var frameSuffix = viewerRoot.dataset.frameSuffix || "";
+    var frameStart = parseInt(viewerRoot.dataset.frameStart || "1", 10);
+    var totalFrames = parseInt(viewerRoot.dataset.frameCount || "0", 10);
+    var framePad = parseInt(viewerRoot.dataset.framePad || "0", 10);
+    var sourceWidth = parseInt(viewerRoot.dataset.frameWidth || "1350", 10) || 1350;
+    var sourceHeight = parseInt(viewerRoot.dataset.frameHeight || "950", 10) || 950;
+
+    if (!framePrefix || !frameSuffix || !Number.isFinite(totalFrames) || totalFrames <= 0) return;
+
+    viewerRoot.dataset.lineHeader360Initialized = "1";
+    stage.style.aspectRatio = sourceWidth + " / " + sourceHeight;
+
+    var dragPixelsPerFrame = 10;
+    var frames = new Array(totalFrames);
+    var failedFrames = new Set();
+    var activeFrameIndex = 0;
+    var dragging = false;
+    var dragOriginX = 0;
+    var dragOriginFrame = 0;
+    var stagePointerId = null;
+    var fallbackRatio = sourceHeight / sourceWidth;
+
+    function setLoading(show) {
+      if (!loadingChip) return;
+      loadingChip.hidden = !show;
+    }
+
+    function frameUrlForIndex(index) {
+      var wrappedIndex = ((index % totalFrames) + totalFrames) % totalFrames;
+      var frameNumber = frameStart + wrappedIndex;
+      var frameToken = framePad > 0 ? String(frameNumber).padStart(framePad, "0") : String(frameNumber);
+      return framePrefix + frameToken + frameSuffix;
+    }
+
+    function getFrameImage(index) {
+      var wrappedIndex = ((index % totalFrames) + totalFrames) % totalFrames;
+      if (frames[wrappedIndex]) return frames[wrappedIndex];
+
+      var image = new Image();
+      image.decoding = "async";
+      image.src = frameUrlForIndex(wrappedIndex);
+      frames[wrappedIndex] = image;
+
+      image.addEventListener("load", function () {
+        fallbackRatio = image.naturalHeight / image.naturalWidth || fallbackRatio;
+        resizeCanvas();
+        if (wrappedIndex === activeFrameIndex) renderFrame(activeFrameIndex);
+        if (wrappedIndex === 0) setLoading(false);
+      });
+
+      image.addEventListener("error", function () {
+        failedFrames.add(wrappedIndex);
+        if (wrappedIndex === 0 && loadingChip) loadingChip.textContent = "360° unavailable";
+      });
+
+      return image;
+    }
+
+    function findRenderableFrame(startingIndex) {
+      for (var offset = 0; offset < totalFrames; offset += 1) {
+        var candidateIndex = (startingIndex + offset) % totalFrames;
+        var candidate = frames[candidateIndex];
+        if (candidate && candidate.complete && candidate.naturalWidth > 0 && !failedFrames.has(candidateIndex)) {
+          return candidateIndex;
+        }
+      }
+      return null;
+    }
+
+    function renderFrame(indexToRender) {
+      var renderIndex = ((indexToRender % totalFrames) + totalFrames) % totalFrames;
+      var image = getFrameImage(renderIndex);
+
+      if (!image.complete || image.naturalWidth === 0) {
+        var fallbackIndex = findRenderableFrame(renderIndex);
+        if (fallbackIndex === null) return;
+        return renderFrame(fallbackIndex);
+      }
+
+      var width = canvas.width;
+      var height = canvas.height;
+      var imageWidth = image.naturalWidth;
+      var imageHeight = image.naturalHeight;
+      var scale = Math.min(width / imageWidth, height / imageHeight);
+      var drawWidth = imageWidth * scale;
+      var drawHeight = imageHeight * scale;
+      var drawX = (width - drawWidth) / 2;
+      var drawY = (height - drawHeight) / 2;
+
+      context.clearRect(0, 0, width, height);
+      context.imageSmoothingEnabled = true;
+      context.imageSmoothingQuality = "high";
+      context.drawImage(image, drawX, drawY, drawWidth, drawHeight);
+    }
+
+    function setFrame(nextIndex) {
+      activeFrameIndex = ((nextIndex % totalFrames) + totalFrames) % totalFrames;
+      renderFrame(activeFrameIndex);
+      getFrameImage(activeFrameIndex + 1);
+      getFrameImage(activeFrameIndex - 1);
+    }
+
+    function resizeCanvas() {
+      var dpr = Math.min(window.devicePixelRatio || 1, 2);
+      var stageWidth = stage.clientWidth || 1;
+      var stageHeight = stage.clientHeight || Math.round(stageWidth * fallbackRatio);
+      var targetWidth = Math.max(1, Math.round(stageWidth * dpr));
+      var targetHeight = Math.max(1, Math.round(stageHeight * dpr));
+
+      if (canvas.width !== targetWidth || canvas.height !== targetHeight) {
+        canvas.width = targetWidth;
+        canvas.height = targetHeight;
+      }
+
+      renderFrame(activeFrameIndex);
+    }
+
+    function stopDrag() {
+      dragging = false;
+      if (stagePointerId !== null) {
+        try {
+          stage.releasePointerCapture(stagePointerId);
+        } catch (e) {}
+      }
+      stagePointerId = null;
+      stage.classList.remove("is-dragging");
+    }
+
+    stage.addEventListener("pointerdown", function (event) {
+      dragging = true;
+      dragOriginX = event.clientX;
+      dragOriginFrame = activeFrameIndex;
+      stagePointerId = event.pointerId;
+      stage.classList.add("is-dragging");
+      stage.setPointerCapture(event.pointerId);
+      event.preventDefault();
+    });
+
+    stage.addEventListener("pointermove", function (event) {
+      if (!dragging) return;
+      var deltaX = event.clientX - dragOriginX;
+      var frameShift = Math.trunc(deltaX / dragPixelsPerFrame);
+      setFrame(dragOriginFrame - frameShift);
+      event.preventDefault();
+    });
+
+    stage.addEventListener("pointerup", stopDrag);
+    stage.addEventListener("pointercancel", stopDrag);
+    stage.addEventListener("pointerleave", function () {
+      if (dragging) stopDrag();
+    });
+
+    window.addEventListener("resize", resizeCanvas, { passive: true });
+    setLoading(true);
+    activeFrameIndex = ((10 - frameStart) % totalFrames + totalFrames) % totalFrames;
+    getFrameImage(activeFrameIndex);
+    getFrameImage(activeFrameIndex + 1);
+    getFrameImage(activeFrameIndex - 1);
+    resizeCanvas();
+  });
+})();
+</script>
 
     <h3 id="product-line-description">
       Product Features

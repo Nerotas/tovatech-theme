@@ -18,7 +18,7 @@
   }
 
   .easyr-hero-right {
-    flex: 1 1 54%;
+    flex: 1 1 100%;
     display: flex;
     flex-direction: column;
     gap: 14px;
@@ -36,8 +36,16 @@
   .easyr-hero-visual img {
     display: block;
     width: 100%;
-    max-width: 740px;
+    max-width: 100%;
+    height: auto;
     margin: 0 auto;
+  }
+
+  .easyr-hero-visual .lazyload,
+  .easyr-hero-visual .easyr-hero-image {
+    width: 100% !important;
+    max-width: none !important;
+    height: auto;
   }
 
   .easyr-hero-badges {
@@ -84,35 +92,6 @@
     margin-bottom: 0.45rem;
   }
 
-  .easyr-hero-copy {
-    flex: 1 1 42%;
-    min-width: 280px;
-    border: 1px solid #dce5f1;
-    border-radius: 14px;
-    background: #ffffff;
-    padding: 18px 20px;
-    box-shadow: 0 6px 14px rgba(2, 51, 115, 0.08);
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-start;
-    gap: 12px;
-  }
-
-  .easyr-copy-media {
-    border: 1px solid #dce5f1;
-    border-radius: 10px;
-    padding: 8px;
-    background: #f8fbff;
-  }
-
-  .easyr-copy-media img {
-    display: block;
-    width: 100%;
-    max-width: 100%;
-    height: auto;
-    border-radius: 8px;
-  }
-
   .easyr-kicker {
     margin: 0 0 6px;
     color: #2a5b97;
@@ -133,6 +112,14 @@
     margin: 0;
     color: #334155;
     line-height: 1.62;
+  }
+
+  .easyr-hero-intro {
+    margin-top: 14px;
+    padding: 14px 16px;
+    border: 1px solid #dce5f1;
+    border-radius: 12px;
+    background: #ffffff;
   }
 
   .easyr-section {
@@ -177,16 +164,7 @@
   <div class="easyr-hero-shell">
     <div class="easyr-hero-right">
       <div class="easyr-hero-visual">
-        {{#if category.image}}
-          {{> components/common/responsive-img
-              image=category.image
-              class="easyr-hero-image"
-              fallback_size=theme_settings.zoom_size
-              lazyload=theme_settings.lazyload_mode
-          }}
-        {{else}}
-          <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/elmasonic-s50r-sieve-cleaner.jpg?t=1767815013" alt="Elmasonic Easy R Sieve Cleaners" loading="lazy" />
-        {{/if}}
+        <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/product_images/q/elmasonic_easy_group_front_isolated_withcover__98335.jpg" alt="Elmasonic Easy R Sieve Cleaners" loading="eager" fetchpriority="high" />
         <div class="easyr-hero-badges" aria-label="Elmasonic Easy R highlights">
           <span>Round tank geometry</span>
           <span>3 cleaning modes</span>
@@ -206,16 +184,6 @@
           <li>Backed by Elma's 3-year warranty</li>
         </ul>
       </div>
-    </div>
-    <div class="easyr-hero-copy">
-      <div class="easyr-copy-media">
-        <a href="/elma-easy-350r-round-ultrasonic-cleaner/" aria-label="View Elma Easy 350R Round Ultrasonic Cleaner">
-          <img class="easyr-copy-product-image" src="https://cdn11.bigcommerce.com/s-ladgb845w3/products/407/images/984/Elmasonic_Easy_350R_front__44063.1733042659.386.513.jpg?c=1" alt="Elma Easy 350R Round Ultrasonic Cleaner" loading="lazy" />
-        </a>
-      </div>
-      <p class="easyr-kicker">Elmasonic Easy R</p>
-      <h3 class="easyr-question">What is Elmasonic Easy R?</h3>
-      <p class="easyr-summary">The Elmasonic Easy 50R and Easy 350R are specially engineered round ultrasonic cleaners for analytical, science, and testing laboratories. Cross-contamination is a constant concern in lab practices; these cleaners address that challenge by providing thorough, consistent cleaning of fine mesh lab sieves that meets GLP standards. The round tank design ensures uniform ultrasonic cavitation distribution throughout the cleaning solution, far superior to manual scrubbing which is time-consuming and can damage delicate mesh screens.</p>
     </div>
   </div>
 </div>
