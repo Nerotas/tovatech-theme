@@ -258,7 +258,7 @@
                                         </table>
                                 </div>
                                 <p>Shiraclean high-capacity industrial ultrasonic cleaners are designed to clean a wide range of parts in machine shops and laboratories. Typical applications include removal of chips and coolant from machined parts, solder flux removal, injection mold cleaning, and 3-D mold support removal.</p>
-                                {{#contains product.url 'tvu'}}
+                                {{#or (if product.id '===' 448) (if product.id '===' 449)}}
                                 <ul>
                                         <li>Powerful high-capacity ultrasonic tank with 40 kHz Sweep frequency</li>
                                         <li>Single cartridge filtration with particle filter</li>
@@ -286,7 +286,7 @@
                                 </ul>
                                 <p>All TVT models include a stainless steel basket and hinged cover, plus a solution filtration system with a particle filter and a carbon oil filter. Solution filtration extends bath life and helps reduce waste-disposal costs.</p>
                                 <p>Ordering information: Basket, hinged lid, bottom rack, and one set of disposable filters are included. Optional UL certification is ordered separately.</p>
-                                {{/contains}}
+                                {{/or}}
                         </div>
 
                         <h3 id="models-heading">Models:</h3>

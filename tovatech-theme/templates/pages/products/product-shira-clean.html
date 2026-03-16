@@ -77,23 +77,43 @@ product.shipping_messages}} {{> components/common/alert/alert-info message}}
         </div>
         <div class="info-box">
           <span class="material-icons" aria-hidden="true">science</span>
-          <h3>Advanced Filtration</h3>
-          <p>Dual cartridge filtration for longer solution life.</p>
+          {{#or (if product.id '===' 448) (if product.id '===' 449)}}
+          <h3>Single Cartridge Filtration</h3>
+          <p>Single cartridge filtration with particle filter for longer solution life.</p>
+          {{else}}
+          <h3>Dual Cartridge Filtration</h3>
+          <p>Dual cartridge filtration with particle and carbon oil filters for longer solution life.</p>
+          {{/or}}
         </div>
         <div class="info-box">
           <span class="material-icons" aria-hidden="true">waves</span>
-          <h3>Weir & Spray Bar</h3>
-          <p>Removes particles and surface oil for cleaner results.</p>
+          {{#or (if product.id '===' 448) (if product.id '===' 449)}}
+          <h3>Weir &amp; Spray Bar</h3>
+          <p>Optional weir and spray bar to remove particles and surface oil for cleaner results.</p>
+          {{else}}
+          <h3>Weir &amp; Spray Bar</h3>
+          <p>Standard weir and spray bar removes particles and surface oil for cleaner results.</p>
+          {{/or}}
         </div>
         <div class="info-box">
           <span class="material-icons" aria-hidden="true">shield</span>
+          {{#or (if product.id '===' 448) (if product.id '===' 449)}}
+          <h3>Stainless Steel Cover</h3>
+          <p>Lift-off lid reduces noise and evaporation.</p>
+          {{else}}
           <h3>Stainless Steel Cover</h3>
           <p>Hinged lid reduces noise and evaporation.</p>
+          {{/or}}
         </div>
         <div class="info-box">
           <span class="material-icons" aria-hidden="true">grid_on</span>
+          {{#or (if product.id '===' 448) (if product.id '===' 449)}}
           <h3>Bottom Rack</h3>
-          <p>Supports heavy parts and protects tank bottom.</p>
+          <p>Optional bottom rack supports heavy parts and protects tank bottom.</p>
+          {{else}}
+          <h3>Bottom Rack</h3>
+          <p>Standard bottom rack supports heavy parts and protects tank bottom.</p>
+          {{/or}}
         </div>
         <div class="info-box">
           <span class="material-icons" aria-hidden="true">plumbing</span>
@@ -112,14 +132,25 @@ product.shipping_messages}} {{> components/common/alert/alert-info message}}
             loading="lazy"
           />
           <h3>2 Year Parts Warranty</h3>
-          <p>
-The modular design and durable construction makes maintenance and part replacement straightforward, ensuring long-term reliability.
-          </p>
+          <p>The modular design and durable construction makes maintenance and part replacement straightforward, ensuring long-term reliability.</p>
         </div>
       </div>
+      {{#or (if product.id '===' 448) (if product.id '===' 449)}}
+      <div class="tvu-options" style="margin-top:1.5rem; padding:1rem 1.2rem; border:1px solid #dce5f1; border-radius:12px; background:#f7fbff;">
+        <h3 style="margin:0 0 0.6rem; color:#0f376f; font-size:1.15rem;">Customize your SHIRACLEAN TVU with these Options:</h3>
+        <ul style="margin:0; padding-left:1.2rem;">
+          <li>Weir and sparger system removes surface oil preventing redistribution on clean parts</li>
+          <li>Oil belt skimmer removes oil prior to disposal</li>
+          <li>25, 68 and 170 kHz ultrasonic frequencies on request</li>
+          <li>Work rest protects tank bottom from heavy parts if baskets are impractical</li>
+          <li>Overhead power lift system for heavy parts</li>
+          <li>Companion rinse tank</li>
+          <li>Heated air dryer</li>
+          <li>Highly advanced control and monitoring with Sonic Touch II Control Panel</li>
+        </ul>
+      </div>
+      {{/or}}
     </div>
-
-    <!-- Section 2: Product Specifications -->
     <h3 id="model-specifications">
       <svg aria-hidden="true" style="width: 20px; height: 20px; vertical-align: middle; margin-right: 8px;">
         <use xlink:href="#icon-chevron-right"></use>
