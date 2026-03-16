@@ -328,8 +328,8 @@ Elmasonic xtra ST (floor, dual freq)
 Portable 25/45 kHz floor units for coarse to fine cleaning.
 * Dual frequency; heavy-duty tank for 8 h/day
 * Timer, drain, heat to 80 C; casters for mobility
-* Optional filter unit
-* Seven tanks from 8–67 gal; optional filter and rinse
+* Optional filter and rinse unit
+* Seven tanks from 8–67 gal
 View xtra ST
 Elmasonic Xtra (benchtop)
 37 kHz power package for uniform industrial cleaning.
@@ -387,9 +387,9 @@ For removal of particulates, add filtration to an xtra ST tank or choose Shiracl
 What is a weir and do I need one?
 A weir is a skimming ledge leading to an additional tank or section. A spray bar is used to push liquid on the surface of the main ultrasonic tank over the ledge. This removes oil floating on the surface of the cleaning solution. Floating oil that comes off oily parts can recoat the parts when they are removed from the tank. A weir and spray bar keep the liquid surface free of oil and are helpful when cleaning oily parts.
 What about warranty and support?
-Elma industrial tanks carry up to a 3-year tank warranty (xtra TT, Xtra, and xtra ST); SOL XP transducers carry 10 years. Our team supports sizing, installation, and service.
-Need sizing, filtration, or solvent guidance?
-Tell us your parts, soils, solvent, duty cycle, and cleanliness targets. We will match the right tank, basket, filtration, and safety package.
+Elma industrial tanks carry up to a 3-year tank warranty (xtra TT, Xtra, and xtra ST); SOL XP units carry a 1-year warranty; transducers carry 10 years. Our team supports sizing, installation, and service.
+Need guidance?
+Tell us what you’re trying to accomplish: type of parts, size of largest part, and contaminants to be removed. We will match the right tank, basket, solution, and accessories.
 Talk with an expertCall (908) 402-7256
 Related Articles
 * Heavy Parts Degreasing with Industrial Ultrasonic Cleaners
@@ -686,7 +686,7 @@ Related Articles
 
 P Line
 Elmasonic P
-Ultimate Control and Maximum Power
+Ultimate Control and Maximum Power - New Pulse Technology
  Elmasonic P benchtop ultrasonic cleaners
 
 * Dual frequency 37/80 kHz
@@ -695,7 +695,7 @@ Ultimate Control and Maximum Power
 Shop ModelsProduct FeaturesContact a SpecialistResourcesFAQ
 
 
-Ultimate Control and Maximum Power
+Ultimate Control and Maximum Power - New Pulse Technology
  Elmasonic P
 
 Dual frequency 37/80 kHz4 ultrasonic modesVariable power control2-year warranty
@@ -714,7 +714,7 @@ The Elmasonic P Ultrasonic Cleaners have an incredible amount of ultrasonic powe
 Product Line Description
 sync
 Dual Frequency Operation
-The P line can be operated at two frequencies, 37 and 80 kHz. Standard sonication tasks are accomplished at 37 kHz. Operation at 80 kHz is virtually silent. The tiny 80 kHz cavitation bubbles safely clean surfaces of the most delicate equipment.
+The P line can be operated at two frequencies, 37 and 80 kHz. Standard sonication tasks are accomplished at 37 kHz. Operation at 80 kHz is virtually silent. The tiny 80 kHz cavitation bubbles safely clean surfaces of the most delicate equipment such as spectrophotometer cuvettes that would normally be damaged by ultrasonic cleaning. The high frequency creates a cavitation stream inside small diameter capillary tubes, cleansing areas that cannot be cleaned at the 35-40 kHz range of standard models.
 12:34
 Timer
 The digital timer can be set from 1-60 minutes with automatic switch off, or for continuous operation with manual switch off. For safety purposes the unit will turn off automatically after 12 hours of continuous operation or if the temperature reaches 90°C. These safety shut-off features prevent damage to the items in the tank as well as to the ultrasonic equipment.
@@ -1012,6 +1012,7 @@ Elmasonic Xtra: Your Power Package for Industrial Challenges
  Elmasonic Xtra
 
 Industrial benchtop lineDynamic + Eco modes8-hour duty cycle3-year tank warranty
+8-hour duty cycle is incorrect.  It can be operated for up to 8 hours/day, but the longest cycle is 6 hours. Which is really not important since most cycles will be less than 30 minutes.  The 8 hrs/day usage is important.  How about:  Operate up to 8 h/day.
 Key Features & Benefits
 * Dynamic Mode for extra powerful cleaning with consistent, uniform cleaning results
 * Energy-saving Eco Mode for gentle cleaning less-soiled parts
@@ -1081,7 +1082,7 @@ Dynamic increases cleaning intensity for stubborn soils, while Eco reduces power
 Can Xtra run continuously in production settings?
 Yes. Xtra units are designed for extended daily operation; use proper process controls and maintenance intervals for best performance.
 Do I need accessories with Xtra tanks?
-Yes. Use baskets, lids, and compatible chemistry to protect transducers, improve part handling, and stabilize cleaning outcomes.
+Yes. Use the lid that comes standard with the tank. Order baskets and compatible chemistry to protect transducers, improve part handling, and optimize cleaning outcomes.
 How do I size the right Xtra model?
 Match basket dimensions to your largest parts and throughput. We can help determine capacity and workflow fit before purchase.
 Related Articles
@@ -1131,7 +1132,7 @@ factory
 Industrial-Grade Construction
 Robust stainless steel tanks with long service life. Wheel-mounted for portability. Designed for continuous operation under the highest operational demands in production environments.
 schedule
-Digital Timer
+Timer
 Timer adjustable from 1 to 30 minutes or continuous operation. Automatic shut-off at 90°C or after 12 hours of continuous operation for safety.
 whatshot
 Heater
@@ -1231,7 +1232,7 @@ water_drop
 Each tank uses 40 kHz Sweep-frequency ultrasound to deliver uniform cleaning performance throughout the bath and protect delicate parts from hot spots.
 autorenew
 Filtration with Weir & Spray Bar
-Dual cartridge filtration (particle and carbon oil filters) plus a skimming weir and spray bar remove surface oils and particulates, extending bath life and improving results.
+Dual cartridge filtration (particle and carbon oil filters) plus a skimming weir and spray bar remove particulates and surface oils, extending bath life and improving results.
 settings
 Digital Controls & Safety
 Digital temperature control, low liquid-level sensor, and illuminated control panel support repeatable, safe operation shift after shift.
@@ -1478,6 +1479,86 @@ Which liposomal kit size should I choose?
 Select based on target batch size: EP10 kits support smaller batches, while EP30 and P30SE kits support larger-volume production.
 Do I mix ingredients directly in the ultrasonic tank?
 No. Ingredients stay in the included beakers while the tank holds water for ultrasonic energy transfer, keeping the process cleaner and easier to manage.
+
+
+xtra TT
+Elmasonic xtra TT
+Industrial Units for Continuous Operation
+ Elmasonic Xtra TT benchtop ultrasonic cleaners
+
+* countertopsTabletop industrial tanks
+* all_inclusiveExtended daily duty cycles
+* plumbingHeater + drain standard
+Shop ModelsProduct FeaturesContact a SpecialistResources
+
+
+
+
+Elmasonic xtra TT: Benchtop Industrial Power
+ Elmasonic TT line
+
+Sweep + Dynamic modes8-hour duty cycleBall-valve drains3-year warranty
+Key Features & Benefits
+* Sweep and Dynamic modes for uniform and boosted cleaning
+* Built for production: continuous duty up to 8 hours/day
+* Timer 1–30 minutes or continuous; heat 30°C–80°C with auto start
+* Safety shutoff at 90°C or 8 hours continuous
+* All models include ball-valve drains; robust stainless construction
+Product Features
+sync
+Sweep Mode
+Evenly distributes cleaning power throughout the solution for uniform cleaning results.
+bolt
+Dynamic Mode
+Boosts cleaning power to remove tenacious contaminants and polishing pastes. Ideal for heavy-duty industrial applications.
+factory
+Production Environment
+Durable construction designed for continuous operation up to 8 hours per day in demanding production environments.
+timer
+Timer
+Timer adjustable from 1 to 30 minutes or continuous operation.
+whatshot
+Heater
+Temperature adjustable from 30°C to 80°C with automatic start-up.
+shield
+Safety Features
+Automatic shut-off at 90°C or after 8 hours of continuous operation for maximum safety and equipment protection.
+water
+Ball Valve Drain
+All models feature convenient ball valve drains for easy maintenance and cleaning solution changes.
+construction
+Robust Construction
+Benchtop industrial ultrasonic cleaners built for durability and reliability in heavy-duty production cycles.
+flag
+Made in Germany
+Dependable, state-of-the-art Elma quality. CE, ISO9001, ISO13485 certified. 3-year tank warranty.
+Elmasonic xtra TT Models
+Model
+	Tank Volume (gal)
+	Internal Dimensions (L x W x H in.)
+	TT200H
+	4.75
+	12.6 x 11 x 7.8
+	TT30H
+	0.75
+	9.4 x 5.1 x 3.9
+	Downloads & Resources
+menu_book
+User Manual
+Operating instructions, maintenance guidance, and troubleshooting.
+Download Manual
+Elmasonic xtra TT FAQs
+When should I choose xtra TT over standard benchtop models?
+Choose xtra TT when you need industrial benchtop durability, longer daily run time, and stronger process control for repeat cleaning cycles.
+What operation modes are available?
+xtra TT provides Sweep mode for uniform cleaning and Dynamic mode for increased cavitation intensity on stubborn contaminants.
+Can xtra TT support heated cleaning workflows?
+Yes. Temperature can be set from 30 C to 80 C, with automatic start and safety shutoff protections built into the unit controls.
+Is xtra TT suitable for production use?
+Yes. The line is designed for up to 8-hour daily duty cycles in machine shops, service benches, and production support cells.
+Related Articles
+* Specifying an Ultrasonic Cleaner
+* The Ultimate Guide to Ultrasonic Laboratory Equipment Cleaning
 
 
 Ultrasonic Cleaning Solutions
