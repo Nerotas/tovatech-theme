@@ -50,13 +50,11 @@
     letter-spacing: 0.04em;
     text-transform: uppercase;
   }
-  .cat-header-chips li::before {
-    content: "";
-    width: 6px;
-    height: 6px;
-    border-radius: 50%;
-    background: #8ba6c5;
-    flex: 0 0 6px;
+  .cat-header-chips li .material-icons {
+    font-size: 0.86rem;
+    line-height: 1;
+    color: #6788b1;
+    font-weight: 400;
   }
   .cat-header-cta-row {
     display: flex;
@@ -128,10 +126,10 @@
     <img class="cat-header-media" src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/640w/products/327/496/sfx150-sonifier-handheld-branson-500px-v2__43419__20805.1729881825.jpg?c=1" alt="Handheld lab sonicator for sample processing" loading="eager" fetchpriority="high" />
     <div class="cat-header-content">
       <ul class="cat-header-chips" aria-label="Category highlights">
-        <li>Cell Lysis</li>
-        <li>Emulsification</li>
-        <li>Dispersion and Mixing</li>
-        <li>Sample Preparation</li>
+        <li><span class="material-icons" aria-hidden="true">biotech</span>Cell Lysis</li>
+        <li><span class="material-icons" aria-hidden="true">bubble_chart</span>Emulsification</li>
+        <li><span class="material-icons" aria-hidden="true">sync_alt</span>Dispersion and Mixing</li>
+        <li><span class="material-icons" aria-hidden="true">science</span>Sample Preparation</li>
       </ul>
       <div class="cat-header-cta-row">
         <a class="cat-header-cta" href="/contact-us/">Contact a Specialist</a>

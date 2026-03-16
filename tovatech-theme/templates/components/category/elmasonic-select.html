@@ -339,12 +339,12 @@
         fallbackRatio = image.naturalHeight / image.naturalWidth || fallbackRatio;
         resizeCanvas();
         if (wrappedIndex === activeFrameIndex) renderFrame(activeFrameIndex);
-        if (wrappedIndex === 0) setLoading(false);
+        setLoading(false);
       });
 
       image.addEventListener("error", function () {
         failedFrames.add(wrappedIndex);
-        if (wrappedIndex === 0 && loadingChip) loadingChip.textContent = "360° unavailable";
+      if (failedFrames.size === totalFrames && loadingChip) loadingChip.textContent = "360° unavailable";
       });
 
       return image;

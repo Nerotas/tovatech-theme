@@ -48,13 +48,11 @@
   letter-spacing: 0.04em;
   text-transform: uppercase;
 }
-.line-header-specs li::before {
-  content: "";
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background: #8ba6c5;
-  flex: 0 0 6px;
+.line-header-specs li .material-icons {
+  font-size: 0.86rem;
+  line-height: 1;
+  color: #6788b1;
+  font-weight: 400;
 }
   .line-header-cta-row {
   display: flex;
@@ -128,6 +126,8 @@
   .line-header-360-stage {
     position: relative;
     width: 100%;
+    max-width: 860px;
+    margin: 0 auto;
     border: 1px solid #d7e3f5;
     border-radius: 10px;
     background: radial-gradient(circle at 52% 35%, #ffffff 0%, #f4f8ff 55%, #edf3fd 100%);
@@ -218,18 +218,10 @@
             class="line-header-specs"
             aria-label="Elmasonic Sieve Cleaners highlights"
           >
-            <li>
-              Round tank geometry
-            </li>
-            <li>
-              3 optimized modes
-            </li>
-            <li>
-              8-inch sieve ready
-            </li>
-            <li>
-              Reduced cross-contamination
-            </li>
+            <li><span class="material-icons" aria-hidden="true">circle</span>Round tank geometry</li>
+            <li><span class="material-icons" aria-hidden="true">tune</span>3 optimized modes</li>
+            <li><span class="material-icons" aria-hidden="true">check_circle</span>8-inch sieve ready</li>
+            <li><span class="material-icons" aria-hidden="true">biotech</span>Reduced cross-contamination</li>
           </ul>
           <div class="line-header-cta-row">
             <a
@@ -394,12 +386,12 @@
       fallbackRatio = image.naturalHeight / image.naturalWidth || fallbackRatio;
       resizeCanvas();
       if (wrappedIndex === activeFrameIndex) renderFrame(activeFrameIndex);
-      if (wrappedIndex === 0) setLoading(false);
+      setLoading(false);
     });
 
     image.addEventListener("error", function () {
       failedFrames.add(wrappedIndex);
-      if (wrappedIndex === 0 && loadingChip) loadingChip.textContent = "360° unavailable";
+      if (failedFrames.size === totalFrames && loadingChip) loadingChip.textContent = "360° unavailable";
     });
 
     return image;

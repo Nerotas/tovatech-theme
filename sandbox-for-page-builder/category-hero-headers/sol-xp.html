@@ -67,13 +67,11 @@
   letter-spacing: 0.04em;
   text-transform: uppercase;
 }
-.line-header-specs li::before {
-  content: "";
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background: #8ba6c5;
-  flex: 0 0 6px;
+.line-header-specs li .material-icons {
+  font-size: 0.86rem;
+  line-height: 1;
+  color: #6788b1;
+  font-weight: 400;
 }
 .line-header-cta-row {
   display: flex;
@@ -144,15 +142,9 @@
             class="line-header-specs"
             aria-label="SOL XP highlights"
           >
-            <li>
-              Explosion-proof controls
-            </li>
-            <li>
-              For flammable solvent processes
-            </li>
-            <li>
-              Class I Div 1 applications
-            </li>
+            <li><span class="material-icons" aria-hidden="true">local_fire_department</span>Explosion-proof controls</li>
+            <li><span class="material-icons" aria-hidden="true">local_fire_department</span>For flammable solvent processes</li>
+            <li><span class="material-icons" aria-hidden="true">fact_check</span>Class I Div 1 applications</li>
           </ul>
           <p class="line-header-safety-note">
             We don't compromise on safety. All of our explosion proof models are certified by a nationally recognized test laboratory (ETL).

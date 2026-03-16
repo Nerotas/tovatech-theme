@@ -237,16 +237,14 @@
           if (wrappedIndex === activeFrameIndex) {
             renderFrame(activeFrameIndex);
           }
-          if (wrappedIndex === 0) {
-            setLoading(false);
-          }
+          setLoading(false);
         });
 
         image.addEventListener('error', () => {
           failedFrames.add(wrappedIndex);
-          if (wrappedIndex === 0 && loadingText) {
+          if (failedFrames.size === totalFrames && loadingText) {
             loadingText.textContent = '360° unavailable';
-          } else if (wrappedIndex === 0 && loadingChip) {
+          } else if (failedFrames.size === totalFrames && loadingChip) {
             loadingChip.textContent = '360° unavailable';
           }
         });

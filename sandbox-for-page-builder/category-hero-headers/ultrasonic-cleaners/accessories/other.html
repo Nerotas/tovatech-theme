@@ -50,13 +50,11 @@
     letter-spacing: 0.04em;
     text-transform: uppercase;
   }
-  .cat-header-chips li::before {
-    content: "";
-    width: 6px;
-    height: 6px;
-    border-radius: 50%;
-    background: #8ba6c5;
-    flex: 0 0 6px;
+  .cat-header-chips li .material-icons {
+    font-size: 0.86rem;
+    line-height: 1;
+    color: #6788b1;
+    font-weight: 400;
   }
   .cat-header-cta-row {
     display: flex;
@@ -128,9 +126,9 @@
     <img class="cat-header-media" src="https://cdn11.bigcommerce.com/s-ladgb845w3/product_images/s/accessories__62154.jpg" alt="Other accessories category image" loading="eager" fetchpriority="high" />
     <div class="cat-header-content">
       <ul class="cat-header-chips" aria-label="Category highlights">
-        <li>Clips</li>
-        <li>Clamps</li>
-        <li>Pin sets</li>
+        <li><span class="material-icons" aria-hidden="true">attach_file</span>Clips</li>
+        <li><span class="material-icons" aria-hidden="true">construction</span>Clamps</li>
+        <li><span class="material-icons" aria-hidden="true">push_pin</span>Pin sets</li>
       </ul>
       <div class="cat-header-cta-row">
         <a class="cat-header-cta" href="/contact-us/">Contact a Specialist</a>

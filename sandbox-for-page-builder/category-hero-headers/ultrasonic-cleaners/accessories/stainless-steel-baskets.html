@@ -50,13 +50,11 @@
     letter-spacing: 0.04em;
     text-transform: uppercase;
   }
-  .cat-header-chips li::before {
-    content: "";
-    width: 6px;
-    height: 6px;
-    border-radius: 50%;
-    background: #8ba6c5;
-    flex: 0 0 6px;
+  .cat-header-chips li .material-icons {
+    font-size: 0.86rem;
+    line-height: 1;
+    color: #6788b1;
+    font-weight: 400;
   }
   .cat-header-cta-row {
     display: flex;
@@ -128,11 +126,11 @@
     <img class="cat-header-media" src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/elma-baskets-v2.jpeg" alt="Ultrasonic cleaning baskets" loading="eager" fetchpriority="high" />
     <div class="cat-header-content">
       <ul class="cat-header-chips" aria-label="Category highlights">
-        <li>Essential baskets</li>
-        <li>Fully clean soils</li>
-        <li>Fit to your unit</li>
-        <li>Even Cavitation</li>
-        <li>Required for best results</li>
+        <li><span class="material-icons" aria-hidden="true">shopping_basket</span>Essential baskets</li>
+        <li><span class="material-icons" aria-hidden="true">cleaning_services</span>Fully clean soils</li>
+        <li><span class="material-icons" aria-hidden="true">straighten</span>Fit to your unit</li>
+        <li><span class="material-icons" aria-hidden="true">graphic_eq</span>Even Cavitation</li>
+        <li><span class="material-icons" aria-hidden="true">check_circle</span>Required for best results</li>
       </ul>
       <div class="cat-header-cta-row">
         <a class="cat-header-cta" href="/contact-us/">Contact a Specialist</a>

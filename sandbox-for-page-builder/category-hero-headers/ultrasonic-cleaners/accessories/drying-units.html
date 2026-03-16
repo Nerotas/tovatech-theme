@@ -50,13 +50,11 @@
     letter-spacing: 0.04em;
     text-transform: uppercase;
   }
-  .cat-header-chips li::before {
-    content: "";
-    width: 6px;
-    height: 6px;
-    border-radius: 50%;
-    background: #8ba6c5;
-    flex: 0 0 6px;
+  .cat-header-chips li .material-icons {
+    font-size: 0.86rem;
+    line-height: 1;
+    color: #6788b1;
+    font-weight: 400;
   }
   .cat-header-cta-row {
     display: flex;
@@ -128,9 +126,9 @@
     <img class="cat-header-media" src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/ElmaDry_120_front_isolated.jpg" alt="Elma Dry drying unit" loading="eager" fetchpriority="high" />
     <div class="cat-header-content">
       <ul class="cat-header-chips" aria-label="Category highlights">
-        <li>Accelerate post-rinse workflows with hot-air</li>
-        <li>room-temperature drying options matched to tank sizes</li>
-        <li>Drying</li>
+        <li><span class="material-icons" aria-hidden="true">air</span>Accelerate post-rinse workflows with hot-air</li>
+        <li><span class="material-icons" aria-hidden="true">device_thermostat</span>room-temperature drying options matched to tank sizes</li>
+        <li><span class="material-icons" aria-hidden="true">dry</span>Drying</li>
       </ul>
       <div class="cat-header-cta-row">
         <a class="cat-header-cta" href="/contact-us/">Contact a Specialist</a>
