@@ -96,6 +96,36 @@
 .bt-card--feature-p .bt-link {
 	color: #d9e9ff;
 }
+.bt-card--feature-select .bt-card-media {
+	background: transparent;
+}
+.bt-card--feature-select .bt-card-media img {
+	object-fit: contain;
+	padding: 0.45rem;
+}
+.bt-card--feature-xtra .bt-card-media {
+	background: transparent;
+}
+.bt-card--feature-xtra .bt-card-media img {
+	object-fit: contain;
+	padding: 0.45rem;
+}
+.bt-temp-note {
+	position: absolute;
+	left: 0.5rem;
+	bottom: 0.5rem;
+	margin: 0;
+	padding: 0.18rem 0.42rem;
+	font-size: 0.62rem;
+	line-height: 1.2;
+	color: rgba(255, 255, 255, 0.92);
+	font-style: italic;
+	background: rgba(9, 18, 32, 0.55);
+	border: 1px solid rgba(255, 255, 255, 0.2);
+	border-radius: 999px;
+	pointer-events: none;
+}
+.bt-card--feature .bt-card-media {position: relative;}
 .bt-card ul {margin: 0; padding-left: 1.2rem; color: #2f3f4e; line-height: 1.55; font-size: 0.96rem;}
 .bt-links {display: flex; gap: 0.5rem; flex-wrap: wrap;}
 .bt-link {font-weight: 700; color: #0b4d7a; text-decoration: none;}
@@ -145,9 +175,10 @@
 					</div>
 				</div>
 			</div>
-			<div class="bt-card bt-card--feature bt-card--feature-reverse">
+			<div class="bt-card bt-card--feature bt-card--feature-reverse bt-card--feature-select">
 				<div class="bt-card-media">
-					<img src="https://shared81135.blob.core.windows.net/cms-file-storage/Elmasonic-Select-120-detail-tub-5-1400x1093.png" alt="Elmasonic Select tank detail" loading="lazy" />
+					<img src="{{cdn 'img/category-hero/elmasonic-select-60-front-isolated-transparent.png'}}" alt="Elmasonic Select 60 front view" loading="lazy" />
+					<span class="bt-temp-note">temporary image</span>
 				</div>
 				<div class="bt-card--feature-content">
 					<h3>Elmasonic Select</h3>
@@ -203,9 +234,10 @@
 						</div>
 					</div>
 				</div>
-				<div class="bt-card bt-card--feature">
+				<div class="bt-card bt-card--feature bt-card--feature-xtra">
 					<div class="bt-card-media">
-						<img src="https://shared81135.blob.core.windows.net/cms-file-storage/1127783-elmasonic-xtra-120-ultrasonic-cleaner-detail-tub-1.png" alt="Elmasonic Xtra stainless steel tank detail" loading="lazy" />
+						<img src="{{cdn 'img/category-hero/elmasonic-xtra-120-front-transparent.png'}}" alt="Elmasonic Xtra 120 front view" loading="lazy" />
+						<span class="bt-temp-note">temporary image</span>
 					</div>
 					<div class="bt-card--feature-content">
 						<h3>Elmasonic Xtra</h3>
