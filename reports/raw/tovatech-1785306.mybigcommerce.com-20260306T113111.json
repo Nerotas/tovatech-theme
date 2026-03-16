@@ -1407,7 +1407,7 @@
             "entity": "Bigcommerce"
           },
           {
-            "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/pcb-cleanroom-02.jpg",
+            "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/img_pcb_ultraosonic_cleaning.jpeg",
             "sessionTargetType": "page",
             "protocol": "h3",
             "rendererStartTime": 958.7540000677109,
@@ -7622,7 +7622,7 @@
                   "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/sample-preparation-laboratory.jpg"
                 },
                 {
-                  "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/pcb-cleanroom-02.jpg"
+                  "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/img_pcb_ultraosonic_cleaning.jpeg"
                 },
                 {
                   "url": "https://microapps.bigcommerce.com/storefront-admin-bar/static/logo-small-6f8fd8dc.svg"
@@ -9350,7 +9350,7 @@
               "snippet": "<img src=\"https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-m…\" alt=\"Printed circuit boards during ultrasonic cleaning\">",
               "nodeLabel": "Printed circuit boards during ultrasonic cleaning"
             },
-            "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/pcb-cleanroom-02.jpg",
+            "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/img_pcb_ultraosonic_cleaning.jpeg",
             "totalBytes": 65862,
             "wastedBytes": 30306,
             "subItems": {
@@ -10258,7 +10258,7 @@
                   "transferSize": 83069
                 },
                 {
-                  "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/pcb-cleanroom-02.jpg",
+                  "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/img_pcb_ultraosonic_cleaning.jpeg",
                   "mainThreadTime": 0,
                   "transferSize": 66302
                 },
