@@ -3,6 +3,7 @@
 
 const fs = require("fs");
 const path = require("path");
+const { execSync } = require("child_process");
 
 const REPO_ROOT = path.resolve(__dirname, "..", "..");
 const DEFAULT_PLAN = path.resolve(REPO_ROOT, "ProductFeedback", "Feedback_Apply_Plan.json");
@@ -85,6 +86,8 @@ function usage() {
       "  --run-label <text>   Optional report label",
       "  --strict             Fail on unresolved/mismatch ops (default)",
       "  --no-strict          Skip unresolved/mismatch ops and continue",
+      "  --diff-only          Process only feedback-op blocks touched in git diff for --source",
+      "  --full-scan          Ignore git diff filtering and process all ready blocks",
       "  --help               Show this help",
       "",
       "feedback-op block schema:",
@@ -119,6 +122,7 @@ function parseArgs(argv) {
     runsDir: DEFAULT_RUNS_DIR,
     strict: true,
     runLabel: "",
+    diffOnly: false,
   };
 
   for (let i = 0; i < argv.length; i += 1) {
@@ -160,6 +164,14 @@ function parseArgs(argv) {
     }
     if (arg === "--no-strict") {
       opts.strict = false;
+      continue;
+    }
+    if (arg === "--diff-only") {
+      opts.diffOnly = true;
+      continue;
+    }
+    if (arg === "--full-scan") {
+      opts.diffOnly = false;
       continue;
     }
     if (arg === "--help" || arg === "-h") {

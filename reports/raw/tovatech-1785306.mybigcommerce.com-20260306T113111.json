@@ -1390,7 +1390,7 @@
             "entity": "Bigcommerce"
           },
           {
-            "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/aerospace-parts-clean-bench-.jpg",
+            "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/aerospace-industry-hero.png?t=1773769840",
             "sessionTargetType": "page",
             "protocol": "h3",
             "rendererStartTime": 958.6600000858307,
@@ -1441,7 +1441,7 @@
             "entity": "Bigcommerce"
           },
           {
-            "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/automotive-clean-carburetor.png?t=1769715033",
+            "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/automotive-industry-hero.png?t=1773769843",
             "sessionTargetType": "page",
             "protocol": "h3",
             "rendererStartTime": 958.9480001926422,
@@ -7238,7 +7238,7 @@
             "totalBytes": 2063454
           },
           {
-            "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/automotive-clean-carburetor.png?t=1769715033",
+            "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/automotive-industry-hero.png?t=1773769843",
             "totalBytes": 1524537
           },
           {
@@ -7266,7 +7266,7 @@
             "totalBytes": 558917
           },
           {
-            "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/aerospace-parts-clean-bench-.jpg",
+            "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/aerospace-industry-hero.png?t=1773769840",
             "totalBytes": 386163
           }
         ],
@@ -7634,7 +7634,7 @@
                   "url": "https://microapps.bigcommerce.com/storefront-admin-bar/static/admin-brush-ef5a5473.svg"
                 },
                 {
-                  "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/aerospace-parts-clean-bench-.jpg"
+                  "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/aerospace-industry-hero.png?t=1773769840"
                 },
                 {
                   "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/the-plt-precision-balance-with-draft-shield.jpg"
@@ -7649,7 +7649,7 @@
                   "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/optics-hero.png?t=1769715261"
                 },
                 {
-                  "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/automotive-clean-carburetor.png?t=1769715033"
+                  "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/automotive-industry-hero.png?t=1773769843"
                 },
                 {
                   "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/sterile-dental-equipment.png"
@@ -9056,7 +9056,7 @@
               "snippet": "<img src=\"https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-m…\" alt=\"Automotive powertrain parts after ultrasonic cleaning\">",
               "nodeLabel": "Automotive powertrain parts after ultrasonic cleaning"
             },
-            "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/automotive-clean-carburetor.png?t=1769715033",
+            "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/automotive-industry-hero.png?t=1773769843",
             "totalBytes": 1523940,
             "wastedBytes": 1476634,
             "subItems": {
@@ -9256,7 +9256,7 @@
               "snippet": "<img src=\"https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-m…\" alt=\"Aircraft engine parts after ultrasonic cleaning\">",
               "nodeLabel": "Aircraft engine parts after ultrasonic cleaning"
             },
-            "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/aerospace-parts-clean-bench-.jpg",
+            "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/aerospace-industry-hero.png?t=1773769840",
             "totalBytes": 385688,
             "wastedBytes": 338382,
             "subItems": {
@@ -10203,7 +10203,7 @@
                   "transferSize": 2063454
                 },
                 {
-                  "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/automotive-clean-carburetor.png?t=1769715033",
+                  "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/automotive-industry-hero.png?t=1773769843",
                   "mainThreadTime": 0,
                   "transferSize": 1524537
                 },
@@ -10238,7 +10238,7 @@
                   "transferSize": 558917
                 },
                 {
-                  "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/aerospace-parts-clean-bench-.jpg",
+                  "url": "https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/aerospace-industry-hero.png?t=1773769840",
                   "mainThreadTime": 0,
                   "transferSize": 386163
                 },
