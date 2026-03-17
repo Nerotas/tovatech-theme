@@ -372,3 +372,135 @@ No proposed text changes in this run.
 ### Proposed Changes
 No proposed text changes in this run.
 
+## 2026-03-17 13:08:16 America/Chicago | DRY-RUN | SUCCESS | 2026-03-17 batch-name
+
+- Input mode: `source`
+- Input source: `ProductFeedback/Feedback_CopyPaste.txt`
+- Feedback source: `ProductFeedback/Feedback_CopyPaste.txt`
+- Strict mode: **off**
+- Operations loaded: **0**
+- Targets processed: **0**
+- Targets changed: **0**
+- Change operations applied: **0**
+- Errors: **0**
+- Run JSON: `reports/content/runs/feedback-run-20260317-180816-803.json`
+
+### Targeted Pages
+| Target File | Page URL | Changes Applied | Status | Notes |
+|---|---|---:|---|---|
+
+### Update Details
+| Target File | Operation ID | Op | Description | Find/Anchor | Replace/Content | Found | Replaced | Status |
+|---|---|---|---|---|---|---:|---:|---|
+
+### Proposed Changes
+No proposed text changes in this run.
+
+## 2026-03-17 13:09:53 America/Chicago | APPLY | SUCCESS | 2026-03-17 apply
+
+- Input mode: `source`
+- Input source: `ProductFeedback/Feedback_CopyPaste.txt`
+- Feedback source: `ProductFeedback/Feedback_CopyPaste.txt`
+- Strict mode: **on**
+- Operations loaded: **0**
+- Targets processed: **0**
+- Targets changed: **0**
+- Change operations applied: **0**
+- Errors: **0**
+- Run JSON: `reports/content/runs/feedback-run-20260317-180953-483.json`
+
+### Targeted Pages
+| Target File | Page URL | Changes Applied | Status | Notes |
+|---|---|---:|---|---|
+
+### Update Details
+| Target File | Operation ID | Op | Description | Find/Anchor | Replace/Content | Found | Replaced | Status |
+|---|---|---|---|---|---|---:|---:|---|
+
+### Proposed Changes
+No proposed text changes in this run.
+
+## 2026-03-17 13:14:14 America/Chicago | PROPOSE | SUCCESS | 2026-03-17 batch-auto-propose
+
+- Input mode: `source-diff`
+- Input source: `git diff -- ProductFeedback/Feedback_CopyPaste.txt`
+- Feedback source: `ProductFeedback/Feedback_CopyPaste.txt`
+- Strict mode: **off**
+- Diff-only: **on**
+- Full scan: **off**
+- Operations loaded: **1**
+- Targets processed: **1**
+- Targets changed: **0**
+- Change operations applied: **0**
+- Errors: **0**
+- Run JSON: `reports/content/runs/feedback-run-20260317-181414-273.json`
+- PROPOSE report: `reports/content/runs/feedback-propose-20260317-batch-auto-propose.md`
+
+### Targeted Pages
+| Target File | Page URL | Changes Applied | Status | Notes |
+|---|---|---:|---|---|
+| tovatech-theme/templates/components/category/ultrasonic-cleaners/kits.html | /ultrasonic-cleaners/kits/ | 0 | skipped | exact find text from source diff not present |
+
+### Update Details
+| Target File | Operation ID | Op | Description | Find/Anchor | Replace/Content | Found | Replaced | Status |
+|---|---|---|---|---|---|---:|---:|---|
+| tovatech-theme/templates/components/category/ultrasonic-cleaners/kits.html | kits-faq-gun-cleaning-20260317-delta-001 | replace | Replace placeholder weapon-size FAQ with finalized disassembly + drying FAQs | What weapon sizes can I clean with these kits? I’m working on this answer, it’s dinner time | Must weapons be disassembled before ultrasonic cleaning? All guns should be partially disassembled (field stripped) prior to immersion in the ultrasonic cleaner. How should guns be dried after lubrication? Never attempt to blow dry weapons after the lubrication step. All weapons to air-dry. | 0 | 0 | skipped (exact match not found) |
+
+### Proposed Changes
+No proposed text changes in this run.
+
+## 2026-03-17 13:19:46 America/Chicago | APPLY | SUCCESS | 2026-03-17 apply-proposed
+
+- Input mode: `source-diff`
+- Input source: `git diff -- ProductFeedback/Feedback_CopyPaste.txt`
+- Feedback source: `ProductFeedback/Feedback_CopyPaste.txt`
+- Strict mode: **on**
+- Diff-only: **on**
+- Full scan: **off**
+- Operations loaded: **1**
+- Targets processed: **1**
+- Targets changed: **0**
+- Change operations applied: **0**
+- Errors: **0**
+- Run JSON: `reports/content/runs/feedback-run-20260317-181946-975.json`
+
+### Targeted Pages
+| Target File | Page URL | Changes Applied | Status | Notes |
+|---|---|---:|---|---|
+| tovatech-theme/templates/components/category/ultrasonic-cleaners/kits.html | /ultrasonic-cleaners/kits/ | 0 | skipped | exact find text from source diff not present |
+
+### Update Details
+| Target File | Operation ID | Op | Description | Find/Anchor | Replace/Content | Found | Replaced | Status |
+|---|---|---|---|---|---|---:|---:|---|
+| tovatech-theme/templates/components/category/ultrasonic-cleaners/kits.html | kits-faq-gun-cleaning-20260317-delta-001 | replace | Replace placeholder weapon-size FAQ with finalized disassembly + drying FAQs | What weapon sizes can I clean with these kits? I’m working on this answer, it’s dinner time | Must weapons be disassembled before ultrasonic cleaning? All guns should be partially disassembled (field stripped) prior to immersion in the ultrasonic cleaner. How should guns be dried after lubrication? Never attempt to blow dry weapons after the lubrication step. All weapons to air-dry. | 0 | 0 | skipped (exact match not found) |
+
+### Proposed Changes
+No proposed text changes in this run.
+
+## 2026-03-17 13:25:46 America/Chicago | APPLY | SUCCESS | 2026-03-17 apply-proposed-resolved
+
+- Input mode: `source-diff-resolved`
+- Input source: `git diff -- ProductFeedback/Feedback_CopyPaste.txt`
+- Feedback source: `ProductFeedback/Feedback_CopyPaste.txt`
+- Strict mode: **on**
+- Diff-only: **on**
+- Full scan: **off**
+- Operations loaded: **1**
+- Targets processed: **1**
+- Targets changed: **1**
+- Change operations applied: **1**
+- Errors: **0**
+- Run JSON: `reports/content/runs/feedback-run-20260317-182546-679.json`
+
+### Targeted Pages
+| Target File | Page URL | Changes Applied | Status | Notes |
+|---|---|---:|---|---|
+| tovatech-theme/templates/components/category/ultrasonic-cleaners/kits.html | /ultrasonic-cleaners/kits/ | 1 | changed | resolved proposal applied to FAQ section and FAQPage JSON-LD |
+
+### Update Details
+| Target File | Operation ID | Op | Description | Find/Anchor | Replace/Content | Found | Replaced | Status |
+|---|---|---|---|---|---|---:|---:|---|
+| tovatech-theme/templates/components/category/ultrasonic-cleaners/kits.html | kits-faq-gun-cleaning-20260317-delta-001-resolved | replace | Apply approved FAQ update by replacing legacy FAQ card with two finalized gun-cleaning FAQs and syncing FAQ schema | Legacy FAQ card: How do I choose between gun cleaning kits and liposomal kits? | FAQ cards now include accessories, disassembly, and drying questions plus matching FAQPage JSON-LD entries | 1 | 1 | applied |
+
+### Proposed Changes
+N/A (APPLY run).

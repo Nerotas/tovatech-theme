@@ -1388,8 +1388,11 @@ Resources
 Frequently Asked Questions
 Are accessories already included in these kits?
 Yes. Kits are assembled as matched packages so you can start quickly with the cleaner and core accessories required for the application.
-What weapon sizes can I clean with these kits?
-I’m working on this answer, it’s dinner time
+Must weapons be disassembled before ultrasonic cleaning?
+All guns should be partially disassembled (field stripped) prior to immersion in the ultrasonic cleaner.
+How should guns be dried after lubrication?
+Never attempt to blow dry weapons after the lubrication step.  All weapons to air-dry.
+
 
 
 Gun Cleaning

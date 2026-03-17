@@ -1,54 +1,34 @@
-# Reusable Codex Command For Feedback Updates
+Apply feedback updates across this repo using `ProductFeedback/Feedback_CopyPaste.txt` as source-of-truth.
 
-Copy/paste one of the command lines below into chat when you are ready.
+Run settings:
+- Mode: `PROPOSE` or `APPLY` (I will specify)
+- Run label: `<YYYY-MM-DD batch-name>`
+- Scope: repo-wide
+- Source file: `ProductFeedback/Feedback_CopyPaste.txt`
+- Diff behavior: use `git diff -- <source>` by default to process only newly changed feedback blocks
+- Full-scan override: only if I explicitly request it
+- Strict behavior:
+  - `PROPOSE`: non-strict, skip unresolved with reasons
+  - `APPLY`: strict, apply only exact resolved matches
 
-## 1) Safe preview (no file edits)
+Execution rules:
+1. Parse feedback and identify executable copy operations vs non-executable notes/suggestions.
+2. Treat executable copy updates as deterministic exact-match operations only (find/replace/insert/delete).
+3. Apply repo-wide targeting with safe excludes: `.git`, `node_modules`, built/minified/dist outputs, `reports/raw`, binary files.
+4. Never auto-apply brainstorm notes/suggestions.
+5. Route non-executable notes/suggestions into a `Discussion Todo` section.
+6. In `PROPOSE` mode: do not edit files; provide proposed snippets/diffs with line references. Offer to make edits after proposal is done.
+7. In `APPLY` mode: edit only exact matches; skip unresolved items with explicit reasons.
+8. Preserve inline editorial markers unless explicitly instructed otherwise.
+9. Append run details to `reports/content/FEEDBACK-APPLY-LOG.md`.
 
-`FEEDBACK_UPDATE MODE=PROPOSE RUN_LABEL="YYYY-MM-DD short-batch-name" SOURCE="ProductFeedback/Feedback_CopyPaste.txt" DIFF_ONLY=ON STRICT=OFF SCOPE=repo`
+Output format:
+1. Run Summary (mode, source, scope, diff/full-scan decision)
+2. Executable Changes (proposed or applied)
+3. Skipped Items (with reasons)
+4. Discussion Todo
+5. Report Updated (confirm log path)
+6. Create `PROPOSE` report and offer to make these changes.
 
-## 2) Apply approved executable changes
-
-`FEEDBACK_UPDATE MODE=APPLY RUN_LABEL="YYYY-MM-DD short-batch-name" SOURCE="ProductFeedback/Feedback_CopyPaste.txt" DIFF_ONLY=ON STRICT=ON SCOPE=repo`
-
-## Optional full scan (ignore git diff)
-
-`FEEDBACK_UPDATE MODE=PROPOSE RUN_LABEL="YYYY-MM-DD full-scan" SOURCE="ProductFeedback/Feedback_CopyPaste.txt" FULL_SCAN=ON STRICT=OFF SCOPE=repo`
-
----
-
-## Required execution rules for Codex
-
-When I paste a `FEEDBACK_UPDATE ...` command, execute this workflow exactly:
-
-1. Parse `ProductFeedback/Feedback_CopyPaste.txt` as source-of-truth.
-2. Use `git diff -- <SOURCE>` when `DIFF_ONLY=ON` to process only newly changed feedback blocks.
-3. Treat executable copy changes as deterministic exact-match operations only.
-4. Allow operations across repo scope (`SCOPE=repo`) with safe excludes (`.git`, `node_modules`, minified/dist outputs, `reports/raw`, binary files).
-5. Apply only approved executable items.
-6. Do not auto-apply brainstorm notes/suggestions.
-7. Route non-executable notes/suggestions into a todo report section for review.
-8. In `MODE=PROPOSE`, do not edit target files; output proposed diffs/snippets with line references.
-9. In `MODE=APPLY`, edit only resolved exact matches; skip unresolved items with explicit reasons.
-10. Append a run entry to `reports/content/FEEDBACK-APPLY-LOG.md` including:
-- run label/date
-- source file
-- diff-only vs full-scan decision
-- targeted files/pages
-- applied/proposed/skipped counts
-- skip reasons
-- todo notes extracted from feedback
-
-## Output format expected from Codex
-
-1. `Run Summary` (mode, source, scope, diff/full)
-2. `Executable Changes` (applied or proposed)
-3. `Skipped Items` (with reasons)
-4. `Discussion Todo` (notes/suggestions not auto-applied)
-5. `Report Updated` (confirm log path)
-
-## Guardrails
-
-- No fuzzy/semantic rewrites in apply path.
-- No silent edits outside targeted matches.
-- Preserve existing inline editorial markers unless an executable instruction explicitly changes them.
-- If no new diff is detected in `DIFF_ONLY=ON`, return: `No new feedback changes detected.`
+If no new source diff is detected in diff-only mode, return exactly:
+`No new feedback changes detected.`

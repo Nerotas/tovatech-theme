@@ -9,6 +9,18 @@
     box-shadow: 0 12px 26px rgba(2, 51, 115, 0.08);
   }
 
+  .easyr-hero-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(280px, 1fr));
+    gap: 20px;
+    align-items: stretch;
+    margin: 18px 0 24px;
+  }
+
+  .easyr-hero-grid .easyr-hero {
+    margin: 0;
+  }
+
   .easyr-hero-shell {
     display: flex;
     flex-wrap: wrap;
@@ -154,35 +166,67 @@
     line-height: 1.55;
   }
   @media (max-width: 880px) {
+    .easyr-hero-grid {
+      grid-template-columns: 1fr;
+    }
+
     .easyr-hero-features h3 {
       font-size: 1.2rem;
     }
   }
 </style>
 
-<div class="hero easyr-hero">
-  <div class="easyr-hero-shell">
-    <div class="easyr-hero-right">
-      <div class="easyr-hero-visual">
-        <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/product_images/q/elmasonic_easy_group_front_isolated_withcover__98335.jpg" alt="Elmasonic Easy R Sieve Cleaners" loading="eager" fetchpriority="high" />
-        <div class="easyr-hero-badges" aria-label="Elmasonic Easy R highlights">
-          <span>Round tank geometry</span>
-          <span>3 cleaning modes</span>
-          <span>8-inch sieve ready</span>
-          <span>3-year warranty</span>
+<div class="easyr-hero-grid">
+  <div class="hero easyr-hero">
+    <div class="easyr-hero-shell">
+      <div class="easyr-hero-right">
+        <div class="easyr-hero-visual">
+          <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/product_images/q/elmasonic_easy_group_front_isolated_withcover__98335.jpg" alt="Elmasonic Easy R Sieve Cleaners" loading="eager" fetchpriority="high" />
+          <div class="easyr-hero-badges" aria-label="Elmasonic Easy R highlights">
+            <span>Round tank geometry</span>
+            <span>3 cleaning modes</span>
+            <span>8-inch sieve ready</span>
+            <span>3-year warranty</span>
+          </div>
+        </div>
+        <div class="easyr-hero-features">
+          <h3>Key Features &amp; Benefits</h3>
+          <ul class="easyr-feature-list">
+            <li>Round tank geometry distributes ultrasonic energy evenly for superior sieve cleaning</li>
+            <li>Three optimized modes: Sieve Cleaning, Degas, and Sample Prep</li>
+            <li>Easy 50R sized for standard 8-inch lab sieves; Easy 350R sized for 10-18-inch lab sieves</li>
+            <li>Removes both soluble and insoluble particles without damaging delicate mesh</li>
+            <li>High-intensity ultrasound safely dislodges trapped particles from mesh screens</li>
+            <li>Easy 50R no drain design maximizes cavitation throughout the tank</li>
+            <li>Backed by Elma's 3-year warranty</li>
+          </ul>
         </div>
       </div>
-      <div class="easyr-hero-features">
-        <h3>Key Features &amp; Benefits</h3>
-        <ul class="easyr-feature-list">
-          <li>Round tank geometry distributes ultrasonic energy evenly for superior sieve cleaning</li>
-          <li>Three optimized modes: Sieve Cleaning, Degas, and Sample Prep</li>
-          <li>Easy 50R sized for standard 8-inch lab sieves; Easy 350R sized for 10-18-inch lab sieves</li>
-          <li>Removes both soluble and insoluble particles without damaging delicate mesh</li>
-          <li>High-intensity ultrasound safely dislodges trapped particles from mesh screens</li>
-          <li>Easy 50R no drain design maximizes cavitation throughout the tank</li>
-          <li>Backed by Elma's 3-year warranty</li>
-        </ul>
+    </div>
+  </div>
+
+  <div class="hero easyr-hero">
+    <div class="easyr-hero-shell">
+      <div class="easyr-hero-right">
+        <div class="easyr-hero-visual">
+          <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/products/450/images/1250/SRH_Sieves_Clean__58223.1772033524.386.513.png?c=1" alt="SRH 4/200 Sieve Rotator holding test sieves" loading="lazy" />
+          <div class="easyr-hero-badges" aria-label="SRH 4/200 highlights">
+            <span>Holds up to 4 sieves</span>
+            <span>Electrically powered rotation</span>
+            <span>200 mm (8 in) format</span>
+          </div>
+        </div>
+        <div class="easyr-hero-features">
+          <h3>SRH 4/200 Sieve Rotator</h3>
+          <ul class="easyr-feature-list">
+            <li>Sieve rotation provides fast, thorough cleaning for up to four 200 mm (8 inch) lab sieves</li>
+            <li>Electrically powered holder rotates sieves into and out of the ultrasonic bath</li>
+            <li>Designed for 300 size Elmasonic ultrasonic cleaners, including EP300H and Select 300</li>
+            <li>Stainless steel construction for long service life</li>
+            <li>Positioned-at-angle cleaning helps contaminants fall to the tank bottom instead of re-trapping in mesh</li>
+            <li>Highly cost effective for cleaning multiple sieves, saving time and labor</li>
+          </ul>
+        </div>
       </div>
     </div>
   </div>
@@ -239,6 +283,7 @@
       </div>
     </div>
 </div>
+
 
   <h3 id="elmasonic-easy-r-models">Elmasonic Sieve Cleaners</h3>
 <div class="easyr-section">
