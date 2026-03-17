@@ -23,6 +23,21 @@ This directory contains utility scripts for interacting with the BigCommerce API
 
 ## Usage
 
+### Safety Guard: Channel Writes Locked
+
+Any BigCommerce API write to `/v3/channels*` is blocked by default in `scripts/bc-service.js` to prevent accidental storefront exposure changes.
+
+- Blocked by default: `POST`, `PUT`, `PATCH`, `DELETE` on `/v3/channels...`
+- Allowed by default: read-only `GET` requests
+
+Break-glass override (use only when intentionally changing channel state/site settings):
+
+```bash
+BC_ALLOW_CHANNEL_WRITES=true \
+BC_CHANNEL_WRITE_CONFIRM=I_UNDERSTAND_CHANNEL_WRITE_IMPACT \
+node your-script.js
+```
+
 ### bc-service.js
 
 General-purpose API helper with CLI interface.
@@ -585,6 +600,41 @@ Scores backlink equity preservation against local path continuity and redirect m
 node scripts/external/backlink-equity-preservation.js --backlink-json ./audit-output/2026-03-12/17-backlink-source.json --redirect-csv ./audit-output/2026-03-12/03-redirect-map.csv --seo-csv ./audit-output/2026-03-12/01-seo-compare.csv
 ```
 
+### auth/audit-customer-auth-readiness.js
+
+Read-only auth readiness audit for Tovatech channel `1785306`:
+- checks channel customer settings (including `allow_global_logins`)
+- checks storefront login/create-account page responses
+- writes a run artifact under `reports/content/runs/`
+
+```bash
+node scripts/auth/audit-customer-auth-readiness.js
+node scripts/auth/audit-customer-auth-readiness.js --origin https://tovatech-1785306.mybigcommerce.com --cookie "SHOP_SESSION_TOKEN=...; STORESUITE_CP_TOKEN=..."
+```
+
+### auth/smoke-test-auth-flows.js
+
+Read-only auth smoke test for login/signup surfaces:
+- validates `/login.php` reachability
+- validates create-account page signals (form vs blocked message)
+- performs a non-destructive customer API probe (invalid payload expects `422`)
+
+```bash
+node scripts/auth/smoke-test-auth-flows.js
+node scripts/auth/smoke-test-auth-flows.js --fail-on-blocked-signup
+```
+
+### auth/set-channel-global-logins.js
+
+Channel-scoped toggle for `allow_global_logins` on channel `1785306`.
+Default mode is dry-run. Use `--apply` to write.
+
+```bash
+node scripts/auth/set-channel-global-logins.js --enable
+node scripts/auth/set-channel-global-logins.js --enable --apply
+node scripts/auth/set-channel-global-logins.js --disable --apply
+```
+
 ### NPM shortcuts
 
 ```bash
@@ -592,6 +642,11 @@ npm run audit:pro
 npm run audit:pro:fast
 npm run audit:pro:no-external
 npm run audit:pro:no-lh
+npm run auth:audit
+npm run auth:smoke
+npm run auth:global-logins
+npm run auth:global-logins:apply
+npm run auth:global-logins:revert
 ```
 
 ## Security

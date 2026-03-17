@@ -5,6 +5,7 @@ const https = require("https");
 let cachedConfig = null;
 const TOVATECH_STORE_HASH = "ladgb845w3";
 const TOVATECH_CHANNEL_ID = 1785306;
+const CHANNEL_WRITE_BREAK_GLASS_CONFIRMATION = "I_UNDERSTAND_CHANNEL_WRITE_IMPACT";
 
 function loadEnvFile(filePath) {
   if (!fs.existsSync(filePath)) return;
@@ -97,6 +98,7 @@ function collectCategoryIdsFromTreeNodes(nodes) {
 
 function apiRequest(method, apiPath, body) {
   const cfg = loadConfig();
+  assertChannelWriteAllowed(method, apiPath);
   const data = body ? JSON.stringify(body) : null;
   const options = {
     hostname: "api.bigcommerce.com",
@@ -138,6 +140,34 @@ function apiRequest(method, apiPath, body) {
     if (data) req.write(data);
     req.end();
   });
+}
+
+function stripQuery(pathValue) {
+  return String(pathValue || "").split("?")[0];
+}
+
+function isChannelWriteRequest(method, apiPath) {
+  const writeMethod = ["POST", "PUT", "PATCH", "DELETE"].includes(String(method || "").toUpperCase());
+  if (!writeMethod) return false;
+  return /^\/v3\/channels(\/|$)/.test(stripQuery(apiPath));
+}
+
+function assertChannelWriteAllowed(method, apiPath) {
+  if (!isChannelWriteRequest(method, apiPath)) return;
+
+  const allow = String(process.env.BC_ALLOW_CHANNEL_WRITES || "").toLowerCase() === "true";
+  const confirmation = String(process.env.BC_CHANNEL_WRITE_CONFIRM || "").trim();
+  if (allow && confirmation === CHANNEL_WRITE_BREAK_GLASS_CONFIRMATION) return;
+
+  throw new Error(
+    [
+      `Blocked channel write: ${String(method || "").toUpperCase()} ${stripQuery(apiPath)}`,
+      "Channel-state/site writes are locked by default to prevent accidental storefront exposure changes.",
+      "Break-glass (explicit): set BC_ALLOW_CHANNEL_WRITES=true and",
+      `BC_CHANNEL_WRITE_CONFIRM=${CHANNEL_WRITE_BREAK_GLASS_CONFIRMATION}`,
+      "for the specific command you are running.",
+    ].join(" "),
+  );
 }
 
 async function getProductBySku(sku) {
