@@ -686,7 +686,7 @@ Related Articles
 
 P Line
 Elmasonic P
-Ultimate Control and Maximum Power - New Pulse Technology
+Ultimate Control and Maximum Power
  Elmasonic P benchtop ultrasonic cleaners
 
 * Dual frequency 37/80 kHz
@@ -843,17 +843,31 @@ Control panel with mode selection and timer makes it easy to reproduce processes
 verified
 Quality & Validation
 German-engineered precision with 3-year warranty.  Is this correct?
-Elmasonic Sieve Cleaners
+NEEDED HERE, KF&B FOR SRH 4/200
+Elmasonic Easy R Models
+
+
+
+
 Model
 	Tank Volume (gal)
 	Internal Dimensions (Dia × H in.)
+	Sieve Compatibility
 	Easy 50R
 	1.5
 	9.4 diameter × 5.5 height
+	Designed for 200 mm (8 in), 100 mm (4 in), and 75 mm (3 in) sieves
 	Easy 350R
 	18
 	23.4 diameter × 9.6 height
-	Downloads & Resources
+	Designed for large-format sieves, including 300 mm (12 in) and larger
+	SRH 4/200
+	Fits Elmasonic 300
+	—
+	Holds four 200 mm (8 in) sieves; designed for Elmasonic 300 ultrasonic tanks
+
+
+Downloads & Resources
 description
 Product Brochure
 Overview of Easy R features, specifications, and sieve cleaning applications.
@@ -894,7 +908,7 @@ Key Features & Benefits
 * Programmable presets with up to 4 stored programs
 * Timer 1 minute–6 hours; heat 25°C–80°C (or °F)
 * Power boost for stubborn soils; Eco for quiet gentle cleaning
-* Side-controlled drains on 60–300; valve + drain on 500/900
+* Side-controlled drains on 60-900 tank sizes
  Elmasonic Select 300 Ultrasonic Cleaner
 
 Elmasonic Select
@@ -922,12 +936,12 @@ Quickly remove trapped air from solvents and fresh cleaning solutions.
 thermostat
 Heater
 Select 25°C to 80°C or in °F; can program unit to auto-start when it reaches set temperature.
-timer
+12:34
 Digital Timer
 Set 1 minute to 6 hours; count-down display with audio/visual completion signal.
 water_drop
 Drain
-Side-controlled rear drain on Select 60–300; side-controlled valve and drain on Select 500 and 900.
+Side valve for draining on all units.
  Elma Ultrasonic Cleaners 2-Year Warranty
 
 Elma 2 Year Warranty
@@ -1281,13 +1295,27 @@ Related Articles
 
 
 Kits
-Ultrasonic Cleaning Kits
-Purpose-built bundles for firearm maintenance and DIY liposomal mixing. Pick the kit type that matches your workflow and batch size.
-Gun Cleaning KitsLiposomal Kits
+Kits
+Purpose-built bundles for firearm maintenance and DIY liposomal vitamin preparation.
+ Ultrasonic cleaning kits overview image
+
+* inventory_2Purpose-built bundles for firearm maintenance
+* scienceDIY liposomal mixing. Pick the kit type that matches your workflow
+* monitor_weightbatch size
+Contact a Specialist
+
+
+
+
+Edit chip: DIY Liposomal vitamin prep, pick kit for your batch size
+Remove chip: Batch size
+
+
+Under Liposomal Vitamin C image:  Liposomal vitamin C preparation kits for consistent batches
 
 
 Choose your kit type
-Each kit includes a matched ultrasonic cleaner plus accessories so you can get results right away.
+Each kit includes a matched ultrasonic cleaner plus accessories so you can get the best results.
  Gun cleaning kit
 
 Gun cleaning kits
@@ -1296,7 +1324,7 @@ Shop gun cleaning kits
  Liposomal vitamin C kit
 
 Liposomal vitamin C kits
-DIY liposomal vitamin C mixing in beakers with repeatable batch sizes.
+Kit to prepare liposomal vitamin C includes powerful ultrasonic tank, beakers, and beaker support.
 Shop liposomal kits
 Featured gun cleaning kits
  L&R HCS 200 gun cleaning kit
@@ -1323,7 +1351,7 @@ View kit
  Sharpertek professional gun cleaning kit
 
 Sharpertek Professional Kit
-Higher-throughput system for multi-weapon workflows.
+Higher-throughput system for multi-handgun workflows.
 * SKU: 6L DBL GUN SET
 * Professional cleaning and lubricating setup
 View kit
@@ -1349,21 +1377,31 @@ High power kit for efficient encapsulation.
 * SKU: FSP30SE-L
 * Makes up to 54 oz
 View kit
+NEEDED HERE, BEAKER KITS FOR FSC
+
+
 Resources
 * Gun cleaning with ultrasonic kits
 * DIY liposomal vitamin C guide
 * Talk to an ultrasonic specialist
 Frequently Asked Questions
-How do I choose between gun cleaning kits and liposomal kits?
-Choose based on application: gun cleaning kits are configured for firearms maintenance, while liposomal kits are configured for beaker-based DIY liposomal mixing.
 Are accessories already included in these kits?
-Yes. Kits are assembled as matched packages so you can start quickly with the cleaner and core accessories required for the listed workflow.
+Yes. Kits are assembled as matched packages so you can start quickly with the cleaner and core accessories required for the application.
+What weapon sizes can I clean with these kits?
+I’m working on this answer, it’s dinner time
 
 
 Gun Cleaning
-Ultrasonic Gun Cleaning Kits
-Complete firearm cleaning and lubricating systems for benches, armories, and pro shops. Ultrasonic cavitation reaches tight channels and small parts with less scrubbing.
-Talk to an ultrasonic specialist
+Gun Cleaning Kits
+Complete firearm cleaning and lubricating systems for benches, armories, and pro shops.
+ Ultrasonic gun cleaning kit image
+
+* cleaning_servicesComplete firearm cleaning
+* oil_barrellubricating systems for benches
+* gavelarmories
+Contact a Specialist
+
+
 
 
 Why ultrasonic for firearms
@@ -1421,9 +1459,12 @@ Yes. The recommended workflow includes ultrasonic cleaning first, followed by lu
 
 
 Liposomal C
-Liposomal Vitamin C Kits
-DIY liposomal vitamin C mixing in beakers with matched ultrasonic cleaners. Choose the kit size that fits your batch output.
-Get sizing helpCompare all kits
+Liposomal Vitamin C
+DIY liposomal vitamin C mixing in beakers with matched ultrasonic cleaners.
+ Liposomal vitamin C kit image * scienceDIY liposomal vitamin C mixing in beakers with matched ultrasonic cleaners
+* biotechLiposomal
+* medicationVitamin
+Contact a Specialist
 Why ultrasonic mixing
 Ultrasonic cavitation helps mix and encapsulate ingredients more consistently than manual stirring.
 Consistent results
@@ -1562,47 +1603,182 @@ Related Articles
 
 
 Ultrasonic Cleaning Solutions
+Ultrasonic Cleaning Solutions
+Premium biodegradable cleaning chemistry for every application and material type.
+ Ultrasonic cleaning solutions
+
+* ecoPremium biodegradable cleaning chemistry for every application
+* categorymaterial type
+* cleaning_servicesCleaning
+Contact a Specialist
+
+
+Selecting the correct ultrasonic cleaner solution is as critical as selecting the right equipment. Just as the ultrasonic cleaner you use does not restrict which solution you use, your choices are based on what you're cleaning and the type of contaminants being removed. We stock premium biodegradable concentrates-a far cry from chemistries of the past that posed health and disposal concerns.
+Choose a Cleaning Solution by Application
+Start with your part type and contamination, then shop a recommended concentrate. If your materials are sensitive or regulated, contact us before ordering and we will confirm chemistry fit.
+Image opportunity here
+Metals with Oil and Heavy Shop Soils
+Best for grease, soot, combustion residue, and general production contamination.
+Shop Elma tec clean A4
+Electronics and PCB Cleaning
+Designed for flux residue, fingerprints, and light oils on electronic assemblies.
+Shop Elma tec clean A1
+Medical Instruments and Labware
+Good fit for mixed lab materials where reliable, repeatable cleaning is required.
+Shop Elma Lab Clean N10
+Firearms and Carbon Removal
+Formulated for carbon, oil, and residue on firearm components.
+Shop GunClean L6
+Need confirmation before purchase? Talk to our applications team or call (908) 402-7243.
+Cleaning Solution Quick Reference
+Compare our most-used concentrates by application, contaminant, and recommended dilution.
+Product name
+	Parts to clean
+	For removal of
+	Dilute to
+	Elma tec clean A4
+2.5L | 10L | 25L
+	Engine parts, all metals, glass, ceramics, plastics, rubber
+	Oil, grease, combustion residues, soot, dust, other organic contamination
+	2-5%
+	Elma tec clean A1
+2.5L | 10L | 25L
+	Electronics, PCBs, electromechanical components, fine optics
+	Flux residues, polishing suspensions, grease, oil, dust, fingerprints
+	3-10%
+	Elma Lab Clean N10
+2.5L | 10L | 25L
+	Medical instruments & labware of metals, light metals, glass, ceramics, plastics
+	Emulsions, residues of markings & labels, lime soaps, light greases & oils, fingerprints, dust
+	1-2%
+	Elma tec clean S1
+2.5L | 10L
+	Non-ferrous & light metals, PCBs, stainless steel, glass, plastics
+	Mineral deposits, oxide layers, rust, lime; polishing media, mineral grease, oil
+	1-5%
+	Elma tec clean A2
+2.5L
+	Ferrous & non-ferrous metals, precious metals, glass; brighten brass & copper
+	Oil, fat, grease, sweat, oxides, buffing compounds
+	3-5%
+	Elma tec clean N1
+2.5L
+	Gentle cleaning of metals, plastics, ceramics, glass, rubber, jewelry
+	Oils, greases, grinding, lapping, polishing residues, dust, fingerprints
+	5%
+	CLN-SC75
+1Gal | 5Gal
+	Slightly acidic for removing polyurea, polyurethane, epoxies, resins, and water- or oil-based paints from spray gun parts and tools
+	Spray-gun parts, stainless steel, brass, and more
+	50% to full strength
+	JewelryClean S8
+2Qt
+	Silver, platinum, jewelry, gems
+	Dirt, grease, buffing compounds, rouge, tripoli, oxides
+	2-5%
+	Elma clean 260 (ec 260 d&s)
+2.5L | 10L
+	Aluminum, laser-machined parts, light metal alloys; glassy, ceramic and mineral surfaces, plastics
+	Aqueous cooling emulsions, greases, oils, fingerprints, dust, lime soaps
+	2%
+	Mold Release
+5Gal
+	Steel molds, injection molding tools
+	Burnt-on plastic and rubber
+	50% to full strength
+	Elma tec clean KS
+1.0L | 2.5L
+	Steel, gray cast iron, hard metals
+	Prevents corrosion of metals during/after aqueous cleaning
+	0.05-0.5%
+	Shellac Buster
+1Gal | 5Gal
+	Heavily soiled carburetors, engine parts, production equipment, tools, mixing vats, tanks, drums
+	Carbon, varnish, shellac, rust, printing inks, paints, adhesives, powder coatings, grease, oil
+	Full strength
+	GunClean L6
+1Gal
+	Guns, rifles, aluminum parts
+	Carbon, oil, grease, dirt
+	10%
+	GunLube L5
+1Gal
+	Lubricates guns, rifles, bicycle parts
+
+	Full strength
+	Hydro-Sonic Non-ammoniated
+1Gal
+	Heavily soiled metal parts, printing plates
+	Ink, dyes, grease, heavy soils, varnish
+	Makes 8 gallons of solution per bottle
+	NTB-100
+1Gal | 5Gal
+	Carbon steel, aluminum, brass parts; coating equipment, spray guns
+	Epoxy resins, lacquer coatings, 2-part ISO polyurea coatings
+	50% to full strength
+	Medclean C7
+4x1Gal
+	Medical and dental instruments
+	Blood, tissue, ointments, bodily excretions
+	1-3%
+	Ultrasonic Cleaning Solutions and Applications
+Equipment and chemistry decisions can be made in parallel: the ultrasonic cleaner you use does not limit the ultrasonic cleaning liquid you choose. The choice depends on what you are cleaning and the contaminants being removed. If you are unfamiliar with the process, review how ultrasonic cleaning works.
+Types of Ultrasonic Cleaning Solutions
+Most ultrasonic cleaning solutions (also called soaps, chemicals, detergents) are water-based biodegradable concentrates—though some are used full strength. Modern formulations avoid legacy chemistries that created health and disposal challenges.
+Classification by pH (acidity/alkalinity)
+* Alkaline (>7): e.g., Elma tec clean A4, a demulsifying solution for oil, grease, soot, coking, forge dust, fingerprints.
+* Acidic (<7): e.g., Elma tec clean S1, a demulsifying cleaner for rust, lime, oxide films, grease, oil on nonferrous metals.
+* Neutral (~7): e.g., Elma Lab Clean N10, a demulsifying formula safe for metals, plastics, ceramics, glass, and rubber.
+Classification by contaminant handling
+* Emulsifying formulations: Keep oily contaminants in suspension; best for low-volume cleaning. Performance declines as soils build up.
+* Demulsifying formulations: Allow oils to float for skimming, extending bath life; preferred for high-volume or continuous use.
+In both cases, hard particles settle to the bottom of the tank and should be removed when solutions are changed.
+Optimizing Ultrasonic Cleaner Solution Use
+* Dilution: Follow the manufacturer’s recommended percentage (e.g., 5–10%) for efficacy and cost control.
+* Degassing: Fresh baths hold air that inhibits cleaning; use degas/dynamic mode or run unloaded until bubbling stops.
+* Temperature: Run at the specified temperature; heaters speed warm-up and improve cavitation efficiency.
+* Acid safety: For strong acids, use an acid-resistant insert placed in a water/surfactant bath to protect the stainless tank.
+* SDS: Review Safety Data Sheets for chemistry, handling, and disposal guidance.
+* Economy: Skim demulsified oils, filter when possible, and follow tips for extending bath life to maximize solution value.
+Solution Selection Guidance
+Dilution Matters
+Most solutions are concentrated and must be diluted before use. Recommended dilution ratios range from 0.05% to full strength depending on contamination type and material being cleaned.
+Temperature & Safety
+Manufacturers provide detailed instructions on dilution, recommended cleaning temperatures, and Safety Data Sheets (SDS, formerly MSDS) detailing chemistry, handling, and disposal procedures.
+Acidic Solution Protection
+When using strong acids, protect stainless steel tanks with an acid-resistant tub insert containing tap water and surfactant to prevent tank damage.
+Proper Disposal
+Although most ultrasonic cleaning solutions are biodegradable, waste solutions contain contaminants and must be disposed of properly. Consult local environmental regulations.
+Extended Bath Life
+Demulsifying solutions and filtration equipment extend cleaning solution life by removing contaminants, reducing operating costs and environmental impact.
+Material Compatibility
+Select solutions based on material compatibility. Neutral solutions work with metals, plastics, ceramics, glass, and rubber. Acidic for nonferrous metals. Alkaline for oils and heavy soils.
 FAQs: Ultrasonic Cleaning Solutions
-
-
 What ultrasonic cleaning solution should I use?
-Choose by material of composition and contaminant. Match chemistry to what is on the part (oil, carbon, oxide, flux, biological residue) and verify compatibility with the substrate.
-
-
+Choose by material and contaminant. Match chemistry to what is on the part (oil, carbon, oxide, flux, biological residue) and verify compatibility with the substrate.
 Can I use plain water in an ultrasonic cleaner?
 For light soils, sometimes. For production cleaning, a purpose-formulated solution is usually required for wetting, soil lift, and repeatable results.
-
-
 How do I choose alkaline, acidic, or neutral chemistry?
 Alkaline chemistries are commonly used for oils and grease, acidic for oxide, rust, and mineral films, and neutral for mixed-material sensitivity. Confirm with technical data and SDS.
-
-
 What dilution ratio should I use?
 Start with the manufacturer’s recommended range. Increase only if cleaning results require it. Over-concentration can increase cost, residue, and rinse load.
-
-
 What temperature is best for ultrasonic cleaning solutions?
 Use the chemistry’s specified temperature window. Warmer baths often improve cleaning speed, but excessive heat can damage parts, coatings, or chemistry stability.
-
-
 Why should I degas a fresh bath?
 Freshly mixed solutions hold dissolved air that reduces cavitation efficiency. Degassing before production cycles improves consistency and cleaning performance.
-
-
 How do I know when to change the bath?
 Change when cleaning time increases, parts come out inconsistent, the bath is visibly loaded (cloudy, oily, particulate), or quality limits are missed.
-
-
 Can I mix different ultrasonic cleaning chemicals?
 No, not unless explicitly approved by the manufacturer. Mixing can reduce performance, create residue, or introduce safety and compliance issues.
-
-
 Are flammable solvents safe in any ultrasonic cleaner?
 No. Flammable solvents require properly rated systems, containment, ventilation, and EHS controls. Use your flammable-solvent workflow and equipment guidance.
-
-
 How should spent ultrasonic solution be handled?
 Treat disposal as a compliance task. Follow SDS guidance plus site, local, and federal disposal requirements based on both chemistry and removed contaminants.
+Not Sure Which Solution is Right for Your Application?
+Our experts help you select the perfect ultrasonic cleaner solution for your specific materials and contaminants. We provide detailed recommendations on dilution, safety, and disposal.
+Get Expert Advice
+
+
 Flammable Solvent
 I suggest using the same order (SOL XP, Beaker Kits, Elmasolvex VA) in all sections. Currently the section for Selecting the Right Path changes the order to Beaker Kits, SOL XP, ElmasolvexVA.  We should pick one order and stick with it for all the sections.  If you want the order to match the popularity, it would be Beaker Kits first and SOL XP second.  Using that order would mean changing the two sections at the top.  The main thing is to keep a consistent order.
 

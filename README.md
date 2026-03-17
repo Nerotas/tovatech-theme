@@ -207,6 +207,36 @@ npm run redirect:validate        # Validate redirect map
 
 ---
 
+## Feedback Apply Workflow (Site-wide Copy Updates)
+
+Use this when `ProductFeedback/Feedback_CopyPaste.txt` drives copy changes across many pages/templates.
+
+1. Create a run plan from the template:
+```bash
+cp ProductFeedback/Feedback_Apply_Plan.example.json ProductFeedback/Feedback_Apply_Plan.json
+```
+2. Edit `ProductFeedback/Feedback_Apply_Plan.json` with all target files and find/replace operations.
+3. Run dry-run first:
+```bash
+npm run feedback:dry
+```
+Or generate a proposal-focused report (same dry-run engine):
+```bash
+npm run feedback:propose
+```
+4. Apply when dry-run output is clean:
+```bash
+npm run feedback:apply
+```
+
+Each execution appends:
+- Markdown log: `reports/content/FEEDBACK-APPLY-LOG.md`
+- JSON run artifact: `reports/content/runs/feedback-run-*.json`
+
+Dry/propose runs include a **Proposed Changes** section with before/after diff snippets and line numbers.
+
+---
+
 ## Reports Directory
 
 Reports are auto-organized by type:
@@ -218,6 +248,7 @@ Reports are auto-organized by type:
 | `reports/launch/` | Launch gates, redirect coverage |
 | `reports/products/` | Product audits, remediation plans |
 | `reports/category/` | Category HowTo, related articles |
+| `reports/content/` | Feedback apply execution log + per-run JSON artifacts |
 | `reports/comparisons/` | Cross-site comparisons |
 | `reports/raw/` | Raw JSON/lighthouse outputs |
 

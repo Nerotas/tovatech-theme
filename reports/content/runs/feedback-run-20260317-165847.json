@@ -1,0 +1,53 @@
+{
+  "started_at": "2026-03-17T16:58:47.074Z",
+  "started_local": "2026-03-17 11:58:47 America/Chicago",
+  "mode": "DRY-RUN",
+  "status": "SUCCESS",
+  "strict": false,
+  "run_label": "",
+  "plan": "ProductFeedback/Feedback_Apply_Plan.json",
+  "source": "ProductFeedback/Feedback_CopyPaste.txt",
+  "targets": [
+    {
+      "target": "tovatech-theme/templates/components/category/ultrasonic-cleaners/kits.html",
+      "page_url": "/ultrasonic-cleaners/kits/",
+      "status": "no-change",
+      "changes_applied": 0,
+      "note": "No text changes"
+    }
+  ],
+  "details": [
+    {
+      "target": "tovatech-theme/templates/components/category/ultrasonic-cleaners/kits.html",
+      "operation_id": "kits-lead-copy-001",
+      "description": "Update kits lead sentence from latest feedback",
+      "find": "Each kit includes a matched ultrasonic cleaner plus accessories so you can get results right away.",
+      "replace": "Each kit includes a matched ultrasonic cleaner plus accessories so you can get the best results.",
+      "line": 0,
+      "found_count": 0,
+      "replaced_count": 0,
+      "status": "skipped (Found 0, expected at least 1)"
+    },
+    {
+      "target": "tovatech-theme/templates/components/category/ultrasonic-cleaners/kits.html",
+      "operation_id": "kits-liposomal-copy-002",
+      "description": "Apply updated Liposomal kit card description",
+      "find": "DIY liposomal vitamin C mixing in beakers with repeatable batch sizes.",
+      "replace": "Kit to prepare liposomal vitamin C includes powerful ultrasonic tank, beakers, and beaker support.",
+      "line": 0,
+      "found_count": 0,
+      "replaced_count": 0,
+      "status": "skipped (Found 0, expected at least 1)"
+    }
+  ],
+  "summary": {
+    "targets_total": 1,
+    "targets_changed": 0,
+    "changes_applied": 0,
+    "errors": 0
+  },
+  "errors": [],
+  "completed_at": "2026-03-17T16:58:47.085Z",
+  "completed_local": "2026-03-17 11:58:47 America/Chicago",
+  "run_json": "reports/content/runs/feedback-run-20260317-165847.json"
+}

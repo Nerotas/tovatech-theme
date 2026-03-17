@@ -1,0 +1,31 @@
+{
+  "source": "ProductFeedback/Feedback_CopyPaste.txt",
+  "operations": [
+    {
+      "id": "kits-lead-copy-001",
+      "description": "Update kits lead sentence from latest feedback",
+      "target": "tovatech-theme/templates/components/category/ultrasonic-cleaners/kits.html",
+      "page_url": "/ultrasonic-cleaners/kits/",
+      "changes": [
+        {
+          "find": "Each kit includes a matched ultrasonic cleaner plus accessories so you can get results right away.",
+          "replace": "Each kit includes a matched ultrasonic cleaner plus accessories so you can get the best results.",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "kits-liposomal-copy-002",
+      "description": "Apply updated Liposomal kit card description",
+      "target": "tovatech-theme/templates/components/category/ultrasonic-cleaners/kits.html",
+      "page_url": "/ultrasonic-cleaners/kits/",
+      "changes": [
+        {
+          "find": "DIY liposomal vitamin C mixing in beakers with repeatable batch sizes.",
+          "replace": "Kit to prepare liposomal vitamin C includes powerful ultrasonic tank, beakers, and beaker support.",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}
