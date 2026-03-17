@@ -25,13 +25,13 @@
                 <a class="forgot-password" href="{{urls.auth.forgot_password}}">{{lang 'login.forgot_password' }}</a>
             </div>
         </form>
-        {{#if settings.account_creation_enabled}}
-            <div class="new-customer">
-                <div class="panel">
-                    <div class="panel-header">
-                        <h2 class="panel-title">{{lang 'login.new_customer.heading' }}</h2>
-                    </div>
-                    <div class="panel-body">
+        <div class="new-customer">
+            <div class="panel">
+                <div class="panel-header">
+                    <h2 class="panel-title">{{lang 'login.new_customer.heading' }}</h2>
+                </div>
+                <div class="panel-body">
+                    {{#if settings.account_creation_enabled}}
                         <p class="new-customer-intro">{{lang 'login.new_customer.intro' }}</p>
                         <ul class="new-customer-fact-list">
                             <li class="new-customer-fact">{{lang 'login.new_customer.fact1' }}</li>
@@ -41,10 +41,13 @@
                             <li class="new-customer-fact">{{lang 'login.new_customer.fact5' }}</li>
                         </ul>
                         <a href="{{urls.auth.create_account}}"><button class="button button--primary">{{lang 'login.new_customer.create_account' }}</button></a>
-                    </div>
+                    {{else}}
+                        <p class="new-customer-intro">New account signup is currently unavailable on this storefront.</p>
+                        <a href="/contact-us/"><button class="button button--primary">Request Account Access</button></a>
+                    {{/if}}
                 </div>
             </div>
-        {{/if}}
+        </div>
     </div>
 </div>
 {{/partial}}

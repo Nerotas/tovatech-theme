@@ -25,6 +25,16 @@
                         <input type="submit" class="button button--primary" value="{{lang 'forms.create_account.submit_value' }}" />
                     </div>
                 </form>
+            {{else}}
+                <div class="alertBox alertBox--info">
+                    <div class="alertBox-column alertBox-icon">
+                        <icon glyph="ic-info" />
+                    </div>
+                    <p class="alertBox-column alertBox-message">
+                        New account signup is currently unavailable on this storefront.
+                    </p>
+                </div>
+                <p><a class="button button--primary" href="/contact-us/">Request Account Access</a></p>
             {{/if}}
         </div>
     </div>

@@ -61,10 +61,8 @@
         <a class="navUser-action navUser-item--compare" href="{{urls.compare}}" data-compare-nav><svg class="header-icon compare-icon"><use xlink:href="#icon-compare"></use></svg><span class="countPill countPill--positive countPill--alt compare"></span></a>
 
         <!-- <li class="navUser-item navUser-item--account user-icons account"> -->
-                {{#if settings.account_creation_enabled}}
-                    <!-- <a class="navUser-action" href="{{urls.auth.login}}"><svg class="header-icon account-icon"><use xlink:href="#icon-account"></use></svg></a> -->
-                    {{> components/common/account-link}}
-                {{/if}}
+                <!-- Always expose login entry points, even when account creation is disabled. -->
+                {{> components/common/account-link}}
         <!-- </li> -->
 
         <li class="navUser-item quicksearch mobile">

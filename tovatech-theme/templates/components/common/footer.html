@@ -41,16 +41,15 @@
                             <a href="{{#contains url '/pages.php'}}/{{else}}{{url}}{{/contains}}">{{name}}</a>
                         </li>
                     {{/each}}
-                    {{#if settings.account_creation_enabled}}
-                        {{#if customer}}
-                            <li><a class="" href="{{urls.account.index}}">{{lang 'common.account'}}</a></li>
-                            <li><a class="" href="{{urls.auth.logout}}">{{lang 'common.logout'}}</a></li>
-                        {{else}}
-                            <li><a class="" href="{{urls.auth.login}}">{{lang 'common.login'}}  </a>
-                            {{#if settings.account_creation_enabled}}
-                                <span class="navUser-or"> {{ lang 'common.or' }} </span> <a class="" href="{{urls.auth.create_account}}">  {{lang 'common.sign_up'}}</a></li>
-                            {{/if}}
+                    {{#if customer}}
+                        <li><a class="" href="{{urls.account.index}}">{{lang 'common.account'}}</a></li>
+                        <li><a class="" href="{{urls.auth.logout}}">{{lang 'common.logout'}}</a></li>
+                    {{else}}
+                        <li><a class="" href="{{urls.auth.login}}">{{lang 'common.login'}}  </a>
+                        {{#if settings.account_creation_enabled}}
+                            <span class="navUser-or"> {{ lang 'common.or' }} </span> <a class="" href="{{urls.auth.create_account}}">  {{lang 'common.sign_up'}}</a>
                         {{/if}}
+                        </li>
                     {{/if}}
                     <li>
                         <a href="{{urls.sitemap}}">{{lang 'sitemap.page_title'}}</a>
