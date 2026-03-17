@@ -88,3 +88,6 @@ exports
 C:*lighthouse.*/
 tovatech-theme/C:*lighthouse.*/
 audit-output
+
+# Feedback automation run artifacts
+reports/content/runs/*.json

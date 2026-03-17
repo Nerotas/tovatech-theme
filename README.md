@@ -209,25 +209,65 @@ npm run redirect:validate        # Validate redirect map
 
 ## Feedback Apply Workflow (Site-wide Copy Updates)
 
-Use this when `ProductFeedback/Feedback_CopyPaste.txt` drives copy changes across many pages/templates.
+Use this when `ProductFeedback/Feedback_CopyPaste.txt` is the source-of-truth for repo-wide copy/content updates.
 
-1. Create a run plan from the template:
-```bash
-cp ProductFeedback/Feedback_Apply_Plan.example.json ProductFeedback/Feedback_Apply_Plan.json
+### Chat-style command contract
+
+Paste one of these in Codex chat:
+
+```text
+FEEDBACK_UPDATE MODE=PROPOSE RUN_LABEL="2026-03-17 batch-1"
 ```
-2. Edit `ProductFeedback/Feedback_Apply_Plan.json` with all target files and find/replace operations.
-3. Run dry-run first:
-```bash
-npm run feedback:dry
+
+```text
+FEEDBACK_UPDATE MODE=APPLY RUN_LABEL="2026-03-17 batch-1"
 ```
-Or generate a proposal-focused report (same dry-run engine):
+
+### Terminal equivalent
+
+```bash
+npm run feedback:update -- 'FEEDBACK_UPDATE MODE=PROPOSE RUN_LABEL="2026-03-17 batch-1"'
+npm run feedback:update -- 'FEEDBACK_UPDATE MODE=APPLY RUN_LABEL="2026-03-17 batch-1"'
+```
+
+You can still run shortcuts:
+
 ```bash
 npm run feedback:propose
-```
-4. Apply when dry-run output is clean:
-```bash
 npm run feedback:apply
 ```
+
+### Feedback block format (`Feedback_CopyPaste.txt`)
+
+Use fenced `feedback-op` blocks:
+
+````text
+```feedback-op
+id: p-line-display-001
+status: ready
+description: Add display bullet to P line benefits
+op: insert_after
+target_mode: repo
+target_glob: tovatech-theme/templates/components/**/*.html
+page_url: /ultrasonic-cleaners/benchtop/elmasonic-p/
+anchor: * Variable power control
+content: |
+  * Convenient Digital Display
+count: 1
+```
+````
+
+Supported `op` values:
+- `replace` (`find`, `replace`, optional `count`)
+- `insert_after` / `insert_before` (`anchor`, `content`, optional `count`)
+- `delete_text` (`find`, optional `count`)
+- `delete_between` (`start_anchor`, `end_anchor`, optional `count`)
+
+Defaults and safety:
+- `MODE=PROPOSE` is dry-run and reports proposals only.
+- `MODE=APPLY` writes file changes.
+- Exact matching only (deterministic, no fuzzy matching).
+- Repo scan excludes `.git/`, `node_modules/`, `reports/raw/`, `reports/content/`, `tovatech-theme/assets/dist/`, and `audit-output/`.
 
 Each execution appends:
 - Markdown log: `reports/content/FEEDBACK-APPLY-LOG.md`
