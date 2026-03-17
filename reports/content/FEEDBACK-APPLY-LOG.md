@@ -165,6 +165,34 @@ No proposed text changes in this run.
 | tovatech-theme/templates/components/category/ultrasonic-cleaners/kits.html | kits-lead-copy-001-c1 | replace | Update kits lead sentence from latest feedback | Each kit includes a matched ultrasonic cleaner plus accessories so you can get results ... | Each kit includes a matched ultrasonic cleaner plus accessories so you can get the best... | 0 | 0 | skipped (No target files matched operation) |
 | tovatech-theme/templates/components/category/ultrasonic-cleaners/kits.html | kits-liposomal-copy-002-c1 | replace | Apply updated Liposomal kit card description | DIY liposomal vitamin C mixing in beakers with repeatable batch sizes. | Kit to prepare liposomal vitamin C includes powerful ultrasonic tank, beakers, and beak... | 0 | 0 | skipped (No target files matched operation) |
 
+## 2026-03-17 15:00:22 America/Chicago | APPLY | SUCCESS
+
+- Run label: `2026-03-17 batch-auto-apply`
+- Source: `ProductFeedback/Feedback_CopyPaste.txt`
+- Scope: `repo-wide`
+- Scan mode: `diff-only`
+- Strict mode: **on**
+- Targets processed: **1**
+- Targets changed: **1**
+- Change operations applied: **12**
+- Skipped items: **1**
+- Run JSON: `reports/content/runs/feedback-run-20260317-150022-apply.json`
+
+### Targeted Pages
+| Target File | Changes Applied | Status | Notes |
+|---|---:|---|---|
+| tovatech-theme/templates/components/category/cleaner-solutions.html | 12 | changed | Strict exact-match replacements applied |
+
+### Skipped Items
+| Item | Reason |
+|---|---|
+| Elma Lab Clean N10 row wording update | Already resolved in target file |
+
+### Discussion Todo
+| Item |
+|---|
+| Replace marker text "Add link here" with final flammable-solvent section URL when available |
+
 ### Proposed Changes
 No proposed text changes in this run.
 

@@ -1652,7 +1652,7 @@ Product name
 	3-10%
 	Elma Lab Clean N10
 2.5L | 10L | 25L
-	Medical instruments & labware of metals, light metals, glass, ceramics, plastics
+	Delicate instruments & labware of metals, light metals, glass, ceramics, plastics
 	Emulsions, residues of markings & labels, lime soaps, light greases & oils, fingerprints, dust
 	1-2%
 	Elma tec clean S1
@@ -1672,8 +1672,8 @@ Product name
 	5%
 	CLN-SC75
 1Gal | 5Gal
-	Slightly acidic for removing polyurea, polyurethane, epoxies, resins, and water- or oil-based paints from spray gun parts and tools
-	Spray-gun parts, stainless steel, brass, and more
+	Spray gun parts and tools, brass, stainless steel
+	Polyurea, polyurethane, epoxies, resins, water- or oil-based paints
 	50% to full strength
 	JewelryClean S8
 2Qt
@@ -1718,7 +1718,7 @@ Product name
 	NTB-100
 1Gal | 5Gal
 	Carbon steel, aluminum, brass parts; coating equipment, spray guns
-	Epoxy resins, lacquer coatings, 2-part ISO polyurea coatings
+	Epoxy resins, adhesives, lacquer coatings, 2-part ISO polyurea coatings
 	50% to full strength
 	Medclean C7
 4x1Gal
@@ -1748,17 +1748,17 @@ Manufacturers provide detailed instructions on the ultrasonic cleaner solution u
 
 Solution Selection Guidance
 Dilution Matters
-Most solutions are concentrated and must be diluted before use. Recommended dilution ratios range from 0.05% to full strength depending on contamination type and material being cleaned.
+Most solutions are concentrated and must be diluted before use. Recommended dilution ratios range from 0.05% to full strength depending on solution type, contamination type and material being cleaned.
 Temperature & Safety
 Manufacturers provide detailed instructions on dilution, recommended cleaning temperatures, and Safety Data Sheets (SDS, formerly MSDS) detailing chemistry, handling, and disposal procedures.
 Acidic Solution Protection
-When using strong acids, protect stainless steel tanks with an acid-resistant tub insert containing tap water and surfactant to prevent tank damage.
+When using strong acids, protect stainless steel tanks with an acid-resistant tub. The tub is inserted into an ultrasonic tank containing tap water and surfactant.
 Proper Disposal
 Although most ultrasonic cleaning solutions are biodegradable, waste solutions contain contaminants and must be disposed of properly. Consult local environmental regulations.
 Extended Bath Life
-Demulsifying solutions and filtration equipment extend cleaning solution life by removing contaminants, reducing operating costs and environmental impact.
+Filtration and oil skimming equipment extend cleaning solution life by removing contaminants, reducing operating costs and environmental impact.
 Material Compatibility
-Select solutions based on material compatibility. Neutral solutions work with metals, plastics, ceramics, glass, and rubber. Acidic for nonferrous metals. Alkaline for oils and heavy soils.
+Check parts to be cleaned for compatibility with cleaning solutions.  When cleaning very sensitive materials select a neutral solution such as Elma lab clean N10. Most cleaning solutions have technical data sheets that list suitable substrates to be cleaned.
 FAQs: Ultrasonic Cleaning Solutions
 What ultrasonic cleaning solution should I use?
 Choose by material and contaminant. Match chemistry to what is on the part (oil, carbon, oxide, flux, biological residue) and verify compatibility with the substrate.
@@ -1767,17 +1767,17 @@ For light soils, sometimes. For production cleaning, a purpose-formulated soluti
 How do I choose alkaline, acidic, or neutral chemistry?
 Alkaline chemistries are commonly used for oils and grease, acidic for oxide, rust, and mineral films, and neutral for mixed-material sensitivity. Confirm with technical data and SDS.
 What dilution ratio should I use?
-Start with the manufacturer’s recommended range. Increase only if cleaning results require it. Over-concentration can increase cost, residue, and rinse load.
+Use the manufacturer’s recommended range. Over-concentration can increase cost, residue, and rinse load.
 What temperature is best for ultrasonic cleaning solutions?
-Use the chemistry’s specified temperature window. Warmer baths often improve cleaning speed, but excessive heat can damage parts, coatings, or chemistry stability.
+Use the chemistry’s specified temperature window. Warmer baths often improve cleaning speed, but excessive heat can damage parts or coatings. Heat also decreases cavitation efficiency.
 Why should I degas a fresh bath?
-Freshly mixed solutions hold dissolved air that reduces cavitation efficiency. Degassing before production cycles improves consistency and cleaning performance.
+Freshly mixed solutions hold dispersed and dissolved air that inhibit cavitation. Degassing before production cycles improves consistency and cleaning performance.
 How do I know when to change the bath?
 Change when cleaning time increases, parts come out inconsistent, the bath is visibly loaded (cloudy, oily, particulate), or quality limits are missed.
 Can I mix different ultrasonic cleaning chemicals?
 No, not unless explicitly approved by the manufacturer. Mixing can reduce performance, create residue, or introduce safety and compliance issues.
 Are flammable solvents safe in any ultrasonic cleaner?
-No. Flammable solvents require properly rated systems, containment, ventilation, and EHS controls. Use your flammable-solvent workflow and equipment guidance.
+No. A conventional ultrasonic cleaner should never be filled with a liquid that has a flash point.  Flammable solvents require properly rated systems, containment, ventilation, and EHS controls. See our section on cleaning with flammable solvents. Add link here
 How should spent ultrasonic solution be handled?
 Treat disposal as a compliance task. Follow SDS guidance plus site, local, and federal disposal requirements based on both chemistry and removed contaminants.
 Not Sure Which Solution is Right for Your Application?
