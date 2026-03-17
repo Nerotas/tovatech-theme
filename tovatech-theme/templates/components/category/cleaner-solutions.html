@@ -1,7 +1,7 @@
 <style>
   /* Reference table styles scoped to cleaning solutions section */
   .cs-table-section {
-    background: #ffffff;
+    background: linear-gradient(180deg, #f7fbff 0%, #eef4ff 100%);
     padding: 3rem 2rem;
     margin: 0 auto 3rem;
   }
@@ -14,7 +14,7 @@
   .cs-table-shell h2 {
     font-size: 1.8rem;
     margin: 0 0 1rem;
-    color: #1a3a34;
+    color: #0b2f4a;
     text-align: center;
   }
 
@@ -40,7 +40,7 @@
   }
 
   .cs-solution-table thead tr {
-    background: linear-gradient(135deg, #11998e 0%, #0d5f4a 100%);
+    background: linear-gradient(135deg, #0b4d7a 0%, #1a365d 100%);
     color: #ffffff;
   }
 
@@ -55,15 +55,15 @@
   }
 
   .cs-solution-table tbody tr:nth-child(even) {
-    background-color: #f8fbf9;
+    background-color: #f6f9ff;
   }
 
   .cs-solution-table tbody tr:hover {
-    background-color: #eef7f4;
+    background-color: #eaf2ff;
   }
 
   .cs-solution-table a {
-    color: #0a4d3c;
+    color: #0a3f6a;
     font-weight: 600;
     text-decoration: none;
   }
@@ -91,16 +91,34 @@
     line-height: 1.65;
   }
 
+  .cs-section--blue {
+    background: linear-gradient(145deg, #dce9fb 0%, #edf4ff 42%, #ffffff 100%);
+    border: 1px solid #d6e3f6;
+    border-radius: 14px;
+    box-shadow: 0 10px 22px rgba(2, 51, 115, 0.1);
+    padding: 1.6rem clamp(1rem, 2.2vw, 1.8rem);
+    margin-bottom: 2rem;
+  }
+
+  .cs-section--blue h2 {
+    margin-top: 0;
+  }
+
+  .cs-section--blue .cs-list {
+    margin-left: 0;
+    padding-left: 1.1rem;
+  }
+
   .cs-section h2 {
     font-size: 1.8rem;
     margin: 0 0 0.75rem;
-    color: #1a3a34;
+    color: #0b2f4a;
   }
 
   .cs-section h3 {
     font-size: 1.2rem;
     margin: 1.5rem 0 0.5rem;
-    color: #11998e;
+    color: #0b4d7a;
   }
 
   .cs-section p {
@@ -118,6 +136,85 @@
     margin: 0 0 0.5rem;
   }
 
+  .cs-practice-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1rem;
+    margin: 0;
+  }
+
+  .cs-practice-card {
+    border: 1px solid #d6e3f6;
+    border-radius: 10px;
+    padding: 1rem;
+    background: #ffffff;
+    box-shadow: 0 6px 16px rgba(2, 51, 115, 0.08);
+  }
+
+  .cs-practice-card h3 {
+    margin: 0 0 0.35rem;
+    font-size: 1rem;
+    color: #0b4d7a;
+  }
+
+  .cs-practice-card p {
+    margin: 0;
+    color: #334155;
+    line-height: 1.55;
+    font-size: 0.95rem;
+  }
+
+  .cs-type-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0;
+    margin: 0.25rem 0 0;
+    background: #ffffff;
+    border: 1px solid #d6e3f6;
+    border-radius: 10px;
+    overflow: hidden;
+  }
+
+  .cs-type-card {
+    border-top: 1px solid #cdddf4;
+    padding: 1rem 1.1rem;
+    background: #ffffff;
+    box-shadow: none;
+  }
+
+  .cs-type-card:first-child {
+    border-top: 0;
+  }
+
+  .cs-type-card h3 {
+    margin: 0 0 0.55rem;
+    font-size: 1rem;
+    color: #0b4d7a;
+  }
+
+  .cs-type-card p {
+    margin: 0 0 0.65rem;
+    color: #334155;
+    line-height: 1.55;
+    font-size: 0.95rem;
+  }
+
+  .cs-type-card p:last-child {
+    margin-bottom: 0;
+  }
+
+  .cs-type-list {
+    margin: 0 0 0.25rem;
+    padding-left: 1rem;
+    color: #334155;
+  }
+
+  .cs-type-list li {
+    margin: 0 0 0.45rem;
+    line-height: 1.55;
+    font-size: 0.95rem;
+  }
+
   .cs-chooser {
     max-width: 1200px;
     margin: 0 auto 2rem;
@@ -127,7 +224,7 @@
   .cs-chooser h2 {
     font-size: 1.8rem;
     margin: 0 0 0.75rem;
-    color: #1a3a34;
+    color: #0b2f4a;
     text-align: center;
   }
 
@@ -147,8 +244,8 @@
   .cs-choice-card {
     display: block;
     text-decoration: none;
-    background: #eef7f4;
-    border: 1px solid #cde8df;
+    background: #eef4ff;
+    border: 1px solid #cdddf4;
     border-radius: 10px;
     padding: 1rem;
     color: #1f2933;
@@ -157,7 +254,7 @@
 
   .cs-choice-card h3 {
     margin: 0 0 0.4rem;
-    color: #0d5f4a;
+    color: #0b4d7a;
     font-size: 1.05rem;
   }
 
@@ -169,15 +266,15 @@
   }
 
   .cs-choice-card span {
-    color: #0a4d3c;
+    color: #0a3f6a;
     font-weight: 700;
     font-size: 0.95rem;
   }
 
   .cs-choice-card:hover,
   .cs-choice-card:focus {
-    background: #e4f3ee;
-    border-color: #9fd5c4;
+    background: #e4eefc;
+    border-color: #9fbce6;
   }
 
   .cs-chooser-cta {
@@ -188,7 +285,7 @@
   }
 
   .cs-chooser-cta a {
-    color: #0a4d3c;
+    color: #0a3f6a;
     font-weight: 700;
     text-decoration: none;
   }
@@ -203,10 +300,10 @@
   }
 
   .cs-faq details {
-    border: 1px solid #d5e3df;
+    border: 1px solid #d6e3f6;
     border-radius: 10px;
     padding: 0.9rem 1rem;
-    background: #f8fafc;
+    background: #f7fbff;
     margin-bottom: 0.75rem;
   }
 
@@ -234,41 +331,28 @@
     .cs-solution-table {
       min-width: 640px;
     }
+
+    .cs-section--blue {
+      padding: 1.2rem 1rem;
+    }
   }
 </style>
 
-<div class="cs-chooser">
-  <h2>Choose a Cleaning Solution by Application</h2>
-  <p class="cs-chooser-lead">Start with your part type and contamination, then shop a recommended concentrate. If your materials are sensitive or regulated, contact us before ordering and we will confirm chemistry fit.</p>
-  <div class="cs-chooser-grid">
-    <a class="cs-choice-card" href="/elma-tec-clean-a4-degreaser-02-5l/">
-      <h3>Metals with Oil and Heavy Shop Soils</h3>
-      <p>Best for grease, soot, combustion residue, and general production contamination.</p>
-      <span>Shop Elma tec clean A4</span>
-    </a>
-    <a class="cs-choice-card" href="/elma-tec-clean-a1-solution-02-5l/">
-      <h3>Electronics and PCB Cleaning</h3>
-      <p>Designed for flux residue, fingerprints, and light oils on electronic assemblies.</p>
-      <span>Shop Elma tec clean A1</span>
-    </a>
-    <a class="cs-choice-card" href="/elma-lab-clean-n10-02-5l/">
-      <h3>Medical Instruments and Labware</h3>
-      <p>Good fit for mixed lab materials where reliable, repeatable cleaning is required.</p>
-      <span>Shop Elma Lab Clean N10</span>
-    </a>
-    <a class="cs-choice-card" href="/gunclean-l6-firearm-ultrasonic-cleaner-concentrate-1gal/">
-      <h3>Firearms and Carbon Removal</h3>
-      <p>Formulated for carbon, oil, and residue on firearm components.</p>
-      <span>Shop GunClean L6</span>
-    </a>
-  </div>
-  <p class="cs-chooser-cta"><strong>Need confirmation before purchase?</strong> <a href="/contact-us/">Talk to our applications team</a> or call <a href="tel:908-402-7243">(908) 402-7243</a>.</p>
+<div class="cs-section cs-section--blue">
+  <h2>Ultrasonic Cleaning Solutions and Applications</h2>
+  <p>Equipment and chemistry decisions can be made in parallel: the ultrasonic cleaner you use does not limit the ultrasonic cleaning liquid you choose. The choice depends on what you are cleaning and the contaminants being removed. If you are unfamiliar with the process, review how ultrasonic cleaning works.</p>
 </div>
 
+
 <div class="cs-table-section" id="solution-quick-reference">
+
+
+
   <div class="cs-table-shell">
     <h2>Cleaning Solution Quick Reference</h2>
     <p class="cs-table-lead">Compare our most-used concentrates by application, contaminant, and recommended dilution.</p>
+
+
 
     <div class="cs-table-scroll">
       <table class="cs-solution-table">
@@ -304,7 +388,7 @@
               <strong><a href="/elma-lab-clean-n10-02-5l/">Elma Lab Clean N10</a></strong>
               <div class="cs-package-list"><a href="/elma-lab-clean-n10-02-5l/">2.5L</a> | <a href="/elma-lab-clean-n10-10l/">10L</a> | <a href="/elma-lab-clean-n10-25l/">25L</a></div>
             </td>
-            <td>Medical instruments &amp; labware of metals, light metals, glass, ceramics, plastics</td>
+            <td>Delicate instruments &amp; labware of metals, light metals, glass, ceramics, plastics</td>
             <td>Emulsions, residues of markings &amp; labels, lime soaps, light greases &amp; oils, fingerprints, dust</td>
             <td>1-2%</td>
           </tr>
@@ -440,73 +524,94 @@
   </div>
 </div>
 
-<div class="cs-section">
-  <h2>Ultrasonic Cleaning Solutions and Applications</h2>
-  <p>Equipment and chemistry decisions can be made in parallel: the ultrasonic cleaner you use does not limit the ultrasonic cleaning liquid you choose. The choice depends on what you are cleaning and the contaminants being removed. If you are unfamiliar with the process, review how ultrasonic cleaning works.</p>
-</div>
 
-<div class="cs-section">
+
+<div class="cs-section cs-section--blue">
   <h2>Types of Ultrasonic Cleaning Solutions</h2>
-  <p>Most ultrasonic cleaning solutions (also called soaps, chemicals, detergents) are water-based biodegradable concentrates—though some are used full strength. Modern formulations avoid legacy chemistries that created health and disposal challenges.</p>
-
-  <h3>Classification by pH (acidity/alkalinity)</h3>
-  <ul class="cs-list">
-    <li><strong>Alkaline (&gt;7):</strong> e.g., Elma tec clean A4, a demulsifying solution for oil, grease, soot, coking, forge dust, fingerprints.</li>
-    <li><strong>Acidic (&lt;7):</strong> e.g., Elma tec clean S1, a demulsifying cleaner for rust, lime, oxide films, grease, oil on nonferrous metals.</li>
-    <li><strong>Neutral (~7):</strong> e.g., Elma Lab Clean N10, a demulsifying formula safe for metals, plastics, ceramics, glass, and rubber.</li>
-  </ul>
-
-  <h3>Classification by contaminant handling</h3>
-  <ul class="cs-list">
-    <li><strong>Emulsifying formulations:</strong> Keep oily contaminants in suspension; best for low-volume cleaning. Performance declines as soils build up.</li>
-    <li><strong>Demulsifying formulations:</strong> Allow oils to float for skimming, extending bath life; preferred for high-volume or continuous use.</li>
-  </ul>
-
-  <p>In both cases, hard particles settle to the bottom of the tank and should be removed when solutions are changed.</p>
+  <div class="cs-type-grid">
+    <div class="cs-type-card">
+      <h3>Overview</h3>
+      <p>Most ultrasonic cleaning solutions (also called soaps, chemicals, detergents) are water-based biodegradable concentrates—though some are used full strength. Modern formulations avoid legacy chemistries that created health and disposal challenges.</p>
+    </div>
+    <div class="cs-type-card">
+      <h3>Classification by pH (acidity/alkalinity)</h3>
+      <ul class="cs-type-list">
+        <li><strong>Alkaline (&gt;7):</strong> e.g., Elma tec clean A4, a demulsifying solution for oil, grease, soot, coking, forge dust, fingerprints.</li>
+        <li><strong>Acidic (&lt;7):</strong> e.g., Elma tec clean S1, a demulsifying cleaner for rust, lime, oxide films, grease, oil on nonferrous metals.</li>
+        <li><strong>Neutral (~7):</strong> e.g., Elma Lab Clean N10, a demulsifying formula safe for metals, plastics, ceramics, glass, and rubber.</li>
+      </ul>
+    </div>
+    <div class="cs-type-card">
+      <h3>Classification by contaminant handling</h3>
+      <ul class="cs-type-list">
+        <li><strong>Emulsifying formulations:</strong> Keep oily contaminants in suspension; best for low-volume cleaning. Performance declines as soils build up.</li>
+        <li><strong>Demulsifying formulations:</strong> Allow oils to float for skimming, extending bath life; preferred for high-volume or continuous use.</li>
+      </ul>
+      <p>In both cases, hard particles settle to the bottom of the tank and should be removed when solutions are changed.</p>
+    </div>
+  </div>
 </div>
 
-<div class="cs-section">
+<div class="cs-section cs-section--blue">
   <h2>Optimizing Ultrasonic Cleaner Solution Use</h2>
-  <ul class="cs-list">
-    <li><strong>Dilution:</strong> Follow the manufacturer’s recommended percentage (e.g., 5–10%) for efficacy and cost control.</li>
-    <li><strong>Degassing:</strong> Fresh baths hold air that inhibits cleaning; use degas/dynamic mode or run unloaded until bubbling stops.</li>
-    <li><strong>Temperature:</strong> Run at the specified temperature; heaters speed warm-up and improve cavitation efficiency.</li>
-    <li><strong>Acid safety:</strong> For strong acids, use an acid-resistant insert placed in a water/surfactant bath to protect the stainless tank.</li>
-    <li><strong>SDS:</strong> Review Safety Data Sheets for chemistry, handling, and disposal guidance.</li>
-    <li><strong>Economy:</strong> Skim demulsified oils, filter when possible, and follow tips for extending bath life to maximize solution value.</li>
-  </ul>
+  <div class="cs-practice-grid">
+    <div class="cs-practice-card">
+      <h3>Dilution</h3>
+      <p>Follow the manufacturer’s recommended percentage (e.g., 5–10%) for efficacy and cost control.</p>
+    </div>
+    <div class="cs-practice-card">
+      <h3>Degassing</h3>
+      <p>Fresh baths hold air that inhibits cleaning; use degas/dynamic mode or run unloaded until bubbling stops.</p>
+    </div>
+    <div class="cs-practice-card">
+      <h3>Temperature</h3>
+      <p>Run at the specified temperature; heaters speed warm-up and improve cavitation efficiency.</p>
+    </div>
+    <div class="cs-practice-card">
+      <h3>Acid Safety</h3>
+      <p>For strong acids, use an acid-resistant insert placed in a water/surfactant bath to protect the stainless tank.</p>
+    </div>
+    <div class="cs-practice-card">
+      <h3>SDS</h3>
+      <p>Review Safety Data Sheets for chemistry, handling, and disposal guidance.</p>
+    </div>
+    <div class="cs-practice-card">
+      <h3>Economy</h3>
+      <p>Skim demulsified oils, filter when possible, and follow tips for extending bath life to maximize solution value.</p>
+    </div>
+  </div>
 </div>
 
 
 
 
-<div class="cs-guidance" style="background: #f8f9fa; padding: 3rem 2rem; margin-bottom: 3rem;">
+<div class="cs-guidance" style="background: linear-gradient(135deg, #f7fbff 0%, #eef4ff 100%); padding: 3rem 2rem; margin-bottom: 3rem;">
   <div style="max-width: 1200px; margin: 0 auto;">
-    <h2 style="font-size: 1.8rem; margin-bottom: 2rem; text-align: center; color: #1a3a34;">Solution Selection Guidance</h2>
+    <h2 style="font-size: 1.8rem; margin-bottom: 2rem; text-align: center; color: #0b2f4a;">Solution Selection Guidance</h2>
     <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem;">
       <div>
-        <h3 style="color: #11998e; margin-top: 0;">Dilution Matters</h3>
-        <p style="color: #555; line-height: 1.6; font-size: 0.95rem;">Most solutions are concentrated and must be diluted before use. Recommended dilution ratios range from 0.05% to full strength depending on contamination type and material being cleaned.</p>
+        <h3 style="color: #0b4d7a; margin-top: 0;">Dilution Matters</h3>
+        <p style="color: #334155; line-height: 1.6; font-size: 0.95rem;">Most solutions are concentrated and must be diluted before use. Recommended dilution ratios range from 0.05% to full strength depending on contamination type and material being cleaned.</p>
       </div>
       <div>
-        <h3 style="color: #11998e; margin-top: 0;">Temperature & Safety</h3>
-        <p style="color: #555; line-height: 1.6; font-size: 0.95rem;">Manufacturers provide detailed instructions on dilution, recommended cleaning temperatures, and Safety Data Sheets (SDS, formerly MSDS) detailing chemistry, handling, and disposal procedures.</p>
+        <h3 style="color: #0b4d7a; margin-top: 0;">Temperature & Safety</h3>
+        <p style="color: #334155; line-height: 1.6; font-size: 0.95rem;">Manufacturers provide detailed instructions on dilution, recommended cleaning temperatures, and Safety Data Sheets (SDS, formerly MSDS) detailing chemistry, handling, and disposal procedures.</p>
       </div>
       <div>
-        <h3 style="color: #11998e; margin-top: 0;">Acidic Solution Protection</h3>
-        <p style="color: #555; line-height: 1.6; font-size: 0.95rem;">When using strong acids, protect stainless steel tanks with an acid-resistant tub insert containing tap water and surfactant to prevent tank damage.</p>
+        <h3 style="color: #0b4d7a; margin-top: 0;">Acidic Solution Protection</h3>
+        <p style="color: #334155; line-height: 1.6; font-size: 0.95rem;">When using strong acids, protect stainless steel tanks with an acid-resistant tub insert containing tap water and surfactant to prevent tank damage.</p>
       </div>
       <div>
-        <h3 style="color: #11998e; margin-top: 0;">Proper Disposal</h3>
-        <p style="color: #555; line-height: 1.6; font-size: 0.95rem;">Although most ultrasonic cleaning solutions are biodegradable, waste solutions contain contaminants and must be disposed of properly. Consult local environmental regulations.</p>
+        <h3 style="color: #0b4d7a; margin-top: 0;">Proper Disposal</h3>
+        <p style="color: #334155; line-height: 1.6; font-size: 0.95rem;">Although most ultrasonic cleaning solutions are biodegradable, waste solutions contain contaminants and must be disposed of properly. Consult local environmental regulations.</p>
       </div>
       <div>
-        <h3 style="color: #11998e; margin-top: 0;">Extended Bath Life</h3>
-        <p style="color: #555; line-height: 1.6; font-size: 0.95rem;">Demulsifying solutions and filtration equipment extend cleaning solution life by removing contaminants, reducing operating costs and environmental impact.</p>
+        <h3 style="color: #0b4d7a; margin-top: 0;">Extended Bath Life</h3>
+        <p style="color: #334155; line-height: 1.6; font-size: 0.95rem;">Demulsifying solutions and filtration equipment extend cleaning solution life by removing contaminants, reducing operating costs and environmental impact.</p>
       </div>
       <div>
-        <h3 style="color: #11998e; margin-top: 0;">Material Compatibility</h3>
-        <p style="color: #555; line-height: 1.6; font-size: 0.95rem;">Select solutions based on material compatibility. Neutral solutions work with metals, plastics, ceramics, glass, and rubber. Acidic for nonferrous metals. Alkaline for oils and heavy soils.</p>
+        <h3 style="color: #0b4d7a; margin-top: 0;">Material Compatibility</h3>
+        <p style="color: #334155; line-height: 1.6; font-size: 0.95rem;">Select solutions based on material compatibility. Neutral solutions work with metals, plastics, ceramics, glass, and rubber. Acidic for nonferrous metals. Alkaline for oils and heavy soils.</p>
       </div>
     </div>
   </div>
@@ -618,4 +723,4 @@
 }
 </script>
 
-{{> components/category/cta-section bgColor="#11998e" color="#ffffff" heading="Not Sure Which Solution is Right for Your Application?" description="Our experts help you select the perfect ultrasonic cleaner solution for your specific materials and contaminants. We provide detailed recommendations on dilution, safety, and disposal." ctaText="Get Expert Advice" ctaLink="/contact-us/"}}
+{{> components/category/cta-section bgColor="#0b4d7a" color="#ffffff" heading="Not Sure Which Solution is Right for Your Application?" description="Our experts help you select the perfect ultrasonic cleaner solution for your specific materials and contaminants. We provide detailed recommendations on dilution, safety, and disposal." ctaText="Get Expert Advice" ctaLink="/contact-us/"}}
