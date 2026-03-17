@@ -86,7 +86,19 @@ product.shipping_messages}} {{> components/common/alert/alert-info message}}
         <div class="info-box">
           <span class="material-icons" aria-hidden="true">water_drop</span>
           <h3>Drain</h3>
-          <p>Side-controlled rear drain on Select 60–300; side-controlled valve and drain on Select 500 and 900.</p>
+          {{#each product.custom_fields}}
+            {{#if name '===' 'model_label'}}
+              {{#contains value 'Select 500'}}
+                <p>Side-controlled valve and drain for easy emptying.</p>
+              {{else}}
+                {{#contains value 'Select 900'}}
+                  <p>Side-controlled valve and drain for easy emptying.</p>
+                {{else}}
+                  <p>Side-controlled rear drain for easy emptying.</p>
+                {{/contains}}
+              {{/contains}}
+            {{/if}}
+          {{/each}}
         </div>
         <div class="info-box">
           <img

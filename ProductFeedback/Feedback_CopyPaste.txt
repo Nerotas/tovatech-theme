@@ -793,7 +793,7 @@ Related Articles
 * The Ultimate Guide to Ultrasonic Laboratory Equipment Cleaning
 Sieve Cleaning
 Elmasonic Sieve Cleaners
-Round-tank ultrasonic cleaning for mesh integrity and repeatable lab prep
+Safely Clean Fine Mesh Lab Sieves with an Ultrasonic Cleaner
  Elmasonic sieve cleaner ultrasonic units
 
 * Round tank geometry
@@ -843,7 +843,7 @@ Control panel with mode selection and timer makes it easy to reproduce processes
 verified
 Quality & Validation
 German-engineered precision with 3-year warranty.  Is this correct?
-Elmasonic Easy R Models
+Elmasonic Sieve Cleaners
 Model
 	Tank Volume (gal)
 	Internal Dimensions (Dia × H in.)
@@ -1274,7 +1274,7 @@ Shiraclean systems combine 40 kHz sweep-frequency ultrasound with integrated dua
 What applications are Shiraclean units designed for?
 Typical applications include machined parts cleaning, solder flux removal, mold support removal, and other industrial workflows where high-capacity, repeatable cleaning is required.
 How do I choose the correct Shiraclean model?
-Start with your largest part dimensions and required throughput, then match tank size and filtration capacity to your production volume.
+Start with your largest part dimensions and required throughput, then match tank size and basket dimensions, if a basket will be used.  Large parts may rest on a bottom rack instead of inside a basket.
 Related Articles
 * Heavy Parts Degreasing with Industrial Ultrasonic Cleaners
 * Picking the Best Industrial Ultrasonic Cleaner
