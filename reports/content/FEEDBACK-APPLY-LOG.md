@@ -590,3 +590,95 @@ See `reports/content/runs/feedback-propose-20260317-batch-auto-propose-2.md` for
 
 ### Proposed Changes
 N/A (APPLY run).
+
+## 2026-03-17 14:17:54 America/Chicago | PROPOSE | SUCCESS | 2026-03-17 batch-auto-propose-3
+
+- Input mode: `source-diff`
+- Input source: `git diff -- ProductFeedback/Feedback_CopyPaste.txt`
+- Feedback source: `ProductFeedback/Feedback_CopyPaste.txt`
+- Strict mode: **off**
+- Diff-only: **on**
+- Full scan: **off**
+- Operations loaded: **15**
+- Targets processed: **4**
+- Targets changed: **0**
+- Change operations applied: **0**
+- Proposed replacements: **12**
+- Errors: **0**
+- Run JSON: `reports/content/runs/feedback-run-20260317-191754-560.json`
+- PROPOSE report: `reports/content/runs/feedback-propose-20260317-batch-auto-propose-3.md`
+
+### Targeted Pages
+| Target File | Page URL | Changes Applied | Status | Notes |
+|---|---|---:|---|---|
+| sandbox-for-page-builder/category-hero-headers/ultrasonic-cleaners/benchtop/elmasonic-xtra-tt.html | sandbox header | 0 | proposed | 1 replacement proposed |
+| tovatech-theme/templates/components/category/elmasonic-xtra-tt.html | /ultrasonic-cleaners/benchtop/elmasonic-xtra-tt/ | 0 | proposed | 1 insert + 2 replacements proposed |
+| sandbox-for-page-builder/category-hero-headers/ultrasonic-cleaning-solutions.html | sandbox header | 0 | proposed | 1 replacement proposed |
+| tovatech-theme/templates/components/category/cleaner-solutions.html | /cleaner-solutions/ | 0 | proposed | 1 insert + 6 replacements proposed; 3 source deltas skipped |
+
+### Update Details
+| Target File | Operation ID | Op | Description | Find/Anchor | Replace/Content | Found | Replaced | Status |
+|---|---|---|---|---|---|---:|---:|---|
+| sandbox-for-page-builder/category-hero-headers/ultrasonic-cleaners/benchtop/elmasonic-xtra-tt.html | xtratt-header-shift-20260317-001 | replace | Update xtra TT header title | Industrial Units for Continuous Operation | Industrial Units for Single Shift Operation | 1 | 0 | proposed |
+| tovatech-theme/templates/components/category/elmasonic-xtra-tt.html | xtratt-feature-extra-power-20260317-001 | insert_before | Add new xtra TT key feature bullet | &lt;li&gt;Sweep and Dynamic modes for uniform and boosted cleaning&lt;/li&gt; | &lt;li&gt;Extra ultrasonic power for tough jobs&lt;/li&gt; | 1 | 0 | proposed |
+| tovatech-theme/templates/components/category/elmasonic-xtra-tt.html | xtratt-faq-body-20260317-001 | replace | Update xtra TT FAQ answer wording | Choose xtra TT when you need industrial benchtop durability, longer daily run time, and stronger process control for repeat cleaning cycles. | Choose xtra TT when you need industrial benchtop durability, longer daily run time, and higher intensity cleaning. | 1 | 0 | proposed |
+| tovatech-theme/templates/components/category/elmasonic-xtra-tt.html | xtratt-faq-schema-20260317-001 | replace | Sync xtra TT FAQ schema answer wording | Choose xtra TT when you need industrial benchtop durability, longer daily run time, and stronger process control for repeat cleaning cycles. | Choose xtra TT when you need industrial benchtop durability, longer daily run time, and higher intensity cleaning. | 1 | 0 | proposed |
+| sandbox-for-page-builder/category-hero-headers/ultrasonic-cleaning-solutions.html | cleaner-intro-phrase-20260317-001 | replace | Tighten cleaner-solutions intro sentence | Just as the ultrasonic cleaner you use does not restrict which solution you use, your choices are based on what you're cleaning and the type of contaminants being removed. | Your choice is based on what you're cleaning and the type of contaminants being removed. | 1 | 0 | proposed |
+| tovatech-theme/templates/components/category/cleaner-solutions.html | cleaner-opt-intro-20260317-001 | insert_after | Add optimizing section intro sentence | &lt;h2&gt;Optimizing Ultrasonic Cleaner Solution Use&lt;/h2&gt; | &lt;p&gt;Manufacturers provide detailed instructions on the ultrasonic cleaner solution use. Here are some examples:&lt;/p&gt; | 1 | 0 | proposed |
+| tovatech-theme/templates/components/category/cleaner-solutions.html | cleaner-opt-dilution-20260317-001 | replace | Update optimizing dilution copy | Follow the manufacturer’s recommended percentage (e.g., 5–10%) for efficacy and cost control. | Always follow the manufacturer's specified dilution recommendation (such as diluting to 5 to 10 percent with water) for optimal cleaning performance and cost-effectiveness. Increasing the concentration does not typically improve cleaning. | 1 | 0 | proposed |
+| tovatech-theme/templates/components/category/cleaner-solutions.html | cleaner-opt-degassing-20260317-001 | replace | Update optimizing degassing copy | Fresh baths hold air that inhibits cleaning; use degas/dynamic mode or run unloaded until bubbling stops. | Fresh cleaning solutions contain trapped air that inhibits the cleaning action. Remove it by activating your unit’s degas mode (if so equipped). Otherwise operate the unit without a load for about 20 minutes. | 1 | 0 | proposed |
+| tovatech-theme/templates/components/category/cleaner-solutions.html | cleaner-opt-temperature-20260317-001 | replace | Update optimizing temperature copy | Run at the specified temperature; heaters speed warm-up and improve cavitation efficiency. | Using the liquid at the specified temperature is crucial as it enhances the cleaning power of the solution. Ultrasonic cleaners equipped with heaters shorten times needed to bring solutions to the recommended temperature. | 1 | 0 | proposed |
+| tovatech-theme/templates/components/category/cleaner-solutions.html | cleaner-opt-acid-safety-20260317-001 | replace | Update optimizing acid safety copy | For strong acids, use an acid-resistant insert placed in a water/surfactant bath to protect the stainless tank. | If strongly acidic solutions are used, the stainless-steel tank must be protected by using an acid-resistant tub insert sized for the unit you are using. The tank should contain tap water and a surfactant such as a few drops of liquid dishwashing detergent. Ultrasonic energy passes through the insert walls to act on parts. | 1 | 0 | proposed |
+| tovatech-theme/templates/components/category/cleaner-solutions.html | cleaner-opt-sds-20260317-001 | replace | Update optimizing SDS copy | Review Safety Data Sheets for chemistry, handling, and disposal guidance. | Safety Data Sheets (SDS) detail the chemistry, safe handling, and proper disposal procedures for the ultrasonic cleaner solution. | 1 | 0 | proposed |
+| tovatech-theme/templates/components/category/cleaner-solutions.html | cleaner-opt-economy-20260317-001 | replace | Update optimizing economy copy | Skim demulsified oils, filter when possible, and follow tips for extending bath life to maximize solution value. | As noted above contaminants removed during cleaning remain in the solution or fall to the bottom of the cleaning tank. To get the most out of your cleaning solution investment see our tips on Extending Cleaning Solution Performance. | 1 | 0 | proposed |
+| tovatech-theme/templates/components/category/cleaner-solutions.html | cleaner-app-chooser-20260317-001 | replace | Legacy application chooser block update | lines 1632-1646 block | n/a | 0 | 0 | skipped (no exact legacy block match) |
+| tovatech-theme/templates/components/category/cleaner-solutions.html | cleaner-app-heading-20260317-001 | replace | Ensure app heading + lead section | Ultrasonic Cleaning Solutions and Applications + lead | n/a | 1 | 0 | skipped (already present) |
+| tovatech-theme/templates/components/category/cleaner-solutions.html | cleaner-app-duplicate-remove-20260317-001 | delete_text | Remove duplicated app heading/lead | duplicate heading/lead near source lines 1735-1736 | (delete) | 0 | 0 | skipped (already absent) |
+
+### Proposed Changes
+See `reports/content/runs/feedback-propose-20260317-batch-auto-propose-3.md` for proposed snippets with line references.
+
+## 2026-03-17 14:34:04 America/Chicago | APPLY | SUCCESS | 2026-03-17 apply-batch-auto-3
+
+- Input mode: `source-diff`
+- Input source: `git diff -- ProductFeedback/Feedback_CopyPaste.txt`
+- Feedback source: `ProductFeedback/Feedback_CopyPaste.txt`
+- Strict mode: **on**
+- Diff-only: **on**
+- Full scan: **off**
+- Operations loaded: **15**
+- Targets processed: **4**
+- Targets changed: **4**
+- Change operations applied: **12**
+- Errors: **0**
+- Run JSON: `reports/content/runs/feedback-run-20260317-193404-662.json`
+
+### Targeted Pages
+| Target File | Page URL | Changes Applied | Status | Notes |
+|---|---|---:|---|---|
+| sandbox-for-page-builder/category-hero-headers/ultrasonic-cleaners/benchtop/elmasonic-xtra-tt.html | sandbox header | 1 | changed | header title updated |
+| tovatech-theme/templates/components/category/elmasonic-xtra-tt.html | /ultrasonic-cleaners/benchtop/elmasonic-xtra-tt/ | 3 | changed | feature bullet inserted; FAQ body and FAQ schema answer updated |
+| sandbox-for-page-builder/category-hero-headers/ultrasonic-cleaning-solutions.html | sandbox header | 1 | changed | intro sentence tightened |
+| tovatech-theme/templates/components/category/cleaner-solutions.html | /cleaner-solutions/ | 7 | changed | optimizing intro inserted and six optimizing card paragraphs updated |
+
+### Update Details
+| Target File | Operation ID | Op | Description | Find/Anchor | Replace/Content | Found | Replaced | Status |
+|---|---|---|---|---|---|---:|---:|---|
+| sandbox-for-page-builder/category-hero-headers/ultrasonic-cleaners/benchtop/elmasonic-xtra-tt.html | xtratt-header-shift-20260317-001 | replace | Update xtra TT header title | Industrial Units for Continuous Operation | Industrial Units for Single Shift Operation | 1 | 1 | applied |
+| tovatech-theme/templates/components/category/elmasonic-xtra-tt.html | xtratt-feature-extra-power-20260317-001 | insert_before | Add new xtra TT key feature bullet | &lt;li&gt;Sweep and Dynamic modes for uniform and boosted cleaning&lt;/li&gt; | &lt;li&gt;Extra ultrasonic power for tough jobs&lt;/li&gt; | 1 | 1 | applied |
+| tovatech-theme/templates/components/category/elmasonic-xtra-tt.html | xtratt-faq-body-20260317-001 | replace | Update xtra TT FAQ answer wording | stronger process control for repeat cleaning cycles | higher intensity cleaning | 1 | 1 | applied |
+| tovatech-theme/templates/components/category/elmasonic-xtra-tt.html | xtratt-faq-schema-20260317-001 | replace | Sync xtra TT FAQ schema answer wording | stronger process control for repeat cleaning cycles | higher intensity cleaning | 1 | 1 | applied |
+| sandbox-for-page-builder/category-hero-headers/ultrasonic-cleaning-solutions.html | cleaner-intro-phrase-20260317-001 | replace | Tighten cleaner-solutions intro sentence | Just as the ultrasonic cleaner you use does not restrict which solution you use... | Your choice is based on what you're cleaning and the type of contaminants being removed. | 1 | 1 | applied |
+| tovatech-theme/templates/components/category/cleaner-solutions.html | cleaner-opt-intro-20260317-001 | insert_after | Add optimizing section intro sentence | &lt;h2&gt;Optimizing Ultrasonic Cleaner Solution Use&lt;/h2&gt; | &lt;p&gt;Manufacturers provide detailed instructions on the ultrasonic cleaner solution use. Here are some examples:&lt;/p&gt; | 1 | 1 | applied |
+| tovatech-theme/templates/components/category/cleaner-solutions.html | cleaner-opt-dilution-20260317-001 | replace | Update optimizing dilution copy | Follow the manufacturer’s recommended percentage... | Always follow the manufacturer's specified dilution recommendation... | 1 | 1 | applied |
+| tovatech-theme/templates/components/category/cleaner-solutions.html | cleaner-opt-degassing-20260317-001 | replace | Update optimizing degassing copy | Fresh baths hold air that inhibits cleaning... | Fresh cleaning solutions contain trapped air that inhibits the cleaning action... | 1 | 1 | applied |
+| tovatech-theme/templates/components/category/cleaner-solutions.html | cleaner-opt-temperature-20260317-001 | replace | Update optimizing temperature copy | Run at the specified temperature... | Using the liquid at the specified temperature is crucial... | 1 | 1 | applied |
+| tovatech-theme/templates/components/category/cleaner-solutions.html | cleaner-opt-acid-safety-20260317-001 | replace | Update optimizing acid safety copy | For strong acids, use an acid-resistant insert... | If strongly acidic solutions are used, the stainless-steel tank must be protected... | 1 | 1 | applied |
+| tovatech-theme/templates/components/category/cleaner-solutions.html | cleaner-opt-sds-20260317-001 | replace | Update optimizing SDS copy | Review Safety Data Sheets... | Safety Data Sheets (SDS) detail the chemistry... | 1 | 1 | applied |
+| tovatech-theme/templates/components/category/cleaner-solutions.html | cleaner-opt-economy-20260317-001 | replace | Update optimizing economy copy | Skim demulsified oils, filter when possible... | As noted above contaminants removed during cleaning remain... | 1 | 1 | applied |
+| tovatech-theme/templates/components/category/cleaner-solutions.html | cleaner-app-chooser-20260317-001 | replace | Legacy application chooser block update | lines 1632-1646 block | n/a | 0 | 0 | skipped (no exact legacy block match) |
+| tovatech-theme/templates/components/category/cleaner-solutions.html | cleaner-app-heading-20260317-001 | replace | Ensure app heading + lead section | Ultrasonic Cleaning Solutions and Applications + lead | n/a | 1 | 0 | skipped (already present) |
+| tovatech-theme/templates/components/category/cleaner-solutions.html | cleaner-app-duplicate-remove-20260317-001 | delete_text | Remove duplicated app heading/lead | duplicate heading/lead near source lines 1735-1736 | (delete) | 0 | 0 | skipped (already absent) |
+
+### Proposed Changes
+N/A (APPLY run).

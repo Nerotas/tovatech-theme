@@ -21,6 +21,8 @@ Execution rules:
 7. In `APPLY` mode: edit only exact matches; skip unresolved items with explicit reasons.
 8. Preserve inline editorial markers unless explicitly instructed otherwise.
 9. Append run details to `reports/content/FEEDBACK-APPLY-LOG.md`.
+10. After a successful `APPLY` run, output a ready-to-run git commit command:
+    `git add <applied-files> reports/content/FEEDBACK-APPLY-LOG.md reports/content/runs/<run-json> && git commit -m "<proposed-commit-message>"`
 
 Output format:
 1. Run Summary (mode, source, scope, diff/full-scan decision)
@@ -29,6 +31,7 @@ Output format:
 4. Discussion Todo
 5. Report Updated (confirm log path)
 6. Create `PROPOSE` report and offer to make these changes.
+7. In `APPLY` mode, include a proposed git commit message and the full commit command.
 
 If no new source diff is detected in diff-only mode, return exactly:
 `No new feedback changes detected.`

@@ -1538,7 +1538,7 @@ No. Ingredients stay in the included beakers while the tank holds water for ultr
 
 xtra TT
 Elmasonic xtra TT
-Industrial Units for Continuous Operation
+Industrial Units for Single Shift Operation
  Elmasonic Xtra TT benchtop ultrasonic cleaners
 
 * countertopsTabletop industrial tanks
@@ -1554,6 +1554,7 @@ Elmasonic xtra TT: Benchtop Industrial Power
 
 Sweep + Dynamic modes8-hour duty cycleBall-valve drains3-year warranty
 Key Features & Benefits
+* Extra ultrasonic power for tough jobs
 * Sweep and Dynamic modes for uniform and boosted cleaning
 * Built for production: continuous duty up to 8 hours/day
 * Timer 1–30 minutes or continuous; heat 30°C–80°C with auto start
@@ -1604,7 +1605,7 @@ Operating instructions, maintenance guidance, and troubleshooting.
 Download Manual
 Elmasonic xtra TT FAQs
 When should I choose xtra TT over standard benchtop models?
-Choose xtra TT when you need industrial benchtop durability, longer daily run time, and stronger process control for repeat cleaning cycles.
+Choose xtra TT when you need industrial benchtop durability, longer daily run time, and higher intensity cleaning.
 What operation modes are available?
 xtra TT provides Sweep mode for uniform cleaning and Dynamic mode for increased cavitation intensity on stubborn contaminants.
 Can xtra TT support heated cleaning workflows?
@@ -1627,23 +1628,12 @@ Premium biodegradable cleaning chemistry for every application and material type
 Contact a Specialist
 
 
-Selecting the correct ultrasonic cleaner solution is as critical as selecting the right equipment. Just as the ultrasonic cleaner you use does not restrict which solution you use, your choices are based on what you're cleaning and the type of contaminants being removed. We stock premium biodegradable concentrates-a far cry from chemistries of the past that posed health and disposal concerns.
-Choose a Cleaning Solution by Application
-Start with your part type and contamination, then shop a recommended concentrate. If your materials are sensitive or regulated, contact us before ordering and we will confirm chemistry fit.
-Image opportunity here
-Metals with Oil and Heavy Shop Soils
-Best for grease, soot, combustion residue, and general production contamination.
-Shop Elma tec clean A4
-Electronics and PCB Cleaning
-Designed for flux residue, fingerprints, and light oils on electronic assemblies.
-Shop Elma tec clean A1
-Medical Instruments and Labware
-Good fit for mixed lab materials where reliable, repeatable cleaning is required.
-Shop Elma Lab Clean N10
-Firearms and Carbon Removal
-Formulated for carbon, oil, and residue on firearm components.
-Shop GunClean L6
-Need confirmation before purchase? Talk to our applications team or call (908) 402-7243.
+Selecting the correct ultrasonic cleaner solution is as critical as selecting the right equipment. Your choice is based on what you're cleaning and the type of contaminants being removed. We stock premium biodegradable concentrates-a far cry from chemistries of the past that posed health and disposal concerns.
+Do we need both?
+Ultrasonic Cleaning Solutions and Applications
+Equipment and chemistry decisions can be made in parallel: the ultrasonic cleaner you use does not limit the ultrasonic cleaning liquid you choose. The choice depends on what you are cleaning and the contaminants being removed. If you are unfamiliar with the process, review how ultrasonic cleaning works.
+
+
 Cleaning Solution Quick Reference
 Compare our most-used concentrates by application, contaminant, and recommended dilution.
 Product name
@@ -1735,8 +1725,8 @@ Product name
 	Medical and dental instruments
 	Blood, tissue, ointments, bodily excretions
 	1-3%
-	Ultrasonic Cleaning Solutions and Applications
-Equipment and chemistry decisions can be made in parallel: the ultrasonic cleaner you use does not limit the ultrasonic cleaning liquid you choose. The choice depends on what you are cleaning and the contaminants being removed. If you are unfamiliar with the process, review how ultrasonic cleaning works.
+
+
 Types of Ultrasonic Cleaning Solutions
 Most ultrasonic cleaning solutions (also called soaps, chemicals, detergents) are water-based biodegradable concentrates—though some are used full strength. Modern formulations avoid legacy chemistries that created health and disposal challenges.
 Classification by pH (acidity/alkalinity)
@@ -1747,13 +1737,15 @@ Classification by contaminant handling
 * Emulsifying formulations: Keep oily contaminants in suspension; best for low-volume cleaning. Performance declines as soils build up.
 * Demulsifying formulations: Allow oils to float for skimming, extending bath life; preferred for high-volume or continuous use.
 In both cases, hard particles settle to the bottom of the tank and should be removed when solutions are changed.
-Optimizing Ultrasonic Cleaner Solution Use
-* Dilution: Follow the manufacturer’s recommended percentage (e.g., 5–10%) for efficacy and cost control.
-* Degassing: Fresh baths hold air that inhibits cleaning; use degas/dynamic mode or run unloaded until bubbling stops.
-* Temperature: Run at the specified temperature; heaters speed warm-up and improve cavitation efficiency.
-* Acid safety: For strong acids, use an acid-resistant insert placed in a water/surfactant bath to protect the stainless tank.
-* SDS: Review Safety Data Sheets for chemistry, handling, and disposal guidance.
-* Economy: Skim demulsified oils, filter when possible, and follow tips for extending bath life to maximize solution value.
+Manufacturers provide detailed instructions on the ultrasonic cleaner solution use.  Here are some examples:
+* Dilution. Always follow the manufacturer's specified dilution recommendation (such as diluting to 5 to 10 percent with water) for optimal cleaning performance and cost-effectiveness.  Increasing the concentration does not typically improve cleaning.
+* Degassing. Fresh cleaning solutions contain trapped air that inhibits the cleaning action.  Remove it by activating your unit’s degas mode (if so equipped).  Otherwise operate the unit without a load for about 20 minutes.
+* Temperature. Using the liquid at the specified temperature is crucial as it enhances the cleaning power of the solution. Ultrasonic cleaners equipped with heaters shorten times needed to bring solutions to the recommended temperature.
+* Safety Precaution (Acids). If strongly acidic solutions are used, the stainless-steel tank must be protected by using an acid-resistant tub insert sized for the unit you are using. The tank should contain tap water and a surfactant such as a few drops of liquid dishwashing detergent. Ultrasonic energy passes through the insert walls to act on parts.
+* Safety Documentation. Safety Data Sheets (SDS) detail the chemistry, safe handling, and proper disposal procedures for the ultrasonic cleaner solution.
+* Economy. As noted above contaminants removed during cleaning remain in the solution or fall to the bottom of the cleaning tank. To get the most out of your cleaning solution investment see our tips on Extending Cleaning Solution Performance.
+
+
 Solution Selection Guidance
 Dilution Matters
 Most solutions are concentrated and must be diluted before use. Recommended dilution ratios range from 0.05% to full strength depending on contamination type and material being cleaned.
