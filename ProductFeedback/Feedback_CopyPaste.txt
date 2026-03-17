@@ -808,8 +808,8 @@ Shop ModelsProduct FeaturesContact a SpecialistResourcesFAQ
 
 
 
-Elmasonic Easy R: Ultrasonic Sieve Cleaning Solutions
- Elmasonic Sieve Cleaners
+Ultrasonic Sieve Cleaning Solutions
+ Elmasonic Easy R Sieve Cleaners
 
 Round tank geometry3 cleaning modes8-inch sieve ready3-year warranty
 Key Features & Benefits
@@ -820,6 +820,18 @@ Key Features & Benefits
 * High-intensity ultrasound safely dislodges trapped particles from mesh screens
 * Easy 50R no drain design maximizes cavitation throughout the tank
 * Backed by Elma's 3-year warranty
+ SRH 4/200 Sieve Rotator holding test sieves
+
+Holds up to 4 sievesElectrically powered rotation200 mm (8 in) format
+SRH 4/200 Sieve Rotator
+* Sieve rotation provides fast, thorough cleaning for up to four 200 mm (8 inch) lab sieves
+* Electrically powered holder rotates sieves into and out of the ultrasonic bath
+* Designed for 300 size Elmasonic ultrasonic cleaners, including EP300H and Select 300
+* Stainless steel construction for long service life
+* Positioned-at-angle cleaning helps contaminants fall to the tank bottom instead of re-trapping in mesh
+* Highly cost effective for cleaning multiple sieves, saving time and labor
+
+
  Elma Easy 350R Round Ultrasonic Cleaner
 
 ELMASONIC EASY R
@@ -844,7 +856,6 @@ Control panel with mode selection and timer makes it easy to reproduce processes
 verified
 Quality & Validation
 German-engineered precision with 3-year warranty.  Is this correct?
-NEEDED HERE, KF&B FOR SRH 4/200
 Elmasonic Easy R Models
 
 
@@ -1404,8 +1415,7 @@ Complete firearm cleaning and lubricating systems for benches, armories, and pro
 * oil_barrellubricating systems for benches
 * gavelarmories
 Contact a Specialist
-
-
+I suggest changing the order of the images.  Put the HCS 200 first since it sells the most.  The SharperTek professional system should be last.
 
 
 Why ultrasonic for firearms
@@ -1464,9 +1474,9 @@ Yes. The recommended workflow includes ultrasonic cleaning first, followed by lu
 
 Liposomal C
 Liposomal Vitamin C
-DIY liposomal vitamin C mixing in beakers with matched ultrasonic cleaners.
+Prepare liposomal vitamin C in beakers with matched ultrasonic cleaners.
  Liposomal vitamin C kit image * scienceDIY liposomal vitamin C mixing in beakers with matched ultrasonic cleaners
-* biotechLiposomal
+* biotechLiposomal encapsulation
 * medicationVitamin
 Contact a Specialist
 Why ultrasonic mixing
@@ -1497,7 +1507,7 @@ View kit
  Liposomal P30SE kit
 
 Liposomal P30SE Kit
-High power kit for efficient encapsulation.
+High power kit to maximize encapsulation efficiency.
 * SKU: FSP30SE-L
 * Makes up to 54 oz
 * Elmasonic P30SE base unit
@@ -1511,17 +1521,17 @@ Beaker support cover
 Suspends beakers in the water bath for even energy transfer.
 Simple process overview
 1. Prepare your recipe
-Fill beakers to the target volume and secure the lids.
+Fill beakers to the target volume and cover.
 2. Fill and degas the bath
 Use water in the tank and run a short degas cycle.
 3. Run the mixing cycle
-Process the batch, then cool and transfer to storage.
+Process the batch, then transfer to storage.
 Resources
 * DIY liposomal vitamin C guide
 * Talk to an ultrasonic specialist
 Frequently Asked Questions
 Which liposomal kit size should I choose?
-Select based on target batch size: EP10 kits support smaller batches, while EP30 and P30SE kits support larger-volume production.
+Select based on target batch size: EP10 kits support smaller batches, while EP30 and P30SE kits support larger-volume production. P30SE offers higher power to maximize encapsulation efficiency.
 Do I mix ingredients directly in the ultrasonic tank?
 No. Ingredients stay in the included beakers while the tank holds water for ultrasonic energy transfer, keeping the process cleaner and easier to manage.
 

@@ -504,3 +504,89 @@ No proposed text changes in this run.
 
 ### Proposed Changes
 N/A (APPLY run).
+
+## 2026-03-17 13:34:49 America/Chicago | PROPOSE | SUCCESS | 2026-03-17 batch-auto-propose-2
+
+- Input mode: `source-diff`
+- Input source: `git diff -- ProductFeedback/Feedback_CopyPaste.txt`
+- Feedback source: `ProductFeedback/Feedback_CopyPaste.txt`
+- Strict mode: **off**
+- Diff-only: **on**
+- Full scan: **off**
+- Operations loaded: **10**
+- Targets processed: **4**
+- Targets changed: **0**
+- Change operations applied: **0**
+- Proposed replacements: **8**
+- Errors: **0**
+- Run JSON: `reports/content/runs/feedback-run-20260317-183449-748.json`
+- PROPOSE report: `reports/content/runs/feedback-propose-20260317-batch-auto-propose-2.md`
+
+### Targeted Pages
+| Target File | Page URL | Changes Applied | Status | Notes |
+|---|---|---:|---|---|
+| tovatech-theme/templates/components/category/elmasonic-sieve-cleaning.html | /ultrasonic-cleaners/benchtop/elmasonic-sieve-cleaners/ | 0 | proposed | 1 replace proposed; 3 items skipped (ambiguous/already-present/already-absent) |
+| sandbox-for-page-builder/category-hero-headers/ultrasonic-cleaners/kits/liposomal-vitamin-c.html | sandbox header | 0 | proposed | 1 replace proposed; biotech token update skipped |
+| tovatech-theme/templates/components/category/ultrasonic-cleaners/liposomal-kits.html | /ultrasonic-cleaners/kits/liposomal-vitamin-c/ | 0 | proposed | 5 replacements proposed |
+| tovatech-theme/templates/components/category/ultrasonic-cleaners/kits.html | /ultrasonic-cleaners/kits/ | 0 | proposed | 1 replacement proposed |
+
+### Update Details
+| Target File | Operation ID | Op | Description | Find/Anchor | Replace/Content | Found | Replaced | Status |
+|---|---|---|---|---|---|---:|---:|---|
+| tovatech-theme/templates/components/category/elmasonic-sieve-cleaning.html | sieve-heading-20260317-001 | replace | Update sieve hero title wording | Elmasonic Easy R: Ultrasonic Sieve Cleaning Solutions | Ultrasonic Sieve Cleaning Solutions | 1 | 0 | proposed |
+| sandbox-for-page-builder/category-hero-headers/ultrasonic-cleaners/kits/liposomal-vitamin-c.html | lipo-hero-lead-20260317-001 | replace | Update liposomal kits hero lead sentence | DIY liposomal vitamin C mixing in beakers with matched ultrasonic cleaners. | Prepare liposomal vitamin C in beakers with matched ultrasonic cleaners. | 1 | 0 | proposed |
+| tovatech-theme/templates/components/category/ultrasonic-cleaners/liposomal-kits.html | lipo-p30se-copy-20260317-001 | replace | Update P30SE card value prop | High power kit for efficient encapsulation. | High power kit to maximize encapsulation efficiency. | 1 | 0 | proposed |
+| tovatech-theme/templates/components/category/ultrasonic-cleaners/kits.html | kits-p30se-copy-20260317-001 | replace | Sync P30SE card value prop on combined kits page | High power kit for efficient encapsulation. | High power kit to maximize encapsulation efficiency. | 1 | 0 | proposed |
+| tovatech-theme/templates/components/category/ultrasonic-cleaners/liposomal-kits.html | lipo-process-step1-20260317-001 | replace | Update process step 1 copy | Fill beakers to the target volume and secure the lids. | Fill beakers to the target volume and cover. | 1 | 0 | proposed |
+| tovatech-theme/templates/components/category/ultrasonic-cleaners/liposomal-kits.html | lipo-process-step3-20260317-001 | replace | Update process step 3 copy | Process the batch, then cool and transfer to storage. | Process the batch, then transfer to storage. | 1 | 0 | proposed |
+| tovatech-theme/templates/components/category/ultrasonic-cleaners/liposomal-kits.html | lipo-faq-size-20260317-001 | replace | Extend FAQ answer with P30SE guidance | Select based on target batch size: EP10 kits support smaller batches, while EP30 and P30SE kits support larger-volume production. | Select based on target batch size: EP10 kits support smaller batches, while EP30 and P30SE kits support larger-volume production. P30SE offers higher power to maximize encapsulation efficiency. | 1 | 0 | proposed |
+| tovatech-theme/templates/components/category/ultrasonic-cleaners/liposomal-kits.html | lipo-faq-size-schema-20260317-001 | replace | Extend FAQ schema answer with P30SE guidance | Select based on target batch size: EP10 kits support smaller batches, while EP30 and P30SE kits support larger-volume production. | Select based on target batch size: EP10 kits support smaller batches, while EP30 and P30SE kits support larger-volume production. P30SE offers higher power to maximize encapsulation efficiency. | 1 | 0 | proposed |
+| (repo-wide) | sieve-subheading-20260317-001 | replace | Update "Elmasonic Sieve Cleaners" naming | Elmasonic Sieve Cleaners | Elmasonic Easy R Sieve Cleaners | 9 | 0 | skipped (ambiguous target) |
+| tovatech-theme/templates/components/category/elmasonic-sieve-cleaning.html | sieve-srh-block-20260317-001 | insert_after | Add SRH 4/200 feature block | Backed by Elma's 3-year warranty | SRH 4/200 feature block | 1 | 0 | skipped (already present) |
+| (repo-wide) | sieve-placeholder-delete-20260317-001 | delete_text | Remove temporary placeholder note | NEEDED HERE, KF&B FOR SRH 4/200 | (delete) | 0 | 0 | skipped (already absent) |
+| (repo-wide) | lipo-biotech-chip-20260317-001 | replace | Update biotech chip wording | * biotechLiposomal | * biotechLiposomal encapsulation | 0 | 0 | skipped (non-exact source/markup mismatch) |
+
+### Proposed Changes
+See `reports/content/runs/feedback-propose-20260317-batch-auto-propose-2.md` for proposed snippets with line references.
+
+## 2026-03-17 13:42:27 America/Chicago | APPLY | SUCCESS | 2026-03-17 apply-batch-auto-2
+
+- Input mode: `source-diff`
+- Input source: `git diff -- ProductFeedback/Feedback_CopyPaste.txt`
+- Feedback source: `ProductFeedback/Feedback_CopyPaste.txt`
+- Strict mode: **on**
+- Diff-only: **on**
+- Full scan: **off**
+- Operations loaded: **12**
+- Targets processed: **4**
+- Targets changed: **4**
+- Change operations applied: **8**
+- Errors: **0**
+- Run JSON: `reports/content/runs/feedback-run-20260317-184227-798.json`
+
+### Targeted Pages
+| Target File | Page URL | Changes Applied | Status | Notes |
+|---|---|---:|---|---|
+| tovatech-theme/templates/components/category/elmasonic-sieve-cleaning.html | /ultrasonic-cleaners/benchtop/elmasonic-sieve-cleaners/ | 1 | changed | heading update applied; subheading rename skipped; SRH block already present; placeholder delete already absent |
+| sandbox-for-page-builder/category-hero-headers/ultrasonic-cleaners/kits/liposomal-vitamin-c.html | sandbox header | 1 | changed | hero lead update applied; biotech token update skipped |
+| tovatech-theme/templates/components/category/ultrasonic-cleaners/liposomal-kits.html | /ultrasonic-cleaners/kits/liposomal-vitamin-c/ | 5 | changed | P30SE copy, process steps, FAQ answer, and FAQ schema answer applied |
+| tovatech-theme/templates/components/category/ultrasonic-cleaners/kits.html | /ultrasonic-cleaners/kits/ | 1 | changed | P30SE card copy sync applied |
+
+### Update Details
+| Target File | Operation ID | Op | Description | Find/Anchor | Replace/Content | Found | Replaced | Status |
+|---|---|---|---|---|---|---:|---:|---|
+| tovatech-theme/templates/components/category/elmasonic-sieve-cleaning.html | sieve-heading-20260317-001 | replace | Update sieve hero title wording | Elmasonic Easy R: Ultrasonic Sieve Cleaning Solutions | Ultrasonic Sieve Cleaning Solutions | 1 | 1 | applied |
+| sandbox-for-page-builder/category-hero-headers/ultrasonic-cleaners/kits/liposomal-vitamin-c.html | lipo-hero-lead-20260317-001 | replace | Update liposomal kits hero lead sentence | DIY liposomal vitamin C mixing in beakers with matched ultrasonic cleaners. | Prepare liposomal vitamin C in beakers with matched ultrasonic cleaners. | 1 | 1 | applied |
+| tovatech-theme/templates/components/category/ultrasonic-cleaners/liposomal-kits.html | lipo-p30se-copy-20260317-001 | replace | Update P30SE card value prop | High power kit for efficient encapsulation. | High power kit to maximize encapsulation efficiency. | 1 | 1 | applied |
+| tovatech-theme/templates/components/category/ultrasonic-cleaners/kits.html | kits-p30se-copy-20260317-001 | replace | Sync P30SE card value prop on combined kits page | High power kit for efficient encapsulation. | High power kit to maximize encapsulation efficiency. | 1 | 1 | applied |
+| tovatech-theme/templates/components/category/ultrasonic-cleaners/liposomal-kits.html | lipo-process-step1-20260317-001 | replace | Update process step 1 copy | Fill beakers to the target volume and secure the lids. | Fill beakers to the target volume and cover. | 1 | 1 | applied |
+| tovatech-theme/templates/components/category/ultrasonic-cleaners/liposomal-kits.html | lipo-process-step3-20260317-001 | replace | Update process step 3 copy | Process the batch, then cool and transfer to storage. | Process the batch, then transfer to storage. | 1 | 1 | applied |
+| tovatech-theme/templates/components/category/ultrasonic-cleaners/liposomal-kits.html | lipo-faq-size-20260317-001 | replace | Extend FAQ answer with P30SE guidance | Select based on target batch size: EP10 kits support smaller batches, while EP30 and P30SE kits support larger-volume production. | Select based on target batch size: EP10 kits support smaller batches, while EP30 and P30SE kits support larger-volume production. P30SE offers higher power to maximize encapsulation efficiency. | 1 | 1 | applied |
+| tovatech-theme/templates/components/category/ultrasonic-cleaners/liposomal-kits.html | lipo-faq-size-schema-20260317-001 | replace | Extend FAQ schema answer with P30SE guidance | Select based on target batch size: EP10 kits support smaller batches, while EP30 and P30SE kits support larger-volume production. | Select based on target batch size: EP10 kits support smaller batches, while EP30 and P30SE kits support larger-volume production. P30SE offers higher power to maximize encapsulation efficiency. | 1 | 1 | applied |
+| (repo-wide) | sieve-subheading-20260317-001 | replace | Update "Elmasonic Sieve Cleaners" naming | Elmasonic Sieve Cleaners | Elmasonic Easy R Sieve Cleaners | 9 | 0 | skipped (ambiguous target) |
+| tovatech-theme/templates/components/category/elmasonic-sieve-cleaning.html | sieve-srh-block-20260317-001 | insert_after | Add SRH 4/200 feature block | Backed by Elma's 3-year warranty | SRH 4/200 feature block | 1 | 0 | skipped (already present) |
+| (repo-wide) | sieve-placeholder-delete-20260317-001 | delete_text | Remove temporary placeholder note | NEEDED HERE, KF&B FOR SRH 4/200 | (delete) | 0 | 0 | skipped (already absent) |
+| (repo-wide) | lipo-biotech-chip-20260317-001 | replace | Update biotech chip wording | * biotechLiposomal | * biotechLiposomal encapsulation | 0 | 0 | skipped (non-exact source/markup mismatch) |
+
+### Proposed Changes
+N/A (APPLY run).
