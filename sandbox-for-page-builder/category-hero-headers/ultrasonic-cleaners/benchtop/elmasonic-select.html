@@ -12,12 +12,21 @@
   border-radius: 14px;
   box-shadow: 0 12px 28px rgba(15, 23, 42, 0.09);
   overflow: hidden;
+  width: 100%;
+  box-sizing: border-box;
 }
 .line-header-grid {
-  display: block;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  align-items: center;
 }
 .line-header-panel {
   padding: 1.15rem 1.2rem;
+  width: 100%;
+  max-width: 860px;
+  box-sizing: border-box;
+  margin: 0 auto;
 }
 .line-header-title {
   margin: 0;
@@ -29,7 +38,7 @@
 .line-header-panel p {
   margin: 0;
   color: #334155;
-  max-width: 65ch;
+  max-width: 100%;
 }
 .line-header-specs {
   list-style: none;
@@ -100,7 +109,9 @@
   color: #023373;
 }
 .line-header-360 {
-  margin: 1rem 0 1.1rem;
+  margin: 1rem auto 1.1rem;
+  width: 100%;
+  max-width: 860px;
 }
 .line-header-360-card {
   border: 1px solid #dce5f1;
@@ -175,11 +186,12 @@
   color: #334155;
   font-size: 0.9rem;
   line-height: 1.5;
-  max-width: 65ch;
+  max-width: 860px;
 }
 @media (max-width: 700px) {
   .line-header-panel {
     padding: 1rem;
+    max-width: 100%;
   }
 }
 </style>
@@ -230,10 +242,11 @@
                   </span>
                 </div>
               </div>
-              <p class="line-header-360-summary">
-                The Elmasonic Select line combines multiple ultrasonic modes, programmability, and heating control to handle lab, workshop, and service tasks with repeatable results.
-              </p>
             </div>
+          </div>
+
+          <div class="line-header-360-summary">
+            The Elmasonic Select line combines multiple ultrasonic modes, programmability, and heating control to handle lab, workshop, and service tasks with repeatable results.
           </div>
 
           <ul

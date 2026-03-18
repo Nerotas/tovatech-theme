@@ -12,22 +12,34 @@
   border-radius: 14px;
   box-shadow: 0 12px 28px rgba(15, 23, 42, 0.09);
   overflow: hidden;
+  width: 100%;
+  box-sizing: border-box;
 }
 .line-header-grid {
-  display: block;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  align-items: center;
 }
 .line-header-media-frame {
   line-height: 0;
+  width: 100%;
+  max-width: 860px;
+  margin: 0 auto;
 }
 .line-header-media {
   display: block;
-  width: auto;
-    max-width: 100%;
+  width: 100%;
+  max-width: 100%;
   height: auto;
   margin: 0 auto;
 }
 .line-header-panel {
   padding: 1.15rem 1.2rem;
+  width: 100%;
+  max-width: 860px;
+  box-sizing: border-box;
+  margin: 0 auto;
 }
 .line-header-title {
   margin: 0;
@@ -39,7 +51,7 @@
 .line-header-panel p {
   margin: 0;
   color: #334155;
-  max-width: 65ch;
+  max-width: 100%;
 }
 .line-header-specs {
   list-style: none;
@@ -117,11 +129,12 @@
   color: #334155;
   font-size: 0.9rem;
   line-height: 1.5;
-  max-width: 65ch;
+  max-width: 860px;
 }
 @media (max-width: 700px) {
   .line-header-panel {
     padding: 1rem;
+    max-width: 100%;
   }
 }
 </style>
@@ -144,7 +157,7 @@
         </div>
         <div class="line-header-panel">
           <p class="line-header-360-summary">
-            PLACEHOLDER SUMMARY TEXT TO BE MANUALLY REPLACED
+            Industrial Benchtop unit available while supplies last.
           </p>
           <ul
             class="line-header-specs"
