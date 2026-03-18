@@ -12,12 +12,24 @@
   border-radius: 14px;
   box-shadow: 0 12px 28px rgba(15, 23, 42, 0.09);
   overflow: hidden;
+  width: 100%;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
 }
 .line-header-grid {
-  display: block;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  align-items: center;
 }
 .line-header-panel {
   padding: 1.15rem 1.2rem;
+  width: 100%;
+  max-width: 860px; /* Match max-width of image */
+  box-sizing: border-box;
+  margin: 0 auto;
 }
 .line-header-title {
   margin: 0;
@@ -63,45 +75,65 @@
   display: flex;
   flex-wrap: wrap;
   gap: 0.55rem;
-  margin-top: clamp(0.55rem, 1vh, 0.95rem);
+  margin-top: 0.45rem;
   padding-top: 0.62rem;
   border-top: 1px solid #dfe9f6;
+  justify-content: flex-start;
+  align-items: center;
 }
-.line-header-cta {
+.line-header-cta-row .button.line-header-cta {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   min-height: 42px;
-  padding: 0.52rem 0.95rem;
+  padding: 0.58rem 1rem;
   border-radius: 8px;
   border: 1px solid transparent;
   background: #023373;
   color: #ffffff;
-  text-decoration: none;
-  font-weight: 600;
+  font-size: 0.95rem;
+  font-weight: 700;
   line-height: 1.2;
+  text-decoration: none;
+  box-sizing: border-box;
+  box-shadow: none;
+  font-family: inherit;
+  margin: 0;
+  text-transform: none;
+  text-align: center;
+  white-space: nowrap;
 }
-.line-header-cta:hover {
+.line-header-cta-row .button.line-header-cta:hover,
+.line-header-cta-row .button.line-header-cta:focus {
   background: #0d4f9a;
   color: #ffffff;
 }
-.line-header-cta--secondary {
+.line-header-cta-row .button.line-header-cta.line-header-cta--secondary {
   background: #0f172a;
 }
-.line-header-cta--secondary:hover {
+.line-header-cta-row .button.line-header-cta.line-header-cta--secondary:hover,
+.line-header-cta-row .button.line-header-cta.line-header-cta--secondary:focus {
   background: #1e293b;
+  color: #ffffff;
 }
-.line-header-cta--outline {
+.line-header-cta-row .button.line-header-cta.line-header-cta--outline {
   background: #ffffff;
   color: #023373;
   border-color: #9eb8dc;
 }
-.line-header-cta--outline:hover {
+.line-header-cta-row .button.line-header-cta.line-header-cta--outline:hover,
+.line-header-cta-row .button.line-header-cta.line-header-cta--outline:focus {
   background: #eef4ff;
   color: #023373;
 }
+.line-header-cta-row .button + .button {
+  margin-left: 0;
+}
 .line-header-360 {
   margin: 1rem 0 1.1rem;
+  width: 100%;
+  max-width: 860px;
+  margin: 1rem auto 1.1rem auto;
 }
 .line-header-360-card {
   border: 1px solid #dce5f1;
@@ -171,16 +203,35 @@
 }
 .line-header-360-summary {
   margin: 0.85rem 0 0;
-  padding: 0.65rem 0.3rem 0;
+  padding: 0.3rem 0.3rem 0.05rem 0.3rem;
   border-top: 1px solid #e8eff8;
   color: #334155;
   font-size: 0.9rem;
   line-height: 1.5;
-  max-width: 65ch;
+  max-width: 860px;
+  word-break: break-word;
+  white-space: pre-line;
+  text-align: left;
+  margin-bottom: 0;
 }
 @media (max-width: 700px) {
   .line-header-panel {
     padding: 1rem;
+  }
+
+  .line-header-cta-row {
+    gap: 0.45rem;
+  }
+
+  .line-header-cta-row .button.line-header-cta {
+    width: 100%;
+    white-space: normal;
+  }
+}
+@media (max-width: 900px) {
+  .line-header-panel,
+  .line-header-360 {
+    max-width: 100%;
   }
 }
 </style>
@@ -218,7 +269,10 @@
               </div>
             </div>
           </div>
-          The xtra ST line brings production-ready performance with dual-frequency flexibility for everything from tough polishing pastes to fine-detail cleaning. Designed for continuous use with fast serviceability.<div>
+          <!-- What is Elmasonic xtra ST? -->
+          <div class="line-header-360-summary">
+            The xtra ST line brings production-ready performance with dual-frequency flexibility for everything from tough polishing pastes to fine-detail cleaning. Designed for continuous use with fast serviceability.
+          </div>
           <ul
             class="line-header-specs"
             aria-label="Elmasonic Xtra ST highlights"
@@ -229,7 +283,7 @@
           </ul>
           <div class="line-header-cta-row">
             <a
-              class="line-header-cta"
+              class="button button--small button--primary line-header-cta"
               href="#elmasonic-xtra-st-models"
               data-line-cta
               data-line-cta-type="shop_models"
@@ -240,7 +294,7 @@
               Shop Models
             </a>
             <a
-              class="line-header-cta line-header-cta--secondary"
+              class="button button--small line-header-cta line-header-cta--secondary"
               href="#product-line-description"
               data-line-cta
               data-line-cta-type="product_features"
@@ -251,7 +305,7 @@
               Product Features
             </a>
             <a
-              class="line-header-cta line-header-cta--outline"
+              class="button button--small secondary line-header-cta line-header-cta--outline"
               href="/contact-us/?utm_source=onsite&amp;utm_medium=specialist_cta&amp;utm_campaign=line_page_specialist&amp;utm_content=elmasonic-xtra-st&amp;quote_source=line_page&amp;quote_context=elmasonic-xtra-st&amp;contact_reason=Product+Specialist&amp;product_name=Elmasonic+Xtra+ST&amp;quote_product_name=Elmasonic+Xtra+ST&amp;prefill_template=elmasonic_xtra_st_specialist"
               data-line-cta
               data-line-cta-type="contact_specialist"
@@ -267,7 +321,7 @@
               Contact a Specialist
             </a>
             <a
-              class="line-header-cta line-header-cta--outline"
+              class="button button--small secondary line-header-cta line-header-cta--outline"
               href="#downloads"
               data-line-cta
               data-line-cta-type="resources"
@@ -278,7 +332,7 @@
               Resources
             </a>
             <a
-              class="line-header-cta line-header-cta--outline"
+              class="button button--small secondary line-header-cta line-header-cta--outline"
               href="#faq"
               data-line-cta
               data-line-cta-type="faq"
