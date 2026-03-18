@@ -398,13 +398,13 @@ Related Articles
 
 Ultrasonic Cleaner
 Ultrasonic Cleaners
-Your Ultimate Machine for Powerful Commercial Cleaning
+Your Ultimate Machine for Powerful Professional Cleaning
  Ultrasonic cleaners lineup from benchtop to industrial systems
 
 * Benchtop + Industrial
 * Small to Large Tanks
 * Application-Matched Accessories
-* Fast U.S. Availability
+* Fast U.S. Delivery
 * Specialist Guidance
 Contact a SpecialistBenchtop LineupIndustrial LineupResourcesFAQ
 Ultrasonic cleaners are revolutionizing cleaning processes across shops and laboratories. They offer a highly effective and efficient way to clean virtually anything that can be immersed in a solution. At Tovatech, we offer a range of professional ultrasonic cleaners designed to save you time and deliver exceptional results in commercial, industrial, and laboratory operations. Cleaners come in a range of sizes from benchtop cleaners for smaller items to large floor-mounted ultrasonic cleaners for large part cleaning needs. Discover how an ultrasonic cleaner can benefit you.
@@ -600,7 +600,7 @@ Key Features & Benefits
 Elmasonic E Plus
 What is Elmasonic E Plus?
 Choose the easily operated Elmasonic E Plus for fast and thorough cleaning of a wide range of parts and instruments. Dynamic mode combines sweep frequency for uniform cleaning action with bursts of power to remove stubborn contaminants, quickly degas fresh cleaning solutions, or prepare lab samples. Eco mode offers quiet gentle cleaning at reduced power. This economical product line is manufactured in Germany to the highest quality standards and is backed by a 2-year warranty.
-Product Line Description
+Product Features
 bolt
 Dynamic Mode
 Combines sweep for cleaning uniformity with pulse to remove stubborn contaminants, degas fresh solutions, or for mixing and sample prep in the lab.
@@ -712,7 +712,7 @@ Key Features & Benefits
 ELMASONIC P
 What is Elmasonic P?
 The Elmasonic P Ultrasonic Cleaners have an incredible amount of ultrasonic power for the fastest and most thorough cleaning and sample preparation. Offers total control of the ultrasonic process: choose frequency, power level, time, temperature, ultrasonic mode. Select operation at 80 kHz for virtually silent cleaning of fragile instruments and even fine capillary tubes. The versatile ultrasonic cleaner preferred by R&D laboratories.
-Product Line Description
+Product Features
 sync
 Dual Frequency Operation
 The P line can be operated at two frequencies, 37 and 80 kHz. Standard sonication tasks are accomplished at 37 kHz. Operation at 80 kHz is virtually silent. The tiny 80 kHz cavitation bubbles safely clean surfaces of the most delicate equipment such as spectrophotometer cuvettes that would normally be damaged by ultrasonic cleaning. The high frequency creates a cavitation stream inside small diameter capillary tubes, cleansing areas that cannot be cleaned at the 35-40 kHz range of standard models.
@@ -931,7 +931,7 @@ Shop ModelsProduct FeaturesContact a SpecialistResourcesFAQ
 Ultrasonic Sieve Cleaning Solutions
  Elmasonic Easy R Sieve Cleaners
 
-Round tank geometry3 cleaning modes8-inch sieve ready3-year warranty
+Round tank geometry3 cleaning modes8-inch sieve ready2-year warranty
 Key Features & Benefits
 * Round tank geometry distributes ultrasonic energy evenly for superior sieve cleaning
 * Three optimized modes: Sieve Cleaning, Degas, and Sample Prep
@@ -939,7 +939,7 @@ Key Features & Benefits
 * Removes both soluble and insoluble particles without damaging delicate mesh
 * High-intensity ultrasound safely dislodges trapped particles from mesh screens
 * Easy 50R no drain design maximizes cavitation throughout the tank
-* Backed by Elma's 3-year warranty
+* Backed by Elma's 2-year warranty
  SRH 4/200 Sieve Rotator holding test sieves
 
 Holds up to 4 sievesElectrically powered rotation200 mm (8 in) format
@@ -957,7 +957,7 @@ SRH 4/200 Sieve Rotator
 ELMASONIC EASY R
 What is Elmasonic Easy R?
 The Elmasonic Easy 50R and Easy 350R are specially engineered round ultrasonic cleaners for analytical, science, and testing laboratories. Cross-contamination is a constant concern in lab practices; these cleaners address that challenge by providing thorough, consistent cleaning of fine mesh lab sieves that meets GLP standards. The round tank design ensures uniform ultrasonic cavitation distribution throughout the cleaning solution, far superior to manual scrubbing which is time-consuming and can damage delicate mesh screens.
-Product Line Description
+Product Features
 bolt
 Three Optimized Modes
 Sieve Cleaning mode removes both soluble and insoluble particles. Degas mode lifts out gas bubbles from HPLC solvents. Sample Preparation mode rapidly mixes, disperses, emulsifies samples.
@@ -975,7 +975,7 @@ Programmable Operation
 Control panel with mode selection and timer makes it easy to reproduce processes. Select sieve cleaning, degas, or sample preparation.
 verified
 Quality & Validation
-German-engineered precision with 3-year warranty.  Is this correct?
+German-engineered precision with 2-year warranty.
 Elmasonic Easy R Models
 
 
@@ -1052,7 +1052,7 @@ Key Features & Benefits
 ELMASONIC XTRA
 What is Elmasonic Xtra?
 The new Elmasonic Xtra series of 37 kHz industrial benchtop ultrasonic cleaners is perfect for production lines, workshops and service bays where longer term cleaning cycles are important to maintaining productivity and customer satisfaction. The tanks are designed to be operated 8 hours/day.
-Product Line Description
+Product Features
 bolt
 Dynamic Mode
 Select the dynamic mode for high intensity cleaning action throughout the bath to assure thorough, consistent results.
@@ -1140,7 +1140,7 @@ Key Features & Benefits
 ELMASONIC XTRA ST
 What is Elmasonic xtra ST?
 The xtra ST line brings production-ready performance with dual-frequency flexibility for everything from tough polishing pastes to fine-detail cleaning. Designed for continuous use with fast serviceability.
-Product Line Description
+Product Features
 tune
 Dual Frequency
 25 kHz for coarse cleaning and 45 kHz for fine cleaning. Stubborn contaminants like polishing pastes are easily removed at 25 kHz. Fine cleaning is carried out at 45 kHz.
@@ -1248,7 +1248,7 @@ Key Features & Benefits
 Shiraclean
 What is Shiraclean?
 Shiraclean high-capacity ultrasonic cleaners are engineered for demanding industrial and laboratory applications, including removal of chips and coolant from machined parts, solder flux removal, injection-mold cleaning, and 3-D mold support removal. Each system combines powerful 40 kHz sweep-frequency ultrasound with dual-cartridge filtration to keep the bath clean and productive.
-Product Line Description
+Product Features
 factory
 High-Capacity Industrial Cleaning
 Shiraclean ultrasonic cleaners handle large, heavy, and complex parts in machine shops and labs, cutting labor time while improving cleaning consistency.
@@ -2685,6 +2685,50 @@ Choose the coil matched to your tank family: 30/40/70/150 or 60/80/100/120/180/3
 
 
 
+Custom Units
+Custom Industrial Ultrasonic Cleaners
+Custom Large Ultrasonic Cleaners Built for Your Cleaning Application
+* We build systems to your specifications
+* Price comparable to standard unit; customization is not costly
+* Ideal for parts too large or numerous for off-the-shelf tank
+* High quality equipment with 2-year warranty and excellent technical support
+* Many optional features available to meet your needs
+* Our custom equipment is used all over world
+ Custom industrial ultrasonic cleaning system
+
+Industrial ultrasonic cleaning provides tremendous advantages over alternate cleaning methods, but an off-the-shelf ultrasonic unit is not available with the right dimensions for your parts. This problem is solved with a custom-built ultrasonic cleaner from Tovatech.
+Tovatech works closely with you to design and manufacture ultrasonic cleaning equipment with tank dimensions, cleaning cycles, heating and ultrasonic power, electrical power supply, cleaning solutions and accessories based on your specific requirements. Our engineering team is competent, flexible and quick, designing and building your system in a short time period. You may be surprised to learn that the cost of a custom unit is often comparable to a standard unit.
+Many factors come into play when considering a customized ultrasonic cleaning system. In most cases the decision is influenced by product size or unusual cleaning processes. If you don't have the expertise to provide equipment specifications, we will ask detailed questions about what you are trying to accomplish and our engineering team will design an optimized system for your application.
+Not sure whether ultrasonic cleaning is the best method for cleaning your parts? Keep in mind that ultrasonic cleaning is ideal for complex parts that are difficult to clean manually or require a high degree of cleanliness. It offers higher throughput with less manual labor than hand scrubbing. And most parts can be cleaned with environmentally-friendly water-based solutions.
+Companies considering a customized ultrasonic cleaning process are encouraged to talk with Tovatech professionals at the outset. It may turn out that we can recommend a standard system that solves the problem. If such is not the case we will work with you to determine specialized system requirements that guide the customization process.
+What Guides the Customization Process?
+We team with you to design and build ultrasonic cleaning equipment by matching the machines to the desired cleaning outcomes. Customization requires careful consideration of products being cleaned, proper tank sizes, ultrasonic frequencies employed, bath temperatures, the dirt or contaminants being removed, balancing cleaning speed against cost, the degree of automation desired, selecting the correct ultrasonic cleaning solution, cleaning solution recovery and reuse, and safety issues relating to specialized cleaning solvents.
+Equipment design and manufacturing begins when these issues are thoroughly understood and agreed to by all parties.
+Customization Factors
+There are several key considerations when designing your system and many optional features. Tovatech has experts to guide customers through these decisions. While each case is different, here are some parameters you may want to evaluate.
+Tank Dimensions and Cleaning Throughput
+The dimensions of your parts and the number of parts to be cleaned per batch determine the dimensions of the tank. Unavailability of a standard tank with the required dimensions is the most common reason for choosing a custom unit.
+Ultrasonic Power
+Ultrasonic power is measured in watts per gallon of cleaning solution. Power requirements depend on the tank volume and well as the type of cleaning to be accomplished. Large capacity tanks require fewer watts of ultrasonic power per gallon than smaller models. High throughput - such as more parts per cycle or faster cleaning cycles - may translate to higher power and higher operating costs.
+Extending Solution Life
+Filtration systems are often included in large ultrasonic cleaning equipment to extend the life of the cleaning solution. Pumps and filters along with weirs to skim off oil can quickly pay for themselves in operations that normally would require frequent solution replacement.
+Degree of Automation
+High labor costs make a strong case for automation, allowing skilled personnel to focus on revenue-producing activities rather than running an ultrasonic cleaning bath. Custom automation machinery can be designed to lower baskets or large parts into the bath, perform oscillation cycles, and remove parts from the bath into a rinsing and drying cycle. Cleaning cycles can be timed and automatically shut off.
+Ultrasonic Frequencies Employed
+The type of cleaning being done guides the selection of transducers that deliver the proper ultrasonic frequency for the cleaning operation. The lower the frequency employed, such as 25 kHz, the more aggressive is the cavitation action. This is fine for removing coarse contaminants on surfaces that are not easily damaged. Moderate frequencies, such as 37-40 kHz, are recommended for cleaning and degreasing a broad range of part types. Higher frequencies such as 45-130 kHz are recommended for very delicate items such as semiconductor components or parts characterized by extremely small features.
+Examples of Customized Applications
+Cleaning Stencils Used in Graphic Design
+These long, thin plastic stencils accumulate ink buildup and must be thoroughly cleaned on a regular basis to assure a high quality stenciling operation. To take advantage of the high efficiency of ultrasonic cleaning a long, wide but shallow cleaning tank was fabricated, greatly speeding the cleaning operation and improving cleaning results.
+Automated Cleaning of Label Printing Rollers
+A special solution is used to remove ink from rollers used in printing labels. Automating this process required producing a special jig into which the rollers, 3' long and 8 - 10" in diameter, are placed, then lowered into the cleaning tank and oscillated. The custom approach speeds and improves the cleaning process with reduced manpower.
+Cleaning Large Engines
+Ultrasonic cleaning is much more efficient than using labor intensive conventional cleaning baths when working with automotive and aircraft engines and components. Because of their size many of these engines require specially fabricated cleaning tanks, typically 1/3 larger than the engines being cleaned, and may require special ultrasonic frequencies.
+Complex Industrial Shapes
+A manufacturer of machined parts in many shapes and sizes is able to clean multiple parts in a single batch, regardless of size and shape, on a specially designed rack that is lowered into the ultrasonic cleaning bath. This relatively simple custom solution greatly increases throughput compared to the prior procedure of segregating the parts by their configuration then cleaning them.
+Surgical Tool Cleaning
+Ultrasonic energy is the preferred pre-sterilization step for cleaning surgical tools. Blood, tissue and bone particles are removed more thoroughly at higher temperatures and frequencies than normally employed in ultrasonic cleaning , allowing sterilization autoclaves to operate more efficiently. Special heat shielding is needed for ultrasonic cleaning equipment operated at high temperatures.
+Cleaning Weapons
+A custom dual-tank system was designed for the U.S. Coast Guard to more efficiently clean and lubricate .50 caliber machine guns. The cleaning tank is designed to hold partially dismantled guns and the ultrasonic frequency allows cavitation to reach all surfaces, inside and out.After being cleaned the guns are dried and lowered into an ultrasonic lubricating bath in the second tank.
 Non-Ultrasonics
 
 
@@ -3012,94 +3056,101 @@ Verify pump accuracy for IQ, OQ, and PQ with fast, repeatable measurements.
 * task_altOQ
 * boltPQ with fast
 Contact a SpecialistFAQ
-What digital HPLC flow meters do
-Digital flow meters measure HPLC pump accuracy in fractions of milliliters per minute. Accurate flow delivers reproducible retention times and keeps regulated labs compliant.
-Why it matters
-HPLC qualification depends on precise pump flow. Flow meters replace slow volumetric or gravimetric checks with quick, optical readings that remove operator variability.
-* Supports FDA IQ/OQ/PQ documentation
-* Quarterly pump verification recommended by instrument makers
-* Built for milliliter-per-minute accuracy, not industrial flow ranges
+What Digital HPLC Flow Meters Do
+Digital HPLC flowmeters are used to measure the accuracy of High Performance Liquid Chromatography pumping systems in order to meet FDA and other regulations regarding installation qualification (IQ), operational qualification (OQ) and performance qualification (PQ) of equipment used in the pharmaceutical and biopharmaceutical industries as well as other analytical labs.
+HPLC systems used in regulated laboratories demand accurate, reproducible column retention times for analytes. Accurate retention times depend on accurate pump flow rates. HPLC pump calibration is one of the steps in HPLC qualification and verification. Quarterly calibration of HPLC pump flow rate accuracy is recommended by analytical instrument manufacturers.
+These precision instruments are not to be likened to flow meters used on process lines measuring flow rates in, for example, thousands of gallons per minute but instead in fractions of milliliters per minute.
+What Digital HPLC Flow Meters Do
+Digital HPLC flowmeters are used to measure the accuracy of High Performance Liquid Chromatography pumping systems in order to meet FDA and other regulations regarding installation qualification (IQ), operational qualification (OQ) and performance qualification (PQ) of equipment used in the pharmaceutical and biopharmaceutical industries as well as other analytical labs.
+HPLC systems used in regulated laboratories demand accurate, reproducible column retention times for analytes. Accurate retention times depend on accurate pump flow rates. HPLC pump calibration is one of the steps in HPLC qualification and verification. Quarterly calibration of HPLC pump flow rate accuracy is recommended by analytical instrument manufacturers.
+These precision instruments are not to be likened to flow meters used on process lines measuring flow rates in, for example, thousands of gallons per minute but instead in fractions of milliliters per minute.
  Digital HPLC flow meter with accessories
 
-Why labs choose digital meters
-Fast
-Readings in seconds instead of 10–15 minutes per point with volumetric or gravimetric methods.
-Accurate
-Optical sensing removes meniscus reading error; reproducible across the full flow range.
-Regulatory ready
-Traceable calibration and data output for audit trails and IQ/OQ/PQ packages.
-Portable
-Lightweight and compact—one meter services multiple systems or sites.
-How the FlowCal 5000 works
+Why Digital HPLC Flow Meters are Popular
+The answer is clear when compared to two alternative methods defined as volumetric using a finely graduated cylinder and gravimetric using a precision analytical scale. In either case a stopwatch is needed along with a technician with excellent eyesight and a high degree of patience.
+For volumetric measurement, technicians begin to collect HPLC eluent in the graduated cylinder and simultaneously start the watch. When sufficient volume is collected, the technician simultaneously stops the flow into the cylinder, stops the watch, then calculates and records the flow rate in milliliters per minute.
+For gravimetric, the process is similar but measured by weight of eluent captured in a tared container.
+This tedious, time consuming but critical process repeats over and over until a standard deviation can be calculated. Moreover, solvent evaporation collected in a graduated cylinder or on a balance can throw off readings. Operator-to-operator variability in reading the meniscus position in the graduated cylinder has a negative impact on reproducibility.
+How Digital HPLC Flow Meters Work
+Contrast this laborious and error-prone approach with the FlowCal 5000 digital liquid flowmeter offered by Tovatech. Compact, portable and lightweight, it operates on the volumetric method and functions by taking repeated and accurate measurements of the time it takes a solvent to fill a small diameter tube. These digital flow meter measurements are far more reproducible than manual measurements.
+The FlowCal 5000 is positioned at the end of HPLC system being tested to receive and measure solvent as it exits the system. This enables solvent to be collected in a bottle for later disposal. The procedure is simple when compared to manual methods.
 Measurement sequence
-1. Solvent enters the inlet; first optical sensor starts the timer.
-2. Meniscus reaches the second sensor; timer stops and tube drains.
-3. Reading appears on the 4-digit LCD and can output over RS232.
-4. Cycle repeats automatically for fast averaging.
- Flow meter in use
+1. When solvent enters the inlet pipe at the base of the flow meter the meniscus passes an optical sensor that activates a timer.
+2. When the meniscus reaches a second sensor, the timer stops, a valve opens and the tube drains.
+3. Readings are displayed on the meter's four-digit LCD panel and recorded to six-digit printer or computer.
+4. The process repeats itself.
+Measurement accuracy is ±1 percent of the reading over flow rates of 0.05 to 25 mL/minute. Consistent readings mean the HPLC pump system is operating correctly. Otherwise the system requires attention.
+ FlowCal 5000 Digital HPLC Flow Meter
 
-FlowCal 5000 key specs
-Compact, accurate, and ready for every major HPLC platform.
-Performance
-* Accuracy: +/-1% of reading; linear 0.05–25 mL/min
-* Measurement volume: 140 uL; priming 250 uL
-* Update time: 15 s @ 2 mL/min; 25 s @ 1 mL/min; 45 s @ 0.5 mL/min
-* RS232 output to printer or PC
-Hardware
-* Size: 5.4 x 3.0 x 1.8 in (138 x 76 x 45 mm)
-* Weight: 12 oz (320 g)
-* 4-digit LCD with status symbols
-* Compatible with all standard HPLC solvents
-Included
-* UKAS/NIST traceable single-point calibration at 1.0 mL/min
-* Universal mounting kit (bench, wall, stack, bottle top)
-* Carrying case with foam, cleaning kit, RS232 cable
-* Mains power supply (US/EU/UK options)
-Productivity and modes
-Use cases
-* IQ/OQ/PQ and troubleshooting
-* Detect leaking piston seals or check valves
-* Service multiple systems with one portable meter
-3 operation modes
-* Printer Mode: LCD + optional running average + RS232 print
-* Terminal Mode: PC control with averaging commands
-* Test Mode: verify display, valve, RS232, calibration date
-Mounting
-* Free-standing, wall, stack system, or bottle-top
-* Optional stack mount bracket available
-Flow meter recalibration
-Annual recalibration is highly recommended. Standard 3-point recalibration at 0.5, 1, and 2 mL/min includes traceable certificates and cleaning. Mandatory point at 1 mL/min; add custom points from 0.05–25 mL/min on request.
-Typical turnaround: about 2 weeks. Rush service is usually possible for an additional fee.
-Recalibration steps
-1. Contact Tovatech for pricing and instructions.
-2. Ship your flow meter to our Plano, TX facility.
-3. We clean, test, and recalibrate.
-4. Receive updated calibration and return shipment.
-Included data
-* As-found data at 1 mL/min (additional points by request)
-* UKAS/NIST traceable certificates
-Thermal printer
+How the FlowCal 5000 Liquid Flow Meter Increases Productivity
+This digital liquid flowmeter does not require constant supervision. Using it frees up technicians to perform other tasks.
+Because it is portable, the FlowCal 5000 flow meter can be transported throughout the lab to conduct tests elsewhere. For example, at one installation a single flowmeter is being used to service 100 HPLC systems.
+In another case, a contract analytical services provider to the pharmaceutical industry transports the unit between different client locations. The spokesperson noted that flow rate measurements can be completed in less than five minutes, including the all-important data output for record keeping. This works out to a 15- to 20-minute savings in time over the gravimetric method.
+Metrologists who have used the FlowCal 5000 never want to go back to manual methods!
+The FlowCal 5000 HPLC Liquid Flow Meter Close-up
+* Ideal for IQ OQ PQ and troubleshooting
+* Accurate to 1% of reading with guaranteed linearity from 0.05 to 25.00 ml/min
+* Supplied gravimetrically calibrated at 1.0 ml/min. Multi-point calibration available.
+* Durable and easy to use with any HPLC model
+* Usable with all standard HPLC solvents
+* Easy diagnosis of leaking piston seals or malfunctioning check valves
+* Automatic Data Transfer via RS232 or with a new optional battery powered mini printer
+3 Modes of operation
+* Printer Mode: liquid flow readings are displayed on the LCD and output to a printer if one is connected. A running average option is available in this mode
+* Terminal Mode: in this mode the liquid flowmeter is controlled by the terminal or PC. Extra commands for averaging any number of readings are included.
+* Test Mode: this mode allows the user to test the display, valve and RS232 interface and also display the calibration date.
+FlowCal 5000 Specifications
+Instrument specifications
+* Reading update time: 15 sec @ 2 ml/min; 25 sec @ 1 ml/min; 45 sec @ 0.5 ml/min
+* Measuring Volume - 140 μl
+* Priming Volume - 250 μl
+* LCD Display - (12.7mm)- 4 digits and 3 status symbols
+* RS232 output: (6 digits) XX.XXXX ml/min
+* Size - 5.4 x 3.0 x 1.8 inches (138 x 76 x 45 mm)
+* Weight - 320g, 12 oz
+* Flow rate 0.05-25 ml/min: Accuracy 1%; Reproducibility 0.5%
+Your Flow Cal 5000 flow meter is shipped with the following
+* Mains 'wall block' power supply with a choice of 240V 3 pin UK, 230V 2 pin European or 100V 2 pin USA/Japan.
+* RS232 input/output cable: 8way mini-din plug to PC COM port 9 pin female.
+* UKAS (equivalent to NIST) traceable single-point flow calibration certificate
+* Universal mounting kit: allows free standing mount, wall mounting, 'stack system' mounting and bottle top mount.
+* Black plastic carrying case with foam inserts, cleaning kit and mounting kit.
+
+Optional Thermal Printer
  FlowCal flow meter thermal printer
 
-Print-ready data
-* RS232 interface with rechargeable battery
-* Prints readings and error messages to four decimal places
-* Compact, easy paper loading, rugged case
-* Powered from the flow meter supply; no extra PSU needed
-HPLC Flow Meter FAQs
-How accurate is the FlowCal 5000?
-It’s accurate to ±1% of reading with linearity from 0.05–25 mL/min and a standard deviation under ±0.5%. Call us to confirm if that meets your method requirements.
-How often should I recalibrate?
-Annually. Standard 3-point recalibration (0.5, 1, 2 mL/min) includes traceable certificates. Call to schedule and get shipping instructions.
-Can it run inline under pressure?
-No—measure at atmospheric pressure at the pump outlet. If you need guidance on setup, call us and we’ll walk you through it.
-Is it compatible with my HPLC?
-Yes, it works with all standard HPLC solvents and pumps. If you have unusual solvents or flow ranges, call so we can confirm.
-What’s the recalibration turnaround?
-Typically ~2 weeks. Rush service is usually possible for a fee—call to arrange.
-Do I need the thermal printer?
-It’s optional. If you need hardcopy audit trails or field printing, we recommend it. Call us and we’ll advise based on your workflow.
-Ready to verify your HPLC pumps or schedule recalibration? Call (908) 402-7258 or chat with our PhD support team.
+Printer Features
+A miniature thermal printer for the FlowCal 5000 Digital Liquid Flow Meter will print all readings and error messages output from the flowmeter via the built-in RS232 interface.
+* Compact and stylish design
+* Easily loaded with paper
+* Built-in RS232 interface
+* Strong case design
+* Supplied with re-chargeable battery
+* Supplied with power/charger lead with Print on/off switch built-in to plug directly into the flowmeter
+* No extra power supply required; unit uses the flowmeter power supply
+* Supplied ready to work with the FlowCal 5000 liquid flow meters set to the default settings
+* Readings printed to four decimal places
+Flow Meter Recalibration
+The FlowCal 5000 is shipped with a traceable calibration certificate valid for one year. To ensure accuracy of your flow meter, annual recalibration is highly recommended. Even if your flow meter is still operating within specifications, it will be cleaned and adjusted for improved accuracy.
+When you're ready to recalibrate your flow meter contact Tovatech for instructions. We'll provide pricing and a few easy steps to follow. You'll need to ship your flow meter back to us.
+Recalibration must include a calibration point at 1 mL/min. You can request any number of additional calibration points between 0.05 - 25 mL/min. Standard 3-point recalibration is at 0.5, 1, and 2 mL/min.
+Note that recalibration includes 'as found' data at 1 mL/min only. If 'as found' data is required at additional flow rates they must be specifically requested.
+Turnaround time for recalibration is typically 2 weeks. Rush orders are usually possible for an additional fee but don't wait till the last minute! Call or chat with us for more information.
+Frequently Asked Questions
+How accurate is the FlowCal 5000 flow meter? What about precision?
+The flow meter is accurate to ±1.0% of the reading with a standard deviation of less than ±0.5%.
+What is the flow meter resolution?
+The flow meter displays 4 digits (e.g. 0.050 ml/min), but when using an RS232 interface, the readings are output to 4 decimal places (e.g. 0.0500 ml/min).
+Can I recalibrate the flow meter myself?
+Assuming you are able to set up and maintain a constant flow rate with pure water, you can verify the calibration of the flow meter. However, the firmware is locked and you cannot make adjustments. The flow meter must be returned to Tovatech for recalibration if adjustments are needed.
+Can I use the flow meter in line under pressure?
+No, the flow meter must be used at the end of a line at atmospheric pressure.
+Is the FlowCal 5000 compatible with my HPLC system?
+The flow meter is compatible with any HPLC system operating at a flow rate between 0.05 and 25 ml/min.
+How do I connect the flow meter to my HPLC system?
+The flow inlet is a 1/16 inch diameter PEEK tube and can be connected with a standard fitting for HPLC tubing.
+How does the flow meter work?
+The principle of operation is recording the time it takes to fill a 140 μL glass tube equipped with two optical sensors. When the liquid enters the flowmeter at the bottom and begins to fill the measuring tube the meniscus passes the bottom sensor which activates a timer. When the meniscus reaches the top it activates the second sensor that opens a valve and drains the tube. The valve closes and the process repeats itself. Each new measurement refreshes the reading on the flow meter display.
 Ensure your HPLC pump accuracy
 We will help you select the right flow meter and schedule recalibration with traceable certificates.
 Talk with an Expert
