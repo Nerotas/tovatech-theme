@@ -1,164 +1,291 @@
+<style>
+  .sjd-shell {
+    max-width: 1200px;
+    margin: 0 auto 3rem;
+    padding: 0 2rem;
+  }
 
-<div class="sjd-industry-solutions" id="industry" style="max-width: 1200px; margin: 0 auto 3rem; padding: 0 2rem;">
-  <h2 style="font-size: 1.8rem; margin-bottom: 2rem; text-align: center;">Application by Industry</h2>
+  .sjd-section {
+    margin: 0 0 2.5rem;
+    padding: 16px 18px;
+    border: 1px solid #dce5f1;
+    border-radius: 14px;
+    background: linear-gradient(145deg, #dce9fb 0%, #edf4ff 42%, #ffffff 100%);
+    box-shadow: 0 12px 26px rgba(2, 51, 115, 0.12);
+  }
 
-  <div style="margin-bottom: 2.5rem;">
-    <h3 style="color: #f5576c; font-size: 1.2rem; margin-bottom: 0.8rem;">Manufacturing & Machining</h3>
-    <p style="color: #555; line-height: 1.6;">Quickly remove deposits such as oil, lubricants, polishing pastes, waxes, chips and filings from cast, machined and other fabricated parts. Direct the steam jet exactly where needed for efficient contaminant removal.</p>
-  </div>
+  .sjd-section h2 {
+    margin: 0 0 1.35rem;
+    color: #0f376f;
+    font-size: 1.8rem;
+    text-align: center;
+  }
 
-  <div style="margin-bottom: 2.5rem;">
-    <h3 style="color: #f5576c; font-size: 1.2rem; margin-bottom: 0.8rem;">Medical & Surgical Instruments</h3>
-    <p style="color: #555; line-height: 1.6;">Reliable, fast, thorough removal of tenacious contaminants from complex medical, dental and surgical instruments before disinfecting or sterilizing. The Elmasteam 8 MED is equipped with Luer Lock connectors for cleaning hollow body and cannulated instruments—fluted surfaces, melted fabric, drills, cutters, and more.</p>
-  </div>
+  .sjd-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1rem;
+  }
 
-  <div style="margin-bottom: 2.5rem;">
-    <h3 style="color: #f5576c; font-size: 1.2rem; margin-bottom: 0.8rem;">Quality Control & Production</h3>
-    <p style="color: #555; line-height: 1.6;">Compact Elmasteam benchtop steam jet cleaners provide a fast, safe way to contribute to quality control by removing dirt, grease, oil and other contaminants from products before further processing and assembly. Ideal because operators can direct steam precisely where needed.</p>
-  </div>
+  .sjd-card {
+    background: #ffffff;
+    border: 1px solid #d6e3f6;
+    border-radius: 10px;
+    padding: 1.25rem;
+    box-shadow: 0 6px 16px rgba(2, 51, 115, 0.08);
+  }
 
-  <div>
-    <h3 style="color: #f5576c; font-size: 1.2rem; margin-bottom: 0.8rem;">Central Sterile Supply Departments (CSSD)</h3>
-    <p style="color: #555; line-height: 1.6;">Steam jet cleaners are proven effective in CSSD and similar facilities for cleaning difficult to access surfaces on complex medical and surgical instruments. The flexible hose and nozzle allow technicians to direct steam to hard-to-reach areas precisely.</p>
-  </div>
-</div>
+  .sjd-card h3 {
+    margin: 0 0 0.6rem;
+    color: #0f376f;
+    font-size: 1.08rem;
+    line-height: 1.3;
+  }
 
-<div class="sjd-benefits" id="benefits" style="background: #f8f9fa; padding: 3rem 2rem; margin-bottom: 3rem;">
-  <div style="max-width: 1200px; margin: 0 auto;">
-    <h2 style="font-size: 1.8rem; margin-bottom: 2rem; text-align: center;">Top Benefits of Benchtop Steam Jet Cleaners</h2>
-    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem;">
-      <div style="background: white; padding: 1.5rem; border-radius: 6px; box-shadow: 0 2px 4px rgba(0,0,0,0.1);">
-        <h3 style="color: #f5576c; margin-top: 0; font-size: 1.1rem;">Environmentally Friendly</h3>
-        <p style="color: #555; line-height: 1.6; font-size: 0.95rem;">No chemicals required and no rinsing with associated disposal concerns. Clean with steam and distilled water only.</p>
-      </div>
-      <div style="background: white; padding: 1.5rem; border-radius: 6px; box-shadow: 0 2px 4px rgba(0,0,0,0.1);">
-        <h3 style="color: #f5576c; margin-top: 0; font-size: 1.1rem;">Fumeless & Safe</h3>
-        <p style="color: #555; line-height: 1.6; font-size: 0.95rem;">Fumeless operation for operator comfort and safety. No hazardous chemical exposure or ventilation concerns.</p>
-      </div>
-      <div style="background: white; padding: 1.5rem; border-radius: 6px; box-shadow: 0 2px 4px rgba(0,0,0,0.1);">
-        <h3 style="color: #f5576c; margin-top: 0; font-size: 1.1rem;">Precise Control</h3>
-        <p style="color: #555; line-height: 1.6; font-size: 0.95rem;">Direct the steam jet exactly where needed. Foot-pedal or hand-piece activation gives operators complete control over cleaning.</p>
-      </div>
-      <div style="background: white; padding: 1.5rem; border-radius: 6px; box-shadow: 0 2px 4px rgba(0,0,0,0.1);">
-        <h3 style="color: #f5576c; margin-top: 0; font-size: 1.1rem;">Compact & Portable</h3>
-        <p style="color: #555; line-height: 1.6; font-size: 0.95rem;">Lightweight benchtop units weigh less than 15–44 pounds. Ideal for laboratories and mobile cleaning operations.</p>
-      </div>
-      <div style="background: white; padding: 1.5rem; border-radius: 6px; box-shadow: 0 2px 4px rgba(0,0,0,0.1);">
-        <h3 style="color: #f5576c; margin-top: 0; font-size: 1.1rem;">Low Maintenance</h3>
-        <p style="color: #555; line-height: 1.6; font-size: 0.95rem;">Minimal lime buildup in reservoir with distilled water. Simple maintenance routine extends unit life and performance.</p>
-      </div>
-      <div style="background: white; padding: 1.5rem; border-radius: 6px; box-shadow: 0 2px 4px rgba(0,0,0,0.1);">
-        <h3 style="color: #f5576c; margin-top: 0; font-size: 1.1rem;">3-Year Warranty</h3>
-        <p style="color: #555; line-height: 1.6; font-size: 0.95rem;">Elma stands behind their products. Industry-best 3-year warranty protects your investment and covers manufacturing defects.</p>
-      </div>
+  .sjd-card p {
+    margin: 0;
+    color: #334155;
+    line-height: 1.6;
+    font-size: 0.95rem;
+  }
+
+  .sjd-model-list {
+    display: grid;
+    gap: 1rem;
+  }
+
+  .sjd-model-block {
+    background: #ffffff;
+    border: 1px solid #d6e3f6;
+    border-radius: 10px;
+    padding: 1.25rem;
+    box-shadow: 0 6px 16px rgba(2, 51, 115, 0.08);
+  }
+
+  .sjd-model-block h3 {
+    margin: 0 0 0.9rem;
+    color: #0f376f;
+    font-size: 1.2rem;
+  }
+
+  .sjd-model-image-wrap {
+    margin: 0 0 1rem;
+    border-radius: 10px;
+    overflow: hidden;
+    background: linear-gradient(135deg, #f1f5f9, #e4ecf5);
+    border: 1px solid #d7e3f5;
+  }
+
+  .sjd-model-image {
+    display: block;
+    width: 100%;
+    max-height: 280px;
+    object-fit: contain;
+    background: #ffffff;
+  }
+
+  .sjd-model-block p {
+    color: #334155;
+    line-height: 1.6;
+    margin: 0 0 0.7rem;
+    font-size: 0.95rem;
+  }
+
+  .sjd-model-columns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.25rem;
+    margin-bottom: 1rem;
+  }
+
+  .sjd-model-columns p {
+    margin: 0 0 0.45rem;
+    color: #1f2937;
+  }
+
+  .sjd-model-columns ul,
+  .sjd-model-block ul {
+    margin: 0;
+    padding-left: 1.2rem;
+    color: #334155;
+    font-size: 0.95rem;
+    line-height: 1.75;
+  }
+
+  @media (max-width: 860px) {
+    .sjd-shell {
+      padding: 0 1rem;
+    }
+
+    .sjd-model-columns {
+      grid-template-columns: 1fr;
+      gap: 1rem;
+    }
+  }
+</style>
+
+<div class="sjd-shell">
+  <section class="sjd-section sjd-industry-solutions" id="industry">
+    <h2>Application by Industry</h2>
+    <div class="sjd-grid">
+      <article class="sjd-card">
+        <h3>Manufacturing &amp; Machining</h3>
+        <p>Quickly remove deposits such as oil, lubricants, polishing pastes, waxes, chips and filings from cast, machined and other fabricated parts. Direct the steam jet exactly where needed for efficient contaminant removal.</p>
+      </article>
+      <article class="sjd-card">
+        <h3>Medical &amp; Surgical Instruments</h3>
+        <p>Reliable, fast, thorough removal of tenacious contaminants from complex medical, dental and surgical instruments before disinfecting or sterilizing. The Elmasteam 8 MED is equipped with Luer Lock connectors for cleaning hollow body and cannulated instruments&mdash;fluted surfaces, melted fabric, drills, cutters, and more.</p>
+      </article>
+      <article class="sjd-card">
+        <h3>Quality Control &amp; Production</h3>
+        <p>Compact Elmasteam benchtop steam jet cleaners provide a fast, safe way to contribute to quality control by removing dirt, grease, oil and other contaminants from products before further processing and assembly. Ideal because operators can direct steam precisely where needed.</p>
+      </article>
+      <article class="sjd-card">
+        <h3>Central Sterile Supply Departments (CSSD)</h3>
+        <p>Steam jet cleaners are proven effective in CSSD and similar facilities for cleaning difficult to access surfaces on complex medical and surgical instruments. The flexible hose and nozzle allow technicians to direct steam to hard-to-reach areas precisely.</p>
+      </article>
     </div>
-  </div>
-</div>
+  </section>
 
-<div class="sjd-models" id="models" style="max-width: 1200px; margin: 0 auto 3rem; padding: 0 2rem;">
-  <h2 style="font-size: 1.8rem; margin-bottom: 2rem; text-align: center;">Elmasteam Models</h2>
+  <section class="sjd-section sjd-benefits" id="benefits">
+    <h2>Top Benefits of Benchtop Steam Jet Cleaners</h2>
+    <div class="sjd-grid">
+      <article class="sjd-card">
+        <h3>Environmentally Friendly</h3>
+        <p>No chemicals required and no rinsing with associated disposal concerns. Clean with steam and distilled water only.</p>
+      </article>
+      <article class="sjd-card">
+        <h3>Fumeless &amp; Safe</h3>
+        <p>Fumeless operation for operator comfort and safety. No hazardous chemical exposure or ventilation concerns.</p>
+      </article>
+      <article class="sjd-card">
+        <h3>Precise Control</h3>
+        <p>Direct the steam jet exactly where needed. Foot-pedal or hand-piece activation gives operators complete control over cleaning.</p>
+      </article>
+      <article class="sjd-card">
+        <h3>Compact &amp; Portable</h3>
+        <p>Lightweight benchtop units weigh less than 15&ndash;44 pounds. Ideal for laboratories and mobile cleaning operations.</p>
+      </article>
+      <article class="sjd-card">
+        <h3>Low Maintenance</h3>
+        <p>Minimal lime buildup in reservoir with distilled water. Simple maintenance routine extends unit life and performance.</p>
+      </article>
+      <article class="sjd-card">
+        <h3>3-Year Warranty</h3>
+        <p>Elma stands behind their products. Industry-best 3-year warranty protects your investment and covers manufacturing defects.</p>
+      </article>
+    </div>
+  </section>
 
-  <div style="margin-bottom: 2.5rem;">
-    <h3 style="color: #f5576c; font-size: 1.3rem; margin-bottom: 1rem;">Elmasteam 45 Steam Jet Cleaner</h3>
-    <div style="background: #fff3e0; padding: 1.5rem; border-radius: 6px; border-left: 4px solid #f5576c;">
-      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-bottom: 1.5rem;">
-        <div>
-          <p style="color: #333; line-height: 1.6; margin: 0 0 0.5rem 0;"><strong>Specifications:</strong></p>
-          <ul style="color: #555; font-size: 0.95rem; line-height: 1.8; margin: 0; padding-left: 1.5rem;">
-            <li>4.5 bar (65 psi) steam pressure</li>
-            <li>135°C (275°F) nozzle temperature</li>
-            <li>3 liter (~3 quart) tank capacity</li>
-            <li>Constant steam availability with high heating power</li>
-            <li>Operating status display</li>
-            <li>Foot-activated fixed nozzle or 3-foot hand piece</li>
-            <li>Weighs less than 15 pounds</li>
-            <li>Compact dimensions: 12.6 x 9.6 x 12.1 inches</li>
-          </ul>
+  <section class="sjd-section sjd-models" id="models">
+    <h2>Elmasteam Models</h2>
+    <div class="sjd-model-list">
+      <article class="sjd-model-block">
+        <h3>Elmasteam 4<sup>5</sup> Steam Jet Cleaner</h3>
+        <div class="sjd-model-image-wrap">
+          <img class="sjd-model-image" src="https://cdn11.bigcommerce.com/s-ladgb845w3/products/321/images/505/Elmasteam45_basic_Motive3_IND_FN_-_Copy_2__68921__77890.1732994181.386.513.jpg?c=1" alt="Elmasteam 4.5 steam jet cleaner with fixed nozzle" loading="lazy" />
         </div>
-        <div>
-          <p style="color: #333; line-height: 1.6; margin: 0 0 0.5rem 0;"><strong>Included Accessories:</strong></p>
-          <ul style="color: #555; font-size: 0.95rem; line-height: 1.8; margin: 0; padding-left: 1.5rem;">
-            <li>Tweezers</li>
-            <li>Filling sieve</li>
-            <li>Ball valve activated drain tube</li>
-            <li>Rinsing set</li>
-            <li>Tank filling cap with safety valve</li>
-            <li>Optional wall mounting bracket available</li>
-          </ul>
+        <div class="sjd-model-columns">
+          <div>
+            <p><strong>Specifications:</strong></p>
+            <ul>
+              <li>4.5 bar (65 psi) steam pressure</li>
+              <li>135&deg;C (275&deg;F) nozzle temperature</li>
+              <li>3 liter (~3 quart) tank capacity</li>
+              <li>Constant steam availability with high heating power</li>
+              <li>Operating status display</li>
+              <li>Foot-activated fixed nozzle or 3-foot hand piece</li>
+              <li>Weighs less than 15 pounds</li>
+              <li>Compact dimensions: 12.6 x 9.6 x 12.1 inches</li>
+            </ul>
+          </div>
+          <div>
+            <p><strong>Included Accessories:</strong></p>
+            <ul>
+              <li>Tweezers</li>
+              <li>Filling sieve</li>
+              <li>Ball valve activated drain tube</li>
+              <li>Rinsing set</li>
+              <li>Tank filling cap with safety valve</li>
+              <li>Optional wall mounting bracket available</li>
+            </ul>
+          </div>
         </div>
-      </div>
-      <p style="color: #555; line-height: 1.6; margin: 0; font-size: 0.95rem;">High temperatures and pressures remove contaminants from tight spaces, threaded blind holes, and precision machined parts faster than hand cleaning, leaving surfaces residue-free and spotless. Hand piece trigger release controls steam amount with lock lever for safety.</p>
-    </div>
-  </div>
+        <p>High temperatures and pressures remove contaminants from tight spaces, threaded blind holes, and precision machined parts faster than hand cleaning, leaving surfaces residue-free and spotless. Hand piece trigger release controls steam amount with lock lever for safety.</p>
+      </article>
 
-  <div style="margin-bottom: 2.5rem;">
-    <h3 style="color: #f5576c; font-size: 1.3rem; margin-bottom: 1rem;">Elmasteam 8 Steam Jet Cleaner</h3>
-    <div style="background: #fff3e0; padding: 1.5rem; border-radius: 6px; border-left: 4px solid #f5576c;">
-      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-bottom: 1.5rem;">
-        <div>
-          <p style="color: #333; line-height: 1.6; margin: 0 0 0.5rem 0;"><strong>Specifications:</strong></p>
-          <ul style="color: #555; font-size: 0.95rem; line-height: 1.8; margin: 0; padding-left: 1.5rem;">
-            <li>Adjustable pressure from 1 to 8 bar (116 psi)</li>
-            <li>160°C (320°F) nozzle temperature</li>
-            <li>3.8 liter (~4 quart) tank capacity</li>
-            <li>Foot-activated fixed nozzle and/or flexible hand piece</li>
-            <li>Operating status display</li>
-            <li>Control mixing ratio (wet to dry steam)</li>
-            <li>Optional compressed air for blowing and drying</li>
-            <li>User-selected operating and maintenance programs</li>
-            <li>Weighs 44 pounds</li>
-            <li>Dimensions: 20.5 x 11 x 14 inches (HWD)</li>
-          </ul>
+      <article class="sjd-model-block">
+        <h3>Elmasteam 8 Steam Jet Cleaner</h3>
+        <div class="sjd-model-image-wrap">
+          <img class="sjd-model-image" src="https://cdn11.bigcommerce.com/s-ladgb845w3/products/323/images/501/Elmasteam8_basic_HP_withoutWetSteam_isolated_041__47498__96585.1729952610.386.513.jpg?c=1" alt="Elmasteam 8 steam jet cleaner with flexible hose hand piece" loading="lazy" />
         </div>
-        <div>
-          <p style="color: #333; line-height: 1.6; margin: 0 0 0.5rem 0;"><strong>Advanced Features:</strong></p>
-          <ul style="color: #555; font-size: 0.95rem; line-height: 1.8; margin: 0; padding-left: 1.5rem;">
-            <li>Adjustable steam pressure for different applications</li>
-            <li>Adjustable water-to-steam ratio control</li>
-            <li>Automatic filling options for extended cycles</li>
-            <li>Water pump or canister filling capability</li>
-            <li>Optional compressed air blower attachment</li>
-            <li>Enhanced control and operating flexibility</li>
-          </ul>
+        <div class="sjd-model-columns">
+          <div>
+            <p><strong>Specifications:</strong></p>
+            <ul>
+              <li>Adjustable pressure from 1 to 8 bar (116 psi)</li>
+              <li>160&deg;C (320&deg;F) nozzle temperature</li>
+              <li>3.8 liter (~4 quart) tank capacity</li>
+              <li>Foot-activated fixed nozzle and/or flexible hand piece</li>
+              <li>Operating status display</li>
+              <li>Control mixing ratio (wet to dry steam)</li>
+              <li>Optional compressed air for blowing and drying</li>
+              <li>User-selected operating and maintenance programs</li>
+              <li>Weighs 44 pounds</li>
+              <li>Dimensions: 20.5 x 11 x 14 inches (HWD)</li>
+            </ul>
+          </div>
+          <div>
+            <p><strong>Advanced Features:</strong></p>
+            <ul>
+              <li>Adjustable steam pressure for different applications</li>
+              <li>Adjustable water-to-steam ratio control</li>
+              <li>Automatic filling options for extended cycles</li>
+              <li>Water pump or canister filling capability</li>
+              <li>Optional compressed air blower attachment</li>
+              <li>Enhanced control and operating flexibility</li>
+            </ul>
+          </div>
         </div>
-      </div>
-      <p style="color: #555; line-height: 1.6; margin: 0; font-size: 0.95rem;">Builds on the Elmasteam 45 with enhanced features that expand utility for industrial, jewelry, and medical instrument cleaning. Superior control capabilities adapt to diverse cleaning challenges.</p>
-    </div>
-  </div>
+        <p>Builds on the Elmasteam 4<sup>5</sup> with enhanced features that expand utility for industrial, jewelry, and medical instrument cleaning. Superior control capabilities adapt to diverse cleaning challenges.</p>
+      </article>
 
-  <div>
-    <h3 style="color: #f5576c; font-size: 1.3rem; margin-bottom: 1rem;">Elmasteam 8 MED – Medical Instrument Version</h3>
-    <div style="background: #fff3e0; padding: 1.5rem; border-radius: 6px; border-left: 4px solid #f5576c;">
-      <p style="color: #333; line-height: 1.6; margin: 0 0 1rem 0;"><strong>Specialized for cleaning hard-to-reach areas on medical instruments.</strong> (Note: This cleaning is NOT a replacement for subsequent cleaning and sterilizing/disinfecting following accepted procedures.)</p>
-      <p style="color: #333; line-height: 1.6; margin: 0 0 1rem 0;"><strong>Particularly suitable for:</strong></p>
-      <ul style="color: #555; font-size: 0.95rem; line-height: 1.8; margin: 0; padding-left: 1.5rem;">
-        <li>Instrument joints and hinges</li>
-        <li>Fluted surfaces on forceps</li>
-        <li>Melted fabric material on electro-surgical instruments</li>
-        <li>Drills and cutters to remove residual tissue and bone meal</li>
-        <li>Lumens on hollow instruments (cannulated and hollow body)</li>
-      </ul>
-      <p style="color: #555; line-height: 1.6; margin: 1rem 0 0 0; font-size: 0.95rem;"><strong>Equipped with:</strong> Luer Lock connector and 8 adaptors for precise control of cleaning on complex instruments.</p>
+      <article class="sjd-model-block">
+        <h3>Elmasteam 8 MED &ndash; Medical Instrument Version</h3>
+        <div class="sjd-model-image-wrap">
+          <img class="sjd-model-image" src="https://cdn11.bigcommerce.com/s-ladgb845w3/products/324/images/500/Elmasteam8_basic_HP_withoutWetSteam_isolated_041__21980__00265.1737804434.386.513.jpg?c=1" alt="Elmasteam 8 MED steam jet cleaner for medical instrument pre-cleaning" loading="lazy" />
+        </div>
+        <p><strong>Specialized for cleaning hard-to-reach areas on medical instruments.</strong> (Note: This cleaning is NOT a replacement for subsequent cleaning and sterilizing/disinfecting following accepted procedures.)</p>
+        <p><strong>Particularly suitable for:</strong></p>
+        <ul>
+          <li>Instrument joints and hinges</li>
+          <li>Fluted surfaces on forceps</li>
+          <li>Melted fabric material on electro-surgical instruments</li>
+          <li>Drills and cutters to remove residual tissue and bone meal</li>
+          <li>Lumens on hollow instruments (cannulated and hollow body)</li>
+        </ul>
+        <p style="margin-top: 1rem;"><strong>Equipped with:</strong> Luer Lock connector and 8 adaptors for precise control of cleaning on complex instruments.</p>
+      </article>
     </div>
-  </div>
-</div>
+  </section>
 
-<div class="sjd-faq" id="faq" style="max-width: 1200px; margin: 0 auto 3rem; padding: 0 2rem;">
-  <h2 style="font-size: 1.8rem; margin-bottom: 2rem; text-align: center;">Frequently Asked Questions</h2>
-  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1rem;">
-    <div style="background: #f8f9fa; padding: 1.25rem; border-radius: 6px; border: 1px solid #e3e8ef;">
-      <h3 style="color: #f5576c; margin: 0 0 0.5rem 0; font-size: 1.05rem;">What contaminants can steam jet cleaners remove?</h3>
-      <p style="color: #555; line-height: 1.6; margin: 0; font-size: 0.95rem;">Steam jet cleaners are commonly used to remove oils, greases, polishing compounds, waxes, particulate, and other residues from complex surfaces and tight geometries.</p>
+  <section class="sjd-section sjd-faq" id="faq">
+    <h2>Frequently Asked Questions</h2>
+    <div class="sjd-grid">
+      <article class="sjd-card">
+        <h3>What contaminants can steam jet cleaners remove?</h3>
+        <p>Steam jet cleaners are commonly used to remove oils, greases, polishing compounds, waxes, particulate, and other residues from complex surfaces and tight geometries.</p>
+      </article>
+      <article class="sjd-card">
+        <h3>Do benchtop steam jet cleaners require chemicals?</h3>
+        <p>No. These systems are designed to clean with steam and distilled water, which helps reduce chemical handling and rinsing requirements in many workflows.</p>
+      </article>
+      <article class="sjd-card">
+        <h3>Where are steam jet cleaners typically used?</h3>
+        <p>They are used in manufacturing, medical instrument reprocessing, quality control, and central sterile departments where precise, localized cleaning is required.</p>
+      </article>
     </div>
-    <div style="background: #f8f9fa; padding: 1.25rem; border-radius: 6px; border: 1px solid #e3e8ef;">
-      <h3 style="color: #f5576c; margin: 0 0 0.5rem 0; font-size: 1.05rem;">Do benchtop steam jet cleaners require chemicals?</h3>
-      <p style="color: #555; line-height: 1.6; margin: 0; font-size: 0.95rem;">No. These systems are designed to clean with steam and distilled water, which helps reduce chemical handling and rinsing requirements in many workflows.</p>
-    </div>
-    <div style="background: #f8f9fa; padding: 1.25rem; border-radius: 6px; border: 1px solid #e3e8ef;">
-      <h3 style="color: #f5576c; margin: 0 0 0.5rem 0; font-size: 1.05rem;">Where are steam jet cleaners typically used?</h3>
-      <p style="color: #555; line-height: 1.6; margin: 0; font-size: 0.95rem;">They are used in manufacturing, medical instrument reprocessing, quality control, and central sterile departments where precise, localized cleaning is required.</p>
-    </div>
-  </div>
+  </section>
 </div>
 
 <script type="application/ld+json">
@@ -195,4 +322,4 @@
 }
 </script>
 
-{{> components/category/cta-section bgColor="#f5576c" heading="Ready to Get Precise Steam Cleaning?" description="Our PhD support staff are experts at finding the perfect steam cleaner for your needs. Contact our Tovatech scientists for detailed information on Elmasteam benchtop steam jet cleaners." ctaText="Get Expert Advice" ctaLink="/contact-us/"}}
+{{> components/category/cta-section bgColor="#0f6cbf" heading="Ready to Get Precise Steam Cleaning?" description="Our PhD support staff are experts at finding the perfect steam cleaner for your needs. Contact our Tovatech scientists for detailed information on Elmasteam benchtop steam jet cleaners." ctaText="Get Expert Advice" ctaLink="/contact-us/"}}

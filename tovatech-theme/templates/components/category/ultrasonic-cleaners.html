@@ -152,6 +152,40 @@
 		box-shadow: var(--line-card-shadow);
 	}
 
+	.uc-section-title {
+		margin: clamp(2rem, 3.5vw, 2.8rem) 0 0;
+		font-size: clamp(1.55rem, 2.3vw, 2rem);
+		line-height: 1.2;
+		font-weight: 800;
+		color: #0b4d7a;
+		display: inline-flex;
+		align-items: center;
+		gap: 0.55rem;
+		padding: 0.3rem 0.9rem;
+		border-radius: 999px;
+		background: #e9f2ff;
+		box-shadow: inset 0 0 0 1px #cddff8;
+	}
+
+	.uc-section-title::before {
+		content: "";
+		width: 0.48rem;
+		height: 0.48rem;
+		border-radius: 999px;
+		background: #0f6cbf;
+		box-shadow: 0 0 0 4px rgba(15, 108, 191, 0.16);
+	}
+
+	.uc-section-title + .uc-section-card,
+	.uc-section-title + .acc-section.uc-section-card {
+		margin-top: 0.8rem;
+	}
+
+	.uc-section-card + .uc-section-title,
+	.acc-section.uc-section-card + .uc-section-title {
+		margin-top: clamp(2.4rem, 4vw, 3.2rem);
+	}
+
 	.uc-tile {
 		padding: 1.25rem;
 		border: 1px solid #d6e3f6;
@@ -263,7 +297,7 @@
 	}
 
 	.uc-resources {
-		margin: 3rem 0;
+		margin: 0;
 	}
 
 	.uc-resources ul {
@@ -316,7 +350,7 @@
 	}
 
 	.uc-uses {
-		margin: 2.5rem 0;
+		margin: 0;
 	}
 
 	.uc-uses h3 {
@@ -333,7 +367,7 @@
 	}
 
 	.uc-faq {
-		margin: 2.5rem 0;
+		margin: 0;
 	}
 
 	.uc-faq details {
@@ -359,7 +393,7 @@
 	}
 
 	.uc-cta {
-		margin: 3rem 0;
+		margin: 0;
 		padding: 1.5rem;
 		border: 1px solid #e2e2e2;
 		border-radius: 10px;
@@ -405,7 +439,7 @@
 	}
 
 	.acc-section {
-		margin: 2.5rem 0;
+		margin: 0;
 	}
 
 	.acc-section h2 {
@@ -552,8 +586,8 @@
 
 </section>
 
+<h2 class="uc-section-title">Benchtop Lineup</h2>
 <section class="uc-section-card" id="benchtop-lineup">
-	<h3>Benchtop Lineup</h3>
 	<div class="uc-grid uc-lineup-grid">
 			<a class="uc-card" href="/ultrasonic-cleaners/benchtop/elmasonic-e-plus/">
 				<div class="uc-card-media uc-card-media--framed">
@@ -627,8 +661,8 @@
 	</div>
 </section>
 
-<section class="uc-section-card" id="industrial-lineup" style="margin-top: 2.5rem;">
-	<h3>Industrial Lineup</h3>
+<h2 class="uc-section-title">Industrial Lineup</h2>
+<section class="uc-section-card" id="industrial-lineup">
 	<div class="uc-grid uc-lineup-grid">
 			<a class="uc-card" href="/ultrasonic-cleaners/benchtop/elmasonic-xtra/">
 				<div class="uc-card-media">
@@ -689,8 +723,8 @@
 	</div>
 </section>
 
+<h2 class="uc-section-title">Helpful Resources</h2>
 <section class="uc-resources uc-section-card" id="resources">
-	<h3>Helpful Resources</h3>
 	<ul>
 		<li><a href="/blog/27774/ultrasonic-cleaner-blogs/ultrasonic-cleaner-machine-10-selection-tips/">Specifying an Ultrasonic Cleaner</a></li>
 		<li><a href="/blog/25879/ultrasonic-cleaner-blogs/selecting-ultrasonic-cleaning-solutions/">Ultrasonic Cleaning Solutions</a></li>
@@ -698,8 +732,8 @@
 	</ul>
 </section>
 
+<h2 class="uc-section-title">Industries We Serve</h2>
 <section class="uc-uses uc-section-card">
-	<h3>Industries We Serve</h3>
 	<div class="uc-grid">
 
 		<a class="uc-card" href="/aerospace/">
@@ -779,8 +813,8 @@
 </section>
 
 <span id="faq" aria-hidden="true"></span>
+<h2 class="uc-section-title">Ultrasonic Cleaning FAQs</h2>
 <div class="acc-section acc-faq uc-section-card" id="ultrasonic-faq">
-	<h2>Ultrasonic Cleaning FAQs</h2>
 	<div class="acc-grid">
 		<div class="acc-card">
 			<h3>How do ultrasonic cleaners work and what is cavitation?</h3>
@@ -1072,8 +1106,8 @@
 }
 </script>
 
+<h2 class="uc-section-title">Not sure which cleaner fits?</h2>
 <section class="uc-cta uc-section-card">
-	<h3>Not sure which cleaner fits?</h3>
 	<p>Tell us your parts, soils, and throughput and we will recommend the right ultrasonic setup. A quick call or email
 		gets you a tailored solution.</p>
 	<a class="uc-cta-button" href="/contact-us/">Message an ultrasonic specialist</a>
@@ -1086,8 +1120,8 @@
 	</p>
 </section>
 
+<h2 class="uc-section-title">Why Ultrasonic Cleaning</h2>
 <section class="uc-section-card">
-	<h3>Why Ultrasonic Cleaning</h3>
 	<div class="uc-grid">
 		<div class="uc-card">
 			<div class="uc-card-body">

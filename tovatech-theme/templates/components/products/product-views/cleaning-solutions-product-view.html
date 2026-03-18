@@ -24,7 +24,7 @@
 
     <section class="productView-details">
         <div class="productView-product">
-            <h1 class="productView-title">{{product.title}}</h1>
+            <h1 class="productView-title">{{> components/common/product-name-display name=product.title product_id=product.id}}</h1>
             {{#if product.brand}}
                 <h2 class="productView-brand">
                     <a href="{{product.brand.url}}"><span>{{product.brand.name}}</span></a>

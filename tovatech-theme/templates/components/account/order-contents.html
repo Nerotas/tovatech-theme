@@ -46,7 +46,7 @@
             </figure>
             <div class="account-product-body">
                 <span class="account-product-price">{{price.formatted}}</span>
-                <h5 class="account-product-title">{{quantity}} &#215; {{name}}</h5>
+                <h5 class="account-product-title">{{quantity}} &#215; {{> components/common/product-name-display name=name product_id=product_id}}</h5>
                 {{#if brand}}
                     <h6>{{brand.name}}</h6>
                 {{/if}}

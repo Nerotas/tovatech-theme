@@ -1,0 +1,5 @@
+{{!--
+  Storefront-only product name formatting overrides.
+  Keep this scoped to specific product IDs so BigCommerce catalog data remains unchanged.
+--}}
+{{~#if product_id '==' '321'~}}Elmasteam 4<sup>5</sup> Steam Jet Cleaner with Fixed Nozzle{{~else if name '==' 'Elmasteam 45 Steam Jet Cleaner with Fixed Nozzle'~}}Elmasteam 4<sup>5</sup> Steam Jet Cleaner with Fixed Nozzle{{~else if product_id '==' '322'~}}Elmasteam 4<sup>5</sup> Steam Jet Cleaner with Hand Piece on Flexible Hose{{~else if name '==' 'Elmasteam 45 Steam Jet Cleaner with Hand Piece on Flexible Hose'~}}Elmasteam 4<sup>5</sup> Steam Jet Cleaner with Hand Piece on Flexible Hose{{~else~}}{{name}}{{~/if~}}

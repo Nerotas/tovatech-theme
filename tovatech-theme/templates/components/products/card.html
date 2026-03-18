@@ -81,9 +81,9 @@
         {{/if}}
         <h4 class="card-title">
             {{#if demo}}
-                {{name}}
+                {{> components/common/product-name-display name=name product_id=id}}
             {{else}}
-                <a href="{{url}}" {{#if settings.data_tag_enabled}} data-event-type="product-click" {{/if}}>{{name}}</a>
+                <a href="{{url}}" {{#if settings.data_tag_enabled}} data-event-type="product-click" {{/if}}>{{> components/common/product-name-display name=name product_id=id}}</a>
             {{/if}}
         </h4>
 

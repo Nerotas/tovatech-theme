@@ -29,7 +29,7 @@
                 <p class="listItem-brand">{{brand.name}}</p>
                 {{/if}}
                 <h4 class="listItem-title">
-                    <a href="{{url}}" {{#if settings.data_tag_enabled}} data-event-type="product-click" {{/if}}>{{name}}</a>
+                    <a href="{{url}}" {{#if settings.data_tag_enabled}} data-event-type="product-click" {{/if}}>{{> components/common/product-name-display name=name product_id=id}}</a>
                 </h4>
                 {{#if summary}}
                     <p>{{{summary}}}</p>
