@@ -1,0 +1,194 @@
+{
+  "sections": [
+    {
+      "id": "intro",
+      "heading": "What is a Digital HPLC Flow Meter?",
+      "body": "A digital HPLC flow meter provides fast, accurate measurement of liquid flow rates for HPLC pump verification, qualification, and troubleshooting. Unlike manual volumetric or gravimetric methods, digital meters deliver precise, repeatable results in seconds—helping labs meet IQ, OQ, and PQ requirements with confidence."
+    },
+    {
+      "id": "why-popular",
+      "heading": "Why Labs Choose Digital Flow Meters",
+      "bullets": [
+        "Fast: Get accurate readings in seconds, not 10–15 minutes per point.",
+        "Accurate: Optical sensors eliminate meniscus reading errors.",
+        "Regulatory Ready: Traceable calibration and data output for audit trails.",
+        "Portable: Lightweight and compact—one meter serves multiple systems."
+      ]
+    },
+    {
+      "id": "how-it-works",
+      "heading": "How Digital Flow Meters Work",
+      "body": "Digital HPLC flow meters use optical sensors to detect the movement of liquid through a calibrated tube. When solvent enters the inlet, the first sensor starts the timer. As the meniscus reaches the second sensor, the timer stops and the reading is displayed instantly. The process repeats automatically for fast averaging and can output data to a printer or PC.",
+      "steps": [
+        "Solvent enters the inlet; first optical sensor starts the timer.",
+        "Meniscus reaches the second sensor; timer stops and tube drains.",
+        "Reading appears on the LCD and can output over RS232.",
+        "Cycle repeats automatically for fast averaging."
+      ]
+    },
+    {
+      "id": "productivity-modes",
+      "heading": "Productivity and Operation Modes",
+      "bullets": [
+        "IQ/OQ/PQ and troubleshooting",
+        "Detect leaking piston seals or check valves",
+        "Service multiple systems with one portable meter"
+      ],
+      "operation_modes": [
+        "Printer Mode: LCD + optional running average + RS232 print",
+        "Terminal Mode: PC control with averaging commands",
+        "Test Mode: verify display, valve, RS232, calibration date"
+      ]
+    },
+    {
+      "id": "specs",
+      "heading": "FlowCal 5000 Key Specs",
+      "performance": [
+        "Accuracy: ±1% of reading; linear 0.05–25 mL/min",
+        "Measurement volume: 140 μL; priming 250 μL",
+        "Update time: 15 s @ 2 mL/min; 25 s @ 1 mL/min; 45 s @ 0.5 mL/min",
+        "RS232 output to printer or PC"
+      ],
+      "hardware": [
+        "Size: 5.4 x 3.0 x 1.8 in (138 x 76 x 45 mm)",
+        "Weight: 12 oz (320 g)",
+        "4-digit LCD with status symbols",
+        "Compatible with all standard HPLC solvents"
+      ],
+      "included": [
+        "UKAS/NIST traceable single-point calibration at 1.0 mL/min",
+        "Universal mounting kit (bench, wall, stack, bottle top)",
+        "Carrying case with foam, cleaning kit, RS232 cable",
+        "Mains power supply (US/EU/UK options)"
+      ],
+      "printer": {
+        "heading": "Optional Thermal Printer",
+        "bullets": [
+          "RS232 interface with rechargeable battery",
+          "Prints readings and error messages to four decimal places",
+          "Compact, easy paper loading, rugged case",
+          "Powered from the flow meter supply; no extra PSU needed"
+        ]
+      }
+    },
+    {
+      "id": "recalibration",
+      "heading": "Flow Meter Recalibration",
+      "body": "Annual recalibration is highly recommended. Standard 3-point recalibration at 0.5, 1, and 2 mL/min includes traceable certificates and cleaning. Additional custom points from 0.05–25 mL/min available on request. Typical turnaround is about 2 weeks; rush service is available for an additional fee.",
+      "steps": [
+        "Contact Tovatech for pricing and instructions.",
+        "Ship your flow meter to our Plano, TX facility.",
+        "We clean, test, and recalibrate.",
+        "Receive updated calibration and return shipment."
+      ],
+      "included_data": [
+        "As-found data at 1 mL/min (additional points by request)",
+        "UKAS/NIST traceable certificates"
+      ]
+    },
+    {
+      "id": "faq",
+      "heading": "HPLC Flow Meter FAQs",
+      "questions": [
+        {
+          "q": "How accurate is the FlowCal 5000?",
+          "a": "It’s accurate to ±1% of reading with linearity from 0.05–25 mL/min and a standard deviation under ±0.5%. Contact us to confirm if that meets your method requirements."
+        },
+        {
+          "q": "How often should I recalibrate?",
+          "a": "Annually. Standard 3-point recalibration (0.5, 1, 2 mL/min) includes traceable certificates. Contact us to schedule and get shipping instructions."
+        },
+        {
+          "q": "Can it run inline under pressure?",
+          "a": "No—measure at atmospheric pressure at the pump outlet. If you need guidance on setup, contact us and we’ll walk you through it."
+        },
+        {
+          "q": "Is it compatible with my HPLC?",
+          "a": "Yes, it works with all standard HPLC solvents and pumps. If you have unusual solvents or flow ranges, contact us so we can confirm."
+        },
+        {
+          "q": "What’s the recalibration turnaround?",
+          "a": "Typically about 2 weeks. Rush service is usually possible for a fee—contact us to arrange."
+        },
+        {
+          "q": "Do I need the thermal printer?",
+          "a": "It’s optional. If you need hardcopy audit trails or field printing, we recommend it. Contact us and we’ll advise based on your workflow."
+        },
+        {
+          "q": "What’s included with the FlowCal 5000?",
+          "a": "Each meter includes a traceable calibration certificate, universal mounting kit, carrying case, cleaning kit, RS232 cable, and power supply."
+        }
+      ]
+    },
+    {
+      "id": "testimonials",
+      "heading": "What Our Customers Say",
+      "testimonials": [
+        {
+          "author": "QC Manager, Pharmaceutical Lab",
+          "quote": "The FlowCal 5000 has made our quarterly pump checks so much faster and more reliable. The documentation is audit-ready and the support team is excellent."
+        },
+        {
+          "author": "Lab Supervisor, Food Safety",
+          "quote": "We use one meter for all our HPLC systems. It’s easy to use, accurate, and the calibration certificates keep us compliant."
+        },
+        {
+          "author": "Analytical Chemist, CRO",
+          "quote": "Switching to digital flow verification saved us hours every month. The process is simple and the results are consistent."
+        },
+        {
+          "author": "Service Engineer, Instrument Vendor",
+          "quote": "I recommend the FlowCal 5000 to all my clients. It’s portable, robust, and the recalibration process is straightforward."
+        }
+      ]
+    },
+    {
+      "id": "cta",
+      "body": "Ready to verify your HPLC pumps or schedule recalibration? Call (973) 913-9734 or chat with our PhD support team."
+    }
+  ],
+  "jsonld": {
+    "faq": {
+      "mainEntity": [
+        {
+          "name": "How accurate is the FlowCal 5000?",
+          "acceptedAnswer": "It’s accurate to ±1% of reading with linearity from 0.05–25 mL/min and a standard deviation under ±0.5%. Contact us to confirm if that meets your method requirements."
+        },
+        {
+          "name": "How often should I recalibrate?",
+          "acceptedAnswer": "Annually. Standard 3-point recalibration (0.5, 1, 2 mL/min) includes traceable certificates. Contact us to schedule and get shipping instructions."
+        },
+        {
+          "name": "Can it run inline under pressure?",
+          "acceptedAnswer": "No—measure at atmospheric pressure at the pump outlet. If you need guidance on setup, contact us and we’ll walk you through it."
+        },
+        {
+          "name": "Is it compatible with my HPLC?",
+          "acceptedAnswer": "Yes, it works with all standard HPLC solvents and pumps. If you have unusual solvents or flow ranges, contact us so we can confirm."
+        },
+        {
+          "name": "What’s the recalibration turnaround?",
+          "acceptedAnswer": "Typically about 2 weeks. Rush service is usually possible for a fee—contact us to arrange."
+        },
+        {
+          "name": "Do I need the thermal printer?",
+          "acceptedAnswer": "It’s optional. If you need hardcopy audit trails or field printing, we recommend it. Contact us and we’ll advise based on your workflow."
+        },
+        {
+          "name": "What’s included with the FlowCal 5000?",
+          "acceptedAnswer": "Each meter includes a traceable calibration certificate, universal mounting kit, carrying case, cleaning kit, RS232 cable, and power supply."
+        }
+      ]
+    },
+    "howto": {
+      "name": "How to recalibrate an HPLC flow meter",
+      "description": "Standard annual recalibration workflow for HPLC flow meters.",
+      "step": [
+        "Contact Tovatech for pricing and instructions.",
+        "Ship your flow meter to our Plano, TX facility.",
+        "We clean, test, and recalibrate.",
+        "Receive updated calibration and return shipment."
+      ]
+    }
+  }
+}
