@@ -181,6 +181,22 @@ npm run brand:headers:sync
 npm run brand:headers:sync:apply
 ```
 
+### categories/update-custom-pages.js
+
+Syncs body-driven custom pages from local sandbox HTML into BigCommerce content pages, including URL/name/visibility/meta fields.
+
+```bash
+# Dry run: preview updates for mapped custom pages
+node scripts/categories/update-custom-pages.js --dry-run
+
+# Apply: push body + URL + name + visibility + SEO metadata
+node scripts/categories/update-custom-pages.js --apply
+
+# Master push custom section only
+node scripts/automation/master-push.js --only custom --dry-run
+node scripts/automation/master-push.js --only custom --apply
+```
+
 ### seo/validate-redirect-map.js
 
 Validates generated redirect CSV for loops/chains/conflicts and verifies destination 200 responses.

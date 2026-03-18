@@ -1,0 +1,234 @@
+<style>
+  @import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap");
+
+  .custom-page {
+    --ink: #1b2833;
+    --muted: #5a6874;
+    --accent: #c55a2a;
+    --bg: #f6f1e9;
+    --card: #ffffff;
+    --line: #e2d7c6;
+    font-family: "Space Grotesk", "Trebuchet MS", sans-serif;
+    color: var(--ink);
+    background: var(--bg);
+    padding: 24px;
+    border-radius: 24px;
+    box-shadow: 0 10px 30px rgba(27, 40, 51, 0.08);
+  }
+
+  .custom-page h2,
+  .custom-page h3,
+  .custom-page h4 {
+    font-family: "Source Serif 4", "Times New Roman", serif;
+    margin-top: 0;
+  }
+
+  .custom-page p {
+    margin: 0;
+    line-height: 1.65;
+  }
+
+  .custom-hero {
+    padding: 28px;
+    border-radius: 20px;
+    background: linear-gradient(135deg, #f7efe6 0%, #f2f6f9 45%, #efe8dd 100%);
+    border: 1px solid var(--line);
+    display: grid;
+    gap: 20px;
+  }
+
+  .custom-hero h2 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+  }
+
+  .hero-copy {
+    display: grid;
+    gap: 12px;
+    align-content: start;
+  }
+
+  .hero-media {
+    border-radius: 18px;
+    overflow: hidden;
+    border: 1px solid var(--line);
+    background: var(--card);
+    box-shadow: 0 10px 18px rgba(27, 40, 51, 0.08);
+  }
+
+  .hero-media img {
+    width: 100%;
+    height: 100%;
+    min-height: 240px;
+    object-fit: cover;
+    display: block;
+  }
+
+  .hero-subhead {
+    font-size: 1.08rem;
+    color: var(--muted);
+    margin-bottom: 18px;
+  }
+
+  .benefits {
+    margin: 0;
+    padding-left: 20px;
+    display: grid;
+    gap: 10px;
+    color: var(--ink);
+  }
+
+  .content-stack {
+    display: grid;
+    gap: 18px;
+    margin-top: 20px;
+  }
+
+  .copy-block {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 20px;
+    display: grid;
+    gap: 14px;
+  }
+
+  .factor,
+  .example {
+    border-top: 1px solid var(--line);
+    padding-top: 14px;
+    display: grid;
+    gap: 8px;
+  }
+
+  .factor h4,
+  .example h4 {
+    margin-bottom: 2px;
+  }
+
+  @media (min-width: 900px) {
+    .custom-hero {
+      grid-template-columns: 1.35fr 1fr;
+      align-items: stretch;
+    }
+
+    .hero-media img {
+      min-height: 330px;
+    }
+  }
+
+  @media (max-width: 700px) {
+    .custom-page {
+      padding: 18px;
+      border-radius: 18px;
+    }
+
+    .custom-hero {
+      padding: 20px;
+    }
+
+    .custom-hero h2 {
+      font-size: 1.65rem;
+    }
+  }
+</style>
+
+<div class="custom-page">
+  <section class="custom-hero">
+    <div class="hero-copy">
+      <h2>Custom Industrial Ultrasonic Cleaners</h2>
+      <p class="hero-subhead">Custom Large Ultrasonic Cleaners Built for Your Cleaning Application</p>
+      <ul class="benefits">
+        <li>We build systems to your specifications</li>
+        <li>Price comparable to standard unit; customization is not costly</li>
+        <li>Ideal for parts too large or numerous for off-the-shelf tank</li>
+        <li>High quality equipment with 2-year warranty and excellent technical support</li>
+        <li>Many optional features available to meet your needs</li>
+        <li>Our custom equipment is used all over world</li>
+      </ul>
+    </div>
+    <div class="hero-media">
+      <img src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/product-page-custom-small-300x155.jpeg?t=1773871332" alt="Custom industrial ultrasonic cleaning system">
+    </div>
+  </section>
+
+  <div class="content-stack">
+    <section class="copy-block">
+      <p>Industrial ultrasonic cleaning provides tremendous advantages over alternate cleaning methods, but an off-the-shelf ultrasonic unit is not available with the right dimensions for your parts. This problem is solved with a custom-built ultrasonic cleaner from Tovatech.</p>
+      <p>Tovatech works closely with you to design and manufacture ultrasonic cleaning equipment with tank dimensions, cleaning cycles, heating and ultrasonic power, electrical power supply, cleaning solutions and accessories based on your specific requirements. Our engineering team is competent, flexible and quick, designing and building your system in a short time period. You may be surprised to learn that the cost of a custom unit is often comparable to a standard unit.</p>
+      <p>Many factors come into play when considering a customized ultrasonic cleaning system. In most cases the decision is influenced by product size or unusual cleaning processes. If you don't have the expertise to provide equipment specifications, we will ask detailed questions about what you are trying to accomplish and our engineering team will design an optimized system for your application.</p>
+      <p>Not sure whether ultrasonic cleaning is the best method for cleaning your parts? Keep in mind that ultrasonic cleaning is ideal for complex parts that are difficult to clean manually or require a high degree of cleanliness. It offers higher throughput with less manual labor than hand scrubbing. And most parts can be cleaned with environmentally-friendly water-based solutions.</p>
+      <p>Companies considering a customized ultrasonic cleaning process are encouraged to talk with Tovatech professionals at the outset. It may turn out that we can recommend a standard system that solves the problem. If such is not the case we will work with you to determine specialized system requirements that guide the customization process.</p>
+    </section>
+
+    <section class="copy-block">
+      <h3>What Guides the Customization Process?</h3>
+      <p>We team with you to design and build ultrasonic cleaning equipment by matching the machines to the desired cleaning outcomes. Customization requires careful consideration of products being cleaned, proper tank sizes, ultrasonic frequencies employed, bath temperatures, the dirt or contaminants being removed, balancing cleaning speed against cost, the degree of automation desired, selecting the correct ultrasonic cleaning solution, cleaning solution recovery and reuse, and safety issues relating to specialized cleaning solvents.</p>
+      <p>Equipment design and manufacturing begins when these issues are thoroughly understood and agreed to by all parties.</p>
+    </section>
+
+    <section class="copy-block">
+      <h3>Customization Factors</h3>
+      <p>There are several key considerations when designing your system and many optional features. Tovatech has experts to guide customers through these decisions. While each case is different, here are some parameters you may want to evaluate.</p>
+
+      <article class="factor">
+        <h4>Tank Dimensions and Cleaning Throughput</h4>
+        <p>The dimensions of your parts and the number of parts to be cleaned per batch determine the dimensions of the tank. Unavailability of a standard tank with the required dimensions is the most common reason for choosing a custom unit.</p>
+      </article>
+
+      <article class="factor">
+        <h4>Ultrasonic Power</h4>
+        <p>Ultrasonic power is measured in watts per gallon of cleaning solution. Power requirements depend on the tank volume and well as the type of cleaning to be accomplished. Large capacity tanks require fewer watts of ultrasonic power per gallon than smaller models. High throughput - such as more parts per cycle or faster cleaning cycles - may translate to higher power and higher operating costs.</p>
+      </article>
+
+      <article class="factor">
+        <h4>Extending Solution Life</h4>
+        <p>Filtration systems are often included in large ultrasonic cleaning equipment to extend the life of the cleaning solution. Pumps and filters along with weirs to skim off oil can quickly pay for themselves in operations that normally would require frequent solution replacement.</p>
+      </article>
+
+      <article class="factor">
+        <h4>Degree of Automation</h4>
+        <p>High labor costs make a strong case for automation, allowing skilled personnel to focus on revenue-producing activities rather than running an ultrasonic cleaning bath. Custom automation machinery can be designed to lower baskets or large parts into the bath, perform oscillation cycles, and remove parts from the bath into a rinsing and drying cycle. Cleaning cycles can be timed and automatically shut off.</p>
+      </article>
+
+      <article class="factor">
+        <h4>Ultrasonic Frequencies Employed</h4>
+        <p>The type of cleaning being done guides the selection of transducers that deliver the proper ultrasonic frequency for the cleaning operation. The lower the frequency employed, such as 25 kHz, the more aggressive is the cavitation action. This is fine for removing coarse contaminants on surfaces that are not easily damaged. Moderate frequencies, such as 37-40 kHz, are recommended for cleaning and degreasing a broad range of part types. Higher frequencies such as 45-130 kHz are recommended for very delicate items such as semiconductor components or parts characterized by extremely small features.</p>
+      </article>
+    </section>
+
+    <section class="copy-block">
+      <h3>Examples of Customized Applications</h3>
+
+      <article class="example">
+        <h4>Cleaning Stencils Used in Graphic Design</h4>
+        <p>These long, thin plastic stencils accumulate ink buildup and must be thoroughly cleaned on a regular basis to assure a high quality stenciling operation. To take advantage of the high efficiency of ultrasonic cleaning a long, wide but shallow cleaning tank was fabricated, greatly speeding the cleaning operation and improving cleaning results.</p>
+      </article>
+
+      <article class="example">
+        <h4>Automated Cleaning of Label Printing Rollers</h4>
+        <p>A special solution is used to remove ink from rollers used in printing labels. Automating this process required producing a special jig into which the rollers, 3' long and 8 - 10" in diameter, are placed, then lowered into the cleaning tank and oscillated. The custom approach speeds and improves the cleaning process with reduced manpower.</p>
+      </article>
+
+      <article class="example">
+        <h4>Cleaning Large Engines</h4>
+        <p>Ultrasonic cleaning is much more efficient than using labor intensive conventional cleaning baths when working with automotive and aircraft engines and components. Because of their size many of these engines require specially fabricated cleaning tanks, typically 1/3 larger than the engines being cleaned, and may require special ultrasonic frequencies.</p>
+      </article>
+
+      <article class="example">
+        <h4>Complex Industrial Shapes</h4>
+        <p>A manufacturer of machined parts in many shapes and sizes is able to clean multiple parts in a single batch, regardless of size and shape, on a specially designed rack that is lowered into the ultrasonic cleaning bath. This relatively simple custom solution greatly increases throughput compared to the prior procedure of segregating the parts by their configuration then cleaning them.</p>
+      </article>
+
+      <article class="example">
+        <h4>Surgical Tool Cleaning</h4>
+        <p>Ultrasonic energy is the preferred pre-sterilization step for cleaning surgical tools. Blood, tissue and bone particles are removed more thoroughly at higher temperatures and frequencies than normally employed in ultrasonic cleaning , allowing sterilization autoclaves to operate more efficiently. Special heat shielding is needed for ultrasonic cleaning equipment operated at high temperatures.</p>
+      </article>
+
+      <article class="example">
+        <h4>Cleaning Weapons</h4>
+        <p>A custom dual-tank system was designed for the U.S. Coast Guard to more efficiently clean and lubricate .50 caliber machine guns. The cleaning tank is designed to hold partially dismantled guns and the ultrasonic frequency allows cavitation to reach all surfaces, inside and out. After being clean</p>
+      </article>
+    </section>
+  </div>
+</div>

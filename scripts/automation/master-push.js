@@ -45,11 +45,16 @@ const TASKS = {
     script: path.join(scriptsDir, "categories/update-learning-center-pages.js"),
     args: [],
   },
+  custom: {
+    label: "Custom pages",
+    script: path.join(scriptsDir, "categories/update-custom-pages.js"),
+    args: [],
+  },
 };
 
 const defaults = {
   dryRun: true,
-  sections: new Set(["home", "headers", "brands", "about", "industries", "learning"]),
+  sections: new Set(["home", "headers", "brands", "about", "industries", "learning", "custom"]),
 };
 
 function parseArgs() {

@@ -338,7 +338,9 @@
                           {{#contains page.title 'Semiconductor'}}
                             <h1 class="page-heading">Ultrasonic Cleaning for Semiconductor & Cleanroom</h1>
                           {{else}}
-                            <h1 class="page-heading">{{ page.title }}</h1>
+                            <h1 class="page-heading">
+                              {{#contains page.title 'Custom Units'}}Custom Industrial Ultrasonic Cleaners{{else}}{{ page.title }}{{/contains}}
+                            </h1>
                           {{/contains}}
                         {{/contains}}
                       {{/contains}}
