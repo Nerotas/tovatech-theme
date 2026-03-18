@@ -1133,7 +1133,7 @@ Elmasonic xtra ST: Dual-Frequency Industrial Tanks
 Dual frequency 25/45 kHzSweep + Pulse + DynamicWheel-mounted mobility12-hour safety shutoff
 Key Features & Benefits
 * Dual frequency 25 / 45 kHz for coarse and fine cleaning
-* Sweep, Pulse, and Dynamic modes for consistent, intensive results
+* Sweep, Pulse, and Dynamic modes for consistent, thorough results
 * Timer 1–30 minutes or continuous; heat 30°C–80°C with auto start
 * Industrial-grade stainless construction, wheel-mounted for mobility
 * Safety shutoff at 90°C or 12 hours continuous operation
@@ -1207,7 +1207,7 @@ Frequently Asked Questions
 When should I choose xtra ST instead of benchtop industrial models?
 Choose xtra ST when your parts are larger, your throughput is higher, or you need floor-standing tanks designed for production-duty cleaning.
 How do I size the right xtra ST model?
-Measure the largest part you need to clean, then compare those dimensions to the usable basket and tank dimensions in the model table. If you run multiple parts per cycle, size up for spacing and consistent cavitation.
+Measure the largest part you need to clean, then compare those dimensions to the basket and tank dimensions. If you run multiple parts per cycle, size up for spacing and consistent cavitation.
 Can xtra ST handle heavy soils like polishing paste and machining residue?
 Yes. Dual-frequency operation plus Sweep, Pulse, and Dynamic modes are designed for difficult industrial soils while maintaining repeatable cleaning quality.
 Do I need filtration with xtra ST?
@@ -2617,21 +2617,419 @@ Non-Ultrasonics
 
 
 Moisture Analyzers
+Moisture Analyzers
+For plastics, food, paper, pharmaceuticals and more.
+ Moisture analyzer
+
+* verifiedAccurate
+* speedFast Results
+* domainMultiple Industries
+Contact a SpecialistWhy Moisture Analyzers?Industry SolutionsHow they WorkMaintenanceFAQ
+Precision moisture content measurement with easy operation and fast, accurate results. Our curated selection of halogen and infrared benchtop moisture analyzers ensures quality control and regulatory compliance. Whether you're measuring moisture in resins, food products, grains, wood pellets, or pharmaceuticals, we have the right instrument for your QC requirements.
+Why Moisture Analysis Matters
+Product Quality
+Incorrect moisture content affects shelf life, appearance, processability, and structural integrity. Moisture analyzers ensure products meet specifications before packaging.
+Regulatory Compliance
+FDA and other government agencies mandate precise moisture measurement for pharmaceuticals and food products. Documentation enables compliance audits.
+Cost Control
+Eliminate overfilling (loss of profit) and underfilling (liability). Consumers don't pay for excess water in products sold by weight.
+Minimal Training Required
+Once analysis methods are programmed, technicians need minimal expertise to test samples and obtain reproducible results quickly.
+Industry-Specific Solutions
+Plastics & Resins
+Moisture content in plastic resins is critical to injection molded part quality. Excess moisture can cause parts to break or fail, while continued heating after reaching optimal moisture degrades resins, resulting in dull and brittle parts. Precision moisture analyzers ensure resins meet specifications before processing.
+Recommended Model: DSC 71P (stores 20 drying programs, optional USB interface, ±0.02% accuracy)
+Food & Beverage
+Moisture control in food products is essential for quality, shelf life, and regulatory compliance. Excess moisture can accelerate mold development in baked goods and cause salt/sugar to harden in containers. Halogen moisture analyzers offer fast, economical testing with Standard or Rapid drying profiles.
+Recommended Models: Kern DLB 160-3A (economical, ±0.001g/±0.01%) • Precisa XM 60 (multiple drying profiles for diverse sample types)
+Wood, Paper & Pulp
+Moisture analyzers are essential for quality control in paper mills, pulp processing, and wood pellet production. Correct moisture content affects product performance, efficiency, and marketability. Flexible drying profiles accommodate various sample characteristics.
+Recommended Models: Kern DLB 160-3A (Standard or Rapid profiles) • Precisa XM 60 (Standard, Boost, and Soft drying modes for complex analysis)
+How Moisture Analyzers Work
+The Thermogravimetric Method (LOD)
+Our moisture analyzers operate on the thermogravimetric method—loss of weight on drying (LOD). The process is simple: measure the sample weight before and after heating; the difference equals moisture content. Precision analyzers combine two critical components: a precision analytical balance and a heat source (halogen or infrared heater).
+Types of Moisture Measured
+Surface Moisture
+Moisture attached to sample surface; easiest to remove in a moisture analyzer.
+Absorbed Moisture
+Moisture in pores, capillaries, or inside particles; requires more time to measure accurately.
+Chemically Bonded Moisture
+Water of crystallization bonded at molecular level; requires complex multi-step analysis.
+Drying Profiles
+Programmable drying profiles accommodate different sample types and moisture characteristics:
+* Standard Drying: Most common mode, suitable for majority of substances
+* Soft/Gentle Drying: For samples sensitive to high heat; prevents decomposition or skin formation
+* Fast Drying: For samples with 5–15% moisture; quickly removes bulk moisture, then approaches end point slowly
+* Step Drying: For samples with multiple moisture types; uses temperature ramping to remove different moisture forms sequentially
+Moisture Analyzer Care & Maintenance
+Step 1: Calibration
+Moisture balances must be calibrated before first use and recalibrated periodically. Gravity variations worldwide affect measurement accuracy, making proper calibration essential for reliable results.
+Step 2: Cleaning
+Regular cleaning maintains accuracy. Remove and wash sample dishes, holders, and shield with mild soap and water. Use soft cloths and avoid solvents or aggressive cleaners that could damage the instrument.
+Step 3: Temperature Sensor Care
+The temperature sensor is crucial and delicate. Clean gently using same mild soap and water method. Never touch the halogen or infrared lamp; handle only with extreme care.
+Expert Support
+Our scientists at Tovatech provide unbiased advice on selection, operation, and maintenance. Contact us for calibration guidance and troubleshooting support.
+Frequently Asked Questions
+How fast can a moisture analyzer deliver results?
+Most samples are completed in minutes, depending on moisture level and the selected drying profile.
+Do I need to calibrate the analyzer regularly?
+Yes. Regular calibration helps maintain measurement accuracy and supports consistent quality control records.
+Which drying profile should I start with?
+Start with Standard drying, then adjust to Soft, Fast, or Step profiles based on sample behavior and repeatability targets.
+Need Help Selecting the Right Moisture Analyzer?
+Our experts can help you choose the ideal instrument for your industry, sample type, and moisture range requirements. Let us help you select your moisture analyzer.
 
 
 Digital Scales
+Scientific Scales and Balances
+ Tovatech Logo
+
+Tovatech offers scientific scales for accurate, precise weighing from milligrams to kilograms. We offer top quality scales from Kern and Intelligent Weighing Technology.
+For questions or information on all available models, call (908) 402-7243 or chat with us. We'll help you determine which scale is right for your requirements.
+Tovatech Is Proud To Offer the Following Scientific Scales
+Analytical Balances
+ KERN ABS 120-4N Analytical Balance
+
+Capable of weighing to within the sub-milligram range such as 0.1mg or in the case of semi-micro balances within 0.01mg readability. Upper weighing capacity is limited for analytical balances, depending on the models. Weighing pans are enclosed to protect them from dust and stray air currents that can affect accuracy.
+Precision Scales
+ Kern Precision Balance PES/PEJ
+
+Higher weighing capacities and weighing ranges from readings in milligrams (0.001g) to a capacity of 31,000g, depending on models. Most models have open weighing pans; others are enclosed for draft protection. Some models can be fitted with draft shields.
+Platform Scales
+ Kern Platform Scales
+
+Also known as parcel scales and packaging scales, used for heavier weighing tasks. Readability varies depending on the weighing capacity. As an example, a 3kg maximum weight scale might have a readability of 0.01g while a 300kg scale might have a readability of 100g.
+Hanging Scales
+ Kern Hanging Scales
+
+Popular for receiving docks and warehouses to check the weight of merchandise as it is unloaded or relocated using an overhead crane. Tovatech’s HCN digital hanging scales have stainless steel housings and an IP65 rating for ingress protection against dust and moisture. They feature front and rear weight displays and a weight holding function.
+A Primer on Scientific Scale Selection Criteria
+Precision and Accuracy
+There's an important difference between precision and accuracy as selection criteria when specifying scientific scales and analytical balances. For example, your digital wristwatch may be precise, but if the time displayed is wrong it does not show the accurate time. Repeatedly placing a test weight of known mass on a weighing scale may show the same result, meaning the scale is precise. But if the test weight and the readout differ, the scale has an accuracy problem.
+* Linearity: The plus or minus deviation of the readout from the actual load on an analytical balance over its weighing range.
+* Readout: Also termed Readability and Resolution, is the smallest difference in weight that can be read and displayed by the unit.
+* Repeatability: The ability of a balance to display the same result when an object is repeatedly placed on the weighing pan and removed.
+Application Examples
+* Density determination
+* Piece counting
+* Tolerance weighing (check weighing)
+* Recipe weighing
+* Percentage weighing
+* Dynamic weighing
+Maintaining Your Digital Scales
+Regular calibration is important for maintaining accuracy. For more information, see our post on calibrating scientific scales.
+Digital Scales FAQs
+How many scales do you offer?
+We offer a wide range of digital scales suitable for various scientific and industrial applications. Our selection includes precision balances, analytical scales, and hanging scales to meet your specific needs.
+What kind of scale do I need?
+Choosing the right scale depends on your specific application, required precision, and capacity. We find many customers need very specific guidance. Contact our experts for guidance tailored to your needs.
+How do I purchase one?
+We offer too many options to list here. Please contact our sales team for personalized assistance and purchasing options.
+ Kern Scientific Scales Logo
+
+Download our scientific scales product and price guide for popular models, specifications, and pricing.
+For expert advice, call (908) 402-7243 or chat with an expert.
 
 
 Sonicators
+Sonicator
+Sonicators for advanced cell disruption and sample preparation.
+ Handheld lab sonicator for sample processing
+
+* biotechCell Lysis
+* bubble_chartEmulsification
+* sync_altDispersion and Mixing
+* scienceSample Preparation
+Contact a SpecialistShop ModelsApplicationsFAQ
+Common Applications
+Cell Lysis & Disruption
+Break down cell membranes for protein extraction and cellular analysis in research and biotech applications.
+Emulsification
+Create stable emulsions and suspensions for pharmaceutical, cosmetic, and food industry applications.
+Dispersion & Mixing
+Achieve uniform particle dispersion in liquids for nanoparticle production and material processing.
+Sample Preparation
+Prepare biological and chemical samples for analysis with precise, repeatable ultrasonic treatment.
+Degassing
+Remove dissolved gases from liquids before analysis or processing to improve accuracy and results.
+Cleaning & Maintenance
+Use ultrasonic power for precision cleaning of delicate equipment and laboratory glassware.
+Frequently Asked Questions
+When should I choose a sonicator over an ultrasonic bath?
+Choose a probe (horn) sonicator when you need high-intensity, localized energy for cell lysis, emulsification, or nanoparticle dispersion in a defined reaction zone. Ultrasonic baths provide lower, more diffuse energy and are better for gentle, batch processing such as cleaning or degassing. These systems are often called probe or horn sonicators and may be described as ultrasonic homogenizers, cell disruptors/disrupters, or ultrasonic liquid processors.
+What’s the difference between a sonicator and a sonifier?
+“Sonifier” is a Branson Ultrasonics brand name. “Sonicator” is the general product category for probe-style ultrasonic homogenizers used for cell disruption, emulsification, and dispersion.
+Are sonicators the same as ultrasonic cell disruptors?
+Yes. “Ultrasonic cell disruptor/disrupter” is a common synonym for probe sonicators because they deliver focused ultrasonic energy through a probe to lyse cells and process samples.
+Need Expert Guidance?
+Our technical team can help you select the right sonicator for your specific application requirements.
+Contact Our Experts
 
 
 Steam Jet Cleaners
+Steam Jet Cleaners
+Quickly remove deposits such as oil, lubricants, polishing pastes, waxes, chips and filings from cast, machined and other fabricated parts.
+ Elmasteam steam jet cleaner
+
+* cleaning_servicesPrecise cleaning
+* ecoEnvironmentally friendly
+* airFumeless
+* crop_freeCompact
+Contact a SpecialistShop ModelsIndustryBenefitsFAQ
+Benchtop steam jet cleaners with 4.5-8 bar pressure for fast, chemical-free cleaning. Elmasteam steam jet cleaners remove contaminants from tight spaces, threaded holes, complex medical instruments, and precision parts without chemicals or rinsing-leaving surfaces residue-free and spotless.
+Application by Industry
+Manufacturing & Machining
+Quickly remove deposits such as oil, lubricants, polishing pastes, waxes, chips and filings from cast, machined and other fabricated parts. Direct the steam jet exactly where needed for efficient contaminant removal.
+Medical & Surgical Instruments
+Reliable, fast, thorough removal of tenacious contaminants from complex medical, dental and surgical instruments before disinfecting or sterilizing. The Elmasteam 8 MED is equipped with Luer Lock connectors for cleaning hollow body and cannulated instruments—fluted surfaces, melted fabric, drills, cutters, and more.
+Quality Control & Production
+Compact Elmasteam benchtop steam jet cleaners provide a fast, safe way to contribute to quality control by removing dirt, grease, oil and other contaminants from products before further processing and assembly. Ideal because operators can direct steam precisely where needed.
+Central Sterile Supply Departments (CSSD)
+Steam jet cleaners are proven effective in CSSD and similar facilities for cleaning difficult to access surfaces on complex medical and surgical instruments. The flexible hose and nozzle allow technicians to direct steam to hard-to-reach areas precisely.
+Top Benefits of Benchtop Steam Jet Cleaners
+Environmentally Friendly
+No chemicals required and no rinsing with associated disposal concerns. Clean with steam and distilled water only.
+Fumeless & Safe
+Fumeless operation for operator comfort and safety. No hazardous chemical exposure or ventilation concerns.
+Precise Control
+Direct the steam jet exactly where needed. Foot-pedal or hand-piece activation gives operators complete control over cleaning.
+Compact & Portable
+Lightweight benchtop units weigh less than 15–44 pounds. Ideal for laboratories and mobile cleaning operations.
+Low Maintenance
+Minimal lime buildup in reservoir with distilled water. Simple maintenance routine extends unit life and performance.
+3-Year Warranty
+Elma stands behind their products. Industry-best 3-year warranty protects your investment and covers manufacturing defects.
+Elmasteam Models
+Elmasteam 45 Steam Jet Cleaner
+Specifications:
+* 4.5 bar (65 psi) steam pressure
+* 135°C (275°F) nozzle temperature
+* 3 liter (~3 quart) tank capacity
+* Constant steam availability with high heating power
+* Operating status display
+* Foot-activated fixed nozzle or 3-foot hand piece
+* Weighs less than 15 pounds
+* Compact dimensions: 12.6 x 9.6 x 12.1 inches
+Included Accessories:
+* Tweezers
+* Filling sieve
+* Ball valve activated drain tube
+* Rinsing set
+* Tank filling cap with safety valve
+* Optional wall mounting bracket available
+High temperatures and pressures remove contaminants from tight spaces, threaded blind holes, and precision machined parts faster than hand cleaning, leaving surfaces residue-free and spotless. Hand piece trigger release controls steam amount with lock lever for safety.
+Elmasteam 8 Steam Jet Cleaner
+Specifications:
+* Adjustable pressure from 1 to 8 bar (116 psi)
+* 160°C (320°F) nozzle temperature
+* 3.8 liter (~4 quart) tank capacity
+* Foot-activated fixed nozzle and/or flexible hand piece
+* Operating status display
+* Control mixing ratio (wet to dry steam)
+* Optional compressed air for blowing and drying
+* User-selected operating and maintenance programs
+* Weighs 44 pounds
+* Dimensions: 20.5 x 11 x 14 inches (HWD)
+Advanced Features:
+* Adjustable steam pressure for different applications
+* Adjustable water-to-steam ratio control
+* Automatic filling options for extended cycles
+* Water pump or canister filling capability
+* Optional compressed air blower attachment
+* Enhanced control and operating flexibility
+Builds on the Elmasteam 45 with enhanced features that expand utility for industrial, jewelry, and medical instrument cleaning. Superior control capabilities adapt to diverse cleaning challenges.
+Elmasteam 8 MED – Medical Instrument Version
+Specialized for cleaning hard-to-reach areas on medical instruments. (Note: This cleaning is NOT a replacement for subsequent cleaning and sterilizing/disinfecting following accepted procedures.)
+Particularly suitable for:
+* Instrument joints and hinges
+* Fluted surfaces on forceps
+* Melted fabric material on electro-surgical instruments
+* Drills and cutters to remove residual tissue and bone meal
+* Lumens on hollow instruments (cannulated and hollow body)
+Equipped with: Luer Lock connector and 8 adaptors for precise control of cleaning on complex instruments.
+Frequently Asked Questions
+What contaminants can steam jet cleaners remove?
+Steam jet cleaners are commonly used to remove oils, greases, polishing compounds, waxes, particulate, and other residues from complex surfaces and tight geometries.
+Do benchtop steam jet cleaners require chemicals?
+No. These systems are designed to clean with steam and distilled water, which helps reduce chemical handling and rinsing requirements in many workflows.
+Where are steam jet cleaners typically used?
+They are used in manufacturing, medical instrument reprocessing, quality control, and central sterile departments where precise, localized cleaning is required.
+Ready to Get Precise Steam Cleaning?
+Our PhD support staff are experts at finding the perfect steam cleaner for your needs. Contact our Tovatech scientists for detailed information on Elmasteam benchtop steam jet cleaners.
+Get Expert Advice
 
 
 Opticals
+Microscopes & Refractometers
+ Tovatech Logo
+
+Tovatech offers Kern microscopes and refractometers for research, quality control, and teaching labs across pharmaceuticals, food, metalworking, and manufacturing.
+For expert guidance, call (908) 402-7179 or chat with an expert. We will help you pinpoint the right instrument in minutes.
+Optics built for clarity and confidence
+From compound to stereo microscopes and maintenance-free digital refractometers, Kern delivers durable optics, LED and halogen illumination, and ergonomic controls that keep your team productive.
+Pick Your Use Case and Get a Recommendation
+Choose the closest workflow below and our team will recommend the right microscope or refractometer configuration for your application.
+Routine lab imaging
+Share sample type and magnification range for a best-fit compound setup.
+Inspection and assembly
+Get guidance on stereo microscope options for handling and QA workflows.
+Advanced contrast and materials work
+Discuss phase, fluorescence, and polarization requirements with our team.
+Liquid concentration testing
+Get a refractometer recommendation based on sample type and measurement range.
+Choose the right instrument for your workflow
+Compound Microscopes
+High-contrast imaging for transparent or translucent samples. Ideal for routine lab work, classrooms, and quality control.
+* Philips halogen or LED illumination
+* Achromatic and plan objectives
+* Optional binocular/trinocular heads
+Request compound microscope options
+Stereo Microscopes
+3-D surface observation with wide working distance for assembly, inspection, and education.
+* Zoom and fixed magnification options
+* Robust stands for larger parts
+* LED illumination to reduce heat
+Request stereo microscope options
+Specialized Microscopes
+Purpose-built configurations for advanced contrast and material analysis.
+* Phase contrast for low-contrast specimens
+* Fluorescence for tagged structures
+* Polarization and metallurgical for anisotropic or reflective surfaces
+Request specialized microscope options
+Inverted Microscopes
+View live cultures in flasks and plates without disturbing samples, with ergonomic controls for long sessions.
+Request inverted microscope options
+Microscope Cameras
+C-mount, eyepiece, and tablet cameras for documentation, training, and remote collaboration.
+Request microscope camera options
+Digital Refractometers
+Maintenance-free hand-held units with automatic temperature compensation and IP65 protection.
+* Fast readings for honey, wine, beer, coffee, sugar, and salts
+* Easy-to-read display and simple calibration
+* Includes prism cover, pipette, storage case, AAA battery
+Request digital refractometer options
+How we help you choose
+Tell us your sample type, contrast needs, and throughput. Our PhD support team will match optical configuration, illumination, and accessories so you get reliable results without overbuying.
+Optical performance
+Plan and achromat optics deliver sharp fields; LED and halogen illumination keep colors true.
+Workflow fit
+Ergonomic stands, long working distances, and trinocular ports support imaging, teaching, and QA documentation.
+Durability
+Kern instruments are engineered for daily lab use with stable frames, smooth focus controls, and sealed electronics on refractometers.
+Microscopes & Refractometers FAQs
+Which microscope type do I need?
+Compound microscopes excel for thin, translucent samples. Stereo models give 3-D views of parts and assemblies. For minimal contrast samples, choose phase contrast; for tagged structures, use fluorescence.
+Do you offer digital refractometers?
+Yes. Kern ORM digital hand-held refractometers provide fast, everyday measurements with automatic temperature compensation and IP65 protection against moisture and dust.
+Can you help me configure a system?
+Absolutely. Share your sample, required magnification, and documentation needs. We will recommend optics, cameras, and accessories so you get accurate, repeatable results.
+ Kern Scientific Logo
+
+Let us match you with the right Kern instrument for your application and budget.
+Call (908) 402-7179 or chat with an expert to get recommendations now.
 
 
 HPLC Flow Meters
+HPLC Flow Meters
+Verify pump accuracy for IQ, OQ, and PQ with fast, repeatable measurements.
+ FlowCal 5000 digital HPLC flow meter
+
+* waterVerify pump accuracy for IQ
+* task_altOQ
+* boltPQ with fast
+Contact a SpecialistFAQ
+What digital HPLC flow meters do
+Digital flow meters measure HPLC pump accuracy in fractions of milliliters per minute. Accurate flow delivers reproducible retention times and keeps regulated labs compliant.
+Why it matters
+HPLC qualification depends on precise pump flow. Flow meters replace slow volumetric or gravimetric checks with quick, optical readings that remove operator variability.
+* Supports FDA IQ/OQ/PQ documentation
+* Quarterly pump verification recommended by instrument makers
+* Built for milliliter-per-minute accuracy, not industrial flow ranges
+ Digital HPLC flow meter with accessories
+
+Why labs choose digital meters
+Fast
+Readings in seconds instead of 10–15 minutes per point with volumetric or gravimetric methods.
+Accurate
+Optical sensing removes meniscus reading error; reproducible across the full flow range.
+Regulatory ready
+Traceable calibration and data output for audit trails and IQ/OQ/PQ packages.
+Portable
+Lightweight and compact—one meter services multiple systems or sites.
+How the FlowCal 5000 works
+Measurement sequence
+1. Solvent enters the inlet; first optical sensor starts the timer.
+2. Meniscus reaches the second sensor; timer stops and tube drains.
+3. Reading appears on the 4-digit LCD and can output over RS232.
+4. Cycle repeats automatically for fast averaging.
+ Flow meter in use
+
+FlowCal 5000 key specs
+Compact, accurate, and ready for every major HPLC platform.
+Performance
+* Accuracy: +/-1% of reading; linear 0.05–25 mL/min
+* Measurement volume: 140 uL; priming 250 uL
+* Update time: 15 s @ 2 mL/min; 25 s @ 1 mL/min; 45 s @ 0.5 mL/min
+* RS232 output to printer or PC
+Hardware
+* Size: 5.4 x 3.0 x 1.8 in (138 x 76 x 45 mm)
+* Weight: 12 oz (320 g)
+* 4-digit LCD with status symbols
+* Compatible with all standard HPLC solvents
+Included
+* UKAS/NIST traceable single-point calibration at 1.0 mL/min
+* Universal mounting kit (bench, wall, stack, bottle top)
+* Carrying case with foam, cleaning kit, RS232 cable
+* Mains power supply (US/EU/UK options)
+Productivity and modes
+Use cases
+* IQ/OQ/PQ and troubleshooting
+* Detect leaking piston seals or check valves
+* Service multiple systems with one portable meter
+3 operation modes
+* Printer Mode: LCD + optional running average + RS232 print
+* Terminal Mode: PC control with averaging commands
+* Test Mode: verify display, valve, RS232, calibration date
+Mounting
+* Free-standing, wall, stack system, or bottle-top
+* Optional stack mount bracket available
+Flow meter recalibration
+Annual recalibration is highly recommended. Standard 3-point recalibration at 0.5, 1, and 2 mL/min includes traceable certificates and cleaning. Mandatory point at 1 mL/min; add custom points from 0.05–25 mL/min on request.
+Typical turnaround: about 2 weeks. Rush service is usually possible for an additional fee.
+Recalibration steps
+1. Contact Tovatech for pricing and instructions.
+2. Ship your flow meter to our Plano, TX facility.
+3. We clean, test, and recalibrate.
+4. Receive updated calibration and return shipment.
+Included data
+* As-found data at 1 mL/min (additional points by request)
+* UKAS/NIST traceable certificates
+Thermal printer
+ FlowCal flow meter thermal printer
+
+Print-ready data
+* RS232 interface with rechargeable battery
+* Prints readings and error messages to four decimal places
+* Compact, easy paper loading, rugged case
+* Powered from the flow meter supply; no extra PSU needed
+HPLC Flow Meter FAQs
+How accurate is the FlowCal 5000?
+It’s accurate to ±1% of reading with linearity from 0.05–25 mL/min and a standard deviation under ±0.5%. Call us to confirm if that meets your method requirements.
+How often should I recalibrate?
+Annually. Standard 3-point recalibration (0.5, 1, 2 mL/min) includes traceable certificates. Call to schedule and get shipping instructions.
+Can it run inline under pressure?
+No—measure at atmospheric pressure at the pump outlet. If you need guidance on setup, call us and we’ll walk you through it.
+Is it compatible with my HPLC?
+Yes, it works with all standard HPLC solvents and pumps. If you have unusual solvents or flow ranges, call so we can confirm.
+What’s the recalibration turnaround?
+Typically ~2 weeks. Rush service is usually possible for a fee—call to arrange.
+Do I need the thermal printer?
+It’s optional. If you need hardcopy audit trails or field printing, we recommend it. Call us and we’ll advise based on your workflow.
+Ready to verify your HPLC pumps or schedule recalibration? Call (908) 402-7258 or chat with our PhD support team.
+Ensure your HPLC pump accuracy
+We will help you select the right flow meter and schedule recalibration with traceable certificates.
+Talk with an Expert
 
 
 Basket Upsell
