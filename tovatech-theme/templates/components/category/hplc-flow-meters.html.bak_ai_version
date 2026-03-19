@@ -1,0 +1,617 @@
+<style>
+  .flow-shell {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 0 1.5rem 3rem;
+    color: #1f2933;
+  }
+
+  .flow-hero {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+    align-items: center;
+    background: linear-gradient(135deg, #123d6a 0%, #0f6cbf 100%);
+    color: #fff;
+    padding: 2.75rem 2rem;
+    border-radius: 12px;
+    margin: 0 0 2.5rem;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  }
+
+  .flow-hero h2 {
+    margin: 0 0 0.5rem;
+    font-size: 2.4rem;
+    line-height: 1.1;
+  }
+
+  .flow-hero p {
+    margin: 0 0 0.75rem;
+    font-size: 1.05rem;
+    opacity: 0.95;
+  }
+
+  .flow-hero img {
+    width: 100%;
+    max-width: 360px;
+    justify-self: center;
+    border-radius: 10px;
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.2);
+    background: #fff;
+    padding: 0.35rem;
+  }
+
+  .flow-section {
+    margin: 0 0 2.5rem;
+  }
+
+  .flow-section h2 {
+    font-size: 1.9rem;
+    margin: 0 0 0.75rem;
+    color: #123d6a;
+    text-align: center;
+  }
+
+  .flow-lead {
+    font-size: 1.05rem;
+    line-height: 1.65;
+    text-align: center;
+    margin: 0 auto 1.5rem;
+    max-width: 960px;
+    color: #31465a;
+  }
+
+  .flow-two-col {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.5rem;
+    align-items: center;
+  }
+
+  .flow-card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1rem;
+  }
+
+  .flow-card {
+    background: #f8f9fb;
+    border: 1px solid #e3e8ef;
+    border-radius: 10px;
+    padding: 1.25rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  }
+
+  .flow-card h3 {
+    margin: 0 0 0.5rem;
+    font-size: 1.1rem;
+    color: #0f6cbf;
+  }
+
+  .flow-card p {
+    margin: 0 0 0.75rem;
+    line-height: 1.55;
+    color: #425466;
+    font-size: 0.98rem;
+  }
+
+  .flow-card p:last-child {
+    margin-bottom: 0;
+  }
+
+  .flow-img {
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+    background: #fff;
+    padding: 0.25rem;
+  }
+
+  .flow-list {
+    margin: 0.5rem 0 0;
+    padding-left: 1.2rem;
+    color: #2f3f4e;
+    line-height: 1.6;
+  }
+
+  .flow-specs {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1rem;
+    margin-top: 1rem;
+  }
+
+  .flow-spec {
+    background: #eef5ff;
+    border: 1px solid #d7e4ff;
+    border-radius: 10px;
+    padding: 1rem 1.1rem;
+  }
+
+  .flow-spec h4 {
+    margin: 0 0 0.35rem;
+    font-size: 1.05rem;
+    color: #0f6cbf;
+  }
+
+  .flow-spec ul {
+    margin: 0;
+    padding-left: 1.2rem;
+    line-height: 1.55;
+    color: #2f3f4e;
+    font-size: 0.96rem;
+  }
+
+  .flow-highlight {
+    background: #fef7e5;
+    border: 1px solid #f5e3b3;
+    border-radius: 10px;
+    padding: 1.25rem;
+    color: #4a3b12;
+  }
+
+  .flow-highlight p {
+    margin: 0 0 0.75rem;
+    line-height: 1.6;
+  }
+
+  .flow-highlight p:last-child {
+    margin-bottom: 0;
+  }
+
+  .flow-steps {
+    margin: 0;
+    padding-left: 1.2rem;
+    color: #2f3f4e;
+    line-height: 1.6;
+  }
+
+  .flow-meta {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1rem;
+    margin-top: 1.25rem;
+  }
+
+  .flow-meta-card {
+    background: #f8fbff;
+    border: 1px solid #dce9fb;
+    border-radius: 10px;
+    padding: 1rem 1.1rem;
+  }
+
+  .flow-meta-card h4 {
+    margin: 0 0 0.35rem;
+    color: #0f6cbf;
+  }
+
+  .flow-meta-card ul {
+    margin: 0;
+    padding-left: 1.2rem;
+    line-height: 1.55;
+    color: #2f3f4e;
+    font-size: 0.96rem;
+  }
+
+  .flow-printer {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.5rem;
+    align-items: center;
+    margin-top: 1.5rem;
+  }
+
+  .flow-footer {
+    text-align: center;
+    margin-top: 2rem;
+    font-size: 1rem;
+    color: #425466;
+  }
+
+  @media (max-width: 640px) {
+    .flow-hero h2 {
+      font-size: 2rem;
+    }
+
+    .flow-hero {
+      padding: 2rem 1.25rem;
+    }
+  }
+
+  .acc-shell {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1.5rem 3rem;
+    color: #1f2933;
+  }
+
+  .acc-hero {
+    background: linear-gradient(135deg, #1a365d 0%, #2c5282 100%);
+    color: #fff;
+    padding: 3rem 1.5rem;
+    text-align: center;
+    border-radius: 10px;
+    margin: 0 0 2rem;
+  }
+
+  .acc-hero h2 {
+    margin: 0 0 0.75rem;
+    font-size: 2.4rem;
+    line-height: 1.1;
+  }
+
+  .acc-hero p {
+    margin: 0;
+    font-size: 1.05rem;
+    opacity: 0.95;
+  }
+
+  .acc-section {
+    margin: 0 0 2.5rem;
+  }
+
+  .acc-section h2 {
+    font-size: 1.8rem;
+    margin: 0 0 1rem;
+    color: #1a365d;
+    text-align: center;
+  }
+
+  .acc-lead {
+    font-size: 1.05rem;
+    line-height: 1.65;
+    text-align: center;
+    margin: 0 auto;
+    max-width: 900px;
+  }
+
+  .acc-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1rem;
+  }
+
+  .acc-card {
+    background: #f8f9fb;
+    border: 1px solid #e3e8ef;
+    border-radius: 8px;
+    padding: 1.25rem;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.04);
+  }
+
+  .acc-card h3 {
+    margin: 0 0 0.5rem;
+    font-size: 1.15rem;
+    color: #1a365d;
+  }
+
+  .acc-card p {
+    margin: 0 0 0.75rem;
+    line-height: 1.55;
+  }
+
+  .acc-card p:last-child {
+    margin-bottom: 0;
+  }
+
+  .acc-card ul {
+    margin: 0;
+    padding-left: 1.1rem;
+    color: #425466;
+    line-height: 1.55;
+    font-size: 0.95rem;
+  }
+
+  .acc-band {
+    background: #f1f5f9;
+    border-radius: 10px;
+    padding: 1.75rem;
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    align-items: start;
+  }
+
+  .acc-band h3 {
+    margin: 0 0 0.35rem;
+    color: #1a365d;
+  }
+
+  .acc-faq {
+    margin-top: 2rem;
+  }
+
+  .acc-faq h3 {
+    margin: 0 0 0.4rem;
+    font-size: 1.05rem;
+    color: #1a365d;
+  }
+
+  .acc-faq p {
+    margin: 0 0 0.75rem;
+    color: #425466;
+    line-height: 1.55;
+  }
+
+  @media (max-width: 640px) {
+    .acc-hero h2 {
+      font-size: 2rem;
+    }
+
+    .acc-card {
+      padding: 1rem;
+    }
+  }
+</style>
+
+<script>
+  document.addEventListener('DOMContentLoaded',function() {
+    const noProductsMsg=document.querySelector('.category-no-products');
+    if(noProductsMsg) {
+      noProductsMsg.remove();
+    }
+  });
+</script>
+
+<div class="flow-shell">
+
+<section class="flow-section">
+  <h2>Verify HPLC pump flow faster and with better repeatability</h2>
+  <p class="flow-lead">Digital HPLC flow meters help labs confirm pump performance without the time and variability of manual volumetric or gravimetric checks. For IQ, OQ, PQ, preventive maintenance, and troubleshooting, they give technical teams a faster way to document flow accuracy and keep systems running within spec.</p>
+  <div class="flow-two-col">
+    <div class="flow-card">
+      <h3>Why labs use them</h3>
+      <p>When pump flow drifts, retention times shift, troubleshooting takes longer, and qualification work becomes harder to document. A digital flow meter gives you a quicker, more repeatable way to verify low flow rates at the point that matters.</p>
+      <ul class="flow-list">
+        <li>Reduces technician time compared with manual flow checks</li>
+        <li>Improves repeatability by removing operator-dependent readings</li>
+        <li>Supports qualification, maintenance, and troubleshooting workflows</li>
+      </ul>
+    </div>
+    <img class="flow-img" src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/flowmeter-allparts.jpg" alt="Digital HPLC flow meter with accessories" />
+  </div>
+</section>
+
+<section class="flow-section">
+  <h2>Why technical teams switch from manual checks</h2>
+  <div class="flow-card-grid">
+    <div class="flow-card">
+      <h3>Less technician time</h3>
+      <p>Digital measurement shortens routine pump checks and reduces the labor involved in collecting, timing, and calculating flow manually.</p>
+    </div>
+    <div class="flow-card">
+      <h3>More repeatable results</h3>
+      <p>Optical measurement removes meniscus-reading error and reduces operator-to-operator variability during low-flow verification.</p>
+    </div>
+    <div class="flow-card">
+      <h3>Better documentation</h3>
+      <p>Traceable calibration and RS232 output make it easier to support IQ/OQ/PQ records, maintenance logs, and audit-ready reporting.</p>
+    </div>
+    <div class="flow-card">
+      <h3>Practical across multiple systems</h3>
+      <p>One compact meter can support routine checks across several HPLC instruments, which helps standardize verification work across the lab.</p>
+    </div>
+  </div>
+</section>
+
+<section class="flow-section">
+  <h2>How the FlowCal 5000 measures flow</h2>
+  <div class="flow-two-col">
+    <div class="flow-card">
+      <h3>Simple low-flow verification</h3>
+      <ol class="flow-steps">
+        <li>Solvent enters the meter and the first optical sensor starts timing.</li>
+        <li>When the meniscus reaches the second sensor, timing stops and the reading is calculated.</li>
+        <li>The result appears on the LCD and can also be sent through RS232 to a printer or PC.</li>
+        <li>The cycle repeats automatically, which helps speed up averaging and repeated checks.</li>
+      </ol>
+    </div>
+    <img class="flow-img" src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/liquid_flowmeter_hero.jpg" alt="Flow meter in use" />
+  </div>
+</section>
+<section class="flow-section">
+  <h2>FlowCal 5000 key specs</h2>
+  <p class="flow-lead">Built for low-flow HPLC verification with the accuracy, portability, and output options labs need for routine qualification and service work.</p>
+  <div class="flow-specs">
+    <div class="flow-spec">
+      <h4>Performance</h4>
+      <ul>
+        <li>Accuracy: +/-1% of reading across 0.05 to 25 mL/min</li>
+        <li>Measurement volume: 140 uL; priming volume: 250 uL</li>
+        <li>Update time: 15 s at 2 mL/min; 25 s at 1 mL/min; 45 s at 0.5 mL/min</li>
+        <li>RS232 output for printer or PC connection</li>
+      </ul>
+    </div>
+    <div class="flow-spec">
+      <h4>Hardware</h4>
+      <ul>
+        <li>Size: 5.4 x 3.0 x 1.8 in (138 x 76 x 45 mm)</li>
+        <li>Weight: 12 oz (320 g)</li>
+        <li>4-digit LCD with status symbols</li>
+        <li>Compatible with standard HPLC solvents</li>
+      </ul>
+    </div>
+    <div class="flow-spec">
+      <h4>Included</h4>
+      <ul>
+        <li>UKAS/NIST traceable single-point calibration at 1.0 mL/min</li>
+        <li>Universal mounting kit for bench, wall, stack, or bottle-top use</li>
+        <li>Carrying case, cleaning kit, and RS232 cable</li>
+        <li>Mains power supply with US, EU, and UK options</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="flow-section">
+  <h2>Built for routine qualification and troubleshooting</h2>
+  <div class="flow-meta">
+    <div class="flow-meta-card">
+      <h4>Typical use cases</h4>
+      <ul>
+        <li>IQ, OQ, PQ, and routine pump verification</li>
+        <li>Troubleshooting leaking piston seals or check valve issues</li>
+        <li>Supporting multiple HPLC systems with one portable meter</li>
+      </ul>
+    </div>
+    <div class="flow-meta-card">
+      <h4>Operation modes</h4>
+      <ul>
+        <li>Printer Mode for LCD display, optional running average, and RS232 print output</li>
+        <li>Terminal Mode for PC control and averaging commands</li>
+        <li>Test Mode for checking display, valve, RS232, and calibration date</li>
+      </ul>
+    </div>
+    <div class="flow-meta-card">
+      <h4>Flexible mounting</h4>
+      <ul>
+        <li>Use it free-standing, wall-mounted, stack-mounted, or bottle-top mounted</li>
+        <li>Optional stack mount bracket available for integrated setups</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="flow-section">
+  <h2>Flow meter recalibration</h2>
+  <div class="flow-highlight">
+    <p><strong>Annual recalibration is recommended to maintain measurement confidence.</strong> Standard 3-point recalibration at 0.5, 1, and 2 mL/min includes traceable certificates and cleaning. The mandatory point is 1 mL/min, and additional custom points from 0.05 to 25 mL/min are available on request.</p>
+    <p>Typical turnaround is about 2 weeks. Rush service is usually available for labs working against qualification or maintenance deadlines.</p>
+  </div>
+  <div class="flow-meta" style="margin-top:1rem;">
+    <div class="flow-meta-card">
+      <h4>How recalibration works</h4>
+      <ol class="flow-steps">
+        <li>Contact Tovatech for pricing and service instructions.</li>
+        <li>Ship the meter to our Plano, TX facility.</li>
+        <li>We clean, test, and recalibrate the unit.</li>
+        <li>You receive updated calibration documentation and return shipment.</li>
+      </ol>
+    </div>
+    <div class="flow-meta-card">
+      <h4>What is included</h4>
+      <ul>
+        <li>As-found data at 1 mL/min, with additional points available on request</li>
+        <li>UKAS/NIST traceable certificates</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="flow-section">
+  <h2>Optional thermal printer</h2>
+  <div class="flow-printer">
+    <img class="flow-img" src="https://cdn11.bigcommerce.com/s-ladgb845w3/images/stencil/original/image-manager/flowcal-flowmeter-printer-0523.jpg" alt="FlowCal flow meter thermal printer" />
+    <div class="flow-card">
+      <h3>For hardcopy records and field use</h3>
+      <ul class="flow-list">
+        <li>RS232 interface with rechargeable battery</li>
+        <li>Prints readings and error messages to four decimal places</li>
+        <li>Compact design with simple paper loading</li>
+        <li>Powered from the flow meter supply with no separate power supply required</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<div class="acc-section acc-faq" id="flowmeter-faq">
+  <h2>HPLC Flow Meter FAQs</h2>
+  <div class="acc-grid">
+    <div class="acc-card">
+      <h3>How accurate is the FlowCal 5000?</h3>
+      <p>The FlowCal 5000 is accurate to ±1% of reading across 0.05 to 25 mL/min, with standard deviation under ±0.5%. If you are qualifying a specific method or flow range, contact us and we will help confirm fit.</p>
+    </div>
+    <div class="acc-card">
+      <h3>How often should I recalibrate?</h3>
+      <p>Annual recalibration is recommended. Our standard service includes 3-point recalibration at 0.5, 1, and 2 mL/min with traceable certificates.</p>
+    </div>
+    <div class="acc-card">
+      <h3>Can it run inline under pressure?</h3>
+      <p>No. The meter is used at atmospheric pressure at the pump outlet. If you want help setting up the test correctly, our team can walk you through it.</p>
+    </div>
+    <div class="acc-card">
+      <h3>Is it compatible with my HPLC?</h3>
+      <p>It is compatible with standard HPLC solvents and is designed for low-flow HPLC pump verification. If you are using unusual solvents or operating near the limits of the flow range, contact us to confirm.</p>
+    </div>
+    <div class="acc-card">
+      <h3>What is the recalibration turnaround?</h3>
+      <p>Typical turnaround is about 2 weeks. Rush service is usually available for an additional fee when timing is critical.</p>
+    </div>
+    <div class="acc-card">
+      <h3>Do I need the thermal printer?</h3>
+      <p>No. It is optional. It is a practical add-on for labs that want immediate hardcopy records or need to print results without relying on a PC connection.</p>
+    </div>
+  </div>
+</div>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "@id": "{{getVar 'categoryCanonicalUrl'}}#faq",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How accurate is the FlowCal 5000 flow meter? What about precision?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The flow meter is accurate to ±1.0% of the reading with a standard deviation of less than ±0.5%."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is the flow meter resolution?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The flow meter displays 4 digits (e.g. 0.050 ml/min), but when using an RS232 interface, the readings are output to 4 decimal places (e.g. 0.0500 ml/min)."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I recalibrate the flow meter myself?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Assuming you are able to set up and maintain a constant flow rate with pure water, you can verify the calibration of the flow meter. However, the firmware is locked and you cannot make adjustments. The flow meter must be returned to Tovatech for recalibration if adjustments are needed."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I use the flow meter in line under pressure?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No, the flow meter must be used at the end of a line at atmospheric pressure."
+        }
+      },
+
+      {
+        "@type": "Question",
+        "name": "Is the FlowCal 5000 compatible with my HPLC system?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The flow meter is compatible with any HPLC system operating at a flow rate between 0.05 and 25 ml/min."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I connect the flow meter to my HPLC system?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The flow inlet is a 1/16 inch diameter PEEK tube and can be connected with a standard fitting for HPLC tubing."
+        }
+      },
+            {
+        "@type": "Question",
+        "name": "How does the flow meter work?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The principle of operation is recording the time it takes to fill a 140 μL glass tube equipped with two optical sensors. When the liquid enters the flowmeter at the bottom and begins to fill the measuring tube the meniscus passes the bottom sensor which activates a timer. When the meniscus reaches the top it activates the second sensor that opens a valve and drains the tube. The valve closes and the process repeats itself. Each new measurement refreshes the reading on the flow meter display."
+        }
+      }
+    ]
+  }
+  </script>
+
+
+</div>
+
+{{> components/category/cta-section bgColor="#0f6cbf" heading="Select the right HPLC flow meter setup" description="We help labs choose the right meter, accessories, and recalibration service for reliable, repeatable pump verification." ctaText="Talk with an Expert" ctaLink="/contact-us/"}}
