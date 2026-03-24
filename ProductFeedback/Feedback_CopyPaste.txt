@@ -2886,7 +2886,9 @@ Contact Our Experts
 Steam Jet Cleaners
 TODO: Elmasteam 45 should be 45.This is likely a Big Commerce side issue.
 Steam Jet Cleaners
-Quickly remove deposits such as oil, lubricants, polishing pastes, waxes, chips and filings from cast, machined and other fabricated parts.
+Remove contaminants from tight spaces, threaded holes, complex precision parts without chemicals or rinsing, leaving surfaces residue-free and spotless.
+
+
  Elmasteam steam jet cleaner
 
 * cleaning_servicesPrecise cleaning
@@ -2894,7 +2896,13 @@ Quickly remove deposits such as oil, lubricants, polishing pastes, waxes, chips 
 * airFumeless
 * crop_freeCompact
 Contact a SpecialistShop ModelsIndustryBenefitsFAQ
-Benchtop steam jet cleaners with 4.5-8 bar pressure for fast, chemical-free cleaning. Elmasteam steam jet cleaners remove contaminants from tight spaces, threaded holes, complex medical instruments, and precision parts without chemicals or rinsing-leaving surfaces residue-free and spotless.
+Benchtop steam jet cleaners with 4.5-8 bar pressure for fast, chemical-free cleaning. Elmasteam steam jet cleaners quickly remove deposits such as oil, lubricants, polishing pastes, waxes, chips and filings from cast, machined and other fabricated parts.
+
+
+
+
+
+
 Application by Industry
 Manufacturing & Machining
 Quickly remove deposits such as oil, lubricants, polishing pastes, waxes, chips and filings from cast, machined and other fabricated parts. Direct the steam jet exactly where needed for efficient contaminant removal.
@@ -2914,9 +2922,9 @@ Direct the steam jet exactly where needed. Foot-pedal or hand-piece activation g
 Compact & Portable
 Lightweight benchtop units weigh less than 15–44 pounds. Ideal for laboratories and mobile cleaning operations.
 Low Maintenance
-Minimal lime buildup in reservoir with distilled water. Simple maintenance routine extends unit life and performance.
+Simple maintenance routine extends unit life and performance.
 3-Year Warranty
-Elma stands behind their products. Industry-best 3-year warranty protects your investment and covers manufacturing defects.
+Elma stands behind their products. Industry-best 3-year warranty protects your investment.
 Elmasteam Models
 Elmasteam 45 Steam Jet Cleaner
 Specifications:
@@ -2969,7 +2977,7 @@ Frequently Asked Questions
 What contaminants can steam jet cleaners remove?
 Steam jet cleaners are commonly used to remove oils, greases, polishing compounds, waxes, particulate, and other residues from complex surfaces and tight geometries.
 Do benchtop steam jet cleaners require chemicals?
-No. These systems are designed to clean with steam and distilled water, which helps reduce chemical handling and rinsing requirements in many workflows.
+No. These systems are designed to clean with water only, which eliminates chemical handling and the need for rinsing.
 Where are steam jet cleaners typically used?
 They are used in manufacturing, medical instrument reprocessing, quality control, and central sterile departments where precise, localized cleaning is required.
 Ready to Get Precise Steam Cleaning?
@@ -3047,6 +3055,146 @@ Let us match you with the right Kern instrument for your application and budget.
 Call (908) 402-7179 or chat with an expert to get recommendations now.
 
 
+HPLC Flow Meters - old
+Flowcall 5000 Flow Meter
+Verify pump accuracy for IQ, OQ, and PQ with fast, repeatable measurements.
+ FlowCal 5000 digital HPLC flow meter
+
+* waterVerify pump accuracy for IQ
+* task_altOQ
+* boltPQ with fast
+Contact a SpecialistFAQ
+What digital HPLC flow meters do
+Digital flow meters measure HPLC pump accuracy in fractions of milliliters per minute. Accurate flow delivers reproducible retention times and keeps regulated labs compliant.
+Why it matters
+HPLC qualification depends on precise pump flow. Flow meters replace slow volumetric or gravimetric checks with quick, optical readings that remove operator variability.
+* Supports FDA IQ/OQ/PQ documentation
+* Quarterly pump verification recommended by instrument makers
+* Built for milliliter-per-minute accuracy, not industrial flow ranges
+ Digital HPLC flow meter with accessories
+
+Why labs choose digital meters
+Fast
+Readings in seconds instead of 10–15 minutes per point with manual volumetric or gravimetric methods.
+Accurate
+Optical sensing removes meniscus reading error; linear across full flow range of 0.05-25 mL/min.
+Regulatory ready
+Traceable calibration and data output for audit trails and IQ/OQ/PQ packages.
+Portable
+Lightweight and compact—one flow meter services multiple systems or sites.
+Metrologists who have used the FlowCal 5000 never want to go back to manual methods!
+How the FlowCal 5000 works
+Measurement sequence
+1. Solvent enters the inlet; first optical sensor starts the timer.
+2. Meniscus reaches the second sensor; timer stops, valve opens, and tube drains.
+3. Reading appears on the 4-digit LCD and can output to 6 digits over RS232 to PC or printer.
+4. Cycle repeats automatically for fast averaging.
+ Flow meter in use
+
+FlowCal 5000 key specs
+Compact, accurate, and ready for every HPLC system.
+Performance
+* Accuracy: 1% of reading; Reproducibility 0.5%; Linear from 0.05–25 mL/min
+* Measurement volume: 140 uL; priming 250 uL
+* Reading update time: 15 s @ 2 mL/min; 25 s @ 1 mL/min; 45 s @ 0.5 mL/min
+* RS232 6 digit output (XX.XXXX ml/min) to printer or PC
+Hardware
+* Size: 5.4 x 3.0 x 1.8 in (138 x 76 x 45 mm)
+* Weight: 12 oz (320 g)
+* 4-digit LCD with status symbols
+* Compatible with all standard HPLC solvents
+Included
+* UKAS (equivalent to NIST) traceable single-point calibration at 1.0 mL/min (with additional points on request) valid for 1 year
+* Universal mounting kit (bench, wall, stack, bottle top)
+* Carrying case with foam inserts, cleaning kit, RS232 cable
+* Mains power supply (US/EU/UK options)
+Productivity and modes
+Use cases
+* IQ/OQ/PQ and quarterly calibration
+* Troubleshooting, e.g. detect leaking piston seals or check valves
+* Service multiple systems with one portable meter
+3 operation modes
+* Printer Mode: LCD + optional running average + RS232 print
+* Terminal Mode: PC control with averaging commands
+* Test Mode: verify display, valve, RS232, calibration date
+Mounting
+* Free-standing, wall, stack system, or bottle-top
+Flow meter recalibration
+Annual recalibration is highly recommended. The flow meter is shipped with a traceable calibration certificate valid for one year.  Even if your flow meter is still operating within specifications at the end of 1 year, it will be cleaned and adjusted for improved accuracy.
+Recalibration must include a calibration point at 1 mL/min. You can request any number of additional calibration points between 0.05 - 25 mL/min. Standard 3-point recalibration is at 0.5, 1, and 2 mL/min.
+Typical turnaround: about 2 weeks. Rush service is usually possible for an additional fee.
+Recalibration steps
+1. Contact Tovatech for pricing and instructions.
+2. Ship your flow meter to our Plano, TX facility.
+3. Flow meter is cleaned, adjusted, and calibrated.
+4. Flow meter and new calibration certificate are shipped back to you.
+Included data
+* As-found data at 1 mL/min (additional points by request)
+* UKAS/NIST traceable certificates
+Thermal printer
+ FlowCal flow meter thermal printer
+
+Printer Features
+* RS232 interface with rechargeable battery
+* Prints readings to four decimal places
+* Compact, easy paper loading, rugged case
+* Powered from the flow meter supply; no extra PSU needed
+HPLC Flow Meter FAQs
+How accurate and precise is the FlowCal 5000?
+It’s accurate to ±1% of reading over the linear range of 0.05–25 mL/min, with a standard deviation under ±0.5%.
+What is the flow meter resolution?
+The flow meter displays 4 digits (e.g. 0.050 ml/min), but when using an RS232 interface, the readings are output to 4 decimal places (e.g. 0.0500 ml/min).
+How often should I recalibrate?
+Annually. Flow meters are shipped with traceable certificates valid for 1 year. Call to schedule and get shipping instructions.
+Can it run inline under pressure?
+No, the flow meter is open to atmospheric pressure and cannot be used inline under pressure.  It is connected to your HPLC system at the end of the line where the solvent exits at atmospheric pressure.
+Is it compatible with my HPLC?
+Yes, It is compatible with any HPLC system operating with a standard HPLC solvent at a flow rate between 0.05 and 25 ml/min. If you have unusual solvents, call so we can confirm.
+How do I connect the flow meter to my HPLC system?
+The flow inlet is a 1/16 inch diameter PEEK tube and can be connected with a standard fitting for HPLC tubing.  Connecting the flow meter is easy!
+What’s the recalibration turnaround?
+Typically ~2 weeks. Rush service is usually possible for a fee—call to arrange.
+Does recalibration include ‘as found’ data?
+Recalibration includes as found data only at 1 mL/min.  As found data at other flow rates can be provided at additional cost, but it must be included on your recalibration purchase order.
+Do I need the thermal printer?
+It’s optional. If you need hardcopy audit trails or field printing, we recommend it.
+Ready to order or schedule recalibration? Call (908) 402-7258 or chat with our PhD support team.
+Ensure your HPLC pump accuracy
+We will help you select the right flow meter and schedule recalibration with traceable certificates.
+Talk with an Expert
+
+
+Basket Upsell
+Your Cart (1 item)
+Your unit still needs a basket!
+Keep parts cleaner and extend tank life with the exact basket matched to your order.
+ Basket, Elmasonic 30 models, Modular, Stainless Steel
+
+Matched to Elma P30SE Digital Ultrasonic Cleaner
+Basket, Elmasonic 30 models, Modular, Stainless Steel
+
+
+
+
+
+
+
+
+
+
+Add Basket to Cart
+Keep parts cleaner and extend tank life with the exact basket matched to your order.
+ Basket, Elmasonic 20 models, Stainless Steel Modular
+
+Matched to Elma EP20H Ultrasonic Cleaner
+Basket, Elmasonic 20 models, Stainless Steel Modular
+
+
+Cart & Checkout
+Prompt basket add?
+Old
+
+
 HPLC Flow Meters
 HPLC Flow Meters
 Verify pump accuracy for IQ, OQ, and PQ with fast, repeatable measurements.
@@ -3059,21 +3207,16 @@ Contact a SpecialistFAQ
 What Digital HPLC Flow Meters Do
 Digital HPLC flowmeters are used to measure the accuracy of High Performance Liquid Chromatography pumping systems in order to meet FDA and other regulations regarding installation qualification (IQ), operational qualification (OQ) and performance qualification (PQ) of equipment used in the pharmaceutical and biopharmaceutical industries as well as other analytical labs.
 HPLC systems used in regulated laboratories demand accurate, reproducible column retention times for analytes. Accurate retention times depend on accurate pump flow rates. HPLC pump calibration is one of the steps in HPLC qualification and verification. Quarterly calibration of HPLC pump flow rate accuracy is recommended by analytical instrument manufacturers.
-These precision instruments are not to be likened to flow meters used on process lines measuring flow rates in, for example, thousands of gallons per minute but instead in fractions of milliliters per minute.
-What Digital HPLC Flow Meters Do
-Digital HPLC flowmeters are used to measure the accuracy of High Performance Liquid Chromatography pumping systems in order to meet FDA and other regulations regarding installation qualification (IQ), operational qualification (OQ) and performance qualification (PQ) of equipment used in the pharmaceutical and biopharmaceutical industries as well as other analytical labs.
-HPLC systems used in regulated laboratories demand accurate, reproducible column retention times for analytes. Accurate retention times depend on accurate pump flow rates. HPLC pump calibration is one of the steps in HPLC qualification and verification. Quarterly calibration of HPLC pump flow rate accuracy is recommended by analytical instrument manufacturers.
-These precision instruments are not to be likened to flow meters used on process lines measuring flow rates in, for example, thousands of gallons per minute but instead in fractions of milliliters per minute.
  Digital HPLC flow meter with accessories
 
 Why Digital HPLC Flow Meters are Popular
-The answer is clear when compared to two alternative methods defined as volumetric using a finely graduated cylinder and gravimetric using a precision analytical scale. In either case a stopwatch is needed along with a technician with excellent eyesight and a high degree of patience.
+The answer is clear when compared to the two labor-intensive alternate methods: volumetric using a graduated cylinder and gravimetric using an analytical balance. In either case a stopwatch is needed along with a technician with excellent eyesight and a high degree of patience.
 For volumetric measurement, technicians begin to collect HPLC eluent in the graduated cylinder and simultaneously start the watch. When sufficient volume is collected, the technician simultaneously stops the flow into the cylinder, stops the watch, then calculates and records the flow rate in milliliters per minute.
 For gravimetric, the process is similar but measured by weight of eluent captured in a tared container.
 This tedious, time consuming but critical process repeats over and over until a standard deviation can be calculated. Moreover, solvent evaporation collected in a graduated cylinder or on a balance can throw off readings. Operator-to-operator variability in reading the meniscus position in the graduated cylinder has a negative impact on reproducibility.
 How Digital HPLC Flow Meters Work
 Contrast this laborious and error-prone approach with the FlowCal 5000 digital liquid flowmeter offered by Tovatech. Compact, portable and lightweight, it operates on the volumetric method and functions by taking repeated and accurate measurements of the time it takes a solvent to fill a small diameter tube. These digital flow meter measurements are far more reproducible than manual measurements.
-The FlowCal 5000 is positioned at the end of HPLC system being tested to receive and measure solvent as it exits the system. This enables solvent to be collected in a bottle for later disposal. The procedure is simple when compared to manual methods.
+The FlowCal 5000 is positioned at the end of HPLC system and measures solvent as it exits the system. The solvent can be collected for later disposal. The procedure is simple when compared to manual methods.
 Measurement sequence
 1. When solvent enters the inlet pipe at the base of the flow meter the meniscus passes an optical sensor that activates a timer.
 2. When the meniscus reaches a second sensor, the timer stops, a valve opens and the tube drains.
@@ -3083,9 +3226,9 @@ Measurement accuracy is ±1 percent of the reading over flow rates of 0.05 to 25
  FlowCal 5000 Digital HPLC Flow Meter
 
 How the FlowCal 5000 Liquid Flow Meter Increases Productivity
-This digital liquid flowmeter does not require constant supervision. Using it frees up technicians to perform other tasks.
-Because it is portable, the FlowCal 5000 flow meter can be transported throughout the lab to conduct tests elsewhere. For example, at one installation a single flowmeter is being used to service 100 HPLC systems.
-In another case, a contract analytical services provider to the pharmaceutical industry transports the unit between different client locations. The spokesperson noted that flow rate measurements can be completed in less than five minutes, including the all-important data output for record keeping. This works out to a 15- to 20-minute savings in time over the gravimetric method.
+Labor-free:  This digital liquid flowmeter does not require constant supervision. Using it frees up technicians to perform other tasks.
+Portable: Because it is portable, the FlowCal 5000 flow meter can be transported throughout the lab to conduct tests elsewhere. For example, at one installation a single flowmeter is being used to service 100 HPLC systems.
+Fast: In another case, a contract analytical services provider to the pharmaceutical industry transports the unit between different client locations. The spokesperson noted that flow rate measurements can be completed in less than five minutes, including the all-important data output for record keeping. This works out to a 15- to 20-minute savings in time over the gravimetric method.
 Metrologists who have used the FlowCal 5000 never want to go back to manual methods!
 The FlowCal 5000 HPLC Liquid Flow Meter Close-up
 * Ideal for IQ OQ PQ and troubleshooting
@@ -3094,7 +3237,7 @@ The FlowCal 5000 HPLC Liquid Flow Meter Close-up
 * Durable and easy to use with any HPLC model
 * Usable with all standard HPLC solvents
 * Easy diagnosis of leaking piston seals or malfunctioning check valves
-* Automatic Data Transfer via RS232 or with a new optional battery powered mini printer
+* Automatic Data Transfer via RS232 or with an optional battery powered mini printer
 3 Modes of operation
 * Printer Mode: liquid flow readings are displayed on the LCD and output to a printer if one is connected. A running average option is available in this mode
 * Terminal Mode: in this mode the liquid flowmeter is controlled by the terminal or PC. Extra commands for averaging any number of readings are included.
@@ -3115,8 +3258,16 @@ Your Flow Cal 5000 flow meter is shipped with the following
 * UKAS (equivalent to NIST) traceable single-point flow calibration certificate
 * Universal mounting kit: allows free standing mount, wall mounting, 'stack system' mounting and bottle top mount.
 * Black plastic carrying case with foam inserts, cleaning kit and mounting kit.
-
-Optional Thermal Printer
+Flow Rate, mL/min
+	Accuracy
+	Reproducibility
+	0.05–25
+	1%
+	0.5%
+	0.25–5.0
+	0.5%
+	0.5%
+	Optional Thermal Printer
  FlowCal flow meter thermal printer
 
 Printer Features
@@ -3156,35 +3307,105 @@ We will help you select the right flow meter and schedule recalibration with tra
 Talk with an Expert
 
 
-Basket Upsell
-Your Cart (1 item)
-Your unit still needs a basket!
-Keep parts cleaner and extend tank life with the exact basket matched to your order.
- Basket, Elmasonic 30 models, Modular, Stainless Steel
+Pure AI Version
+HPLC Flow Meters
+Verify pump accuracy for IQ, OQ, and PQ with fast, repeatable measurements.
+ FlowCal 5000 digital HPLC flow meter
 
-Matched to Elma P30SE Digital Ultrasonic Cleaner
-Basket, Elmasonic 30 models, Modular, Stainless Steel
+* waterVerify pump accuracy for IQ
+* task_altOQ
+* boltPQ with fast
+Contact a SpecialistFAQ
+Verify HPLC pump flow faster and with better repeatability
+Digital HPLC flow meters help labs confirm pump performance without the time and variability of manual volumetric or gravimetric checks. For IQ, OQ, PQ, preventive maintenance, and troubleshooting, they give technical teams a faster way to document flow accuracy and keep systems running within spec.
+Why labs use them
+When pump flow drifts, retention times shift, troubleshooting takes longer, and qualification work becomes harder to document. A digital flow meter gives you a quicker, more repeatable way to verify low flow rates at the point that matters.
+* Reduces technician time compared with manual flow checks
+* Improves repeatability by removing operator-dependent readings
+* Supports qualification, maintenance, and troubleshooting workflows
+ Digital HPLC flow meter with accessories
 
+Why technical teams switch from manual checks
+Less technician time
+Digital measurement shortens routine pump checks and reduces the labor involved in collecting, timing, and calculating flow manually.
+More repeatable results
+Optical measurement removes meniscus-reading error and reduces operator-to-operator variability during low-flow verification.
+Better documentation
+Traceable calibration and RS232 output make it easier to support IQ/OQ/PQ records, maintenance logs, and audit-ready reporting.
+Practical across multiple systems
+One compact meter can support routine checks across several HPLC instruments, which helps standardize verification work across the lab.
+How the FlowCal 5000 measures flow
+Simple low-flow verification
+1. Solvent enters the meter and the first optical sensor starts timing.
+2. When the meniscus reaches the second sensor, timing stops and the reading is calculated.
+3. The result appears on the LCD and can also be sent through RS232 to a printer or PC.
+4. The cycle repeats automatically, which helps speed up averaging and repeated checks.
+ Flow meter in use
 
+FlowCal 5000 key specs
+Built for low-flow HPLC verification with the accuracy, portability, and output options labs need for routine qualification and service work.
+Performance
+* Accuracy: +/-1% of reading across 0.05 to 25 mL/min
+* Measurement volume: 140 uL; priming volume: 250 uL
+* Update time: 15 s at 2 mL/min; 25 s at 1 mL/min; 45 s at 0.5 mL/min
+* RS232 output for printer or PC connection
+Hardware
+* Size: 5.4 x 3.0 x 1.8 in (138 x 76 x 45 mm)
+* Weight: 12 oz (320 g)
+* 4-digit LCD with status symbols
+* Compatible with standard HPLC solvents
+Included
+* UKAS/NIST traceable single-point calibration at 1.0 mL/min
+* Universal mounting kit for bench, wall, stack, or bottle-top use
+* Carrying case, cleaning kit, and RS232 cable
+* Mains power supply with US, EU, and UK options
+Built for routine qualification and troubleshooting
+Typical use cases
+* IQ, OQ, PQ, and routine pump verification
+* Troubleshooting leaking piston seals or check valve issues
+* Supporting multiple HPLC systems with one portable meter
+Operation modes
+* Printer Mode for LCD display, optional running average, and RS232 print output
+* Terminal Mode for PC control and averaging commands
+* Test Mode for checking display, valve, RS232, and calibration date
+Flexible mounting
+* Use it free-standing, wall-mounted, stack-mounted, or bottle-top mounted
+* Optional stack mount bracket available for integrated setups
+Flow meter recalibration
+Annual recalibration is recommended to maintain measurement confidence. Standard 3-point recalibration at 0.5, 1, and 2 mL/min includes traceable certificates and cleaning. The mandatory point is 1 mL/min, and additional custom points from 0.05 to 25 mL/min are available on request.
+Typical turnaround is about 2 weeks. Rush service is usually available for labs working against qualification or maintenance deadlines.
+How recalibration works
+1. Contact Tovatech for pricing and service instructions.
+2. Ship the meter to our Plano, TX facility.
+3. We clean, test, and recalibrate the unit.
+4. You receive updated calibration documentation and return shipment.
+What is included
+* As-found data at 1 mL/min, with additional points available on request
+* UKAS/NIST traceable certificates
+Optional thermal printer
+ FlowCal flow meter thermal printer
 
-
-
-
-
-
-
-
-Add Basket to Cart
-Keep parts cleaner and extend tank life with the exact basket matched to your order.
- Basket, Elmasonic 20 models, Stainless Steel Modular
-
-Matched to Elma EP20H Ultrasonic Cleaner
-Basket, Elmasonic 20 models, Stainless Steel Modular
-
-
-Cart & Checkout
-Prompt basket add?
-Old
+For hardcopy records and field use
+* RS232 interface with rechargeable battery
+* Prints readings and error messages to four decimal places
+* Compact design with simple paper loading
+* Powered from the flow meter supply with no separate power supply required
+HPLC Flow Meter FAQs
+How accurate is the FlowCal 5000?
+The FlowCal 5000 is accurate to ±1% of reading across 0.05 to 25 mL/min, with standard deviation under ±0.5%. If you are qualifying a specific method or flow range, contact us and we will help confirm fit.
+How often should I recalibrate?
+Annual recalibration is recommended. Our standard service includes 3-point recalibration at 0.5, 1, and 2 mL/min with traceable certificates.
+Can it run inline under pressure?
+No. The meter is used at atmospheric pressure at the pump outlet. If you want help setting up the test correctly, our team can walk you through it.
+Is it compatible with my HPLC?
+It is compatible with standard HPLC solvents and is designed for low-flow HPLC pump verification. If you are using unusual solvents or operating near the limits of the flow range, contact us to confirm.
+What is the recalibration turnaround?
+Typical turnaround is about 2 weeks. Rush service is usually available for an additional fee when timing is critical.
+Do I need the thermal printer?
+No. It is optional. It is a practical add-on for labs that want immediate hardcopy records or need to print results without relying on a PC connection.
+Select the right HPLC flow meter setup
+We help labs choose the right meter, accessories, and recalibration service for reliable, repeatable pump verification.
+Talk with an Expert
 
 
 E Plus - Heated w/o Drain
