@@ -2734,7 +2734,7 @@ Non-Ultrasonics
 
 Moisture Analyzers
 Moisture Analyzers
-For plastics, food, paper, pharmaceuticals and more.
+For plastics, food, paper, pharmaceuticals, sewage sludge and more.
  Moisture analyzer
 
 * verifiedAccurate
@@ -2748,7 +2748,7 @@ Incorrect moisture content affects shelf life, appearance, processability, and s
 Regulatory Compliance
 FDA and other government agencies mandate precise moisture measurement for pharmaceuticals and food products. Documentation enables compliance audits.
 Cost Control
-Eliminate overfilling (loss of profit) and underfilling (liability). Consumers don't pay for excess water in products sold by weight.
+Many products are sold by weight.  Too little moisture means delivering more product than the customer paid for (loss of profit).  Too much moisture means delivering less product than the customer paid for (liability).
 Minimal Training Required
 Once analysis methods are programmed, technicians need minimal expertise to test samples and obtain reproducible results quickly.
 Industry-Specific Solutions
@@ -2779,20 +2779,26 @@ Programmable drying profiles accommodate different sample types and moisture cha
 * Step Drying: For samples with multiple moisture types; uses temperature ramping to remove different moisture forms sequentially
 Moisture Analyzer Care & Maintenance
 Step 1: Calibration
-Moisture balances must be calibrated before first use and recalibrated periodically. Gravity variations worldwide affect measurement accuracy, making proper calibration essential for reliable results.
+Moisture balances must be calibrated before first use and recalibrated periodically. Gravity variations worldwide affect measurement accuracy, proper calibration is essential for reliable results.
 Step 2: Cleaning
 Regular cleaning maintains accuracy. Remove and wash sample dishes, holders, and shield with mild soap and water. Use soft cloths and avoid solvents or aggressive cleaners that could damage the instrument.
 Step 3: Temperature Sensor Care
-The temperature sensor is crucial and delicate. Clean gently using same mild soap and water method. Never touch the halogen or infrared lamp; handle only with extreme care.
+The temperature sensor is crucial and delicate. Clean gently using some mild soap and water. Never touch the halogen or infrared lamp; handle only with extreme care.
 Expert Support
 Our scientists at Tovatech provide unbiased advice on selection, operation, and maintenance. Contact us for calibration guidance and troubleshooting support.
 Frequently Asked Questions
+Which moisture analyzer is good for plastic resin?
+The DSC71P is outstanding for plastic resins. DSC71P measures the moisture content at the high resolution suitable for low moisture content samples, produces results comparable to Karl Fischer method, yet requires no special knowledge or training and produces no harmful waste.
 How fast can a moisture analyzer deliver results?
 Most samples are completed in minutes, depending on moisture level and the selected drying profile.
 Do I need to calibrate the analyzer regularly?
 Yes. Regular calibration helps maintain measurement accuracy and supports consistent quality control records.
 Which drying profile should I start with?
 Start with Standard drying, then adjust to Soft, Fast, or Step profiles based on sample behavior and repeatability targets.
+What is the difference between a moisture analyzer and a moisture meter?
+A moisture meter gives quick, qualitative readings of water content using electrical resistance or capacitance.  It’s a good choice for instant on-site measurements of estimated moisture in concrete or wood.  A moisture meter is not suitable for plastics. A moisture analyzer is a precise laboratory instrument that uses heat and weight loss to give accurate, quantitative moisture percentages.
+What is the ASTM method for moisture analyzer for plastics?
+ASTM D6980 is the “Standard Test Method for Determination of Moisture in Plastics by Loss in Weight”.  Using a halogen moisture analyzer is an ASTM-recognized method.
 Need Help Selecting the Right Moisture Analyzer?
 Our experts can help you choose the ideal instrument for your industry, sample type, and moisture range requirements. Let us help you select your moisture analyzer.
 
@@ -2907,11 +2913,12 @@ Application by Industry
 Manufacturing & Machining
 Quickly remove deposits such as oil, lubricants, polishing pastes, waxes, chips and filings from cast, machined and other fabricated parts. Direct the steam jet exactly where needed for efficient contaminant removal.
 Medical & Surgical Instruments
-Reliable, fast, thorough removal of tenacious contaminants from complex medical, dental and surgical instruments before disinfecting or sterilizing. The Elmasteam 8 MED is equipped with Luer Lock connectors for cleaning hollow body and cannulated instruments—fluted surfaces, melted fabric, drills, cutters, and more.
+Reliable, fast, thorough removal of tenacious contaminants from complex medical, dental and surgical instruments before disinfecting or sterilizing. The Elmasteam 8 MED is equipped with Luer Lock connectors for cleaning hollow body and cannulated instruments—fluted surfaces, melted fabric, drills, cutters, and more. Steam jet cleaners are proven effective in CSSD and similar facilities for cleaning difficult to access surfaces on complex medical and surgical instruments.
 Quality Control & Production
 Compact Elmasteam benchtop steam jet cleaners provide a fast, safe way to contribute to quality control by removing dirt, grease, oil and other contaminants from products before further processing and assembly. Ideal because operators can direct steam precisely where needed.
-Central Sterile Supply Departments (CSSD)
-Steam jet cleaners are proven effective in CSSD and similar facilities for cleaning difficult to access surfaces on complex medical and surgical instruments. The flexible hose and nozzle allow technicians to direct steam to hard-to-reach areas precisely.
+Watch and Jewelry
+Steam jets are a standard finishing and cleaning tool in jewelry workshops that instantly remove polishing paste and residues from surfaces and tight crevices.The high-pressure, high-temperature steam can blast away contaminants without chemicals after polishing. They are essential for jewelry like watch bracelets.
+
 Top Benefits of Benchtop Steam Jet Cleaners
 Environmentally Friendly
 No chemicals required and no rinsing with associated disposal concerns. Clean with steam and distilled water only.
