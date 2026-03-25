@@ -74,3 +74,10 @@
     border-radius: 4px;
   }
 }
+
+/* Shared product-content table accent for Tovatech channel snippets */
+.desc_table--tovatech-purple {
+  --desc-table-border: #5f259f;
+  --desc-row-header-bg: rgba(95, 37, 159, 0.12);
+  --desc-row-header-color: #5f259f;
+}

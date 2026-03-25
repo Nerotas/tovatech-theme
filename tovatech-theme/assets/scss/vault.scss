@@ -2296,6 +2296,14 @@ body.product .alertBox {
   float: none;
 }
 
+// Product-description metric tables: optional Tovatech accent mode.
+// Apply class "desc_table--tovatech-purple" on the wrapper div in content.
+.desc_table--tovatech-purple {
+  --desc-table-border: #{stencilColor("color-primary")};
+  --desc-row-header-bg: #{mix(stencilColor("color-primary"), #ffffff, 12%)};
+  --desc-row-header-color: #{stencilColor("color-primaryDark")};
+}
+
 .line-item-details {
   padding-bottom: 10px;
 }
