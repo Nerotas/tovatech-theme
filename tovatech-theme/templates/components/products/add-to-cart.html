@@ -4,7 +4,7 @@
             <div class="form-action">
                 <a
                     class="button button--primary"
-                    href="/contact-us/?utm_source=onsite&amp;utm_medium=quote_cta&amp;utm_campaign=hidden_price_quote&amp;utm_content=pdp-{{product.id}}&amp;quote_source=pdp&amp;quote_product_id={{product.id}}&amp;quote_product_sku={{product.sku}}&amp;quote_product_path={{product.url}}"
+                    href="/contact-us/?utm_source=onsite&amp;utm_medium=quote_cta&amp;utm_campaign=hidden_price_quote&amp;utm_content=pdp-{{product.id}}&amp;quote_source=pdp&amp;quote_product_id={{product.id}}&amp;quote_product_sku={{product.sku}}&amp;quote_product_name={{encodeURI product.title}}&amp;quote_product_path={{product.url}}"
                     data-quote-cta
                     data-quote-source="pdp"
                     data-quote-product-id="{{product.id}}"
@@ -12,7 +12,7 @@
                     data-quote-product-name="{{product.title}}"
                     data-quote-product-path="{{product.url}}"
                 >
-                    Get a Quote
+                    Get A Quote
                 </a>
             </div>
         {{/unless}}
@@ -22,7 +22,7 @@
                 <div class="form-action">
                     <a
                         class="button button--primary"
-                        href="/contact-us/?utm_source=onsite&amp;utm_medium=quote_cta&amp;utm_campaign=hidden_price_quote&amp;utm_content=pdp-{{product.id}}&amp;quote_source=pdp&amp;quote_product_id={{product.id}}&amp;quote_product_sku={{product.sku}}&amp;quote_product_path={{product.url}}"
+                        href="/contact-us/?utm_source=onsite&amp;utm_medium=quote_cta&amp;utm_campaign=hidden_price_quote&amp;utm_content=pdp-{{product.id}}&amp;quote_source=pdp&amp;quote_product_id={{product.id}}&amp;quote_product_sku={{product.sku}}&amp;quote_product_name={{encodeURI product.title}}&amp;quote_product_path={{product.url}}"
                         data-quote-cta
                         data-quote-source="pdp"
                         data-quote-product-id="{{product.id}}"
@@ -30,7 +30,7 @@
                         data-quote-product-name="{{product.title}}"
                         data-quote-product-path="{{product.url}}"
                     >
-                        Get a Quote
+                        Get A Quote
                     </a>
                 </div>
             {{/unless}}
@@ -87,6 +87,20 @@
                             value="{{#if product.pre_order}}{{lang 'products.pre_order'}}{{else}}{{lang 'products.add_to_cart'}}{{/if}}"
                     >
                     <span class="product-status-message aria-description--hidden">{{lang 'products.adding_to_cart'}} {{lang 'category.add_cart_announcement'}}</span>
+                </div>
+                <div class="form-action">
+                    <a
+                        class="button button--primary"
+                        href="/contact-us/?utm_source=onsite&amp;utm_medium=quote_cta&amp;utm_campaign=pdp_quote&amp;utm_content=pdp-{{product.id}}&amp;quote_source=pdp&amp;quote_product_id={{product.id}}&amp;quote_product_sku={{product.sku}}&amp;quote_product_name={{encodeURI product.title}}&amp;quote_product_path={{product.url}}"
+                        data-quote-cta
+                        data-quote-source="pdp"
+                        data-quote-product-id="{{product.id}}"
+                        data-quote-product-sku="{{product.sku}}"
+                        data-quote-product-name="{{product.title}}"
+                        data-quote-product-path="{{product.url}}"
+                    >
+                        Get A Quote
+                    </a>
                 </div>
                 {{#if this.with_wallet_buttons}}
                     <div class="add-to-cart-wallet-buttons" data-add-to-cart-wallet-buttons>
