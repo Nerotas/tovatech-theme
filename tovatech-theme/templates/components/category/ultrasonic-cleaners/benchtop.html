@@ -5,10 +5,11 @@
 	--line-card-surface: linear-gradient(145deg, #dce9fb 0%, #edf4ff 42%, #ffffff 100%);
 	--line-card-shadow: 0 10px 22px rgba(2, 51, 115, 0.1);
 }
+.bt-shell img {max-width: 100%; height: auto;}
 .bt-hero {display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.25rem; align-items: center; background: linear-gradient(135deg, #0b4d7a 0%, #0f6cbf 100%); color: #fff; padding: 2.75rem 2rem; border-radius: 12px; box-shadow: 0 10px 28px rgba(0,0,0,0.16);}
 .bt-hero h1 {margin: 0 0 0.5rem; font-size: 2.4rem; line-height: 1.1;}
 .bt-hero p {margin: 0 0 0.75rem; font-size: 1.05rem; opacity: 0.96;}
-.bt-hero img {width: 160px; justify-self: center; background: #fff; border-radius: 10px; padding: 0.75rem; box-shadow: 0 6px 18px rgba(0,0,0,0.18);}
+.bt-hero img {width: clamp(120px, 24vw, 160px); justify-self: center; background: #fff; border-radius: 10px; padding: 0.75rem; box-shadow: 0 6px 18px rgba(0,0,0,0.18);}
 .bt-cta-row {display: flex; gap: 0.75rem; flex-wrap: wrap; margin-top: 0.75rem;}
 .bt-btn {display: inline-flex; align-items: center; justify-content: center; padding: 0.75rem 1.15rem; border-radius: 999px; text-decoration: none; font-weight: 700; border: 1px solid rgba(255,255,255,0.4); color: #0b4d7a; background: #fff; box-shadow: 0 4px 12px rgba(0,0,0,0.12);}
 .bt-btn.secondary {background: transparent; color: #fff; border-color: rgba(255,255,255,0.7);}
@@ -21,7 +22,7 @@
 .bt-card {background: #ffffff; border: 1px solid #d6e3f6; border-radius: 10px; padding: 1.1rem 1.2rem; box-shadow: 0 6px 16px rgba(2, 51, 115, 0.08); display: flex; flex-direction: column; gap: 0.5rem;}
 .bt-card h3 {margin: 0; font-size: 1.15rem; color: #0f6cbf;}
 .bt-card p {margin: 0; line-height: 1.55; color: #425466;}
-.bt-card-media {margin: -0.1rem -0.2rem 0.55rem; border-radius: 8px; overflow: hidden; aspect-ratio: 16 / 9;}
+.bt-card-media {margin: -0.1rem -0.2rem 0.55rem; border-radius: 8px; overflow: hidden; aspect-ratio: 16 / 9; width: 100%;}
 .bt-card-media img {display: block; width: 100%; height: 100%; object-fit: cover;}
 .bt-card--feature {
 	grid-column: 1 / -1;
@@ -66,6 +67,24 @@
 	inset: 0;
 	background: linear-gradient(118deg, rgba(11, 77, 122, 0.2) 0%, rgba(15, 108, 191, 0.12) 52%, rgba(11, 138, 216, 0.08) 100%);
 	pointer-events: none;
+}
+.bt-card--feature-p,
+.bt-card--feature-xtra {
+	background: linear-gradient(125deg, #0b4d7a 0%, #0f6cbf 55%, #0b8ad8 100%);
+	border: 1px solid rgba(255, 255, 255, 0.22);
+}
+.bt-card--feature-p .bt-card--feature-content,
+.bt-card--feature-xtra .bt-card--feature-content {
+	background: transparent;
+}
+.bt-card--feature-p .bt-card-media,
+.bt-card--feature-xtra .bt-card-media {
+	background: transparent;
+}
+.bt-card--feature-p .bt-card-media img,
+.bt-card--feature-xtra .bt-card-media img {
+	object-fit: contain;
+	padding: 0.6rem;
 }
 .bt-card--feature-select {
 	background: #173551;
@@ -115,37 +134,6 @@
 	text-decoration: underline;
 	text-underline-offset: 2px;
 }
-.bt-card--feature-p {
-	background: #0243a9;
-	border: 1px solid #0243a9;
-}
-.bt-card--feature-p .bt-card--feature-content {
-	background: transparent;
-}
-.bt-card--feature-p .bt-card-media {
-	background: #0243a9;
-}
-.bt-card--feature-p .bt-card-media img {
-	object-fit: contain;
-	padding: 0.6rem;
-}
-.bt-card--feature-p .bt-link {
-	color: #d9e9ff;
-}
-.bt-card--feature-xtra {
-	background: #255f8d;
-	border: 1px solid #255f8d;
-}
-.bt-card--feature-xtra .bt-card--feature-content {
-	background: transparent;
-}
-.bt-card--feature-xtra .bt-card-media {
-	background: #255f8d;
-}
-.bt-card--feature-xtra .bt-card-media img {
-	object-fit: contain;
-	padding: 0.6rem;
-}
 .bt-temp-note {
 	position: absolute;
 	left: 0.5rem;
@@ -172,16 +160,25 @@
 .bt-acc-card {background: #ffffff; border: 1px solid #d6e3f6; border-radius: 10px; padding: 1rem 1.1rem; box-shadow: 0 6px 16px rgba(2, 51, 115, 0.08);}
 .bt-acc-card h3 {margin: 0 0 0.4rem; font-size: 1.05rem; color: #0b4d7a;}
 .bt-acc-card p {margin: 0; line-height: 1.55; color: #31465a;}
-@media (max-width: 640px) {
-  .bt-hero {padding: 2.25rem 1.25rem;}
-  .bt-hero h1 {font-size: 2rem;}
-	.bt-section-card {padding: 1.05rem 0.9rem 1.15rem;}
+@media (max-width: 900px) {
 	.bt-card--feature {
 		grid-template-columns: 1fr;
 		min-height: 0;
 	}
 	.bt-card--feature .bt-card-media {
-		height: 240px;
+		height: clamp(220px, 44vw, 300px);
+	}
+	.bt-card--feature.bt-card--feature-reverse .bt-card-media,
+	.bt-card--feature.bt-card--feature-reverse .bt-card--feature-content {
+		order: initial;
+	}
+}
+@media (max-width: 640px) {
+  .bt-hero {padding: 2.25rem 1.25rem;}
+  .bt-hero h1 {font-size: 2rem;}
+	.bt-section-card {padding: 1.05rem 0.9rem 1.15rem;}
+	.bt-card--feature .bt-card-media {
+		height: clamp(180px, 56vw, 240px);
 	}
 }
 </style>

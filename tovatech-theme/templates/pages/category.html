@@ -2,7 +2,7 @@
 category:
     shop_by_price: true
     products:
-        limit: {{theme_settings.categorypage_products_per_page}}
+        limit: 15
 ---
 <!-- DEBUG: DEFAULT PAGE TEMPLATE RENDERED -->
 
@@ -64,6 +64,13 @@ category:
         margin: 0;
         color: #555;
         line-height: 1.5;
+    }
+
+    .subcategory-grid-heading {
+        margin: 0 0 0.85rem;
+        font-size: clamp(1.45rem, 2.1vw, 1.95rem);
+        line-height: 1.2;
+        color: #023373;
     }
 
     /* Button Styles */
@@ -525,6 +532,37 @@ category:
         outline-offset: 2px;
         border-radius: 4px;
     }
+
+    /* Keep header beside filters, move remaining category content full-width below. */
+    @media (min-width: 801px) {
+        .page.category .page-sidebar {
+            float: left;
+            width: 20rem;
+            max-width: 100%;
+            margin-top: 0;
+            padding-left: 0;
+        }
+
+        .page.category .page-sidebar + .page-content {
+            clear: none;
+            float: left;
+            width: calc(100% - 20rem);
+            box-sizing: border-box;
+            margin-top: 0;
+            padding-left: 2.5rem;
+        }
+
+        .page.category .category-content-full {
+            clear: both;
+            float: none;
+            width: 100%;
+            margin-top: 1rem;
+        }
+
+        .page.category #product-listing-container .productGrid .product {
+            width: 20%;
+        }
+    }
 </style>
 
 <script>
@@ -807,7 +845,7 @@ category:
     })();
 </script>
 
-{{inject "categoryProductsPerPage" theme_settings.categorypage_products_per_page}}
+{{inject "categoryProductsPerPage" 15}}
 {{inject "graphQLToken" settings.storefront_api.token}}
 {{assignVar "categoryCanonicalUrl" category.url}}
 {{#contains category.url '://'}}
@@ -901,12 +939,16 @@ category:
         {{/if}}
     {{/if}}
 
-    <main class="page-content" id="product-listing-container">
+    <main class="page-content">
       <h1 class="page-heading">{{category.name}}</h1>
       {{{region name="category_below_header"}}}
+    </main>
+
+    <div class="category-content-full" id="product-listing-container">
       {{!-- {{{category.description}} --}}
       <!--LONE STAR CUSTOM SUBCATEGORY GRID-->
       {{#if category.subcategories}}
+            <h2 class="subcategory-grid-heading">Subcategories</h2>
 
             <div class="subcategory-grid {{#if theme_settings.show_mobile_subcategory_grid '===' true}} visible-on-mobile{{/if}}">
                 {{#if theme_settings.visible_subcategories}}
@@ -1180,7 +1222,7 @@ category:
                 {{/if}}
         {{> components/category/related-articles}}
         {{{region name="category_below_content"}}}
-    </main>
+    </div>
 
         <a class="navUser-action navUser-item--compare bottom" href="{{urls.compare}}" data-compare-nav>{{lang 'Compare Selected'}}<span class="countPill countPill--positive countPill--alt compare"></span></a>
 

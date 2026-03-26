@@ -2,9 +2,41 @@
 category:
     shop_by_price: true
     products:
-        limit: {{theme_settings.categorypage_products_per_page}}
+        limit: 15
 ---
-{{inject "categoryProductsPerPage" theme_settings.categorypage_products_per_page}}
+{{inject "categoryProductsPerPage" 15}}
+
+<style>
+    @media (min-width: 801px) {
+        .page.category .page-sidebar {
+            float: left;
+            width: 20rem;
+            max-width: 100%;
+            margin-top: 0;
+            padding-left: 0;
+        }
+
+        .page.category .page-sidebar + .page-content {
+            clear: none;
+            float: left;
+            width: calc(100% - 20rem);
+            box-sizing: border-box;
+            margin-top: 0;
+            padding-left: 2.5rem;
+        }
+
+        .page.category .category-content-full {
+            clear: both;
+            float: none;
+            width: 100%;
+            margin-top: 1rem;
+        }
+
+        .page.category #product-listing-container .productGrid .product {
+            width: 20%;
+        }
+    }
+</style>
 
 {{#partial "page"}}
 <div class="page category">
@@ -26,10 +58,12 @@ category:
         {{/if}}
     {{/if}}
 
-    <main class="page-content" id="product-listing-container">
+    <main class="page-content">
         <h1 class="page-heading">{{category.name}}</h1>
         {{{region name="category_below_header"}}}
+    </main>
 
+    <div class="category-content-full" id="product-listing-container">
         {{#if category.products}}
             {{> components/category/product-listing settings=../settings}}
             {{> components/category/ultrasonic-cleaners}}
@@ -38,7 +72,7 @@ category:
         {{/if}}
 
         {{{region name="category_below_content"}}}
-    </main>
+    </div>
 
     <a class="navUser-action navUser-item--compare bottom" href="{{urls.compare}}" data-compare-nav>
         {{lang 'Compare Selected'}}
