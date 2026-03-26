@@ -323,7 +323,540 @@
                     </section>
                 </div>
                 <div class="tova-contact-form-wrap">
-                    {{> components/page/contact-us-form}}
+                    <div data-fc-key="7fc04480" style="max-width:500px;height:664.75px;margin:0 auto"></div>
+                    <script>
+                      (function () {
+                        const FORM_KEY = "7fc04480";
+                        // Match current Formcraft layout: Your name, Your email, Question or Comment.
+                        // If needed, override with ?fc_message_field=fieldNN for quick testing.
+                        const MESSAGE_FIELD_ID = "field3";
+                        const MESSAGE_FIELD_ID_FALLBACKS = [];
+                        const PREFILL_SESSION_KEY = "tova_quote_prefill_v1";
+                        const PREFILL_SESSION_MAX_AGE_MS = 4 * 60 * 60 * 1000;
+                        const URL_UTM_KEYS = [
+                          "utm_source",
+                          "utm_medium",
+                          "utm_campaign",
+                          "utm_content",
+                          "utm_term",
+                          "utm_id",
+                        ];
+                        // Keep this narrow to avoid overwriting unrelated hidden fields.
+                        const MESSAGE_CONTEXT_KEYS = ["prefill_question", "contact_question"];
+                        const TRACKING_KEYS = [
+                          "quote_source",
+                          "quote_context",
+                          "quote_product_id",
+                          "quote_product_sku",
+                          "quote_product_name",
+                          "quote_product_path",
+                          "product_name",
+                          "contact_reason",
+                          "utm_source",
+                          "utm_medium",
+                          "utm_campaign",
+                          "utm_content",
+                          "utm_term",
+                          "utm_id",
+                          "prefill_template",
+                        ];
+                        // Legacy hidden-field mapping used on current production form.
+                        const TRACKING_FIELD_MAP = {
+                          field15: "ft_landing_page",
+                          field16: "ft_referrer",
+                          field17: "ft_utm_source",
+                          field18: "ft_utm_medium",
+                          field19: "ft_utm_campaign",
+                          field20: "ft_gclid",
+                          field21: "lt_landing_page",
+                          field22: "lt_referrer",
+                          field23: "lt_utm_source",
+                          field24: "lt_utm_medium",
+                          field25: "lt_utm_campaign",
+                          field26: "lt_gclid",
+                        };
+                        const TEMPLATE_LABELS = {
+                          elmasonic_e_plus_specialist: "Elmasonic E Plus",
+                          elmasonic_p_specialist: "Elmasonic P Line",
+                          elmasonic_select_specialist: "Elmasonic Select",
+                          elmasonic_xtra_specialist: "Elmasonic Xtra",
+                          elmasonic_xtra_st_specialist: "Elmasonic Xtra ST",
+                          elmasonic_xtra_tt_specialist: "Elmasonic Xtra TT",
+                          shiraclean_specialist: "Shiraclean",
+                          sol_xp_specialist: "SOL XP",
+                          elma_dry_specialist: "Elma Dry",
+                        };
+
+                        function normalizeText(value) {
+                          return String(value || "").replace(/\s+/g, " ").trim();
+                        }
+                        function normalizeMessage(value) {
+                          return String(value || "")
+                            .replace(/\r\n?/g, "\n")
+                            .replace(/[ \t]+\n/g, "\n")
+                            .replace(/\n{3,}/g, "\n\n")
+                            .trim();
+                        }
+                        function normalizeValueForKey(key, value) {
+                          if (MESSAGE_CONTEXT_KEYS.indexOf(key) >= 0) {
+                            return normalizeMessage(value);
+                          }
+                          return normalizeText(value);
+                        }
+                        function readStoredPrefill() {
+                          if (typeof window === "undefined" || !window.sessionStorage) return {};
+                          try {
+                            const raw = window.sessionStorage.getItem(PREFILL_SESSION_KEY);
+                            if (!raw) return {};
+                            const parsed = JSON.parse(raw);
+                            if (!parsed || typeof parsed !== "object") return {};
+                            const ts = Number(parsed._ts || 0);
+                            if (ts && Date.now() - ts > PREFILL_SESSION_MAX_AGE_MS) {
+                              window.sessionStorage.removeItem(PREFILL_SESSION_KEY);
+                              return {};
+                            }
+                            return parsed;
+                          } catch (e) {
+                            return {};
+                          }
+                        }
+                        function shouldStripContextParam(key) {
+                          const normalizedKey = normalizeText(key).toLowerCase();
+                          if (!normalizedKey) return false;
+                          if (normalizedKey.indexOf("quote_") === 0) return true;
+                          if (normalizedKey.indexOf("prefill_") === 0) return true;
+                          return (
+                            normalizedKey === "contact_question" ||
+                            normalizedKey === "product_name" ||
+                            normalizedKey === "contact_reason"
+                          );
+                        }
+                        function buildPersistablePrefill(rawValues) {
+                          const out = {
+                            _ts: Date.now(),
+                          };
+                          TRACKING_KEYS.concat(MESSAGE_CONTEXT_KEYS).forEach((key) => {
+                            const value = normalizeValueForKey(key, rawValues[key]);
+                            if (value) out[key] = value;
+                          });
+                          return Object.keys(out).length > 1 ? out : null;
+                        }
+                        function normalizeInboundPrefillFromUrl() {
+                          const url = new URL(window.location.href);
+                          const params = url.searchParams;
+                          const incoming = {};
+                          let hasQuoteLikeContext = false;
+                          let hasUrlChange = false;
+
+                          Array.from(params.keys()).forEach((rawKey) => {
+                            const key = normalizeText(rawKey).toLowerCase();
+                            if (!key) return;
+
+                            const value = normalizeValueForKey(key, params.get(rawKey));
+                            const isUtmKey = URL_UTM_KEYS.indexOf(key) >= 0;
+                            const isContextKey = shouldStripContextParam(key);
+
+                            if ((isUtmKey || isContextKey) && value) {
+                              incoming[key] = value;
+                            }
+                            if (isContextKey) {
+                              hasQuoteLikeContext = true;
+                              params.delete(rawKey);
+                              hasUrlChange = true;
+                            }
+                          });
+
+                          if (hasQuoteLikeContext) {
+                            const merged = readStoredPrefill();
+                            Object.keys(incoming).forEach((key) => {
+                              merged[key] = incoming[key];
+                            });
+                            const persistable = buildPersistablePrefill(merged);
+                            if (persistable) {
+                              try {
+                                window.sessionStorage.setItem(PREFILL_SESSION_KEY, JSON.stringify(persistable));
+                              } catch (e) {}
+                            }
+                          }
+
+                          if (hasUrlChange) {
+                            const nextSearch = params.toString();
+                            window.history.replaceState(
+                              {},
+                              "",
+                              url.pathname + (nextSearch ? "?" + nextSearch : "") + url.hash
+                            );
+                          }
+                        }
+                        function resolveMessageFieldIds() {
+                          const params = new URLSearchParams(window.location.search);
+                          const out = [];
+
+                          const fromParam = normalizeText(params.get("fc_message_field")).toLowerCase();
+                          if (/^field\d+$/.test(fromParam)) out.push(fromParam);
+
+                          const configured = normalizeText(MESSAGE_FIELD_ID).toLowerCase();
+                          if (/^field\d+$/.test(configured) && out.indexOf(configured) === -1) {
+                            out.push(configured);
+                          }
+
+                          if (!out.length) {
+                            MESSAGE_FIELD_ID_FALLBACKS.forEach((fallbackId) => {
+                              if (out.indexOf(fallbackId) === -1) out.push(fallbackId);
+                            });
+                          }
+                          return out;
+                        }
+                        function getCookie(name) {
+                          const m = document.cookie.match(new RegExp("(^| )" + name + "=([^;]+)"));
+                          return m ? decodeURIComponent(m[2]) : "";
+                        }
+                        function safeParse(value) {
+                          try {
+                            return JSON.parse(value);
+                          } catch (e) {
+                            return null;
+                          }
+                        }
+                        function sanitizeAndTrimUrl(rawUrl, maxLen) {
+                          if (!rawUrl) return "";
+                          try {
+                            const u = new URL(rawUrl, window.location.origin);
+                            Array.from(u.searchParams.keys()).forEach((key) => {
+                              if (/^(ft_|lt_)/i.test(key) || /^field\d+$/i.test(key) || key.indexOf("data-fc-") === 0) {
+                                u.searchParams.delete(key);
+                              }
+                            });
+                            const short = u.origin + u.pathname.replace(/\/$/, "");
+                            return short.length > maxLen ? short.slice(0, maxLen) : short;
+                          } catch (e) {
+                            return String(rawUrl).slice(0, maxLen);
+                          }
+                        }
+
+                        function buildDefaultQuotePrefill(productLabel, quoteProductSku) {
+                          const skuLine = quoteProductSku ? "\n\nSKU: " + quoteProductSku : "";
+                          return (
+                            "Hi Tovatech team,\n\n" +
+                            "I'm interested in a quote for " +
+                            productLabel +
+                            ". Could you please share pricing, lead time, and the recommended setup for my application?" +
+                            skuLine
+                          );
+                        }
+
+                        function buildTemplatePrefill(templateKey, productLabel) {
+                          const lineName = TEMPLATE_LABELS[templateKey];
+                          if (!lineName) return "";
+                          const lineLabel = productLabel && productLabel !== "this product" ? productLabel : lineName;
+                          return (
+                            "Hi Tovatech team,\n\n" +
+                            "I'm interested in " +
+                            lineLabel +
+                            " and would like help choosing the best setup.\n\n" +
+                            "Q: What are you cleaning?\nA:\n\n" +
+                            "Q: What soils/contaminants are you removing?\nA:\n\n" +
+                            "Q: Largest part dimensions (L x W x H)?\nA:\n\n" +
+                            "Q: Batch size or daily throughput target?\nA:\n\n" +
+                            "Q: Do you need heated cleaning cycles?\nA:\n\n" +
+                            "Q: Any required accessories (basket, beaker setup, lid, etc.)?\nA:\n\n" +
+                            "Please recommend the best-fit " +
+                            lineName +
+                            " setup, required accessories/chemistry, and current pricing + lead time."
+                          );
+                        }
+
+                        function buildValues() {
+                          const params = new URLSearchParams(window.location.search);
+                          const storedPrefill = readStoredPrefill();
+                          const values = {};
+
+                          TRACKING_KEYS.forEach((key) => {
+                            const v =
+                              normalizeValueForKey(key, params.get(key)) ||
+                              normalizeValueForKey(key, storedPrefill[key]);
+                            if (v) values[key] = v;
+                          });
+
+                          const ft = safeParse(getCookie("ft_touch")) || {};
+                          const lt = safeParse(getCookie("lt_touch")) || {};
+
+                          values.ft_landing_page = sanitizeAndTrimUrl(ft.landing_page || "", 230);
+                          values.ft_referrer = normalizeText(ft.referrer || "");
+                          values.ft_utm_source = normalizeText(ft.utm_source || "");
+                          values.ft_utm_medium = normalizeText(ft.utm_medium || "");
+                          values.ft_utm_campaign = normalizeText(ft.utm_campaign || "");
+                          values.ft_gclid = normalizeText(ft.gclid || "");
+
+                          values.lt_landing_page = sanitizeAndTrimUrl(lt.landing_page || "", 230);
+                          values.lt_referrer = normalizeText(lt.referrer || "");
+                          values.lt_utm_source = normalizeText(lt.utm_source || "");
+                          values.lt_utm_medium = normalizeText(lt.utm_medium || "");
+                          values.lt_utm_campaign = normalizeText(lt.utm_campaign || "");
+                          values.lt_gclid = normalizeText(lt.gclid || "");
+
+                          const explicitQuestion =
+                            normalizeMessage(params.get("prefill_question")) ||
+                            normalizeMessage(params.get("contact_question")) ||
+                            normalizeMessage(storedPrefill.prefill_question) ||
+                            normalizeMessage(storedPrefill.contact_question);
+                          const quoteProductSku =
+                            normalizeText(params.get("quote_product_sku")) || normalizeText(storedPrefill.quote_product_sku);
+                          const quoteProductName =
+                            normalizeText(params.get("quote_product_name")) ||
+                            normalizeText(params.get("product_name")) ||
+                            normalizeText(storedPrefill.quote_product_name) ||
+                            normalizeText(storedPrefill.product_name);
+                          const templateKey = (
+                            normalizeText(params.get("prefill_template")) ||
+                            normalizeText(storedPrefill.prefill_template)
+                          ).toLowerCase();
+                          const productLabel = quoteProductName || quoteProductSku || "this product";
+                          const templateQuestion = buildTemplatePrefill(templateKey, productLabel);
+                          const hasQuoteContext = Boolean(
+                            values.quote_source ||
+                              values.quote_context ||
+                              values.quote_product_id ||
+                              quoteProductSku ||
+                              quoteProductName ||
+                              templateKey
+                          );
+                          const fallbackQuestion = hasQuoteContext
+                            ? buildDefaultQuotePrefill(productLabel, quoteProductSku)
+                            : "";
+                          const message = explicitQuestion || templateQuestion || fallbackQuestion;
+
+                          if (message) {
+                            values.prefill_question = message;
+                            values.contact_question = message;
+                          }
+
+                          // Match existing Formcraft/Salesforce fields from current production form.
+                          values.lead_source = values.lead_source || "tovatech-web";
+                          values["00N70000001tD8T"] = values["00N70000001tD8T"] || "Tovatech Site";
+                          values["00N70000001tD8J"] =
+                            values["00N70000001tD8J"] || sanitizeAndTrimUrl(window.location.href, 230);
+
+                          return values;
+                        }
+
+                        function buildFormcraftValues(values) {
+                          const out = {};
+
+                          Object.keys(values).forEach((key) => {
+                            const value = normalizeValueForKey(key, values[key]);
+                            if (!value) return;
+                            out[key] = value;
+                          });
+
+                          Object.keys(TRACKING_FIELD_MAP).forEach((fieldId) => {
+                            const label = TRACKING_FIELD_MAP[fieldId];
+                            const value = normalizeText(values[label]);
+                            if (!value) return;
+                            out[fieldId] = value;
+                          });
+
+                          const message = normalizeMessage(values.prefill_question || values.contact_question);
+                          if (message) {
+                            resolveMessageFieldIds().forEach((fieldId) => {
+                              out[fieldId] = out[fieldId] || message;
+                            });
+                            MESSAGE_CONTEXT_KEYS.forEach((alias) => {
+                              out[alias] = out[alias] || message;
+                            });
+                          }
+
+                          return out;
+                        }
+
+                        function preEmbedRewrite(values) {
+                          const u = new URL(window.location.href);
+                          let changed = false;
+                          Object.keys(values).forEach((key) => {
+                            const value = normalizeValueForKey(key, values[key]);
+                            if (!value || u.searchParams.has(key)) return;
+                            u.searchParams.set(key, value);
+                            changed = true;
+                          });
+                          if (changed) {
+                            window.history.replaceState({}, "", u.pathname + u.search + u.hash);
+                          }
+                        }
+
+                        function signatureForValues(values) {
+                          return Object.keys(values)
+                            .sort()
+                            .map((key) => key + "=" + encodeURIComponent(values[key] || ""))
+                            .join("&");
+                        }
+                        function applyToWrapper(wrapper, values) {
+                          let changed = false;
+                          Object.keys(values).forEach((key) => {
+                            const value = normalizeValueForKey(key, values[key]);
+                            if (!value) return;
+                            const attr = "data-fc-prefill-" + key;
+                            if (wrapper.getAttribute(attr) !== value) {
+                              wrapper.setAttribute(attr, value);
+                              changed = true;
+                            }
+                          });
+                          return changed;
+                        }
+
+                        function applyViaInstance(iframe, values, forceApply) {
+                          const instance = iframe && iframe._formcraftsInstance;
+                          if (!instance || typeof instance.values !== "function") return false;
+
+                          const sig = signatureForValues(values);
+                          if (!forceApply && iframe.dataset.fcInstanceValuesSig === sig) return false;
+                          instance.values(values);
+                          if (forceApply || iframe.dataset.fcFormReady === "1") {
+                            iframe.dataset.fcInstanceValuesSig = sig;
+                          }
+                          return true;
+                        }
+
+                        function applyToIframe(iframe, values) {
+                          const srcCandidate = iframe.getAttribute("src") || iframe.getAttribute("data-src") || "";
+                          if (!srcCandidate || srcCandidate.indexOf("app.formcrafts.com/") === -1) return false;
+
+                          const u = new URL(srcCandidate, window.location.href);
+                          let changed = false;
+                          Object.keys(values).forEach((key) => {
+                            const value = normalizeValueForKey(key, values[key]);
+                            if (!value || u.searchParams.get(key)) return;
+                            u.searchParams.set(key, value);
+                            changed = true;
+                          });
+                          if (!changed) return false;
+
+                          const sig = signatureForValues(values);
+                          if (iframe.dataset.fcPrefillSig === sig) return false;
+                          iframe.dataset.fcPrefillSig = sig;
+
+                          const nextSrc = u.toString();
+                          if (iframe.getAttribute("data-src")) {
+                            iframe.setAttribute("data-src", nextSrc);
+                          }
+                          if (iframe.getAttribute("src")) {
+                            iframe.setAttribute("src", nextSrc);
+                          }
+                          return true;
+                        }
+
+                        function markReadyIframes() {
+                          document
+                            .querySelectorAll("iframe[src*='app.formcrafts.com/'], iframe[data-src*='app.formcrafts.com/']")
+                            .forEach((iframe) => {
+                              const src = iframe.getAttribute("src") || iframe.getAttribute("data-src") || "";
+                              if (src.indexOf("/" + FORM_KEY) === -1) return;
+                              iframe.dataset.fcFormReady = "1";
+                              delete iframe.dataset.fcInstanceValuesSig;
+                            });
+                        }
+
+                        function bindInstanceEvents(iframe) {
+                          const instance = iframe && iframe._formcraftsInstance;
+                          if (!instance || typeof instance.on !== "function") return;
+                          if (iframe.dataset.fcLoadBound === "1") return;
+                          iframe.dataset.fcLoadBound = "1";
+
+                          instance.on("load", function () {
+                            try {
+                              iframe.dataset.fcFormReady = "1";
+                              delete iframe.dataset.fcInstanceValuesSig;
+                              runOnce(true);
+                              setTimeout(function () {
+                                runOnce(true);
+                              }, 300);
+                              setTimeout(function () {
+                                runOnce(true);
+                              }, 1200);
+                            } catch (e) {}
+                          });
+                        }
+
+                        function runOnce(forceInstanceApply) {
+                          const values = buildFormcraftValues(buildValues());
+                          const forceApply = Boolean(forceInstanceApply);
+
+                          document.querySelectorAll("[data-fc-key]").forEach((wrapper) => {
+                            if (wrapper.getAttribute("data-fc-key") !== FORM_KEY) return;
+                            applyToWrapper(wrapper, values);
+                            const iframe = wrapper.querySelector(
+                              "iframe[src*='app.formcrafts.com/'], iframe[data-src*='app.formcrafts.com/']"
+                            );
+                            if (iframe) {
+                              bindInstanceEvents(iframe);
+                              applyViaInstance(iframe, values, forceApply);
+                            }
+                          });
+
+                          document
+                            .querySelectorAll("iframe[src*='app.formcrafts.com/'], iframe[data-src*='app.formcrafts.com/']")
+                            .forEach((iframe) => {
+                              if (iframe.closest("[data-fc-key]")) return;
+                              const src = iframe.getAttribute("src") || iframe.getAttribute("data-src") || "";
+                              if (src.indexOf("/" + FORM_KEY) === -1) return;
+                              bindInstanceEvents(iframe);
+                              applyViaInstance(iframe, values, forceApply);
+                          });
+                        }
+
+                        normalizeInboundPrefillFromUrl();
+                        runOnce();
+
+                        const start = Date.now();
+                        const iv = setInterval(function () {
+                          try {
+                            runOnce();
+                          } catch (e) {}
+                          if (Date.now() - start > 15000) clearInterval(iv);
+                        }, 250);
+
+                        const obs = new MutationObserver(function () {
+                          try {
+                            runOnce();
+                          } catch (e) {}
+                        });
+                        obs.observe(document.documentElement, { childList: true, subtree: true });
+
+                        window.addEventListener("load", function () {
+                          try {
+                            runOnce();
+                          } catch (e) {}
+                          setTimeout(function () {
+                            clearInterval(iv);
+                          }, 2000);
+                        });
+
+                        if (!window.dataLayer) window.dataLayer = [];
+                        (function (origPush) {
+                          window.dataLayer.push = function () {
+                            const obj = arguments[0];
+                            try {
+                              if (obj && obj.event === "ft_cookies_ready") runOnce();
+                            } catch (e) {}
+                            return origPush.apply(window.dataLayer, arguments);
+                          };
+                        })(window.dataLayer.push ? window.dataLayer.push.bind(window.dataLayer) : function () {});
+
+                        window.addEventListener("formcrafts:load", function (event) {
+                          try {
+                            if (!event || !event.detail || event.detail.form_id !== FORM_KEY) return;
+                            markReadyIframes();
+                            runOnce(true);
+                            setTimeout(function () {
+                              runOnce(true);
+                            }, 300);
+                            setTimeout(function () {
+                              runOnce(true);
+                            }, 1200);
+                          } catch (e) {}
+                        });
+                      })();
+                    </script>
+                    <script src="https://app.formcrafts.com/embed.js"></script>
                 </div>
             </div>
         {{/if}}

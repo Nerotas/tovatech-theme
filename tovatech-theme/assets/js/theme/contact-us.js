@@ -5,6 +5,10 @@ import { announceInputErrorMessage } from "./common/utils/form-utils";
 
 export default class ContactUs extends PageManager {
   onReady() {
+    if (!document.querySelector("form[data-contact-form]")) {
+      return;
+    }
+
     this.prefillQuoteContext();
     this.registerContactFormValidation();
   }
@@ -95,11 +99,13 @@ Please recommend the best-fit ${lineName} setup, required accessories/chemistry,
 
   registerContactFormValidation() {
     const formSelector = "form[data-contact-form]";
+    const $contactForm = $(formSelector);
+    if (!$contactForm.length) return;
+
     const contactUsValidator = nod({
       submit: `${formSelector} input[type="submit"]`,
       tap: announceInputErrorMessage,
     });
-    const $contactForm = $(formSelector);
 
     contactUsValidator.add([
       {

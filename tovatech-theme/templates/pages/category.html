@@ -1048,11 +1048,14 @@ category:
                 {{#contains category.name 'HPLC Flow Meters'}}
               {{> components/category/hplc-flow-meters}}
           {{/contains}}
-                          {{#contains category.name 'Optical'}}
+                {{#contains category.name 'Optical'}}
               {{> components/category/optical}}
           {{/contains}}
                 {{#if category.products}}
-                                    {{> components/category/product-listing settings=../settings}}
+          {{#if category.name '===' 'Ultrasonic Cleaners'}}
+          {{else}}
+              {{> components/category/product-listing settings=../settings}}
+          {{/if}}
           {{#contains category.name 'SOL XP'}}
               {{> components/category/flammable-solvents/sol-xp}}
           {{/contains}}
@@ -1165,6 +1168,9 @@ category:
             {{#contains category.name 'Mute Boxes'}}
                 {{> components/category/accessories/mute-boxes}}
             {{/contains}}
+          {{#if category.name '===' 'Ultrasonic Cleaners'}}
+              {{> components/category/product-listing settings=../settings}}
+          {{/if}}
 
 {{else}}
                     {{#contains category.name 'SOL XP'}}
